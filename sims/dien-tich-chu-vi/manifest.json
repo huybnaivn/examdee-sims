@@ -2,7 +2,7 @@
   "slug": "dien-tich-chu-vi",
   "version": "1.0.0",
   "status": "needs-rework",
-  "title": "Diện tích và chu vi hình chữ nhật",
+  "title": "Diện tích và chu vi",
   "subject": "math",
   "grades": [
     3,
@@ -10,38 +10,209 @@
     5,
     6
   ],
-  "description": "Một hình chữ nhật trên lưới ô vuông đơn vị (mỗi ô có cạnh 1 cm). Kéo góc hình hoặc dùng nút − + để đổi hai cạnh, đếm số ô vuông, xem diện tích S = a × b và chu vi P = (a + b) × 2. Phần thử thách yêu cầu tìm hình có diện tích cho trước với chu vi nhỏ nhất, hoặc chu vi cho trước với diện tích lớn nhất.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Toán",
+    "grade": 3,
+    "topic": "Hình học và đo lường",
+    "content": "Chu vi và diện tích của hình chữ nhật, hình vuông; hình ghép từ các hình chữ nhật",
+    "requirements": [
+      "Lớp 3: tính được chu vi của hình tam giác, hình tứ giác, hình chữ nhật, hình vuông khi biết độ dài các cạnh (sim chỉ có hình chữ nhật, hình vuông và hình ghép từ hình chữ nhật).",
+      "Lớp 3: làm quen với diện tích của một hình qua việc đếm ô vuông; tính được diện tích hình chữ nhật, hình vuông.",
+      "Lớp 4: dùng được mét vuông (m²) khi đo diện tích; giải quyết được vấn đề thực tiễn đơn giản về đo diện tích.",
+      "Lớp 5 và 6 (liên hệ): tính được chu vi và diện tích của một hình bằng cách chia thành các hình đã biết cách tính."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc, chưa gắn số bài của bộ sách nào. Cần kiểm tra: ở lớp 3 học sinh thường mới dùng cm², còn m² có thể đến lớp 4 mới học; sim dùng m và m² vì gắn với hàng rào thật. Việc so sánh các hình cùng chu vi hoặc cùng diện tích có thể nằm ngoài yêu cầu bắt buộc của lớp 3, nên coi là phần khám phá."
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại toàn bộ thành một nông trại nhìn từ trên cao. Học sinh kéo góc và cạnh hàng rào, thêm bớt từng ô cỏ, và làm chuồng theo ý con vật: thỏ có 16 m rào muốn nhiều cỏ nhất, vịt cần ao 12 m² với rào ngắn nhất, 18 chú gà cần mỗi chú 1 m rào mà cỏ vẫn 12 m² (buộc phải cắt góc). Mở đầu bằng trò đoán: cùng cắt 4 ô cỏ, rào có lúc như cũ, có lúc dài ra, có lúc ngắn đi. Ốc sên đi quanh rào đếm từng mét, từng ô cỏ sáng lên khi đếm, công thức hiện ra với số của chính học sinh. Thêm phần đo chuồng chữ L, T, U và bậc thang, trong đó mỗi đáp án sai là một lỗi quen thuộc được giải thích. Bản cũ chỉ có một hình chữ nhật trên lưới, công thức in sẵn ở trên, không có bối cảnh, không đoán trước, không có hình ghép."
+  },
+  "description": "Nông trại nhìn từ trên cao, mỗi ô vuông là 1 m². Hàng rào đi vòng quanh chuồng là chu vi (m), cỏ phủ bên trong là diện tích (m²). Học sinh đoán xem hàng rào thay đổi thế nào khi cắt hoặc lắp một mảnh cỏ, kéo góc và cạnh của rào, thêm bớt từng ô để làm chuồng theo ý thỏ, vịt và gà, rồi tính số mét rào và số mét vuông cỏ cho chuồng chữ nhật, chữ L, chữ T, chữ U và bậc thang. Ốc sên đi một vòng để đếm rào, các ô sáng lên lần lượt để đếm diện tích. Điều bất ngờ: diện tích và chu vi không đi cùng nhau, cái này tăng mà cái kia có thể giảm.",
   "learningGoals": [
-    "Hiểu diện tích hình chữ nhật là số ô vuông đơn vị phủ kín hình: S = a × b.",
-    "Tính chu vi hình chữ nhật: P = (a + b) × 2, và phân biệt chu vi với diện tích.",
+    "Phân biệt chu vi (độ dài đường viền, đo bằng m, cm) với diện tích (phần mặt bên trong, đo bằng m², cm²), kể cả khi hai số bằng nhau như ở hình vuông cạnh 4.",
+    "Hiểu diện tích hình chữ nhật là số ô vuông đơn vị phủ kín hình, đếm theo hàng: S = a × b.",
+    "Tính chu vi hình chữ nhật: P = (a + b) × 2, và chu vi hình ghép bằng cách cộng đủ mọi cạnh, kể cả cạnh không ghi số.",
+    "Tính diện tích hình chữ L, chữ T, chữ U bằng cách chia thành các hình chữ nhật.",
     "Nhận ra các hình chữ nhật cùng diện tích có thể có chu vi khác nhau; hình càng gần hình vuông thì chu vi càng nhỏ.",
-    "Nhận ra trong các hình chữ nhật cùng chu vi, hình vuông có diện tích lớn nhất."
+    "Nhận ra trong các hình chữ nhật cùng chu vi, hình vuông có diện tích lớn nhất.",
+    "Nhận ra cắt một góc thì diện tích giảm mà chu vi giữ nguyên; khoét vào giữa cạnh thì diện tích giảm mà chu vi lại tăng."
   ],
   "state": {
-    "a": "Độ dài cạnh ngang (cm, số nguyên từ 1 đến 12)",
-    "b": "Độ dài cạnh dọc (cm, số nguyên từ 1 đến 10)",
-    "challenge": "Thử thách đang chọn: \"free\" (tự do), \"a24\" và \"a36\" (diện tích 24 hoặc 36 cm², chu vi nhỏ nhất), \"p20\" và \"p22\" (chu vi 20 hoặc 22 cm, diện tích lớn nhất), \"a12p16\" (diện tích 12 cm² và chu vi 16 cm)",
-    "showCount": "true nếu đánh số từng ô vuông đơn vị trong hình",
-    "met": "true nếu hình hiện tại đang đạt mục tiêu của thử thách"
+    "mode": "Trò chơi đang mở: \"guess\" (đoán hàng rào), \"rabbit\" (chuồng thỏ: cùng chu vi, diện tích lớn nhất), \"duck\" (ao vịt: cùng diện tích, chu vi nhỏ nhất), \"chick\" (gà đậu rào: đúng cả diện tích và chu vi), \"order\" (tính chu vi, diện tích của hình cho sẵn), \"free\" (tự do)",
+    "pen": "Hình của chuồng: 8 chuỗi, mỗi chuỗi 12 ký tự, \"#\" là ô bên trong, \".\" là ô ngoài; chuỗi đầu là hàng xa nhất. Mỗi ô 1 m × 1 m. Chuồng luôn liền một mảnh và không có lỗ",
+    "a": "Chiều ngang lớn nhất của chuồng (m, từ 1 đến 12), đọc từ pen",
+    "b": "Chiều dọc lớn nhất của chuồng (m, từ 1 đến 8), đọc từ pen",
+    "round": "Câu đoán đang mở (1 đến 5): 1 cắt góc, 2 cắt giữa cạnh, 3 cắt cả cột cuối, 4 lắp vào góc lõm, 5 lấp chỗ lõm ở giữa",
+    "guess": "Học sinh đoán hàng rào sẽ: \"shorter\" (ngắn đi), \"same\" (như cũ), \"longer\" (dài ra), \"none\" (chưa đoán)",
+    "cut": "true nếu mảnh cỏ của câu đoán đã được cắt ra hoặc lắp vào",
+    "rabbitWish": "Đề của thỏ: \"p16\", \"p20\" hoặc \"p22\" (có 16, 20 hoặc 22 m rào, cần diện tích lớn nhất)",
+    "duckWish": "Đề của vịt: \"a12\", \"a24\" hoặc \"a36\" (ao 12, 24 hoặc 36 m², cần chu vi nhỏ nhất)",
+    "chickWish": "Đề của gà: \"a12p18\", \"a12p16\" hoặc \"a12p22\" (diện tích 12 m² và chu vi 18, 16 hoặc 22 m). Không hình chữ nhật nào cạnh nguyên đạt a12p18 hay a12p22",
+    "orderNo": "Hình cần đo (1 đến 5): chữ nhật, chữ L, chữ T, chữ U, bậc thang",
+    "fenceAnswer": "Đáp án chu vi chọn gần nhất: \"none\", \"right\", \"unit\" (đúng số, sai đơn vị), \"hidden\" (quên cạnh không ghi số), \"border\" (đếm ô sát rào), \"area\" (lấy số ô)",
+    "grassAnswer": "Đáp án diện tích chọn gần nhất: \"none\", \"right\", \"unit\" (sai đơn vị), \"box\" (tính cả phần đất trống), \"fence\" (lấy số mét rào), \"plus\" (lấy dài cộng rộng)",
+    "tool": "Khi kéo trên hình: \"pull\" (kéo góc, cạnh của rào) hoặc \"tiles\" (thêm, bớt ô)",
+    "col": "Cột của ô đang chọn ở bảng điều khiển (1 đến 12, từ trái)",
+    "row": "Hàng của ô đang chọn ở bảng điều khiển (1 đến 8, từ trên)",
+    "animal": "Con vật ở phần Tự do: \"sheep\", \"rabbit\", \"duck\", \"chick\" hoặc \"pig\"",
+    "ground": "Nền chuồng ở phần Tự do: \"grass\" (cỏ), \"water\" (nước) hoặc \"brick\" (gạch)",
+    "fence": "Kiểu hàng rào: \"wood\", \"white\" hoặc \"candy\"",
+    "showSides": "true nếu ghi độ dài các cạnh",
+    "showCount": "true nếu đánh số từng ô bên trong",
+    "showSplit": "true nếu tô màu các hình chữ nhật mà chuồng được chia ra",
+    "showMath": "true nếu hiện phép tính; tự bật sau lần đếm đầu tiên"
   },
   "events": {
+    "block-moved": {
+      "kind": "action",
+      "description": "Học sinh cắt mảnh cỏ ra hoặc lắp vào sau khi đã đoán",
+      "data": {
+        "round": "Câu đoán (1 đến 5)",
+        "guess": "Điều đã đoán về hàng rào: -1 ngắn đi, 0 như cũ, 1 dài ra"
+      }
+    },
+    "guessed": {
+      "kind": "result",
+      "description": "Ốc sên đã đếm xong hàng rào mới và so với điều học sinh đoán",
+      "data": {
+        "round": "Câu đoán (1 đến 5)",
+        "guess": "Điều đã đoán: -1 ngắn đi, 0 như cũ, 1 dài ra",
+        "answer": "Kết quả thật: -1 ngắn đi, 0 như cũ, 1 dài ra",
+        "correct": "1 nếu đoán đúng, 0 nếu sai"
+      }
+    },
+    "guess-right": {
+      "kind": "goal",
+      "description": "Đoán đúng một câu (mỗi câu báo một lần)",
+      "data": {
+        "round": "Câu đoán (1 đến 5)",
+        "perimeterBefore": "Chu vi trước khi cắt hoặc lắp (m)",
+        "perimeterAfter": "Chu vi sau khi cắt hoặc lắp (m)"
+      }
+    },
+    "guesses-done": {
+      "kind": "goal",
+      "description": "Đã đoán đúng 3 câu khác nhau",
+      "data": {
+        "right": "Số câu đúng"
+      }
+    },
+    "next-round": {
+      "kind": "action",
+      "description": "Sang câu đoán khác",
+      "data": {
+        "round": "Câu mới (1 đến 5)"
+      }
+    },
     "resize": {
       "kind": "action",
-      "description": "Học sinh kéo góc hình chữ nhật trên lưới rồi thả, làm đổi kích thước hình",
+      "description": "Học sinh kéo góc hoặc cạnh hàng rào rồi thả (hoặc đổi chiều ngang, chiều dọc ở bảng điều khiển), làm đổi hình của chuồng",
       "data": {
-        "width": "Cạnh ngang a (cm)",
-        "height": "Cạnh dọc b (cm)",
-        "area": "Diện tích (cm²)",
-        "perimeter": "Chu vi (cm)"
+        "width": "Chiều ngang lớn nhất (m)",
+        "height": "Chiều dọc lớn nhất (m)",
+        "area": "Diện tích (m²)",
+        "perimeter": "Chu vi (m)"
+      }
+    },
+    "tiles-changed": {
+      "kind": "action",
+      "description": "Học sinh thêm hoặc bớt ô của chuồng",
+      "data": {
+        "width": "Chiều ngang lớn nhất (m)",
+        "height": "Chiều dọc lớn nhất (m)",
+        "area": "Diện tích (m²)",
+        "perimeter": "Chu vi (m)"
+      }
+    },
+    "pen-moved": {
+      "kind": "action",
+      "description": "Học sinh dời cả chuồng hoặc đổi hình mà diện tích và chu vi đều không đổi",
+      "data": {}
+    },
+    "pen-restarted": {
+      "kind": "action",
+      "description": "Làm lại chuồng hiện tại từ hình ban đầu",
+      "data": {}
+    },
+    "snail-sent": {
+      "kind": "action",
+      "description": "Học sinh cho ốc sên đi quanh hàng rào để đếm",
+      "data": {}
+    },
+    "walked": {
+      "kind": "result",
+      "description": "Ốc sên do học sinh cho đi đã đếm xong một vòng rào",
+      "data": {
+        "perimeter": "Chu vi đếm được (m)",
+        "sides": "Số cạnh của hình"
+      }
+    },
+    "count-started": {
+      "kind": "action",
+      "description": "Học sinh bắt đầu đếm từng ô bên trong",
+      "data": {}
+    },
+    "counted": {
+      "kind": "result",
+      "description": "Đã đếm xong các ô bên trong",
+      "data": {
+        "area": "Diện tích đếm được (m²)",
+        "rectangles": "Số hình chữ nhật mà hình được chia ra"
+      }
+    },
+    "invited": {
+      "kind": "result",
+      "description": "Học sinh mời con vật vào chuồng và nghe nhận xét",
+      "data": {
+        "area": "Diện tích (m²)",
+        "perimeter": "Chu vi (m)",
+        "ok": "1 nếu đúng ý con vật, 0 nếu chưa"
       }
     },
     "target-met": {
       "kind": "goal",
-      "description": "Hình chữ nhật vừa đạt mục tiêu của thử thách đang chọn (báo một lần mỗi lần đạt)",
+      "description": "Chuồng do học sinh làm đạt đúng ý con vật (mỗi đề báo một lần)",
       "data": {
-        "target": "Mã thử thách: a24, a36, p20, p22 hoặc a12p16",
-        "width": "Cạnh ngang a (cm)",
-        "height": "Cạnh dọc b (cm)"
+        "target": "Mã đề: p16, p20, p22, a12, a24, a36, a12p16, a12p18 hoặc a12p22",
+        "width": "Chiều ngang lớn nhất (m)",
+        "height": "Chiều dọc lớn nhất (m)",
+        "area": "Diện tích (m²)",
+        "perimeter": "Chu vi (m)"
+      }
+    },
+    "order-answer": {
+      "kind": "result",
+      "description": "Học sinh chọn một đáp án ở phần Đo chuồng",
+      "data": {
+        "order": "Hình đang đo (1 đến 5)",
+        "question": "1 là hỏi chu vi (mét rào), 2 là hỏi diện tích (mét vuông cỏ)",
+        "correct": "1 nếu đúng, 0 nếu sai"
+      }
+    },
+    "order-filled": {
+      "kind": "goal",
+      "description": "Tính đúng cả chu vi và diện tích của một hình (mỗi hình báo một lần)",
+      "data": {
+        "order": "Hình đã đo (1 đến 5)",
+        "perimeter": "Chu vi (m)",
+        "area": "Diện tích (m²)",
+        "tries": "Số lần chọn đáp án cho hình này"
+      }
+    },
+    "orders-done": {
+      "kind": "goal",
+      "description": "Đã đo xong 3 hình khác nhau",
+      "data": {
+        "orders": "Số hình"
+      }
+    },
+    "next-order": {
+      "kind": "action",
+      "description": "Sang hình cần đo khác",
+      "data": {
+        "order": "Hình mới (1 đến 5)"
       }
     }
   }
