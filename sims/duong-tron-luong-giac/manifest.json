@@ -8,28 +8,147 @@
     10,
     11
   ],
-  "description": "Kéo điểm M trên đường tròn đơn vị hoặc dùng thanh trượt để đặt góc α theo độ hoặc rađian. Mô phỏng vẽ sin α, cos α, tan α thành các đoạn thẳng có màu, cho giá trị đúng tại các góc đặc biệt và vẽ đồ thị y = sin x, y = cos x bên cạnh.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Toán",
+    "grade": 11,
+    "topic": "Hàm số lượng giác và phương trình lượng giác",
+    "content": "Góc lượng giác, đường tròn lượng giác, giá trị lượng giác của góc lượng giác",
+    "requirements": [
+      "Nhận biết được các khái niệm cơ bản về góc lượng giác: khái niệm góc lượng giác, số đo của góc lượng giác, đường tròn lượng giác.",
+      "Nhận biết được khái niệm giá trị lượng giác của một góc lượng giác.",
+      "Mô tả được bảng giá trị lượng giác của một số góc lượng giác thường gặp; quan hệ giữa các giá trị lượng giác của các góc lượng giác có liên quan đặc biệt: bù nhau, phụ nhau, đối nhau, hơn kém nhau π.",
+      "Liên hệ Toán 10: nhận biết được giá trị lượng giác của một góc từ 0° đến 180°; giải thích được hệ thức liên hệ giữa giá trị lượng giác của các góc phụ nhau, bù nhau."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Viết \"rađian\", có sách viết \"radian\", cần đối chiếu với sách đang dùng. Hệ thức Chasles và quan hệ hơn kém nhau π/2 không có trong mô phỏng. Lớp 10 chỉ dùng phần góc từ 0° đến 180° (nửa đường tròn đơn vị)."
+  },
+  "description": "Vòng quay khổng lồ bên sông ban đêm là một đường tròn bán kính 1 (1 đơn vị = bán kính, 30 đến 50 m). Em kéo cabin vàng quanh vành; đèn trên in bóng cabin xuống mặt đất, đó là cos α; đèn bên in bóng lên tháp, đó là sin α. Năm việc, việc nào cũng đoán trước rồi mới thử: (1) góc gấp đôi thì cao có gấp đôi không, có mấy chỗ sin α = 1/2, cos α = −√2/2, sin α = −1; (2) kéo sợi dây dài đúng một bán kính nằm lên vành để gặp góc 1 rađian, đổi cỡ vòng quay mà góc không đổi, nửa vòng là π sợi, và thử xem π có phải là 180 không; (3) cắm cờ vào chỗ cabin sẽ dừng khi quay 750°, −60°, −405°, 11π/4; (4) đặt cabin thứ hai để hai bóng bằng nhau, đối nhau hoặc đổi vai, thấy tấm gương rồi chọn công thức β = 180° − α, −α, 180° + α, 90° − α; (5) mất điện, chỉ còn hai bóng trong ảnh, tìm góc. Chế độ tự do quay tới ±3 vòng, có thêm tan α trên trục tang và cot α trên trục côtang. Giá trị đúng (1/2, √2/2, √3/2, π/6…) hiện ở các góc đặc biệt, các góc khác ghi số gần đúng với dấu ≈. Mọi việc chấp nhận lệch tới 5°. Hai chùm sáng được coi là song song; cảnh vẽ minh họa, không theo tỉ lệ thật.",
   "learningGoals": [
-    "Hiểu sin α và cos α là tung độ và hoành độ của điểm M trên đường tròn lượng giác, tan α nằm trên trục tang.",
-    "Đổi số đo góc giữa độ và rađian.",
-    "Ghi nhớ giá trị lượng giác của các góc đặc biệt và dấu của sin, cos, tan trong từng góc phần tư.",
-    "Kiểm chứng hệ thức sin²α + cos²α = 1 và nhận ra tan α không xác định khi cos α = 0."
+    "Giải thích cos α và sin α là hoành độ và tung độ của điểm trên đường tròn lượng giác: bóng trên mặt đất và bóng trên tháp.",
+    "Nhận ra sin α không tỉ lệ với α: góc gấp đôi không làm sin gấp đôi.",
+    "Hiểu 1 rađian là góc chắn cung dài đúng bằng bán kính, không phụ thuộc bán kính; đổi độ và rađian bằng 180° = π rad; tính độ dài cung l = R·α.",
+    "Xác định điểm biểu diễn của góc âm và góc lớn hơn một vòng: α và α + k·360° cùng một điểm.",
+    "Tìm lại quan hệ giữa các góc bù nhau, đối nhau, hơn kém nhau π, phụ nhau bằng đối xứng thay vì học thuộc.",
+    "Xác định góc phần tư từ dấu của sin α và cos α; biết khi nào tan α, cot α không xác định."
   ],
   "state": {
-    "deg": "Số đo góc α tính bằng độ (số nguyên từ 0 đến 360), kể cả khi đang hiển thị theo rađian",
-    "unit": "Đơn vị hiển thị góc: \"deg\" (độ) hoặc \"rad\" (rađian)",
-    "showGraph": "Có vẽ đồ thị y = sin x và y = cos x bên cạnh đường tròn hay không"
+    "job": "Việc đang làm: shadow (1. Hai bóng), rope (2. Sợi dây), turn (3. Nhiều vòng), mirror (4. Soi gương), photo (5. Ảnh bí ẩn), free (quay tự do)",
+    "step": "Bước trong việc đang làm: 1–4 (việc 5 có 3 bước, tự do có 1)",
+    "variant": "Câu tương tự thứ mấy ở việc 3 và 5: 0, 1 hoặc 2; tăng khi học sinh làm lại sau khi đoán sai",
+    "phase": "Giai đoạn của bước: ask (chờ chọn dự đoán hoặc công thức), place (chờ đặt cờ hoặc cabin xanh), try (đang làm trên vòng quay), run (vòng quay đang tự quay), told (đã có kết quả)",
+    "guess": "Lựa chọn gần nhất. Việc 1: double, less, over (bước 1); one, two, four (số chỗ). Việc 2: d45, under, d60, d90; small, same, big; three, bit, half; same, differ. Việc 4: bu, doi, pi, phu. none = chưa chọn",
+    "found": "Việc 1: các chỗ đã tìm thấy, cộng 1 cho chỗ thứ nhất, cộng 2 cho chỗ thứ hai",
+    "deg": "Góc α của cabin vàng (độ), tính cả số vòng, −1080 đến 1080; dương là ngược chiều kim đồng hồ, tính từ A(1; 0). Ở việc 5 đây là đáp án của ảnh",
+    "twin": "Chỗ của cờ xanh hoặc cabin xanh trên vành (độ, từ 0 đến dưới 360)",
+    "placed": "true khi học sinh đã đặt cờ hoặc cabin xanh ít nhất một lần trong bước này",
+    "radius": "Bán kính vòng quay (30–50 m, bước 5); cũng là một đơn vị trên hai thước",
+    "unit": "Đơn vị hiển thị góc: deg (độ) hoặc rad (rađian)",
+    "topLamp": "Đèn trên đang bật: thấy bóng trên mặt đất, cos α",
+    "sideLamp": "Đèn bên đang bật: thấy bóng trên tháp, sin α",
+    "snap": "Khi kéo, vòng quay bám vào góc đặc biệt trong khoảng 3°",
+    "extra": "Vẽ thêm ở chế độ tự do: none, tan (trục tang) hoặc cot (trục côtang)",
+    "glow": "Màu đèn trên vành: gold, mint hoặc rose",
+    "done": "Các việc đã xong, cộng 1, 2, 4, 8, 16 cho việc 1 đến 5"
   },
   "events": {
+    "step-opened": {
+      "kind": "action",
+      "description": "Học sinh mở một việc, sang bước tiếp theo hoặc làm câu tương tự",
+      "data": {
+        "job": "Việc 1–5, 6 = tự do",
+        "step": "Bước trong việc đó",
+        "variant": "Câu tương tự thứ mấy (1–3)"
+      }
+    },
+    "cabin-turned": {
+      "kind": "action",
+      "description": "Học sinh thả tay sau khi quay cabin vàng",
+      "data": {
+        "deg": "Góc α (độ), tính cả số vòng"
+      }
+    },
+    "marker-placed": {
+      "kind": "action",
+      "description": "Học sinh đặt cờ xanh hoặc cabin xanh lên vành",
+      "data": {
+        "deg": "Chỗ đặt (độ, từ 0 đến dưới 360)"
+      }
+    },
+    "guessed": {
+      "kind": "result",
+      "description": "Học sinh chọn một dự đoán trước khi thử",
+      "data": {
+        "question": "Câu hỏi: 1 góc gấp đôi, 2 số chỗ sin α = 1/2, 3 số chỗ cos α = −√2/2, 4 số chỗ sin α = −1, 5 góc khi hết dây, 6 vòng quay cỡ khác, 7 nửa vòng mấy sợi dây, 8 quay 180 rad có tới chỗ 180° không",
+        "choice": "Lựa chọn thứ mấy, đếm từ 1 theo thứ tự trên màn hình",
+        "correct": "1 đúng, 0 sai"
+      }
+    },
+    "place-found": {
+      "kind": "goal",
+      "description": "Việc 1: học sinh đưa cabin tới một chỗ có giá trị cần tìm (mỗi chỗ báo một lần)",
+      "data": {
+        "deg": "Chỗ tìm thấy (độ)",
+        "order": "1 sin α = 1/2, 2 cos α = −√2/2, 3 sin α = −1"
+      }
+    },
+    "rope-measured": {
+      "kind": "result",
+      "description": "Việc 2: dây đã nằm hết lên vành",
+      "data": {
+        "radius": "Bán kính vòng quay (m)",
+        "arc": "Độ dài cung từ A tới cabin (m)",
+        "deg": "Góc của cung (độ)"
+      }
+    },
+    "spin-ended": {
+      "kind": "result",
+      "description": "Việc 3: vòng quay dừng sau khi quay một góc cho trước",
+      "data": {
+        "deg": "Góc đã quay (độ)",
+        "place": "Chỗ cabin dừng (độ, từ 0 đến dưới 360)",
+        "guess": "Chỗ học sinh cắm cờ (độ)",
+        "correct": "1 nếu cờ lệch không quá 5°, 0 nếu lệch hơn"
+      }
+    },
+    "relation-found": {
+      "kind": "goal",
+      "description": "Việc 4: học sinh đặt đúng cabin xanh và chọn đúng công thức",
+      "data": {
+        "relation": "1 bù nhau, 2 đối nhau, 3 hơn kém nhau π, 4 phụ nhau",
+        "alpha": "Góc α của cabin vàng (độ)",
+        "beta": "Chỗ của cabin xanh (độ, từ 0 đến dưới 360)"
+      }
+    },
+    "photo-checked": {
+      "kind": "result",
+      "description": "Việc 5: học sinh bật đèn để so chỗ mình đặt với cabin trong ảnh",
+      "data": {
+        "deg": "Góc của cabin trong ảnh (độ)",
+        "guess": "Chỗ học sinh đặt (độ)",
+        "correct": "1 nếu lệch không quá 5°, 0 nếu lệch hơn"
+      }
+    },
     "trig-values": {
       "kind": "result",
-      "description": "Giá trị lượng giác tại góc học sinh vừa chọn xong (thả thanh trượt hoặc kéo xong điểm M)",
+      "description": "Chế độ tự do: giá trị lượng giác tại góc học sinh vừa chọn xong",
       "data": {
-        "deg": "Góc α (độ, 0–360)",
+        "deg": "Góc α (độ), tính cả số vòng",
         "sin": "sin α",
         "cos": "cos α",
-        "tan": "tan α; không có khóa này khi tan không xác định (α = 90°, 270°)"
+        "tan": "tan α; không có khóa này khi tan không xác định (cos α = 0)"
+      }
+    },
+    "mission-done": {
+      "kind": "goal",
+      "description": "Học sinh làm xong bước cuối của một việc (mỗi việc báo một lần)",
+      "data": {
+        "mission": "1 Hai bóng, 2 Sợi dây, 3 Nhiều vòng, 4 Soi gương, 5 Ảnh bí ẩn"
       }
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành vòng quay khổng lồ bên sông ban đêm: kéo cabin quanh vành, hai chùm đèn in bóng cabin xuống mặt đất (cos) và lên tháp (sin); năm việc đều đoán trước rồi thử: tìm các chỗ có cùng bóng, kéo sợi dây một bán kính để gặp 1 rađian và đổi cỡ vòng quay, cắm cờ cho góc 750° và góc âm, đặt cabin đối xứng để tự tìm công thức các góc liên quan, tìm góc từ hai bóng trong ảnh; thử thẳng các nhầm lẫn hay gặp (góc gấp đôi thì sin gấp đôi, cos là chiều cao, π = 180). Đổi được bán kính, đơn vị, đèn, màu đèn, tắt được chế độ bám góc. Bản cũ chỉ có một điểm M kéo trên đường tròn từ 0° đến 360° cạnh đồ thị sin, cos: không có mục đích, không đoán trước, không có góc âm, nhiều vòng, góc liên quan hay ý nghĩa của rađian. Phần đồ thị đã bỏ vì có mô phỏng riêng."
   }
 }

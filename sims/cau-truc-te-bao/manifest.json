@@ -8,38 +8,172 @@
     6,
     10
   ],
-  "description": "Sơ đồ ba loại tế bào: tế bào nhân sơ (vi khuẩn), tế bào động vật và tế bào thực vật. Ở hoạt động khám phá, học sinh chạm vào một thành phần (hoặc chọn trong danh sách) để xem tên, chức năng và những loại tế bào có thành phần đó; có thể viền các bào quan có màng bao bọc để thấy tế bào nhân sơ không có bào quan nào như vậy. Ở hoạt động so sánh, bảng liệt kê từng thành phần có hay không có ở hai loại tế bào đã chọn và tô màu các hàng khác nhau. Ở hoạt động trắc nghiệm, mô phỏng lần lượt đánh dấu «?» từng thành phần của tế bào, học sinh chọn tên của nó; mỗi thành phần được hỏi một lần. Sự có mặt của các thành phần theo tế bào điển hình trong sách giáo khoa: thành tế bào, lục lạp, không bào trung tâm chỉ có ở tế bào thực vật trong hai loại tế bào nhân thực; lysosome và trung thể chỉ có ở tế bào động vật; tế bào nhân sơ có thành tế bào, màng sinh chất, tế bào chất, ribosome, vùng nhân, plasmid và roi nhưng không có nhân và không có bào quan có màng bao bọc. Hình vẽ là sơ đồ, không theo tỉ lệ.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Khoa học tự nhiên",
+    "grade": 6,
+    "topic": "Khoa học tự nhiên 6: tế bào, đơn vị cơ sở của sự sống; Sinh học 10: cấu trúc của tế bào nhân sơ và tế bào nhân thực",
+    "content": "Các thành phần của tế bào và chức năng; phân biệt tế bào nhân sơ và nhân thực, tế bào động vật và thực vật; kích thước tế bào",
+    "requirements": [
+      "Khoa học tự nhiên 6: nêu được hình dạng, kích thước của một số loại tế bào; trình bày được cấu tạo và chức năng của ba thành phần chính: màng tế bào, tế bào chất, nhân tế bào (hoặc vùng nhân).",
+      "Khoa học tự nhiên 6: nhận biết được lục lạp là bào quan thực hiện chức năng quang hợp ở cây xanh; phân biệt được tế bào động vật với tế bào thực vật, tế bào nhân thực với tế bào nhân sơ qua hình ảnh.",
+      "Sinh học 10: mô tả được kích thước và cấu tạo của tế bào nhân sơ; nêu được cấu tạo và chức năng của các bào quan trong tế bào nhân thực.",
+      "Sinh học 10: phân tích được mối quan hệ phù hợp giữa cấu tạo và chức năng; lập được bảng so sánh tế bào nhân sơ và nhân thực, tế bào thực vật và động vật."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc hay sách giáo khoa. Không ghi số bài. Mức “Lớp 6” trong sim giữ tám phần: thành tế bào, màng tế bào, tế bào chất, vùng nhân, nhân, ti thể, lục lạp, không bào trung tâm; ti thể và không bào có thể vượt yêu cầu tối thiểu của lớp 6, cần đối chiếu. Việc 2 (tắt thử, khám bệnh) dùng đủ bào quan nên hợp với lớp 10."
+  },
+  "description": "Học sinh lái một chiếc tàu lặn tí hon chui vào tế bào sống và làm bốn việc. (1) Mẫu bí ẩn: bốn mẫu tối om, kéo đèn tới từng bóng mờ để nhận ra nó, manh mối vào sổ; đoán trước, rồi kết luận đây là vi khuẩn, tế bào động vật hay thực vật. Sim chỉ công nhận khi manh mối đã loại hết các loại khác, và chỉ ra manh mối nào không giúp gì (màng sinh chất, tế bào chất, ribosome có ở mọi tế bào). Mẫu 3 là tế bào vảy hành: tế bào thực vật mà không có lục lạp. (2) Tắt thử, khám bệnh: chạm một bộ phận, đoán việc nào sẽ yếu hoặc ngừng rồi tắt nó; đồng hồ, dòng ATP, túi protein, rác và dáng tế bào đổi theo chuỗi nguyên nhân. Sau đó tìm bộ phận hỏng ở bốn ca, trong đó có tế bào lá đủ nắng, đủ đường mà thiếu ti thể; chọn sai thì sim nói kim nào không khớp. (3) Lắp tế bào: kéo bộ phận vào khuôn trống của vi khuẩn, tế bào động vật, tế bào thực vật; bộ phận sai bị trả lại kèm lí do. Lắp xong thì xoay được tế bào để thấy nó là một khối, và so sánh hai loại tế bào. (4) Kích thước thật: mọi vật vẽ đúng tỉ lệ; xếp vi khuẩn dài 2 µm nối đuôi nhau ngang tế bào động vật, đặt ti thể cạnh vi khuẩn, phóng to tới khi thấy ribosome 25 nm. Số đo là một giá trị điển hình trong khoảng thường gặp: vi khuẩn 1–5 µm (E. coli 1 × 2), tế bào động vật 10–30 µm, tế bào thực vật 10–100 µm (thanh trượt từ 20), ti thể 0,5–1 × 1–10 µm, lục lạp khoảng 5 µm, nhân 5–10 µm, ribosome 20–30 nm, virus khoảng 0,1 µm (không phải tế bào). Ở việc 1 đến 3 các bộ phận vẽ to hơn thật, màu là quy ước. Sự có mặt của từng thành phần theo tế bào điển hình trong sách giáo khoa. Mô hình khám bệnh là định tính: mỗi việc có ba mức tốt, yếu, ngừng; tốc độ kim là minh họa.",
   "learningGoals": [
-    "Nhận biết và gọi đúng tên các thành phần của tế bào nhân sơ, tế bào động vật và tế bào thực vật trên sơ đồ.",
-    "Trình bày được chức năng của thành tế bào, màng sinh chất, tế bào chất, nhân, ribosome, lưới nội chất, bộ máy Golgi, ti thể, lục lạp, không bào trung tâm, lysosome và trung thể.",
-    "Phân biệt tế bào nhân sơ với tế bào nhân thực: tế bào nhân sơ chưa có màng nhân (chỉ có vùng nhân) và không có bào quan có màng bao bọc.",
-    "So sánh tế bào thực vật với tế bào động vật: tế bào thực vật có thêm thành tế bào, lục lạp và không bào trung tâm; tế bào động vật có lysosome và trung thể.",
-    "Nhận ra mọi tế bào đều có màng sinh chất, tế bào chất và ribosome."
+    "Dùng bằng chứng để phân biệt tế bào nhân sơ, tế bào động vật và tế bào thực vật; nhận ra bằng chứng nào quyết định, bằng chứng nào không giúp gì vì tế bào nào cũng có.",
+    "Nêu được vi khuẩn không có nhân và không có bào quan có màng bao bọc, nhưng vẫn có DNA ở vùng nhân và vẫn có ribosome.",
+    "Giải thích được chức năng của màng sinh chất, nhân, ribosome, lưới nội chất, bộ máy Golgi, ti thể, lục lạp, không bào trung tâm, lysosome, thành tế bào qua việc gì yếu hoặc ngừng khi thiếu chúng.",
+    "Giải thích được vì sao tế bào thực vật cần cả lục lạp lẫn ti thể, và vì sao không phải tế bào thực vật nào cũng có lục lạp.",
+    "Chọn đúng các thành phần để lắp từng loại tế bào; so sánh được điểm giống và khác giữa hai loại tế bào.",
+    "Hiểu tế bào là một khối có bề dày, hình phẳng chỉ là một lát cắt.",
+    "Ước lượng được kích thước: tế bào động vật dài gấp khoảng mười lần vi khuẩn, ti thể cỡ một vi khuẩn, ribosome nhỏ hơn tế bào hàng trăm lần."
   ],
   "state": {
-    "cell": "Loại tế bào đang xem: \"prokaryote\" tế bào nhân sơ, \"animal\" tế bào động vật, \"plant\" tế bào thực vật",
-    "mode": "Hoạt động: \"explore\" khám phá tên và chức năng, \"compare\" so sánh hai loại tế bào, \"quiz\" trắc nghiệm gọi tên thành phần",
-    "selected": "Thành phần đang được chọn ở hoạt động khám phá, \"\" nếu chưa chọn: \"thanh-te-bao\", \"mang-sinh-chat\", \"te-bao-chat\", \"ribosome\", \"vung-nhan\", \"plasmid\", \"roi\", \"nhan\", \"luoi-noi-chat\", \"bo-may-golgi\", \"ti-the\", \"luc-lap\", \"khong-bao\", \"lysosome\", \"trung-the\"; có thể là thành phần mà loại tế bào đang xem không có",
-    "membranes": "true nếu đang viền các bào quan có màng bao bọc trên sơ đồ (hoạt động khám phá)",
-    "other": "Loại tế bào thứ hai dùng để so sánh với cell: \"prokaryote\", \"animal\" hoặc \"plant\"",
-    "answer": "Tên thành phần học sinh đã chọn cho câu trắc nghiệm hiện tại (cùng các giá trị như selected), \"\" nếu chưa trả lời",
-    "quizSeed": "Hạt giống quyết định thứ tự các câu hỏi trắc nghiệm (số nguyên không âm); tăng 1 mỗi lần làm bài mới",
-    "quizStep": "Số câu trắc nghiệm đã qua (0 đến số thành phần của loại tế bào: 7 với nhân sơ, 9 với động vật, 10 với thực vật); bằng số thành phần nghĩa là đã làm xong",
-    "quizScore": "Số câu trắc nghiệm đã trả lời đúng, kể cả câu hiện tại nếu đã trả lời"
+    "job": "Việc đang làm, cũng là nhiệm vụ: dive (1, mẫu bí ẩn), fix (2, tắt thử và khám bệnh), build (3, lắp tế bào), scale (4, kích thước thật)",
+    "level": "Mức chi tiết của việc 1 và 3: full (lớp 10, đủ 15 thành phần), basic (lớp 6, tám phần chính)",
+    "paint": "Màu tàu lặn: coral, mint, violet",
+    "slide": "Mẫu đang soi, 0 đến 3: tế bào lá, vi khuẩn, tế bào vảy hành, tế bào gan",
+    "guesses": "Bốn điều đoán trước cho bốn mẫu: prokaryote, animal, plant hoặc none (chưa đoán)",
+    "clues": "Bốn số nguyên, mỗi số là tập manh mối đã tìm được ở một mẫu, mỗi bit một manh mối; manh mối không có ở mẫu bị bỏ",
+    "solved": "Tập mẫu đã kết luận đúng, mỗi bit một mẫu (15 là đủ bốn)",
+    "look": "Manh mối đang được đèn chiếu, \"\" nếu chưa có",
+    "x": "Hoành độ của đèn trên bản đồ tế bào (đơn vị bản đồ, tế bào rộng 140)",
+    "y": "Tung độ của đèn trên bản đồ tế bào (đơn vị bản đồ, tế bào cao 84)",
+    "cell": "Tế bào ở phần tắt thử: animal hoặc plant",
+    "off": "Bộ phận đang tắt ở phần tắt thử, \"\" nếu không tắt gì",
+    "guessGauge": "Việc học sinh đoán sẽ yếu hoặc ngừng: energy, protein, export, clean, gate, sugar, shape, nothing (không việc nào), none (chưa đoán)",
+    "ward": "0 là tắt thử, 1 đến 4 là ca bệnh",
+    "pick": "Bộ phận đang được chọn để tắt hoặc để thay, \"\" nếu chưa chọn",
+    "cured": "Tập ca bệnh đã chữa, mỗi bit một ca (15 là đủ bốn)",
+    "tries": "Số lần thay bộ phận ở ca đang mở",
+    "build": "Tế bào đang lắp: prokaryote, animal, plant",
+    "placed": "Ba số nguyên (vi khuẩn, động vật, thực vật), mỗi số là tập bộ phận đã lắp, mỗi bit một bộ phận; bộ phận tế bào đó không có bị bỏ",
+    "slips": "Số lần chọn sai bộ phận khi lắp từng loại tế bào (vi khuẩn, động vật, thực vật)",
+    "guessBuild": "Ba điều đoán trước khi lắp: vi khuẩn có DNA không, tế bào động vật có thành không, tế bào thực vật có cần ti thể không; yes, no hoặc none",
+    "guessFlat": "Đoán tế bào thật là flat (dẹt), solid (một khối) hoặc none",
+    "other": "Tế bào đang đem so với tế bào vừa lắp: prokaryote, animal, plant hoặc none",
+    "turn": "Góc xoay của tế bào đã lắp xong (độ, −62 đến 62)",
+    "task": "Phép đo ở việc 4: 1 (đo tế bào bằng vi khuẩn), 2 (ti thể và vi khuẩn), 3 (tìm ribosome)",
+    "animal": "Bề ngang tế bào động vật (µm, 10 đến 30)",
+    "plant": "Chiều dài tế bào thực vật (µm, 20 đến 100)",
+    "zoom": "Logarit thập phân của bề rộng khung nhìn (µm); khung rộng 1,3 đến 170 µm",
+    "row": "Số vi khuẩn đã xếp nối đuôi ngang tế bào động vật",
+    "matched": "true khi ti thể đã được đặt cạnh vi khuẩn",
+    "spotted": "true khi đã phóng to đủ để thấy ribosome (khung nhìn hẹp hơn 4 µm)",
+    "guessRow": "Đoán số vi khuẩn dài bằng tế bào 20 µm: 2, 10, 100 hoặc none",
+    "guessMito": "Đoán ti thể so với vi khuẩn: small, same, big hoặc none",
+    "guessRibo": "Đoán ribosome khi tế bào to bằng sân bóng 100 m: fruit (quả bưởi), car (ô tô), house (toà nhà) hoặc none"
   },
   "events": {
-    "organelle-selected": {
+    "sonar-used": {
       "kind": "action",
-      "description": "Học sinh chọn một thành phần của tế bào (chạm trên sơ đồ hoặc chọn trong danh sách) để xem tên và chức năng",
+      "description": "Học sinh nhờ sonar lái tàu tới bóng mờ gần nhất chưa biết",
       "data": {
-        "organelle": "Mã thành phần được chọn, ví dụ \"ti-the\"",
-        "cell": "Loại tế bào đang xem: \"prokaryote\", \"animal\" hoặc \"plant\"",
-        "present": "true nếu loại tế bào đang xem có thành phần này"
+        "slide": "Mẫu, 1 đến 4"
+      }
+    },
+    "clue-found": {
+      "kind": "action",
+      "description": "Đèn vừa làm rõ một thứ mới và ghi vào sổ manh mối",
+      "data": {
+        "slide": "Mẫu, 1 đến 4",
+        "clue": "Mã thành phần: \"thanh-te-bao\", \"mang-sinh-chat\", \"te-bao-chat\", \"ribosome\", \"vung-nhan\", \"plasmid\", \"roi\", \"nhan\", \"luoi-noi-chat\", \"bo-may-golgi\", \"ti-the\", \"luc-lap\", \"khong-bao\", \"lysosome\", \"trung-the\"; \"khong-thanh\" là đã soi mép tế bào và thấy không có thành",
+        "total": "Số manh mối đã có ở mẫu này"
+      }
+    },
+    "slide-judged": {
+      "kind": "result",
+      "description": "Học sinh vừa kết luận một mẫu là loại tế bào nào",
+      "data": {
+        "slide": "Mẫu, 1 đến 4",
+        "answer": "Loại đã chọn: 0 vi khuẩn, 1 động vật, 2 thực vật",
+        "clues": "Số manh mối đang có",
+        "verdict": "0 trái với manh mối đã có, 1 chưa đủ bằng chứng, 2 đúng và đủ bằng chứng"
+      }
+    },
+    "slide-solved": {
+      "kind": "goal",
+      "description": "Học sinh kết luận đúng một mẫu với đủ bằng chứng",
+      "data": {
+        "slide": "Mẫu, 1 đến 4",
+        "clues": "Số manh mối đã dùng"
+      }
+    },
+    "part-switched-off": {
+      "kind": "action",
+      "description": "Học sinh đoán rồi tắt một bộ phận của tế bào đang khoẻ",
+      "data": {
+        "part": "Mã bộ phận bị tắt",
+        "cell": "animal hoặc plant",
+        "guess": "Việc học sinh đoán sẽ bị ảnh hưởng, cùng giá trị như guessGauge"
+      }
+    },
+    "part-tested": {
+      "kind": "result",
+      "description": "Các đồng hồ đã ổn định sau khi tắt một bộ phận",
+      "data": {
+        "weak": "Số việc yếu đi",
+        "stopped": "Số việc ngừng hẳn",
+        "guessedRight": "1 nếu đoán đúng, 0 nếu sai"
+      }
+    },
+    "part-replaced": {
+      "kind": "action",
+      "description": "Học sinh thay một bộ phận ở ca bệnh",
+      "data": {
+        "case": "Ca bệnh, 1 đến 4",
+        "part": "Mã bộ phận được thay",
+        "correct": "true nếu đó đúng là bộ phận hỏng"
+      }
+    },
+    "case-solved": {
+      "kind": "goal",
+      "description": "Học sinh tìm ra bộ phận hỏng của một ca bệnh",
+      "data": {
+        "case": "Ca bệnh, 1 đến 4",
+        "tries": "Số lần thay, kể cả lần đúng"
+      }
+    },
+    "part-placed": {
+      "kind": "action",
+      "description": "Học sinh thả một bộ phận vào khuôn tế bào",
+      "data": {
+        "part": "Mã bộ phận",
+        "cell": "prokaryote, animal hoặc plant",
+        "fits": "true nếu loại tế bào này có bộ phận đó"
+      }
+    },
+    "cell-built": {
+      "kind": "goal",
+      "description": "Học sinh lắp đủ bộ phận của một loại tế bào",
+      "data": {
+        "cell": "prokaryote, animal hoặc plant",
+        "slips": "Số lần chọn sai bộ phận"
+      }
+    },
+    "cell-emptied": {
+      "kind": "action",
+      "description": "Học sinh tháo hết bộ phận để lắp lại",
+      "data": {
+        "cell": "prokaryote, animal hoặc plant"
+      }
+    },
+    "cell-turned": {
+      "kind": "action",
+      "description": "Học sinh vừa kéo để xoay tế bào đã lắp xong",
+      "data": {
+        "cell": "prokaryote, animal hoặc plant",
+        "angle": "Góc xoay (độ)"
       }
     },
     "comparison-shown": {
       "kind": "result",
-      "description": "Bảng so sánh hai loại tế bào khác nhau vừa được hiển thị",
+      "description": "Kết quả so sánh hai loại tế bào vừa được hiển thị",
       "data": {
         "first": "Loại tế bào thứ nhất: 0 nhân sơ, 1 động vật, 2 thực vật",
         "second": "Loại tế bào thứ hai: 0 nhân sơ, 1 động vật, 2 thực vật",
@@ -47,30 +181,55 @@
         "shared": "Số thành phần cả hai loại tế bào đều có"
       }
     },
-    "quiz-finished": {
+    "bacteria-laid": {
+      "kind": "action",
+      "description": "Học sinh xếp thêm vi khuẩn ngang tế bào động vật",
+      "data": {
+        "laid": "Số con vừa xếp",
+        "row": "Số con trong hàng"
+      }
+    },
+    "row-filled": {
       "kind": "result",
-      "description": "Học sinh vừa trả lời câu trắc nghiệm cuối cùng của một loại tế bào",
+      "description": "Hàng vi khuẩn vừa dài bằng tế bào động vật",
       "data": {
-        "score": "Số câu trả lời đúng",
-        "total": "Tổng số câu (bằng số thành phần của loại tế bào)"
+        "count": "Số vi khuẩn trong hàng",
+        "cell": "Bề ngang tế bào (µm)"
       }
     },
-    "quiz-perfect": {
+    "size-matched": {
+      "kind": "result",
+      "description": "Ti thể đã được đặt cạnh vi khuẩn để so chiều dài",
+      "data": {
+        "mitochondrion": "Chiều dài ti thể (µm)",
+        "bacterium": "Chiều dài vi khuẩn (µm)"
+      }
+    },
+    "ribosome-spotted": {
+      "kind": "result",
+      "description": "Học sinh phóng to đủ để thấy ribosome",
+      "data": {
+        "field": "Bề rộng khung nhìn (µm)",
+        "timesSmaller": "Tế bào động vật rộng gấp bao nhiêu lần ribosome"
+      }
+    },
+    "prediction-correct": {
       "kind": "goal",
-      "description": "Học sinh hoàn thành bài trắc nghiệm và gọi đúng tên tất cả các thành phần",
+      "description": "Một điều đoán trước vừa được chứng tỏ là đúng",
       "data": {
-        "total": "Tổng số câu, tất cả đều đúng"
+        "question": "1–4: loại tế bào của bốn mẫu; 5–7: câu hỏi trước khi lắp vi khuẩn, tế bào động vật, tế bào thực vật; 8: tế bào là một khối; 9: số vi khuẩn dài bằng tế bào; 10: ti thể so với vi khuẩn; 11: ribosome to cỡ nào"
       }
     },
-    "quiz-next": {
-      "kind": "action",
-      "description": "Học sinh chuyển sang câu trắc nghiệm tiếp theo sau khi xem đáp án",
-      "data": {}
-    },
-    "quiz-restart": {
-      "kind": "action",
-      "description": "Học sinh bắt đầu một bài trắc nghiệm mới với thứ tự câu hỏi khác",
-      "data": {}
+    "mission-done": {
+      "kind": "goal",
+      "description": "Học sinh hoàn thành một việc",
+      "data": {
+        "mission": "1 kết luận đúng cả bốn mẫu, 2 chữa xong bốn ca bệnh, 3 lắp xong ba loại tế bào, 4 xong ba phép đo"
+      }
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Bản cũ là sơ đồ phẳng có nhãn: chạm vào để đọc tên và chức năng, một bảng so sánh có hoặc không, và bài trắc nghiệm gọi tên; học sinh không phải suy luận và không thấy bộ phận nào làm việc. Bản này xây lại thành một nơi để lặn vào: tìm bằng chứng trong bóng tối để kết luận loại tế bào, tắt từng bộ phận xem việc nào ngừng rồi chữa bốn ca bệnh, kéo bộ phận để lắp tế bào và xoay nó như một khối, đo kích thước thật theo đúng tỉ lệ. Giữ nguyên bảng có mặt của 15 thành phần và phép so sánh cùng các phép thử của chúng; bỏ bài trắc nghiệm gọi tên."
   }
 }

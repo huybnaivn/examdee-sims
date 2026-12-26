@@ -7,36 +7,162 @@
   "grades": [
     10
   ],
-  "description": "Ném một vật với vận tốc ban đầu, góc ném và độ cao tùy chọn rồi quan sát quỹ đạo, tầm xa, độ cao cực đại và thời gian bay. Có thể bật lực cản không khí để so sánh với trường hợp lý tưởng.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Vật lí",
+    "grade": 10,
+    "topic": "Động học",
+    "content": "Chuyển động ném",
+    "requirements": [
+      "Mô tả và giải thích được chuyển động khi vật có vận tốc không đổi theo một phương và có gia tốc không đổi theo phương vuông góc với phương này.",
+      "Thực hiện được dự án hay đề tài nghiên cứu tìm điều kiện ném vật trong không khí ở độ cao nào đó để đạt độ cao hoặc tầm xa lớn nhất."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Phần lực cản không khí (tỉ lệ với bình phương tốc độ) là mở rộng, vượt yêu cầu tính toán ở lớp 10. Tục ném còn của người Tày, Thái, Mường cũng tả theo hiểu biết chung, chưa nhờ người am hiểu xem lại hình vẽ."
+  },
+  "description": "Hội ném còn bên sông. Kéo quả còn ra sau, chọn hướng và sức ném rồi thả tay; quả còn bay theo đúng phương trình x = v₀·cosα·t, y = h + v₀·sinα·t − ½·g·t² và để lại dải tua ngũ sắc, có chấm trắng đánh dấu từng khoảng thời gian bằng nhau. Sáu việc, việc nào cũng đoán trước rồi ném: (1) đưa còn lọt vòng trên ngọn cột bằng hai cách, lúc đang bay lên và lúc đang rơi xuống; (2) tìm góc ném xa nhất khi tay ngang mặt bãi rồi khi đứng trên ruộng bậc thang cao 8 m, có đồ thị L theo góc; (3) ném cùng lúc hai quả 30° và 60°, rồi tìm góc thứ hai rơi đúng chỗ của quả 20°; (4) ném giỏ hứng quả rơi từ cành, buông đúng lúc ném; (5) xem bóng trên mặt đất chạy đều và bóng trên vách lên xuống như ném thẳng đứng, rồi kéo quả còn dọc đường bay tới chỗ chậm nhất; (6) so quả 0,3 kg với quả 0,6 kg khi bỏ qua và khi có không khí. Chơi tự do: đổi v₀ (4–20 m/s), góc (0–90°), độ cao tay (0–10 m), dời cột, khối lượng, ném kèm quả thứ hai, lực cản, nơi ném (Trái Đất, Mặt Trăng, Sao Hỏa, Sao Mộc), màu tua. Lấy g = 9,81 m/s². Mặc định bỏ qua lực cản; khi bật, gia tốc cản là −k·|v|·v với k = 0,02 m⁻¹ cho quả 0,3 kg (trị số minh họa), k tỉ lệ nghịch với khối lượng. Còn được coi là chất điểm khi bay; lọt vòng khi tâm quả còn (bán kính 6 cm) qua mặt phẳng vòng và cách tâm vòng (bán kính 50 cm) không quá 44 cm, từ 44 đến 56 cm là chạm vành. Vòng làm rộng cho dễ ném, bỏ qua va chạm với thân cột; người và quả còn vẽ to hơn tỉ lệ.",
   "learningGoals": [
-    "Phân tích chuyển động ném xiên thành chuyển động thẳng đều theo phương ngang và chuyển động biến đổi đều theo phương thẳng đứng.",
-    "Kiểm chứng các công thức tầm xa L = v₀²·sin2α/g, độ cao cực đại H = v₀²·sin²α/(2g) và thời gian bay t = 2v₀·sinα/g khi ném từ mặt đất.",
-    "Nhận ra góc ném 45° cho tầm xa lớn nhất và hai góc ném phụ nhau cho cùng tầm xa khi ném từ mặt đất.",
-    "So sánh quỹ đạo khi có và không có lực cản không khí."
+    "Phân tích chuyển động ném xiên thành chuyển động thẳng đều theo phương ngang và chuyển động như ném thẳng đứng theo phương thẳng đứng, diễn ra cùng lúc.",
+    "Giải thích vì sao ở điểm cao nhất vᵧ = 0 nhưng vận tốc vẫn bằng v₀·cosα, và gia tốc luôn là g hướng xuống.",
+    "Vận dụng công thức tầm xa L = v₀²·sin2α/g, thời gian bay T = 2v₀·sinα/g (khi nơi rơi ngang tầm tay ném) và độ cao cực đại H = h + v₀²·sin²α/(2g).",
+    "Nhận ra góc 45° cho tầm xa lớn nhất chỉ khi nơi rơi ngang tầm tay ném, và hai góc ném phụ nhau cho cùng tầm xa với thời gian bay khác nhau.",
+    "Giải thích bằng ½·g·t² vì sao phải ngắm cao hơn vòng đứng yên, nhưng ngắm thẳng vào quả đang rơi.",
+    "So sánh đường bay khi có và không có lực cản không khí, và vai trò của khối lượng trong hai trường hợp."
   ],
   "state": {
-    "speed": "Vận tốc ban đầu v₀ (m/s)",
-    "angle": "Góc ném α so với phương ngang (độ)",
-    "height": "Độ cao ban đầu h so với mặt đất (m)",
-    "gravity": "Gia tốc trọng trường (m/s²)",
-    "drag": "Có lực cản không khí hay không",
-    "showVectors": "Có hiện vectơ vận tốc và các thành phần hay không",
-    "phase": "Giai đoạn: ready (chưa ném), flying (đang bay), landed (đã chạm đất)",
-    "x": "Tọa độ ngang của vật (m); khi đã chạm đất là tầm xa",
-    "y": "Độ cao của vật (m)",
+    "mission": "Việc đang làm: ring (ném qua vòng), far (ném xa nhất), pair (hai góc ném), fruit (hứng quả rơi), top (hai cái bóng), mass (nặng, nhẹ và không khí), none (chơi tự do)",
+    "part": "Phần của việc: 0 = phần một, 1 = phần hai (chỉ có ở far, pair, top, mass)",
+    "guess": "Dự đoán của học sinh cho phần đang làm; none = chưa đoán. ring: at / above / below (ngắm đúng, cao hơn, thấp hơn vòng); far: a30, a45, a60, a75 rồi less / same / more; pair: flat / steep / same; fruit: above / at / below; top: stop / slow / even; mass: near / same / far rồi light / same / heavy",
+    "ok": "true khi phần đang làm đã có kết quả cần tìm",
+    "finished": "true khi cả việc đã xong",
+    "rose": "Việc 1: đã lọt vòng khi đang bay lên",
+    "fell": "Việc 1: đã lọt vòng khi đang rơi xuống",
+    "caughtAt": "Việc 4: v₀ (m/s) của lần hứng được đầu tiên, 0 nếu chưa",
+    "speed": "Vận tốc ban đầu v₀ (m/s), 4–20; cố định ở việc 2, 3, 5, 6",
+    "angle": "Góc ném α so với phương ngang (độ), 0–90; ở việc 3 là góc của quả xanh",
+    "height": "Độ cao h của tay ném so với mặt bãi (m)",
+    "gravity": "Gia tốc rơi tự do g (m/s²)",
+    "drag": "Có lực cản không khí hay không (chỉ ở Trái Đất)",
+    "mass": "Khối lượng quả còn (kg); ở việc 6 hai quả là 0,3 và 0,6 kg",
+    "partner": "Chơi tự do, quả thứ hai ném kèm: none, complement (góc 90° − α), heavy (cùng góc, nặng gấp đôi)",
+    "poleX": "Khoảng cách từ chỗ ném tới cột (m)",
+    "ringY": "Độ cao tâm vòng (m)",
+    "poleNo": "Việc 1: cột thứ mấy trong danh sách, từ 0",
+    "fruitNo": "Việc 4: quả thứ mấy trong danh sách, từ 0",
+    "pairNo": "Việc 3, phần hai: câu đố thứ mấy, từ 0; góc của quả đỏ lần lượt là 20°, 25°, 35°, 15°",
+    "ribbon": "Màu tua còn: five (ngũ sắc), warm (đỏ, cam, vàng), cool (lam, tím, ngọc)",
+    "showVectors": "Có hiện mũi tên vận tốc, hai thành phần và g hay không",
+    "shadows": "Có hiện hai cái bóng (hình chiếu lên Ox, Oy) hay không",
+    "slow": "Có quay chậm một nửa hay không",
+    "phase": "Giai đoạn: ready (chưa ném), flying (đang bay), landed (đã bay xong, có thể xem lại từng lúc)",
+    "time": "Thời gian từ lúc ném (s); khi đã bay xong là thời điểm đang xem",
+    "x": "Tọa độ ngang của quả còn học sinh ném tại thời điểm time (m)",
+    "y": "Độ cao của quả còn đó so với mặt bãi (m)",
     "vx": "Thành phần vận tốc theo phương ngang (m/s)",
-    "vy": "Thành phần vận tốc theo phương thẳng đứng (m/s, dương hướng lên)",
-    "time": "Thời gian từ lúc ném (s); khi đã chạm đất là thời gian bay",
-    "maxHeight": "Độ cao lớn nhất vật đã đạt được trong lần ném này (m)"
+    "vy": "Thành phần vận tốc theo phương thẳng đứng, dương hướng lên (m/s)",
+    "maxHeight": "Độ cao lớn nhất đã đạt được tính tới thời điểm time (m)"
   },
   "events": {
     "launch": {
       "kind": "action",
-      "description": "Học sinh ném vật; data.speed (m/s), data.angle (độ), data.height (m)"
+      "description": "Học sinh ném còn (hoặc ném giỏ)",
+      "data": {
+        "speed": "Vận tốc ban đầu v₀ (m/s)",
+        "angle": "Góc ném (độ)",
+        "height": "Độ cao tay ném h (m)",
+        "guess": "Dự đoán là đáp án thứ mấy trên màn hình, 0 nếu không đoán"
+      }
+    },
+    "looked": {
+      "kind": "action",
+      "description": "Học sinh kéo quả còn dọc đường bay (hoặc kéo thanh thời gian) tới một thời điểm để xem lại",
+      "data": {
+        "time": "Thời điểm (s)",
+        "vx": "vₓ lúc đó (m/s)",
+        "vy": "vᵧ lúc đó (m/s)"
+      }
+    },
+    "pole-moved": {
+      "kind": "action",
+      "description": "Chơi tự do: học sinh kéo vòng để dời cột",
+      "data": {
+        "distance": "Khoảng cách tới cột (m)",
+        "height": "Độ cao tâm vòng (m)"
+      }
+    },
+    "next-part": {
+      "kind": "action",
+      "description": "Học sinh sang phần hai của việc",
+      "data": {
+        "mission": "Việc thứ mấy (1–6)"
+      }
+    },
+    "another": {
+      "kind": "action",
+      "description": "Học sinh đổi sang cột khác, quả khác hoặc góc khác",
+      "data": {
+        "pole": "Cột thứ mấy (1–4)",
+        "fruit": "Quả thứ mấy (1–3)",
+        "pair": "Câu đố góc thứ mấy (1–4)"
+      }
     },
     "land": {
       "kind": "result",
-      "description": "Vật chạm đất; data.range là tầm xa (m), data.maxHeight là độ cao cực đại (m), data.time là thời gian bay (s)"
+      "description": "Cú ném kết thúc: còn chạm đất, hoặc rơi lại vào tay khi ném thẳng đứng (khi giỏ hứng được quả thì không có sự kiện này)",
+      "data": {
+        "range": "Tầm xa (m); bằng khoảng cách tới cột nếu còn chạm vành rồi rơi",
+        "maxHeight": "Độ cao cực đại so với mặt bãi (m)",
+        "time": "Thời gian bay (s)"
+      }
+    },
+    "two-balls": {
+      "kind": "result",
+      "description": "Hai quả ném cùng lúc đã rơi",
+      "data": {
+        "range1": "Tầm xa quả đỏ (m)",
+        "range2": "Tầm xa quả xanh (m)",
+        "time1": "Thời gian bay quả đỏ (s)",
+        "time2": "Thời gian bay quả xanh (s)"
+      }
+    },
+    "basket": {
+      "kind": "result",
+      "description": "Kết quả ném giỏ hứng quả",
+      "data": {
+        "caught": "1 hứng được, 0 trượt",
+        "off": "Khoảng cách gần nhất giữa hướng ngắm và quả (m)",
+        "time": "Thời điểm gần nhau nhất (s)",
+        "drop": "½gt² tại thời điểm đó (m)"
+      }
+    },
+    "through-ring": {
+      "kind": "goal",
+      "description": "Còn lọt qua vòng (mỗi vị trí cột báo một lần cho mỗi cách)",
+      "data": {
+        "rising": "1 đang bay lên, 0 đang rơi xuống",
+        "offset": "Tâm quả còn cao hơn tâm vòng bao nhiêu (m), âm nếu thấp hơn",
+        "speed": "v₀ (m/s)",
+        "angle": "Góc ném (độ)"
+      }
+    },
+    "prediction-correct": {
+      "kind": "goal",
+      "description": "Dự đoán trước khi ném là đúng (mỗi phần báo một lần)",
+      "data": {
+        "mission": "Việc thứ mấy (1–6)",
+        "part": "Phần 1 hay 2"
+      }
+    },
+    "mission-done": {
+      "kind": "goal",
+      "description": "Học sinh hoàn thành việc đang làm (mỗi việc báo một lần)",
+      "data": {
+        "mission": "1 lọt vòng bằng cả hai cách, 2 tới cờ ở cả hai độ cao, 3 tìm được góc rơi cùng chỗ, 4 hứng được quả với hai v₀ khác nhau, 5 tìm được chỗ bay chậm nhất, 6 so quả nặng và quả nhẹ khi có không khí"
+      }
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành hội ném còn bên sông: kéo quả còn ra sau rồi thả tay để ném, dải tua vẽ theo đúng đường bay, kéo quả còn dọc đường bay để xem lại từng lúc. Sáu việc, việc nào cũng đoán trước: lọt vòng khi đang lên và khi đang xuống, góc xa nhất ở hai độ cao, hai góc phụ nhau, hứng quả rơi, hai cái bóng và chỗ bay chậm nhất, nặng nhẹ có và không có không khí. Lời nhận xét nói đúng vì sao trượt và cách sửa. Giữ mô hình cũ (kể cả lực cản và g ở nơi khác), thêm khối lượng, vòng, quả rơi. Bản cũ chỉ là một đường cong trên lưới với bốn thanh trượt và nút Ném: không có việc để làm, không đoán trước, không tương tác trong cảnh."
   }
 }
