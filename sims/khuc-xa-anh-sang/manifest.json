@@ -8,34 +8,140 @@
     9,
     11
   ],
-  "description": "Chiếu một tia sáng tới mặt phân cách giữa hai môi trường trong suốt. Thay đổi góc tới và chiết suất của từng môi trường để quan sát tia phản xạ, tia khúc xạ và hiện tượng phản xạ toàn phần.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Khoa học tự nhiên",
+    "grade": 9,
+    "topic": "Ánh sáng",
+    "content": "Sự khúc xạ ánh sáng, chiết suất, phản xạ toàn phần",
+    "requirements": [
+      "Nêu được khi truyền từ môi trường này sang môi trường khác, tia sáng có thể bị khúc xạ (bị lệch khỏi phương truyền ban đầu).",
+      "Thực hiện được thí nghiệm để rút ra và phát biểu được định luật khúc xạ ánh sáng.",
+      "Vận dụng được biểu thức n = sin i / sin r trong một số trường hợp đơn giản.",
+      "Thực hiện thí nghiệm để rút ra được điều kiện xảy ra phản xạ toàn phần và xác định được góc tới hạn.",
+      "Vận dụng kiến thức về sự khúc xạ và phản xạ toàn phần để giải thích một số hiện tượng thường gặp (nhìn vật dưới nước, sợi quang)."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Cần đối chiếu tên gọi: sim viết \"góc giới hạn\" (i_gh), chương trình lớp 9 có thể dùng \"góc tới hạn\". Theo trí nhớ, Vật lí 11 của chương trình 2018 không còn phần khúc xạ (phần này thuộc Vật lí 11 của chương trình cũ), nên lớp 11 trong mục grades cần xem lại."
+  },
+  "description": "Một đêm bên hồ sen, nhìn cắt ngang mặt nước. Học sinh kéo chùm sáng để xoay đèn và làm năm việc. (1) Đoán tia sáng vào nước đi đường nào trong ba đường A, B, C, rồi rọi trúng rương báu dưới đáy: ngắm thẳng vào rương thì trượt vì tia gập lại gần pháp tuyến. (2) Vợt con cá mà bạn Na nhìn thấy ở chỗ nông hơn chỗ thật: vợt cán thẳng ngắm vào ảnh thì trượt, phải ngắm thấp hơn; còn đèn đội đầu đặt ngang mắt ngắm thẳng vào ảnh lại trúng, vì ánh sáng đi xuống gập đúng theo đường ánh sáng từ cá đi lên. (3) Đo góc i và r, tính n = sin i / sin r để gọi tên một chất lỏng bí ẩn. (4) Xoay đèn của chú thợ lặn tới khi không còn tia nào ra khỏi nước (phản xạ toàn phần), rồi dùng mặt nước làm gương rọi vào viên ngọc trong hang. (5) Uốn sợi quang vòng qua tảng đá và chỉnh đèn để ánh sáng phản xạ toàn phần dọc sợi tới hang của rùa con; thử lõi thủy tinh, kim cương, nước đá. Phần tự do là bàn đo khúc xạ: kéo các chất (không khí, nước đá, nước, dầu ăn, thủy tinh, kim cương) vào nửa trên hoặc nửa dưới, đặt đèn ở phía nào cũng được. Mọi góc tính từ pháp tuyến và được vẽ đúng số đo. Phần ánh sáng phản xạ tính theo công thức Fresnel cho ánh sáng không phân cực; tia yếu được vẽ sáng hơn thật để dễ thấy. Vị trí ảnh của cá tính cho hai mắt đặt ngang, đúng với mọi góc nhìn. Sợi quang vẽ to hơn thật rất nhiều, bỏ qua sự hấp thụ và phần phản xạ ở hai đầu sợi. Chiết suất các chất lỏng là giá trị gần đúng ở nhiệt độ phòng. Bỏ qua sự tán sắc.",
   "learningGoals": [
-    "Kiểm chứng định luật khúc xạ ánh sáng n₁·sin i = n₂·sin r.",
-    "Nhận ra góc phản xạ luôn bằng góc tới.",
-    "Giải thích vì sao tia sáng lệch gần hoặc xa pháp tuyến khi đi sang môi trường chiết quang hơn hoặc kém hơn.",
-    "Xác định điều kiện xảy ra phản xạ toàn phần và góc giới hạn sin i_gh = n₂/n₁."
+    "Dự đoán được tia sáng lệch lại gần hay ra xa pháp tuyến khi sang môi trường chiết quang hơn hoặc kém hơn.",
+    "Kiểm chứng định luật khúc xạ n₁·sin i = n₂·sin r bằng số đo của chính mình và tính được chiết suất n = sin i / sin r.",
+    "Giải thích vì sao vật dưới nước trông nông hơn vị trí thật, bằng đường đi của tia sáng từ vật tới mắt.",
+    "Nêu được điều kiện xảy ra phản xạ toàn phần (từ môi trường chiết quang hơn sang kém hơn, góc tới lớn hơn góc giới hạn) và góc giới hạn sin i_gh = n₂/n₁.",
+    "Nhận ra luôn có một phần ánh sáng phản xạ, và phần này tăng lên khi góc tới tiến gần góc giới hạn.",
+    "Giải thích được sợi quang dẫn ánh sáng nhờ phản xạ toàn phần, và khi nào ánh sáng lọt ra ngoài."
   ],
   "state": {
-    "angle": "Góc tới i (độ, tính từ pháp tuyến, 0 đến 89)",
-    "n1": "Chiết suất n₁ của môi trường chứa tia tới (1 đến 2,5)",
-    "n2": "Chiết suất n₂ của môi trường chứa tia khúc xạ (1 đến 2,5)",
-    "medium1": "Chất của môi trường 1: air (không khí), water (nước), glass (thủy tinh), diamond (kim cương) hoặc custom (tùy chỉnh); luôn suy ra từ n1",
-    "medium2": "Chất của môi trường 2, cùng các giá trị như medium1; luôn suy ra từ n2"
+    "mission": "Cảnh đang mở: chest (rọi rương báu), fish (vợt cá), liquid (chất lỏng bí ẩn), diver (thợ lặn, mặt nước làm gương), fibre (sợi quang), none (tự do, bàn đo khúc xạ)",
+    "guess": "Dự đoán ở cảnh chest: straight (A, đi thẳng), toward (B, gập lại gần pháp tuyến; đúng), away (C, gập ra xa pháp tuyến), none (chưa đoán, đèn chưa rọi vào nước)",
+    "aimChest": "Góc tới i của đèn ở cảnh chest (độ, từ pháp tuyến, 0 đến 72)",
+    "chestNo": "Rương thứ mấy (1–4), nằm cách tay cầm đèn khác nhau",
+    "depth": "Độ sâu của hồ ở cảnh chest (1,6 đến 2 m)",
+    "aimFish": "Hướng ngắm của vợt hoặc đèn đội đầu ở cảnh fish (độ, từ pháp tuyến, 15 đến 72)",
+    "fishNo": "Con cá thứ mấy (1–4), ở vị trí khác nhau",
+    "tool": "Dụng cụ của Na: net (vợt cán thẳng, không gập ở mặt nước), lamp (đèn đội đầu, tia sáng gập ở mặt nước)",
+    "struck": "true khi vợt hoặc đèn đã được dùng ở hướng ngắm hiện tại, chỗ cá thật đang lộ ra",
+    "angle": "Góc tới i ở bàn đo (cảnh liquid và none), độ, từ pháp tuyến, 0 đến 89",
+    "n1": "Chiết suất n₁ của môi trường chứa tia tới ở cảnh none (1 đến 2,5)",
+    "n2": "Chiết suất n₂ của môi trường chứa tia khúc xạ ở cảnh none (1 đến 2,5)",
+    "medium1": "Chất của môi trường 1: air, ice (nước đá), water, oil (dầu ăn), glass (thủy tinh), diamond (kim cương) hoặc custom; luôn suy ra từ n1",
+    "medium2": "Chất của môi trường 2, cùng các giá trị như medium1; luôn suy ra từ n2",
+    "below": "true khi đèn của bàn đo nằm dưới mặt phân cách, rọi lên",
+    "liquidNo": "Chất lỏng bí ẩn thứ mấy (1–5): dầu ăn, cồn, tinh dầu quế, nước đường, nước muối; học sinh không thấy tên trước khi trả lời đúng",
+    "liquidAnswer": "Chất học sinh trả lời gần nhất: ethanol (1,36), brine (1,38), syrup (1,42), oil (1,47), cinnamon (1,60), none (chưa trả lời)",
+    "liquidSolved": "true khi học sinh đã gọi đúng tên chất lỏng hiện tại",
+    "measured": "Danh sách tối đa 3 góc tới đã ghi vào sổ (độ); số âm là đo khi đèn nằm trong chất lỏng rọi lên",
+    "aimDive": "Góc tới i của đèn chú thợ lặn, từ dưới nước rọi lên (độ, 0 đến 72)",
+    "guessDive": "Dự đoán ở cảnh diver: always (lúc nào cũng còn tia ló), vanish (tới một góc nào đó hết tia ló; đúng), none (chưa đoán)",
+    "aimFibre": "Góc giữa tia sáng của đèn và trục sợi quang ở đầu sợi (độ, −70 đến 70)",
+    "bendX": "Vị trí ngang của điểm giữa sợi quang (m)",
+    "bendY": "Độ cao của điểm giữa sợi quang so với mặt nước (m, âm là dưới nước)",
+    "core": "Chất làm sợi: glass (1,50), diamond (2,42), ice (1,31, nhỏ hơn nước nên không dẫn được ánh sáng)"
   },
   "events": {
     "aim": {
       "kind": "action",
-      "description": "Học sinh kéo đèn chiếu để đổi góc tới rồi thả; data.angle là góc tới (độ)"
+      "description": "Học sinh kéo đèn (hoặc vợt) để đổi hướng rồi thả tay",
+      "data": {
+        "angle": "Góc vừa đặt (độ): góc tới i; ở cảnh sợi quang là góc lệch khỏi trục sợi",
+        "mission": "Cảnh 1–5 theo thứ tự nhiệm vụ, 0 là tự do"
+      }
+    },
+    "fibre-bent": {
+      "kind": "action",
+      "description": "Học sinh kéo điểm giữa của sợi quang tới chỗ mới",
+      "data": {
+        "x": "Vị trí ngang (m)",
+        "y": "Độ cao so với mặt nước (m)"
+      }
+    },
+    "another": {
+      "kind": "action",
+      "description": "Học sinh đổi sang rương, cá hoặc chất lỏng khác",
+      "data": {
+        "chest": "Rương thứ mấy (1–4)",
+        "fish": "Con cá thứ mấy (1–4)",
+        "liquid": "Chất lỏng thứ mấy (1–5)"
+      }
     },
     "refraction": {
       "kind": "result",
-      "description": "Kết quả khúc xạ sau khi học sinh đổi xong góc tới hoặc môi trường",
+      "description": "Kết quả khúc xạ sau khi học sinh đổi xong góc tới hoặc môi trường (cảnh rương, thợ lặn, bàn đo)",
       "data": {
         "incidence": "Góc tới i (độ)",
         "refraction": "Góc khúc xạ r (độ); không có khóa này khi phản xạ toàn phần",
         "totalReflection": "1 nếu xảy ra phản xạ toàn phần, 0 nếu không",
+        "reflected": "Phần ánh sáng phản xạ (0 đến 1)",
         "n1": "Chiết suất môi trường chứa tia tới",
         "n2": "Chiết suất môi trường chứa tia khúc xạ"
+      }
+    },
+    "strike": {
+      "kind": "result",
+      "description": "Học sinh vung vợt hoặc rọi đèn đội đầu về phía con cá",
+      "data": {
+        "tool": "0 vợt, 1 đèn đội đầu",
+        "hit": "1 trúng, 0 trượt",
+        "off": "Khoảng cách từ đường đi tới con cá thật (m), dương là đi phía trên cá",
+        "depth": "Độ sâu thật của cá (m)",
+        "seenDepth": "Độ sâu của ảnh mà mắt nhìn thấy (m)"
+      }
+    },
+    "measured": {
+      "kind": "result",
+      "description": "Học sinh ghi một cặp góc vào sổ khi đo chất lỏng bí ẩn",
+      "data": {
+        "incidence": "Góc tới i (độ)",
+        "refraction": "Góc khúc xạ r (độ, làm tròn 0,1)",
+        "below": "1 nếu đèn nằm trong chất lỏng, 0 nếu ở ngoài không khí"
+      }
+    },
+    "liquid-named": {
+      "kind": "result",
+      "description": "Học sinh chọn tên cho chất lỏng bí ẩn sau khi đã đo",
+      "data": {
+        "answer": "Chiết suất của chất học sinh chọn",
+        "n": "Chiết suất thật của chất lỏng",
+        "correct": "1 đúng, 0 sai"
+      }
+    },
+    "light-through": {
+      "kind": "result",
+      "description": "Phần ánh sáng đi hết sợi quang sau khi học sinh chỉnh xong đèn, dáng sợi hoặc chất làm sợi",
+      "data": {
+        "through": "Phần ánh sáng trong sợi tới được đầu kia (0 đến 1); 0 khi sợi đang vướng đá",
+        "tilt": "Góc giữa tia của đèn và trục sợi (độ)",
+        "core": "Chiết suất của sợi",
+        "clear": "1 nếu sợi không vướng đá, 0 nếu vướng"
+      }
+    },
+    "prediction-correct": {
+      "kind": "goal",
+      "description": "Học sinh đoán đúng trước khi thấy kết quả (mỗi câu đoán báo một lần)",
+      "data": {
+        "mission": "1 đường đi của tia sáng vào nước, 4 tia ló biến mất ở góc lớn"
       }
     },
     "critical-angle-found": {
@@ -47,6 +153,25 @@
         "n1": "Chiết suất n₁",
         "n2": "Chiết suất n₂"
       }
+    },
+    "total-reflection": {
+      "kind": "goal",
+      "description": "Lần đầu học sinh tự xoay đèn tới lúc phản xạ toàn phần (báo một lần)",
+      "data": {
+        "angle": "Góc tới đang đặt (độ)",
+        "critical": "Góc giới hạn (độ)"
+      }
+    },
+    "mission-done": {
+      "kind": "goal",
+      "description": "Học sinh hoàn thành nhiệm vụ đang mở (mỗi nhiệm vụ báo một lần)",
+      "data": {
+        "mission": "1 rọi trúng rương, 2 vợt được cá, 3 gọi đúng tên chất lỏng, 4 rọi vào viên ngọc nhờ phản xạ toàn phần, 5 dẫn từ 90 % ánh sáng trở lên tới rùa con"
+      }
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành một đêm bên hồ sen: kéo chùm sáng để xoay đèn, năm nhiệm vụ có đích rõ ràng (rọi rương báu, vợt con cá nằm sai chỗ, gọi tên chất lỏng bí ẩn bằng số đo, biến mặt nước thành gương để rọi viên ngọc, dẫn ánh sáng theo sợi quang tới rùa con), đoán trước khi thấy, câu giải thích đổi theo việc học sinh vừa làm. Bàn đo cũ được giữ lại ở phần tự do và vẽ lại, thêm nước đá, dầu ăn, kéo thả chất vào từng nửa. Bản cũ chỉ có một tia trên nền xanh với hai ô chọn chiết suất: đúng về vật lí nhưng không có mục đích, không có gì để tìm hay để đoán."
   }
 }
