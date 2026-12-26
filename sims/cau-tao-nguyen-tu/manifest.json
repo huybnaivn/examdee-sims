@@ -8,26 +8,53 @@
     7,
     10
   ],
-  "description": "Thêm bớt proton, neutron và electron để tạo nguyên tử hoặc ion của 20 nguyên tố đầu tiên (hydrogen đến calcium). Hình vẽ cho thấy hạt nhân và các lớp electron được điền theo thứ tự 2, 8, 8, 2; bên cạnh là tên và kí hiệu nguyên tố, số hiệu nguyên tử Z, số khối A, điện tích, kí hiệu nguyên tử và đồng vị đó có bền hay không. Chế độ thử thách yêu cầu tạo một nguyên tử hoặc ion cho trước. Mô hình lớp vỏ đơn giản, hình vẽ không theo tỉ lệ.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Khoa học tự nhiên",
+    "grade": 7,
+    "topic": "Nguyên tử. Nguyên tố hoá học",
+    "content": "Cấu tạo nguyên tử, khối lượng nguyên tử, nguyên tố hoá học; thành phần của nguyên tử",
+    "requirements": [
+      "Trình bày được mô hình nguyên tử (mô hình sắp xếp electron trong các lớp vỏ nguyên tử).",
+      "Nêu được khối lượng của một nguyên tử theo đơn vị quốc tế amu (đơn vị khối lượng nguyên tử).",
+      "Phát biểu được khái niệm về nguyên tố hoá học và kí hiệu nguyên tố hoá học.",
+      "Liên hệ Hoá học 10: trình bày được thành phần của nguyên tử (hạt nhân tạo nên bởi proton và neutron, lớp vỏ tạo nên bởi electron; điện tích, khối lượng mỗi loại hạt); so sánh được khối lượng của electron với proton và neutron, kích thước của hạt nhân với kích thước nguyên tử.",
+      "Liên hệ Hoá học 10: trình bày được khái niệm về nguyên tố hoá học, số hiệu nguyên tử và kí hiệu nguyên tử; phát biểu được khái niệm đồng vị."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018 (KHTN 7 và Hoá học 10), chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Lớp 7 nên dùng mặt trước của biển tên và các việc 1–4, 6; ion, đồng vị phóng xạ và kí hiệu có A, Z là phần đi trước hoặc thuộc lớp 10. Bán kính nguyên tử là bán kính tính toán, giống sim bảng tuần hoàn."
+  },
+  "description": "Lò rèn sao trên một trạm vũ trụ ban đêm, nơi thợ rèn Đốm (một chú đom đóm đội mũ phi hành) ghép nguyên tử từ ba khay hạt. Học sinh kéo proton, neutron, electron thả vào lò (hoặc chạm vào khay, giữ khay để đổ nhiều hạt), kéo hạt ra ngoài để lấy bớt. Món vừa ghép có biển tên, nằm trên cân và bị tấm tích điện hút hay đẩy. Ý chính tự học sinh tìm ra: đổi số proton là đổi tên, neutron chỉ làm nặng thêm (và làm hạt nhân bền hay không), electron chỉ đổi điện tích. Có 6 việc, mỗi việc thắp một ngôi sao: (1) thêm neutron vào carbon, đoán xem còn là carbon không, rồi ghép tới carbon 14 phóng xạ; (2) lấy 1 electron của sodium rồi chọn dấu cho tấm kim loại để hút ion Na⁺; (3) thêm 1 proton vào carbon thành nitrogen, rồi làm cho nó bền và trung hoà; (4) tìm hạt không làm kim cân nhúc nhích; (5) giao đơn hàng cho khách, có đơn chỉ cho số chỉ của cân, điện tích và số electron; (6) phóng to cùng lúc một nguyên tử và một sân vận động 200 m để thấy hạt nhân chỉ như hạt đậu giữa sân. Ngoài ra có chỗ tự rèn: mỗi nguyên tử bền, không mang điện thắp sáng một ô trong 20 nguyên tố. Biển tên có hai mặt: mặt trước cho lớp 7 (tên, kí hiệu, dư mấy điện tích), mặt sau cho lớp 10 (kí hiệu có A và Z, phép tính A và điện tích, số electron mỗi lớp). Quy ước: các lớp electron điền 2, 8, 8, 2 cho Z ≤ 20; proton và neutron lấy 1 amu, electron 0,00055 amu; hình trong lò không theo tỉ lệ, riêng việc 6 vẽ đúng tỉ lệ (trừ chấm electron) với bán kính nguyên tử tính toán và r = 1,2 fm × ∛A. Hạt nhân được chia thành bền, gần như bền (⁴⁰K, ⁴⁸Ca), phóng xạ, không giữ được nhau, chưa ai từng thấy; chỗ nào không chắc thì chỉ nói là không bền.",
   "learningGoals": [
     "Nêu được nguyên tử gồm hạt nhân (proton, neutron) và vỏ electron; số proton Z quyết định nguyên tố.",
-    "Tính số khối A = Z + N và viết kí hiệu nguyên tử với A và Z.",
-    "Xác định điện tích = Z − số electron, phân biệt nguyên tử trung hòa, cation và anion.",
-    "Sắp xếp electron vào các lớp theo thứ tự 2, 8, 8, 2 với 20 nguyên tố đầu tiên.",
-    "Nhận ra các đồng vị của cùng một nguyên tố khác nhau về số neutron và chỉ một số đồng vị là bền."
+    "Giải thích được vì sao thêm neutron không đổi nguyên tố mà chỉ đổi khối lượng, và một số hạt nhân thì bền, số khác thì phóng xạ.",
+    "Xác định điện tích = số proton − số electron; biết ion dương là do mất electron chứ không phải thêm proton, và ion không phải nguyên tố mới.",
+    "Tính số khối A = Z + N, viết và đọc kí hiệu nguyên tử có A, Z và điện tích; suy ngược ra số hạt từ khối lượng, điện tích và số electron.",
+    "Giải thích được vì sao khối lượng nguyên tử tập trung ở hạt nhân (electron nhẹ hơn proton khoảng 1836 lần) còn hạt nhân lại nhỏ hơn nguyên tử hàng chục nghìn lần.",
+    "Sắp xếp electron vào các lớp theo thứ tự 2, 8, 8, 2 với 20 nguyên tố đầu tiên và biết đó là mô hình."
   ],
   "state": {
-    "protons": "Số proton Z (1–20)",
-    "neutrons": "Số neutron N (0–28)",
-    "electrons": "Số electron ở vỏ (0–20)",
-    "challenge": "true nếu đang bật chế độ thử thách",
-    "target": "Số thứ tự thử thách hiện tại (0–9): 0 ion ²³Na⁺, 1 nguyên tử ¹²C, 2 ion ¹⁶O²⁻, 3 nguyên tử ⁴He, 4 ion ²⁴Mg²⁺, 5 ion ³⁵Cl⁻, 6 nguyên tử ²H, 7 ion ²⁷Al³⁺, 8 nguyên tử ¹⁴C, 9 ion ⁴⁰Ca²⁺",
-    "solved": "true nếu thử thách hiện tại đã được hoàn thành"
+    "job": "Việc đang làm: neutron (1), electron (2), proton (3), balance (4, cái cân), orders (5, đơn hàng), zoom (6, phóng to), free (tự rèn)",
+    "protons": "Số proton Z trong lò (1–20)",
+    "neutrons": "Số neutron N trong lò (0–28)",
+    "electrons": "Số electron trong lò (0–20)",
+    "guess": "Lựa chọn đoán trước của việc đang làm, none = chưa đoán. Việc 1 và 3: other = nguyên tố khác, heavier = carbon nặng hơn, charged = carbon mang điện; việc 2: other, plus = sodium mang điện +, minus = sodium mang điện −; việc 4: proton, neutron, electron; việc 6: circle = vòng tròn giữa sân, ball = quả bóng đá, pea = hạt đậu",
+    "step": "Tiến độ của lượt này: 0 = chưa kiểm tra xong lời đoán, 1 = đã thấy kết quả, 2 = đã xong việc",
+    "tried": "Việc 4: các loại hạt đã thử sau khi đoán, ví dụ [\"proton\", \"electron\"]",
+    "plate": "Tấm tích điện: off, minus (âm), plus (dương)",
+    "order": "Việc 5: đơn hàng đang làm (0–9): 0 ion ²³Na⁺, 1 ion ³⁵Cl⁻, 2 món bí ẩn (ion ¹⁶O²⁻), 3 nguyên tử ⁴He, 4 món bí ẩn (¹⁴C), 5 ion ²⁴Mg²⁺, 6 món bí ẩn (ion ⁴⁰Ca²⁺), 7 nguyên tử ²H, 8 món bí ẩn (ion ²⁷Al³⁺), 9 nguyên tử ¹²C",
+    "sent": "Kết quả lần giao gần nhất của món đang có: yes, no, rỗng = chưa giao",
+    "filled": "Mã các đơn đã giao đúng (như ở target-built)",
+    "zoom": "Việc 6: cần phóng to, 0–100; mỗi nấc nhân độ phóng với cùng một số, 100 = hạt nhân chiếm 60 % khung",
+    "done": "Các việc đã xong ít nhất một lần (ngôi sao đã sáng)",
+    "shelf": "Tự rèn: số Z của các nguyên tố đã có nguyên tử bền, trung hoà (hydrogen có sẵn)",
+    "detail": "true khi biển tên đang ở mặt sau (Z, A, điện tích, lớp electron)",
+    "sky": "Cảnh ngoài cửa sổ: earth, ringed, nebula; chỉ để trang trí"
   },
   "events": {
     "particle-change": {
       "kind": "action",
-      "description": "Học sinh thêm hoặc bớt một hạt proton, neutron hoặc electron",
+      "description": "Học sinh thêm hoặc bớt hạt trong lò (kéo, chạm, giữ khay để đổ, hoặc thả thanh trượt); đổ nhiều hạt liền thì báo một lần khi thả tay",
       "data": {
         "particle": "Loại hạt vừa thay đổi: \"proton\", \"neutron\" hoặc \"electron\"",
         "protons": "Số proton sau khi thay đổi",
@@ -35,12 +62,65 @@
         "electrons": "Số electron sau khi thay đổi"
       }
     },
+    "guess": {
+      "kind": "action",
+      "description": "Học sinh chọn lời đoán trước khi xem kết quả; có thể đổi ý trước khi thử",
+      "data": {
+        "job": "Việc 1–6",
+        "choice": "Lựa chọn thứ mấy (1–3), theo thứ tự ở state.guess"
+      }
+    },
+    "guess-checked": {
+      "kind": "result",
+      "description": "Lời đoán vừa được kiểm tra bằng thí nghiệm (mỗi lượt làm một lần)",
+      "data": {
+        "job": "Việc 1–4 hoặc 6",
+        "correct": "1 = đoán đúng, 0 = đoán sai"
+      }
+    },
+    "delivered": {
+      "kind": "result",
+      "description": "Học sinh giao món đang có trong lò cho khách",
+      "data": {
+        "order": "Đơn thứ mấy (1–10)",
+        "correct": "1 = đúng món, 0 = sai",
+        "protons": "Số proton của món đã giao",
+        "neutrons": "Số neutron",
+        "electrons": "Số electron"
+      }
+    },
+    "atom-picked": {
+      "kind": "action",
+      "description": "Việc 6: học sinh đổi sang phóng to nguyên tử khác",
+      "data": {
+        "protons": "Số proton của nguyên tử được chọn",
+        "neutrons": "Số neutron"
+      }
+    },
     "target-built": {
       "kind": "goal",
-      "description": "Học sinh tạo đúng nguyên tử hoặc ion mà thử thách yêu cầu (mỗi thử thách báo một lần)",
+      "description": "Học sinh giao đúng nguyên tử hoặc ion mà đơn hàng yêu cầu (mỗi đơn báo một lần)",
       "data": {
-        "target": "Mã thử thách: na-23-cation, c-12, o-16-anion, he-4, mg-24-cation, cl-35-anion, h-2, al-27-cation, c-14, ca-40-cation"
+        "target": "Mã đơn: na-23-cation, c-12, o-16-anion, he-4, mg-24-cation, cl-35-anion, h-2, al-27-cation, c-14, ca-40-cation"
+      }
+    },
+    "element-made": {
+      "kind": "goal",
+      "description": "Tự rèn: lần đầu ghép được một nguyên tử bền, không mang điện của một nguyên tố",
+      "data": {
+        "protons": "Số proton Z của nguyên tố"
+      }
+    },
+    "job-done": {
+      "kind": "goal",
+      "description": "Học sinh làm xong một việc lần đầu (thắp một ngôi sao)",
+      "data": {
+        "job": "1 = thêm neutron vào carbon tới khi hạt nhân phóng xạ, 2 = tạo ion Na⁺ và hút nó bằng tấm âm, 3 = biến carbon thành nguyên tử nitrogen bền, 4 = thử cả ba loại hạt trên cân, 5 = giao đúng 3 đơn, 6 = tìm thấy hạt nhân khi phóng to"
       }
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành lò rèn sao trên trạm vũ trụ: kéo, chạm hoặc giữ khay để đưa từng hạt vào lò, kéo hạt ra để lấy bớt; món ghép được có biển tên hai mặt, làm kim cân đi, bị tấm tích điện hút hay đẩy. Sáu việc có đoán trước, đích rõ và lời giải thích vì sao; nếu thử trước khi đoán thì biển tên và cân bị che cho tới khi đoán. Việc phóng to đặt nguyên tử cạnh sân vận động ở cùng một độ phóng, vẽ đúng tỉ lệ. Bản cũ chỉ có ba nút tăng giảm bên một sơ đồ và bảng số: không có gì để đoán, không thấy vì sao proton khác neutron và electron, chưa so khối lượng và kích thước, hạt nhân nào không bền cũng chỉ ghi một chữ. Giữ lại công thức, bảng đồng vị bền và 10 mục tiêu cũ (nay là đơn hàng, chỉ kiểm tra khi bấm giao); bảng đồng vị bền khớp với danh sách thứ hai xếp theo số khối, nhưng cả hai cùng các bảng hạt nhân phóng xạ, không giữ được nhau, chưa ai thấy đều ghi theo trí nhớ, chưa đối chiếu nguồn. Chưa thấy lỗi khoa học trong bản cũ."
   }
 }
