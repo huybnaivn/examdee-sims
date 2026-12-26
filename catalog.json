@@ -1493,24 +1493,105 @@
       8,
       9
     ],
-    "description": "Chọn một phản ứng rồi tăng, giảm hệ số của từng chất. Hình vẽ phân tử và các thanh đếm số nguyên tử cho thấy mỗi nguyên tố ở hai vế đã bằng nhau hay chưa. Phương trình chỉ được coi là cân bằng khi các hệ số là bộ số nguyên nhỏ nhất.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Khoa học tự nhiên",
+      "grade": 8,
+      "topic": "Phản ứng hóa học",
+      "content": "Định luật bảo toàn khối lượng. Phương trình hóa học",
+      "requirements": [
+        "Nêu được trong phản ứng hóa học có sự thay đổi liên kết giữa các nguyên tử làm chất này biến đổi thành chất khác, số nguyên tử của mỗi nguyên tố không đổi.",
+        "Nêu được khái niệm phương trình hóa học và các bước lập phương trình hóa học.",
+        "Trình bày được ý nghĩa của phương trình hóa học.",
+        "Lập được sơ đồ phản ứng hóa học dạng chữ và phương trình hóa học (dùng công thức hóa học) của một số phản ứng hóa học cụ thể."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Một số phản ứng trong danh sách (ethylic alcohol, kim loại với nước và acid, luyện gang) thuộc nội dung lớp 9; phản ứng N₂ + H₂ học kĩ ở lớp 11. Tên chất viết theo cách gọi trong sách hiện hành, cần đối chiếu lại: diphosphorus pentoxide, iron(II, III) oxide, ethylic alcohol."
+    },
+    "description": "Xưởng nguyên tử. Kéo phân tử chất tham gia từ thẻ xuống khay Trước, kéo khuôn sản phẩm xuống khay Sau: số phân tử trên khay chính là hệ số. Đoán xem nguyên tử có vừa khít không rồi bấm Phản ứng: máy tháo phân tử thành từng nguyên tử, các nguyên tử đó bay sang lắp vào khuôn. Nguyên tử thừa nằm lại, chỗ thiếu nhấp nháy đỏ, kèm gợi ý vì sao phải đổi hệ số. Kéo nguyên tử thừa gắn vào một phân tử thì bị từ chối: làm vậy là đổi chỉ số, thành chất khác. Khi vừa khít với bộ hệ số nhỏ nhất, cửa sổ mở ra cho xem phản ứng ngoài đời (bóng hydrogen nổ, natri chạy trên mặt nước, sắt cháy trong oxygen…) và một bóng đèn của xưởng sáng lên. Bộ hệ số gấp bội như 4 : 2 : 4 cũng vừa khít nhưng được tách thành các nhóm giống nhau để thấy cần rút gọn. Có 13 phản ứng từ dễ đến khó. Mỗi khay chứa tối đa 6 phân tử mỗi chất. Hình mang tính minh họa: cỡ và màu nguyên tử là quy ước; kim loại, hợp chất của kim loại được vẽ theo công thức hóa học chứ không phải phân tử riêng; phản ứng thật không diễn ra bằng cách tách hết thành nguyên tử rời.",
     "learningGoals": [
+      "Giải thích được vì sao phải cân bằng phương trình: trong phản ứng, nguyên tử không tự sinh ra hay mất đi, chỉ sắp xếp lại thành chất mới.",
       "Đếm đúng số nguyên tử của mỗi nguyên tố từ công thức hóa học và hệ số.",
-      "Hiểu rằng cân bằng phương trình là làm cho số nguyên tử mỗi nguyên tố ở hai vế bằng nhau (bảo toàn nguyên tố), chỉ thay đổi hệ số chứ không thay đổi chỉ số.",
-      "Lập được phương trình hóa học với bộ hệ số nguyên tối giản."
+      "Phân biệt hệ số với chỉ số: chỉ đổi hệ số (số phân tử), không đổi chỉ số vì như vậy là thành chất khác.",
+      "Lập được phương trình hóa học với bộ hệ số nguyên nhỏ nhất, biết rút gọn khi các hệ số có ước chung."
     ],
     "state": {
-      "reaction": "Mã phản ứng đang chọn, ví dụ \"ch4-o2\" là CH₄ + O₂ → CO₂ + H₂O (h2-o2, n2-h2, ch4-o2, fe-o2, al-hcl, p-o2, al-o2, kclo3, na-h2o, zn-hcl, fe2o3-co, feoh3, c2h5oh-o2)",
-      "c1": "Hệ số của chất thứ nhất, đếm từ trái sang phải qua cả hai vế (số nguyên từ 1 đến 10)",
+      "reaction": "Mã phản ứng đang chọn, ví dụ \"ch4-o2\" là CH₄ + O₂ → CO₂ + H₂O (h2-o2, zn-hcl, n2-h2, ch4-o2, fe-o2, feoh3, na-h2o, kclo3, al-o2, fe2o3-co, c2h5oh-o2, p-o2, al-hcl)",
+      "c1": "Số phân tử (hệ số) của chất thứ nhất, đếm từ trái sang phải qua cả hai vế (số nguyên từ 1 đến 6)",
       "c2": "Hệ số của chất thứ hai",
       "c3": "Hệ số của chất thứ ba",
-      "c4": "Hệ số của chất thứ tư; bị bỏ qua nếu phản ứng chỉ có ba chất"
+      "c4": "Hệ số của chất thứ tư; luôn là 1 và bị bỏ qua nếu phản ứng chỉ có ba chất",
+      "guess": "Dự đoán của học sinh cho lần thử này: fit (vừa khít), extra (có nguyên tử thừa), short (còn chỗ thiếu), none (chưa đoán)",
+      "ran": "true khi các nguyên tử đã được lắp vào khuôn và kết quả đang hiện; false khi phân tử còn nguyên trên khay Trước",
+      "hideCount": "true khi học sinh che bảng đếm nguyên tử để tự đếm (bảng mở ra sau khi thử)",
+      "mission": "Nhiệm vụ đang chọn: none, water (H₂ + O₂ không thừa nguyên tử), biogas (đốt hết 2 CH₄ rồi rút gọn hệ số), master (Al + HCl, bảng đếm bị che)",
+      "missionStep": "Riêng nhiệm vụ biogas: 1 khi đã đốt hết 2 CH₄ và chỉ còn việc rút gọn, còn lại là 0",
+      "solved": "Các phản ứng đã cân bằng, mỗi phản ứng một bit theo thứ tự trong danh sách trên (bit 0 là h2-o2)",
+      "medals": "Các nhiệm vụ đã xong, mỗi nhiệm vụ một bit (bit 0 water, bit 1 biogas, bit 2 master)"
     },
     "events": {
+      "molecule-moved": {
+        "kind": "action",
+        "description": "Học sinh kéo thêm một phân tử hoặc khuôn vào khay, hoặc kéo một cái ra khỏi khay",
+        "data": {
+          "substance": "Chất thứ mấy (1–4, từ trái sang phải trong phương trình)",
+          "change": "1 = thêm, −1 = bớt",
+          "count": "Hệ số mới của chất đó"
+        }
+      },
+      "subscript-tried": {
+        "kind": "action",
+        "description": "Học sinh thử sửa công thức thay vì sửa hệ số, và được giải thích vì sao không được",
+        "data": {
+          "substance": "Chất thứ mấy (1–4)",
+          "how": "1 = gắn nguyên tử thừa vào phân tử, 2 = chạm vào chỉ số trong công thức"
+        }
+      },
+      "rewound": {
+        "kind": "action",
+        "description": "Học sinh xếp các nguyên tử trở lại thành chất tham gia để thử lại",
+        "data": {}
+      },
+      "tested": {
+        "kind": "result",
+        "description": "Máy vừa tháo và lắp xong với bộ hệ số đang chọn",
+        "data": {
+          "c1": "Hệ số chất thứ nhất",
+          "c2": "Hệ số chất thứ hai",
+          "c3": "Hệ số chất thứ ba",
+          "c4": "Hệ số chất thứ tư, 0 nếu phản ứng chỉ có ba chất",
+          "extra": "Số nguyên tử thừa ở khay Trước",
+          "missing": "Số chỗ còn thiếu nguyên tử ở khay Sau",
+          "divisor": "Ước chung lớn nhất của các hệ số (lớn hơn 1 là chưa tối giản)",
+          "guess": "Dự đoán: 0 không đoán, 1 vừa khít, 2 có thừa, 3 còn thiếu"
+        }
+      },
+      "prediction-correct": {
+        "kind": "goal",
+        "description": "Học sinh đoán đúng trước khi máy lắp, với một bộ hệ số chưa từng xem kết quả",
+        "data": {
+          "guess": "1 vừa khít, 2 có thừa, 3 còn thiếu"
+        }
+      },
       "balanced": {
         "kind": "goal",
-        "description": "Học sinh vừa cân bằng xong phương trình với bộ hệ số nguyên nhỏ nhất; data.reaction là mã phản ứng, data.coefficients là mảng hệ số theo thứ tự các chất"
+        "description": "Học sinh vừa cân bằng một phản ứng với bộ hệ số nguyên nhỏ nhất và cho phản ứng chạy (mỗi phản ứng báo một lần)",
+        "data": {
+          "reaction": "Mã phản ứng, như trong state.reaction",
+          "coefficients": "Mảng hệ số theo thứ tự các chất"
+        }
+      },
+      "mission-done": {
+        "kind": "goal",
+        "description": "Học sinh hoàn thành nhiệm vụ đang chọn (mỗi nhiệm vụ báo một lần)",
+        "data": {
+          "mission": "1 lắp nước không thừa oxygen, 2 đốt hết 2 CH₄ rồi rút gọn hệ số, 3 cân bằng Al + HCl khi bảng đếm bị che"
+        }
       }
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành xưởng nguyên tử: kéo phân tử xuống khay Trước và khuôn sản phẩm xuống khay Sau, đoán có vừa khít không, máy tháo rời rồi chính những nguyên tử đó bay sang lắp vào khuôn, nên thấy tận mắt nguyên tử thừa hay chỗ thiếu. Kéo nguyên tử thừa gắn vào phân tử thì bị từ chối kèm lời giải thích về chỉ số; bộ hệ số gấp bội được tách thành nhóm giống nhau; cân bằng xong thì cửa sổ cho xem phản ứng ngoài đời và một bóng đèn sáng lên (13 phản ứng, 13 bóng). Có 3 nhiệm vụ và chế độ che bảng đếm. Bản cũ chỉ có nút cộng trừ và hai thanh màu so sánh số nguyên tử: không kéo được gì, không có phản ứng nào xảy ra, không giải thích vì sao phải đổi hệ số, không nhắc đến lỗi đổi chỉ số."
     },
     "url": "/can-bang-phuong-trinh/1.0.0/index.html",
     "thumbnailUrl": "/can-bang-phuong-trinh/1.0.0/thumb.png"
@@ -4829,51 +4910,130 @@
       2,
       3
     ],
-    "description": "Đồng hồ kim có kim giờ và kim phút kéo được (kim phút quay qua số 12 thì kim giờ cũng nhích theo), kèm đồng hồ điện tử. Ba hoạt động: đọc giờ bằng lời (\"7 giờ 15 phút\", \"8 giờ kém 15 phút\"), quay kim đúng giờ cho trước, và tính thời gian đã trôi qua giữa hai thời điểm.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Toán",
+      "grade": 2,
+      "topic": "Hình học và đo lường: Thời gian",
+      "content": "Xem đồng hồ, ngày và giờ, khoảng thời gian (lớp 2 và lớp 3)",
+      "requirements": [
+        "Lớp 2: nhận biết được một ngày có 24 giờ, một giờ có 60 phút.",
+        "Lớp 2: đọc được giờ trên đồng hồ khi kim phút chỉ số 3, số 6.",
+        "Lớp 3: đọc được giờ chính xác đến 5 phút và từng phút trên đồng hồ.",
+        "Lớp 3: giải quyết được một số vấn đề thực tiễn liên quan đến đo thời gian."
+      ],
+      "verified": false,
+      "note": "Yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Mốc sáng, trưa, chiều, tối, đêm theo bảng 24 giờ quen thuộc trong sách Toán tiểu học, cũng ghi theo trí nhớ. Cách nói giờ kém đặt ở mức lớp 3, cần xem bộ sách đang dùng có dạy sớm hơn không. Trò Bao lâu ở mức 1 chỉ có giờ đúng và nửa giờ, có thể vẫn khó với đầu lớp 2."
+    },
+    "description": "Một ngày của Na (hoặc Bin) bên chiếc đồng hồ lớn. Kéo Thỏ trên kim dài hoặc Rùa trên kim ngắn: hai kim gắn với nhau như đồng hồ thật, bầu trời chuyển từ bình minh tới đêm, bạn nhỏ ngủ dậy, ăn sáng, vào lớp, ăn trưa, đá bóng, tắm, ăn tối, đọc sách, đi ngủ theo giờ trên đồng hồ. Ba trò chơi: quay kim cho đúng giờ của việc tiếp theo trong ngày; đọc giờ rồi chọn câu đúng (chọn sai thì hiện kim mờ của giờ đó và nói vì sao sai); đoán một việc kéo dài bao lâu rồi quay kim từ lúc bắt đầu tới lúc xong để xem, kể cả qua 12 giờ trưa và 12 giờ đêm. Mỗi trò có ba mức: giờ đúng, 15, 30 phút; từng 5 phút và giờ kém; từng phút và cách gọi 24 giờ. Số giờ luôn màu xanh như kim ngắn, số phút luôn màu đỏ như kim dài. Giờ đổi buổi: 1 giờ sáng, 11 giờ trưa, 13 giờ chiều, 19 giờ tối, 22 giờ đêm. Lịch trong ngày và màu trời chỉ để minh họa.",
     "learningGoals": [
-      "Đọc giờ trên đồng hồ kim: kim ngắn chỉ giờ, kim dài chỉ phút; đọc giờ kém, giờ rưỡi.",
-      "Biết kim giờ nằm giữa hai số khi chưa tròn giờ, và kim giờ đi thêm một số khi kim phút quay một vòng.",
-      "Đổi giờ buổi chiều, buổi tối sang cách gọi 24 giờ (7 giờ tối là 19 giờ).",
-      "Tính khoảng thời gian giữa hai thời điểm, kể cả khi qua 12 giờ trưa hoặc nửa đêm."
+      "Đọc giờ trên đồng hồ kim: kim ngắn chỉ giờ, kim dài chỉ phút; đọc được 15 phút, 30 phút (rưỡi), từng 5 phút, giờ kém và từng phút.",
+      "Quay kim để đồng hồ chỉ một giờ cho trước; biết kim ngắn nằm giữa hai số khi chưa đúng giờ và đi thêm một số khi kim dài quay một vòng.",
+      "Gọi đúng buổi sáng, trưa, chiều, tối, đêm và đổi sang cách gọi 24 giờ (7 giờ tối là 19 giờ).",
+      "Tính khoảng thời gian giữa hai thời điểm, kể cả khi qua 12 giờ trưa hoặc 12 giờ đêm."
     ],
     "state": {
-      "mode": "Hoạt động: \"read\" (đọc giờ), \"set\" (quay kim đúng giờ cho trước), \"elapsed\" (tính thời gian đã trôi qua)",
+      "mission": "Trò đang chơi: \"day\" (quay kim cho đúng giờ của việc tiếp theo), \"read\" (đọc giờ, chọn câu đúng), \"span\" (một việc kéo dài bao lâu), \"free\" (chơi tự do)",
+      "level": "Mức: 1 (giờ đúng, 15, 30 phút), 2 (từng 5 phút, giờ kém), 3 (từng phút, cách gọi 24 giờ)",
+      "step": "Đang làm câu hay việc thứ mấy, đếm từ 0; bằng số câu của trò khi đã xong (day: 6, 7, 8 việc ở mức 1, 2, 3; read: 5 câu; span: 4 câu)",
+      "ok": "read, span: true khi câu này đã xong và đang chờ bấm \"Tiếp\"",
+      "guess": "read: câu trả lời chọn gần nhất; span: thời gian học sinh đoán. Là số thứ tự 0–2 của ba lựa chọn, −1 = chưa chọn",
+      "round": "read: bộ câu hỏi thứ mấy (0–999); cùng mức và cùng số này thì ra cùng câu hỏi",
       "hour": "Giờ đồng hồ đang chỉ, cách gọi 24 giờ (0 đến 23)",
       "minute": "Phút đồng hồ đang chỉ (0 đến 59)",
-      "targetHour": "Giờ cần quay tới trong hoạt động \"set\" (1 đến 12)",
-      "targetMinute": "Phút cần quay tới trong hoạt động \"set\" (bội của 5)",
-      "solved": "true nếu kim đang chỉ đúng giờ cần quay tới",
-      "startHour": "Giờ bắt đầu trong hoạt động \"elapsed\" (0 đến 23)",
-      "startMinute": "Phút bắt đầu trong hoạt động \"elapsed\" (0 đến 59)"
+      "counting": "Chơi tự do: true nếu đang đếm thời gian đã qua",
+      "start": "Chơi tự do: lúc bắt đầu đếm, tính bằng phút kể từ 0 giờ (0 đến 1439)",
+      "done": "Các trò đã xong, dạng mặt nạ bit: bit (mức − 1) × 3 + (0 day, 1 read, 2 span)",
+      "friend": "Bạn nhỏ: \"na\" hoặc \"bin\", chỉ để trang trí",
+      "look": "Đồng hồ hình: \"rooster\" (gà trống), \"cat\" (mèo), \"bear\" (gấu), chỉ để trang trí",
+      "minuteNumbers": "true nếu hiện số phút 0, 5, 10… quanh viền đồng hồ"
     },
     "events": {
-      "time-set": {
-        "kind": "result",
-        "description": "Học sinh kéo kim giờ hoặc kim phút rồi thả tay; báo giờ đồng hồ đang chỉ",
-        "data": {
-          "hours": "Giờ (0 đến 23)",
-          "minutes": "Phút (0 đến 59)",
-          "elapsedMinutes": "Chỉ có trong hoạt động \"elapsed\": thời gian từ giờ bắt đầu đến giờ đang chỉ (phút)"
-        }
-      },
-      "target-reached": {
-        "kind": "goal",
-        "description": "Kim đồng hồ vừa chỉ đúng giờ cần quay tới (báo một lần cho mỗi giờ cần quay)",
-        "data": {
-          "hours": "Giờ cần quay tới (1 đến 12)",
-          "minutes": "Phút cần quay tới"
-        }
-      },
-      "new-target": {
+      "mission-started": {
         "kind": "action",
-        "description": "Học sinh bấm \"Giờ khác\" để nhận một giờ mới cần quay kim tới",
+        "description": "Học sinh bắt đầu một trò từ đầu (chọn trò, đổi mức, chơi lại, khó hơn)",
+        "data": {
+          "mission": "1 quay kim cho đúng giờ, 2 đọc giờ, 3 bao lâu, 0 chơi tự do",
+          "level": "Mức 1–3"
+        }
+      },
+      "guessed": {
+        "kind": "action",
+        "description": "Học sinh đoán một việc kéo dài bao lâu, trước khi quay kim",
+        "data": {
+          "minutes": "Thời gian đoán (phút)"
+        }
+      },
+      "next-question": {
+        "kind": "action",
+        "description": "Học sinh bấm \"Tiếp\" để sang câu sau",
         "data": {}
       },
       "start-set": {
         "kind": "action",
-        "description": "Học sinh lấy giờ đang chỉ trên đồng hồ làm giờ bắt đầu để tính thời gian",
-        "data": {}
+        "description": "Chơi tự do: học sinh bắt đầu đếm thời gian từ giờ đang chỉ",
+        "data": {
+          "hours": "Giờ (0 đến 23)",
+          "minutes": "Phút (0 đến 59)"
+        }
+      },
+      "time-set": {
+        "kind": "result",
+        "description": "Học sinh quay kim xong (thả tay, chạm vào Thỏ hoặc Rùa, dùng thanh trượt hay nút); báo giờ đồng hồ đang chỉ",
+        "data": {
+          "hours": "Giờ (0 đến 23)",
+          "minutes": "Phút (0 đến 59)",
+          "elapsedMinutes": "Chỉ có khi đang đo thời gian: đã qua bao nhiêu phút kể từ lúc bắt đầu"
+        }
+      },
+      "answered": {
+        "kind": "result",
+        "description": "Học sinh chọn một cách đọc giờ trong trò \"Mấy giờ rồi?\"",
+        "data": {
+          "hours": "Giờ đồng hồ chỉ (0 đến 23)",
+          "minutes": "Phút đồng hồ chỉ",
+          "correct": "1 đúng, 0 sai",
+          "tries": "Lần trả lời thứ mấy của câu này"
+        }
+      },
+      "span-measured": {
+        "kind": "result",
+        "description": "Học sinh quay kim tới đúng lúc xong việc, biết việc đó kéo dài bao lâu",
+        "data": {
+          "minutes": "Thời gian đúng (phút)",
+          "guess": "Thời gian đã đoán (phút), −1 nếu không đoán",
+          "correct": "1 đoán đúng, 0 đoán sai hoặc không đoán"
+        }
+      },
+      "target-reached": {
+        "kind": "goal",
+        "description": "Đồng hồ vừa chỉ đúng giờ của việc tiếp theo trong ngày, đúng cả buổi (mỗi việc báo một lần)",
+        "data": {
+          "hours": "Giờ (0 đến 23)",
+          "minutes": "Phút",
+          "step": "Việc thứ mấy trong ngày, đếm từ 1",
+          "level": "Mức 1–3"
+        }
+      },
+      "prediction-correct": {
+        "kind": "goal",
+        "description": "Học sinh đoán đúng một việc kéo dài bao lâu, trước khi quay kim (mỗi câu báo một lần)",
+        "data": {
+          "minutes": "Thời gian (phút)"
+        }
+      },
+      "mission-done": {
+        "kind": "goal",
+        "description": "Học sinh làm xong hết các câu của một trò (mỗi trò ở mỗi mức báo một lần)",
+        "data": {
+          "mission": "1 quay kim cho đúng giờ, 2 đọc giờ, 3 bao lâu",
+          "level": "Mức 1–3"
+        }
       }
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành một ngày của bạn nhỏ: quay kim thì trời sáng, trời tối, bạn nhỏ ngủ dậy, vào lớp, ăn, đá bóng, tắm, đọc sách, đi ngủ. Kim có tay cầm Thỏ (dài, nhanh) và Rùa (ngắn, chậm) ở hai khoảng cách khác nhau nên khi trùng nhau vẫn cầm được; giờ màu xanh, phút màu đỏ ở mọi nơi. Ba trò chơi, mỗi trò ba mức theo lớp 2 và lớp 3: quay kim đúng giờ (đúng cả buổi), đọc giờ với các câu sai hay gặp và lời giải thích, đoán rồi đo thời gian bằng cung quét trên mặt đồng hồ, qua cả trưa và nửa đêm. Đổi được bạn nhỏ và hình đồng hồ. Bản cũ chỉ có một mặt đồng hồ trơn, vài thanh trượt và dòng chữ, không có câu chuyện, không có đích, không nói vì sao sai."
     },
     "url": "/dong-ho/1.0.0/index.html",
     "thumbnailUrl": "/dong-ho/1.0.0/thumb.png"
@@ -7152,54 +7312,103 @@
       7,
       9
     ],
-    "description": "Lắp mạch điện trên một lưới bằng pin, công tắc, bóng đèn, ampe kế, vôn kế và dây nối. Mô phỏng giải mạch (các đèn mắc nối tiếp, song song hoặc hỗn hợp), cho biết đèn nào sáng và sáng mạnh hay yếu, số chỉ của ampe kế và vôn kế, và cảnh báo khi đoản mạch, khi ampe kế mắc song song hoặc vôn kế mắc nối tiếp. Có các nhiệm vụ lắp mạch theo yêu cầu.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Khoa học tự nhiên",
+      "grade": 8,
+      "topic": "Điện",
+      "content": "Mạch điện đơn giản; đo cường độ dòng điện và hiệu điện thế",
+      "requirements": [
+        "Vẽ được sơ đồ mạch điện với kí hiệu mô tả: điện trở, biến trở, chuông, ampe kế, vôn kế, cầu chì, đi ốt và đi ốt phát quang (sim này chỉ có pin, công tắc, bóng đèn, ampe kế, vôn kế).",
+        "Mắc được mạch điện đơn giản với pin, công tắc, dây nối, bóng đèn.",
+        "Đo được cường độ dòng điện và hiệu điện thế bằng dụng cụ thực hành.",
+        "Liên hệ Khoa học tự nhiên 9: lắp được mạch điện và đo được giá trị cường độ dòng điện trong một đoạn mạch điện mắc nối tiếp, một đoạn mạch điện mắc song song."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Phần mạch nối tiếp, song song và công suất P = U·I thuộc lớp 9, ở lớp 8 nên dùng để quan sát định tính (tháo một bóng, bóng kia tắt hay sáng). Khối lớp 7–9 giữ theo bản cũ của sim."
+    },
+    "description": "Ngôi nhà mô hình ba tầng lúc chập tối, cắt dọc để thấy bên trong: phòng bạn An, phòng ngủ có mèo, bếp, phòng khách của bà. Kéo pin, bóng đèn, công tắc, ampe kế, vôn kế từ khay đặt vào giữa hai trong số 20 chốt nối, rồi kéo từ chốt này sang chốt kia (hoặc chạm lần lượt hai chốt) để nối dây. Mạch kín thì đèn sáng thật và phòng có đèn sáng lên; đèn sáng mạnh hay yếu theo công suất P = U·I, chấm vàng chạy theo chiều dòng điện quy ước (từ cực + về cực −, đổi được sang chiều electron) nhanh chậm theo cường độ dòng điện. Bất ngờ chính: đoán rồi chạm vào một bóng để tháo ra, mắc nối tiếp thì cả nhà tối, mắc song song thì đèn kia vẫn sáng như cũ. Sơ đồ mạch điện với kí hiệu chuẩn tự vẽ bên cạnh, hoặc phủ lên nhà (màn hình nhỏ). Chỗ mạch hở nhấp nháy; đoản mạch thì dây đỏ rực, pin bốc khói và có lời giải thích; ampe kế mắc song song hoặc vôn kế mắc nối tiếp cũng cho thấy hậu quả và lí do. Bốn nhiệm vụ: thắp một đèn có công tắc, mắc hai đèn để tháo một bóng mà bóng kia vẫn sáng, đo I và U của đèn, đọc sơ đồ rồi lắp đúng. Giả thiết: dây dẫn, công tắc và pin không có điện trở đáng kể; ampe kế và vôn kế lí tưởng, chỉ số luôn dương; điện trở mỗi đèn không đổi. Chấm chuyển động và hình vẽ không theo tỉ lệ. Chỉ thí nghiệm với pin, không bao giờ với ổ cắm điện.",
     "learningGoals": [
-      "Mạch điện kín gồm nguồn điện, dây nối, công tắc và vật tiêu thụ điện; khi công tắc mở thì mạch hở và không có dòng điện.",
-      "Mắc ampe kế nối tiếp để đo cường độ dòng điện, mắc vôn kế song song để đo hiệu điện thế giữa hai đầu vật.",
-      "Nối thẳng hai cực của nguồn bằng dây dẫn (hoặc ampe kế) gây đoản mạch, rất nguy hiểm.",
-      "So sánh độ sáng của đèn khi mắc nối tiếp, song song và hỗn hợp: đèn sáng hơn khi công suất lớn hơn."
+      "Nêu được mạch điện kín gồm nguồn điện, dây nối, công tắc và vật tiêu thụ điện; mạch hở ở bất kì chỗ nào thì không có dòng điện.",
+      "Dự đoán và giải thích được: tháo một bóng thì các đèn mắc nối tiếp cùng tắt, còn đèn mắc song song vẫn sáng.",
+      "Mắc ampe kế nối tiếp để đo cường độ dòng điện, mắc vôn kế song song để đo hiệu điện thế giữa hai đầu đèn.",
+      "Đọc được sơ đồ mạch điện với các kí hiệu chuẩn và lắp mạch theo sơ đồ.",
+      "Nhận ra đoản mạch, giải thích vì sao nguy hiểm và biết không bao giờ thử với ổ cắm điện."
     ],
     "state": {
-      "parts": "Danh sách linh kiện trên lưới 6 × 4 nút. Mỗi phần tử { e, t, on?, flip? }: e là cạnh \"h-x-y\" (nối nút (x, y) với (x+1, y)) hoặc \"v-x-y\" (nối (x, y) với (x, y+1)); t là wire, battery, switch, bulb, ammeter hoặc voltmeter; on (công tắc) true là đóng; flip (pin) true là cực dương ở nút thứ hai",
-      "tool": "Linh kiện đang chọn để đặt: wire, battery, switch, bulb, ammeter, voltmeter hoặc erase (xóa)",
-      "emf": "Hiệu điện thế mỗi pin (V)",
-      "bulbR": "Điện trở mỗi bóng đèn (Ω)",
-      "task": "Nhiệm vụ đang chọn: series1 (pin, công tắc, một đèn), series2 (hai đèn nối tiếp), parallel2 (hai đèn song song), measure (đo I và U của đèn), mixed (một đèn nối tiếp với hai đèn song song)"
+      "parts": "Danh sách linh kiện trên lưới 5 × 4 chốt. Mỗi phần tử { e, t, on?, flip?, out? }: e là cạnh \"h-x-y\" (giữa chốt (x, y) và (x+1, y)) hoặc \"v-x-y\" (giữa (x, y) và (x, y+1)); t là wire, battery, switch, bulb, ammeter hoặc voltmeter; on (công tắc) true là đóng; flip (pin) true là cực dương ở chốt thứ hai; out (đèn) true là bóng đã tháo khỏi đui",
+      "task": "Nhiệm vụ đang chọn: free (lắp tự do), series1 (một đèn có công tắc), independent (hai đèn, tháo một bóng thì bóng kia vẫn sáng), measure (đo I và U của đèn), mixed (đọc sơ đồ: một đèn nối tiếp với hai đèn song song)",
+      "guess": "Dự đoán khi đang có hai đèn sáng, tháo một bóng thì bóng kia: none (chưa đoán), off (tắt theo), same (sáng như cũ), brighter (sáng hơn)",
+      "look": "Cách vẽ: real (ngôi nhà), symbols (sơ đồ với kí hiệu, vẫn lắp được)",
+      "charges": "Chấm chuyển động chỉ: current (chiều dòng điện quy ước, từ + về −) hoặc electrons (chiều electron, từ − về +)",
+      "paint": "Màu mái nhà: red, teal, blue, plum",
+      "emf": "Hiệu điện thế mỗi hộp pin (V)",
+      "bulbR": "Điện trở mỗi bóng đèn (Ω), coi như không đổi",
+      "tool": "Linh kiện đang chọn trong bảng \"Lắp bằng danh sách\": wire, battery, switch, bulb, ammeter, voltmeter hoặc erase (gỡ bỏ)",
+      "from": "Chốt thứ nhất đang chọn trong bảng đó, đánh số 1–20 theo từng hàng từ trên xuống; với pin là chốt nối cực +",
+      "to": "Chốt thứ hai đang chọn trong bảng đó (1–20)"
     },
     "events": {
       "place": {
         "kind": "action",
-        "description": "Học sinh đặt, thay, xóa một linh kiện, đóng/mở công tắc hoặc đổi chiều pin",
+        "description": "Học sinh đặt, chuyển, gỡ một linh kiện, nối dây, đóng/mở công tắc, đổi chiều pin, tháo hoặc lắp lại bóng đèn",
         "data": {
-          "did": "place (đặt), remove (xóa), toggle (đóng/mở công tắc) hoặc flip (đổi chiều pin)",
+          "did": "place (đặt hoặc nối dây), move (chuyển chỗ), remove (gỡ), toggle (đóng/mở công tắc), flip (đổi chiều pin), unscrew (tháo bóng), screw (lắp lại bóng)",
           "type": "Loại linh kiện: wire, battery, switch, bulb, ammeter, voltmeter",
-          "parts": "Số linh kiện trên lưới sau thao tác"
+          "parts": "Số linh kiện và đoạn dây trên nhà sau thao tác",
+          "wires": "Số đoạn dây vừa nối (chỉ có khi nối dây)"
         }
       },
       "preset": {
         "kind": "action",
-        "description": "Học sinh chọn một mạch mẫu hoặc xóa hết lưới",
+        "description": "Học sinh chọn một mạch mẫu hoặc cất hết vào khay (trở về lắp tự do)",
         "data": {
-          "parts": "Số linh kiện trên lưới"
+          "parts": "Số linh kiện và đoạn dây trên nhà"
+        }
+      },
+      "undo": {
+        "kind": "action",
+        "description": "Học sinh hoàn tác thao tác gần nhất",
+        "data": {
+          "parts": "Số linh kiện và đoạn dây trên nhà sau khi hoàn tác"
+        }
+      },
+      "bulb-unscrewed": {
+        "kind": "result",
+        "description": "Học sinh vừa tháo một bóng đèn khỏi đui",
+        "data": {
+          "litBefore": "Số đèn sáng trước khi tháo",
+          "litAfter": "Số đèn sáng sau khi tháo"
         }
       },
       "circuit-closed": {
         "kind": "result",
-        "description": "Mạch vừa thành mạch kín (hoặc kết quả của mạch kín thay đổi) sau một thao tác",
+        "description": "Mạch vừa thành mạch kín, hoặc kết quả của mạch kín thay đổi, sau một thao tác",
         "data": {
-          "current": "Cường độ dòng điện qua nguồn (A)",
+          "current": "Cường độ dòng điện qua pin (A); nhiều pin thì lấy pin có dòng điện lớn nhất",
           "litBulbs": "Số đèn sáng",
-          "bulbs": "Tổng số đèn trên lưới",
+          "bulbs": "Tổng số đèn trên nhà",
           "errors": "Số lỗi mắc dụng cụ đo (ampe kế song song, vôn kế nối tiếp)"
+        }
+      },
+      "prediction-correct": {
+        "kind": "goal",
+        "description": "Học sinh đoán đúng chuyện gì xảy ra với bóng kia trước khi tháo một bóng (mỗi cách mắc báo một lần)",
+        "data": {
+          "arrangement": "1 hai đèn nối tiếp, 2 hai đèn song song"
         }
       },
       "task-done": {
         "kind": "goal",
-        "description": "Học sinh lắp đúng mạch theo nhiệm vụ đang chọn",
+        "description": "Học sinh hoàn thành nhiệm vụ đang chọn (mỗi nhiệm vụ báo một lần)",
         "data": {
-          "task": "Số thứ tự nhiệm vụ: 1 pin–công tắc–một đèn, 2 hai đèn nối tiếp, 3 hai đèn song song, 4 đo I và U của đèn, 5 mạch hỗn hợp"
+          "task": "1 thắp một đèn có công tắc, 2 tháo một bóng mà bóng kia vẫn sáng, 3 đo I và U của đèn, 4 lắp đúng theo sơ đồ"
         }
       }
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại thành ngôi nhà mô hình lúc chập tối: kéo pin, bóng đèn, công tắc, ampe kế, vôn kế từ khay lên nhà, kéo từ chốt này sang chốt kia để nối dây; đèn sáng thì căn phòng sáng theo và người trong phòng thức dậy đọc sách, đan len. Dòng điện thấy được bằng chấm chạy, nhanh chậm theo cường độ. Mở đầu bằng câu đoán \"tháo một bóng thì bóng kia thế nào\", rồi học sinh tự tay tháo bóng. Chỗ mạch hở nhấp nháy, đoản mạch đỏ rực và có khói kèm lời cảnh báo không thử với ổ cắm điện. Sơ đồ với kí hiệu chuẩn đi kèm hình thật, có nhiệm vụ đọc sơ đồ để lắp. Chỉnh được số vôn của pin, điện trở đèn, màu mái nhà, chiều chấm chuyển động; mọi thao tác làm được từ bảng điều khiển. Giữ phần giải mạch cũ. Bản cũ chỉ có lưới kí hiệu trên nền trắng: chọn linh kiện trong danh sách rồi bấm vào cạnh lưới, không kéo thả, không thấy dòng điện, không có bối cảnh, không đoán trước, không tháo được bóng đèn; độ sáng của đèn không đổi khi tăng số vôn của pin."
     },
     "url": "/lap-mach-dien/1.0.0/index.html",
     "thumbnailUrl": "/lap-mach-dien/1.0.0/thumb.png"
@@ -10532,30 +10741,152 @@
       7,
       11
     ],
-    "description": "Một cành rong đuôi chó trong ống nghiệm chứa nước được chiếu sáng bằng đèn; khí O₂ do quang hợp thải ra thành các bọt khí, số bọt khí mỗi phút là tốc độ quang hợp. Học sinh chỉnh cường độ ánh sáng, nồng độ CO₂ (NaHCO₃ hoà trong nước), nhiệt độ và màu ánh sáng. Mô hình theo quy luật nhân tố giới hạn: mỗi yếu tố đặt một mức trần cho tốc độ và tốc độ quang hợp bằng mức trần thấp nhất. Trần do ánh sáng = 0,6 × cường độ (%) × hiệu quả của màu ánh sáng (đỏ 1,00; xanh tím 0,90; trắng 0,80; xanh lục 0,25, theo phổ hấp thụ của diệp lục); trần do CO₂ = 80 × nồng độ NaHCO₃ (%); trần do nhiệt độ = 70 × g(T), với g = 1 ở nhiệt độ tối ưu 30 °C, giảm chậm khi lạnh hơn và giảm nhanh khi nóng hơn. Đồ thị vẽ tốc độ quang hợp theo một yếu tố đã chọn khi giữ nguyên các yếu tố còn lại, kèm các đường trần của từng yếu tố. Các hằng số chỉ có tính minh hoạ.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Khoa học tự nhiên",
+      "grade": 7,
+      "topic": "Trao đổi chất và chuyển hoá năng lượng ở sinh vật",
+      "content": "Một số yếu tố ảnh hưởng đến quang hợp",
+      "requirements": [
+        "Nêu được một số yếu tố chủ yếu ảnh hưởng đến quang hợp (ánh sáng, khí carbon dioxide, nhiệt độ).",
+        "Tiến hành được thí nghiệm chứng minh quang hợp ở cây xanh (sim thay cho phần đếm bọt khí của cây thuỷ sinh).",
+        "Liên hệ Sinh học 11: phân tích được ảnh hưởng của ánh sáng, CO₂ và nhiệt độ đến quang hợp.",
+        "Liên hệ Sinh học 11: vận dụng hiểu biết về quang hợp để giải thích một số biện pháp nâng cao năng suất cây trồng."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Khái niệm nhân tố giới hạn, phổ ánh sáng và nhiệt độ tối ưu thiên về Sinh học 11; ở lớp 7 nên dùng để so sánh nhiều bọt hay ít bọt."
+    },
+    "description": "Thí nghiệm rong đuôi chó làm bằng tay, trong một góc phòng tối chỉ có một chiếc đèn. Kéo đèn dọc thước (20 đến 60 cm), thả NaHCO₃, nước ấm, đá lạnh hoặc nước đun sôi để nguội vào cốc, thay bóng LED trắng, đỏ, xanh tím, xanh lục; bọt khí giàu O₂ thoát ra từ đầu cành bị cắt. Đoán số bọt khí sẽ nhiều hơn, vẫn thế hay ít hơn, rồi bấm đồng hồ: ống nghiệm úp lên cành, đếm bọt trong 1 phút (chạy nhanh gấp 5, 10 hoặc 20 lần), con số được ghi thành một điểm trong sổ. Câu đố mở đầu: đưa đèn lại gần thêm mà số bọt vẫn là 16, vậy thứ gì đang kìm cây lại? Mô hình theo quy luật nhân tố giới hạn: mỗi yếu tố đặt một mức trần và tốc độ bằng mức trần thấp nhất. Trần do ánh sáng = 0,6 × cường độ (%) × hiệu quả của màu (đỏ 1,00; xanh tím 0,90; trắng 0,80; xanh lục 0,25); trần do CO₂ = 80 × nồng độ NaHCO₃ (%); trần do nhiệt độ = 70 × g(T), g = 1 ở 30 °C, giảm chậm khi lạnh hơn và giảm nhanh khi nóng hơn. Cường độ ánh sáng tỉ lệ nghịch với bình phương khoảng cách (đèn nhỏ, phòng tối), lấy 100 % ở 20 cm. Bốn bóng LED có cùng cường độ: không dùng tấm lọc màu, vì tấm lọc chỉ bớt ánh sáng đi. Số bọt là số nguyên nên bằng tốc độ làm tròn, không thêm sai số ngẫu nhiên nào khác. Tới 40 °C cây còn hồi lại khi nước nguội; từ 45 °C cành rong hỏng hẳn và phải thay cành mới. Các hằng số chỉ có tính minh hoạ; bỏ qua phần O₂ cây tự dùng để hô hấp; hình vẽ không theo tỉ lệ.",
     "learningGoals": [
-      "Trình bày được ảnh hưởng của ánh sáng, nồng độ CO₂ và nhiệt độ đến cường độ quang hợp.",
-      "Giải thích vì sao khi tăng cường độ ánh sáng thì tốc độ quang hợp tăng rồi đạt giá trị không đổi (do CO₂ hoặc nhiệt độ trở thành nhân tố giới hạn).",
-      "Nhận ra chỉ khi tăng nhân tố đang giới hạn thì tốc độ quang hợp mới tăng; tăng nhân tố khác không làm thay đổi tốc độ.",
-      "Nhận ra mỗi loài cây có nhiệt độ tối ưu cho quang hợp; quá nóng thì tốc độ giảm mạnh.",
-      "Giải thích vì sao ánh sáng đỏ và xanh tím hiệu quả cho quang hợp còn ánh sáng xanh lục kém hiệu quả nhất (diệp lục hấp thụ ít, phản xạ nhiều ánh sáng xanh lục)."
+      "Nêu được ảnh hưởng của ánh sáng, nồng độ CO₂ và nhiệt độ đến quang hợp, qua số bọt khí đếm được mỗi phút.",
+      "Giải thích vì sao đưa đèn lại gần thì số bọt khí tăng rồi không tăng nữa: một yếu tố khác đang giới hạn.",
+      "Tìm được nhân tố đang giới hạn và chỉ tăng đúng nhân tố đó thì tốc độ quang hợp mới tăng.",
+      "Biết làm phép so sánh công bằng: mỗi lần chỉ đổi một điều kiện, rồi ghi kết quả thành đồ thị.",
+      "Nhận ra quang hợp có khoảng nhiệt độ thích hợp nhất; nóng quá thì enzyme hỏng và tốc độ giảm rất nhanh.",
+      "Nhận ra ánh sáng đỏ và xanh tím hiệu quả hơn ánh sáng xanh lục; xanh lục kém nhất nhưng không phải vô dụng."
     ],
     "state": {
-      "light": "Cường độ ánh sáng của đèn, % so với cường độ tối đa (0 đến 100)",
-      "co2": "Nồng độ NaHCO₃ hoà trong nước để cung cấp CO₂, % (0 đến 1)",
-      "temp": "Nhiệt độ của nước, °C (0 đến 50)",
-      "colour": "Màu ánh sáng: \"white\" trắng, \"red\" đỏ, \"blue\" xanh tím, \"green\" xanh lục",
-      "plot": "Yếu tố trên trục hoành của đồ thị: \"light\", \"co2\" hoặc \"temp\""
+      "lamp": "true khi đèn đang bật. Tắt đèn thì phòng tối hẳn, cây không quang hợp nhưng vẫn hô hấp",
+      "distance": "Khoảng cách từ bóng đèn tới cành rong, cm (20–60, bước 1); cường độ ánh sáng = 100 × (20 / khoảng cách)² %",
+      "colour": "Bóng LED đang lắp: white trắng, red đỏ, blue xanh tím, green xanh lục; cùng cường độ",
+      "co2": "Nồng độ NaHCO₃ trong nước, nguồn cung cấp CO₂, % (0–1, bước 0,1)",
+      "temp": "Nhiệt độ của nước, °C (5–50, bước 5)",
+      "damaged": "true khi cành rong đã ở trong nước từ 45 °C trở lên: hỏng hẳn, hạ nhiệt không hồi lại, phải thay cành mới",
+      "points": "Sổ ghi: mảng các điều kiện đã đếm, cũ trước mới sau, tối đa 40. Mỗi phần tử { d: khoảng cách cm (0 = đèn tắt), co2: %, temp: °C, colour }. Không lưu số bọt vì số bọt luôn tính lại từ điều kiện",
+      "guess": "Dự đoán so với lần đếm trước: up (nhiều hơn), same (như cũ), down (ít hơn), none (chưa đoán)",
+      "mission": "Nhiệm vụ đang chọn: none, case (tìm thứ đang kìm cây lại), record (đạt 55 bọt khí/phút), curve (tìm nhiệt độ cây thích nhất)",
+      "caseNo": "Cốc thứ mấy của nhiệm vụ 1 (1–4); nhân tố giới hạn lần lượt là CO₂, nước lạnh, bóng xanh lục, nước nóng",
+      "caseSolved": "true khi đã tìm ra nhân tố giới hạn của cốc hiện tại",
+      "doneCase": "true khi đã hoàn thành nhiệm vụ 1 ít nhất một lần",
+      "doneRecord": "true khi đã hoàn thành nhiệm vụ 2",
+      "doneCurve": "true khi đã hoàn thành nhiệm vụ 3",
+      "axis": "Trang sổ đang mở, tức đại lượng trên trục hoành: light, co2, temp hoặc colour",
+      "theory": "true khi đang vẽ đường lí thuyết và các mức trần (cũng cho biết nhân tố đang giới hạn)",
+      "speed": "Thời gian chạy nhanh gấp mấy lần thực tế: 5, 10 hoặc 20"
     },
     "events": {
+      "lamp-moved": {
+        "kind": "action",
+        "description": "Học sinh kéo đèn tới chỗ mới trên thước",
+        "data": {
+          "distance": "Khoảng cách tới cây (cm)",
+          "light": "Cường độ ánh sáng ở chỗ cây (%)"
+        }
+      },
+      "lamp-switched": {
+        "kind": "action",
+        "description": "Học sinh chạm vào đèn để bật hoặc tắt",
+        "data": {
+          "on": "1 bật, 0 tắt"
+        }
+      },
+      "bulb-changed": {
+        "kind": "action",
+        "description": "Học sinh lắp bóng LED khác vào đèn",
+        "data": {
+          "colour": "0 trắng, 1 đỏ, 2 xanh tím, 3 xanh lục"
+        }
+      },
+      "added": {
+        "kind": "action",
+        "description": "Học sinh thêm một thứ vào cốc nước",
+        "data": {
+          "tool": "1 một thìa NaHCO₃, 2 nước ấm, 3 đá lạnh, 4 thay bằng nước đun sôi để nguội",
+          "co2": "Nồng độ NaHCO₃ sau đó (%)",
+          "temp": "Nhiệt độ nước sau đó (°C)"
+        }
+      },
+      "sprig-changed": {
+        "kind": "action",
+        "description": "Học sinh thay cành rong bị hỏng vì nóng bằng cành mới",
+        "data": {}
+      },
+      "count-started": {
+        "kind": "action",
+        "description": "Học sinh bấm đồng hồ để đếm bọt khí trong 1 phút",
+        "data": {
+          "guess": "Dự đoán so với lần trước: 0 không đoán, 1 nhiều hơn, 2 như cũ, 3 ít hơn"
+        }
+      },
+      "restored": {
+        "kind": "action",
+        "description": "Học sinh trả các điều kiện về như lần đếm trước",
+        "data": {}
+      },
+      "beaker-changed": {
+        "kind": "action",
+        "description": "Học sinh chuyển sang cốc khác của nhiệm vụ 1",
+        "data": {
+          "beaker": "Cốc thứ mấy (1–4)"
+        }
+      },
+      "notes-cleared": {
+        "kind": "action",
+        "description": "Học sinh xoá các điểm trong sổ",
+        "data": {}
+      },
       "rate-measured": {
         "kind": "result",
-        "description": "Học sinh vừa chỉnh xong một điều kiện thí nghiệm; tốc độ quang hợp ở điều kiện mới",
+        "description": "Đếm xong 1 phút: tốc độ quang hợp ở điều kiện hiện tại",
         "data": {
-          "rate": "Tốc độ quang hợp (bọt khí O₂/phút)",
-          "limiting": "Nhân tố giới hạn: 0 ánh sáng, 1 nồng độ CO₂, 2 nhiệt độ"
+          "count": "Số bọt khí trong 1 phút",
+          "light": "Cường độ ánh sáng (%)",
+          "co2": "Nồng độ NaHCO₃ (%)",
+          "temp": "Nhiệt độ nước (°C)",
+          "colour": "0 trắng, 1 đỏ, 2 xanh tím, 3 xanh lục",
+          "limiting": "Nhân tố đang giới hạn: 0 ánh sáng, 1 nồng độ CO₂, 2 nhiệt độ",
+          "changed": "Số điều kiện đã đổi so với lần đếm trước; lớn hơn 1 là so sánh chưa công bằng"
+        }
+      },
+      "prediction-correct": {
+        "kind": "goal",
+        "description": "Học sinh đoán đúng số bọt khí tăng, giữ nguyên hay giảm, với một điều kiện chưa từng đếm",
+        "data": {
+          "before": "Số bọt lần đếm trước",
+          "count": "Số bọt lần này"
+        }
+      },
+      "limiter-found": {
+        "kind": "goal",
+        "description": "Học sinh chỉ đổi một điều kiện và làm số bọt khí tăng hẳn so với lúc đầu: tìm ra nhân tố giới hạn (mỗi cốc báo một lần)",
+        "data": {
+          "factor": "Điều kiện đã đổi: 1 cường độ ánh sáng, 2 CO₂, 3 nhiệt độ, 4 màu đèn",
+          "before": "Số bọt lần đếm trước",
+          "after": "Số bọt lần này",
+          "beaker": "Cốc thứ mấy (1–4)"
+        }
+      },
+      "mission-done": {
+        "kind": "goal",
+        "description": "Học sinh hoàn thành nhiệm vụ đang chọn (mỗi nhiệm vụ báo một lần)",
+        "data": {
+          "mission": "1 tìm thứ đang kìm cây lại, 2 đạt 55 bọt khí/phút, 3 đo đường nhiệt độ có cả đoạn lên và đoạn xuống"
         }
       }
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành bàn thí nghiệm rong đuôi chó trong phòng tối: kéo đèn dọc thước, thả NaHCO₃, nước ấm, đá, nước đun sôi để nguội vào cốc, thay bóng LED màu; bọt khí thoát ra từ đầu cành, gom vào ống nghiệm và được đếm trong 1 phút; mỗi lần đếm thành một điểm trong sổ, so với các điểm cùng điều kiện. Có câu đố mở đầu (đèn gần hơn mà bọt không tăng), đoán trước khi đếm, lời giải thích sau mỗi lần đếm, nhắc khi đổi nhiều thứ cùng lúc, 3 nhiệm vụ và 4 cốc với nhân tố giới hạn khác nhau; đường lí thuyết ẩn cho tới khi học sinh bật. Giữ nguyên mô hình ba mức trần; thêm định luật nghịch đảo bình phương cho khoảng cách và quy ước cành hỏng hẳn từ 45 °C. Dùng bóng LED cùng cường độ thay cho tấm lọc màu, vì tấm lọc đỏ không thể cho nhiều bọt hơn đèn trắng. Bản cũ chỉ có bốn thanh trượt cạnh một đồ thị vẽ sẵn, hiện ngay đáp án nhân tố giới hạn, không có gì để làm bằng tay, để đoán hay để tìm."
     },
     "url": "/quang-hop/1.0.0/index.html",
     "thumbnailUrl": "/quang-hop/1.0.0/thumb.png"

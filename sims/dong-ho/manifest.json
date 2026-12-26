@@ -8,50 +8,129 @@
     2,
     3
   ],
-  "description": "Đồng hồ kim có kim giờ và kim phút kéo được (kim phút quay qua số 12 thì kim giờ cũng nhích theo), kèm đồng hồ điện tử. Ba hoạt động: đọc giờ bằng lời (\"7 giờ 15 phút\", \"8 giờ kém 15 phút\"), quay kim đúng giờ cho trước, và tính thời gian đã trôi qua giữa hai thời điểm.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Toán",
+    "grade": 2,
+    "topic": "Hình học và đo lường: Thời gian",
+    "content": "Xem đồng hồ, ngày và giờ, khoảng thời gian (lớp 2 và lớp 3)",
+    "requirements": [
+      "Lớp 2: nhận biết được một ngày có 24 giờ, một giờ có 60 phút.",
+      "Lớp 2: đọc được giờ trên đồng hồ khi kim phút chỉ số 3, số 6.",
+      "Lớp 3: đọc được giờ chính xác đến 5 phút và từng phút trên đồng hồ.",
+      "Lớp 3: giải quyết được một số vấn đề thực tiễn liên quan đến đo thời gian."
+    ],
+    "verified": false,
+    "note": "Yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Mốc sáng, trưa, chiều, tối, đêm theo bảng 24 giờ quen thuộc trong sách Toán tiểu học, cũng ghi theo trí nhớ. Cách nói giờ kém đặt ở mức lớp 3, cần xem bộ sách đang dùng có dạy sớm hơn không. Trò Bao lâu ở mức 1 chỉ có giờ đúng và nửa giờ, có thể vẫn khó với đầu lớp 2."
+  },
+  "description": "Một ngày của Na (hoặc Bin) bên chiếc đồng hồ lớn. Kéo Thỏ trên kim dài hoặc Rùa trên kim ngắn: hai kim gắn với nhau như đồng hồ thật, bầu trời chuyển từ bình minh tới đêm, bạn nhỏ ngủ dậy, ăn sáng, vào lớp, ăn trưa, đá bóng, tắm, ăn tối, đọc sách, đi ngủ theo giờ trên đồng hồ. Ba trò chơi: quay kim cho đúng giờ của việc tiếp theo trong ngày; đọc giờ rồi chọn câu đúng (chọn sai thì hiện kim mờ của giờ đó và nói vì sao sai); đoán một việc kéo dài bao lâu rồi quay kim từ lúc bắt đầu tới lúc xong để xem, kể cả qua 12 giờ trưa và 12 giờ đêm. Mỗi trò có ba mức: giờ đúng, 15, 30 phút; từng 5 phút và giờ kém; từng phút và cách gọi 24 giờ. Số giờ luôn màu xanh như kim ngắn, số phút luôn màu đỏ như kim dài. Giờ đổi buổi: 1 giờ sáng, 11 giờ trưa, 13 giờ chiều, 19 giờ tối, 22 giờ đêm. Lịch trong ngày và màu trời chỉ để minh họa.",
   "learningGoals": [
-    "Đọc giờ trên đồng hồ kim: kim ngắn chỉ giờ, kim dài chỉ phút; đọc giờ kém, giờ rưỡi.",
-    "Biết kim giờ nằm giữa hai số khi chưa tròn giờ, và kim giờ đi thêm một số khi kim phút quay một vòng.",
-    "Đổi giờ buổi chiều, buổi tối sang cách gọi 24 giờ (7 giờ tối là 19 giờ).",
-    "Tính khoảng thời gian giữa hai thời điểm, kể cả khi qua 12 giờ trưa hoặc nửa đêm."
+    "Đọc giờ trên đồng hồ kim: kim ngắn chỉ giờ, kim dài chỉ phút; đọc được 15 phút, 30 phút (rưỡi), từng 5 phút, giờ kém và từng phút.",
+    "Quay kim để đồng hồ chỉ một giờ cho trước; biết kim ngắn nằm giữa hai số khi chưa đúng giờ và đi thêm một số khi kim dài quay một vòng.",
+    "Gọi đúng buổi sáng, trưa, chiều, tối, đêm và đổi sang cách gọi 24 giờ (7 giờ tối là 19 giờ).",
+    "Tính khoảng thời gian giữa hai thời điểm, kể cả khi qua 12 giờ trưa hoặc 12 giờ đêm."
   ],
   "state": {
-    "mode": "Hoạt động: \"read\" (đọc giờ), \"set\" (quay kim đúng giờ cho trước), \"elapsed\" (tính thời gian đã trôi qua)",
+    "mission": "Trò đang chơi: \"day\" (quay kim cho đúng giờ của việc tiếp theo), \"read\" (đọc giờ, chọn câu đúng), \"span\" (một việc kéo dài bao lâu), \"free\" (chơi tự do)",
+    "level": "Mức: 1 (giờ đúng, 15, 30 phút), 2 (từng 5 phút, giờ kém), 3 (từng phút, cách gọi 24 giờ)",
+    "step": "Đang làm câu hay việc thứ mấy, đếm từ 0; bằng số câu của trò khi đã xong (day: 6, 7, 8 việc ở mức 1, 2, 3; read: 5 câu; span: 4 câu)",
+    "ok": "read, span: true khi câu này đã xong và đang chờ bấm \"Tiếp\"",
+    "guess": "read: câu trả lời chọn gần nhất; span: thời gian học sinh đoán. Là số thứ tự 0–2 của ba lựa chọn, −1 = chưa chọn",
+    "round": "read: bộ câu hỏi thứ mấy (0–999); cùng mức và cùng số này thì ra cùng câu hỏi",
     "hour": "Giờ đồng hồ đang chỉ, cách gọi 24 giờ (0 đến 23)",
     "minute": "Phút đồng hồ đang chỉ (0 đến 59)",
-    "targetHour": "Giờ cần quay tới trong hoạt động \"set\" (1 đến 12)",
-    "targetMinute": "Phút cần quay tới trong hoạt động \"set\" (bội của 5)",
-    "solved": "true nếu kim đang chỉ đúng giờ cần quay tới",
-    "startHour": "Giờ bắt đầu trong hoạt động \"elapsed\" (0 đến 23)",
-    "startMinute": "Phút bắt đầu trong hoạt động \"elapsed\" (0 đến 59)"
+    "counting": "Chơi tự do: true nếu đang đếm thời gian đã qua",
+    "start": "Chơi tự do: lúc bắt đầu đếm, tính bằng phút kể từ 0 giờ (0 đến 1439)",
+    "done": "Các trò đã xong, dạng mặt nạ bit: bit (mức − 1) × 3 + (0 day, 1 read, 2 span)",
+    "friend": "Bạn nhỏ: \"na\" hoặc \"bin\", chỉ để trang trí",
+    "look": "Đồng hồ hình: \"rooster\" (gà trống), \"cat\" (mèo), \"bear\" (gấu), chỉ để trang trí",
+    "minuteNumbers": "true nếu hiện số phút 0, 5, 10… quanh viền đồng hồ"
   },
   "events": {
-    "time-set": {
-      "kind": "result",
-      "description": "Học sinh kéo kim giờ hoặc kim phút rồi thả tay; báo giờ đồng hồ đang chỉ",
-      "data": {
-        "hours": "Giờ (0 đến 23)",
-        "minutes": "Phút (0 đến 59)",
-        "elapsedMinutes": "Chỉ có trong hoạt động \"elapsed\": thời gian từ giờ bắt đầu đến giờ đang chỉ (phút)"
-      }
-    },
-    "target-reached": {
-      "kind": "goal",
-      "description": "Kim đồng hồ vừa chỉ đúng giờ cần quay tới (báo một lần cho mỗi giờ cần quay)",
-      "data": {
-        "hours": "Giờ cần quay tới (1 đến 12)",
-        "minutes": "Phút cần quay tới"
-      }
-    },
-    "new-target": {
+    "mission-started": {
       "kind": "action",
-      "description": "Học sinh bấm \"Giờ khác\" để nhận một giờ mới cần quay kim tới",
+      "description": "Học sinh bắt đầu một trò từ đầu (chọn trò, đổi mức, chơi lại, khó hơn)",
+      "data": {
+        "mission": "1 quay kim cho đúng giờ, 2 đọc giờ, 3 bao lâu, 0 chơi tự do",
+        "level": "Mức 1–3"
+      }
+    },
+    "guessed": {
+      "kind": "action",
+      "description": "Học sinh đoán một việc kéo dài bao lâu, trước khi quay kim",
+      "data": {
+        "minutes": "Thời gian đoán (phút)"
+      }
+    },
+    "next-question": {
+      "kind": "action",
+      "description": "Học sinh bấm \"Tiếp\" để sang câu sau",
       "data": {}
     },
     "start-set": {
       "kind": "action",
-      "description": "Học sinh lấy giờ đang chỉ trên đồng hồ làm giờ bắt đầu để tính thời gian",
-      "data": {}
+      "description": "Chơi tự do: học sinh bắt đầu đếm thời gian từ giờ đang chỉ",
+      "data": {
+        "hours": "Giờ (0 đến 23)",
+        "minutes": "Phút (0 đến 59)"
+      }
+    },
+    "time-set": {
+      "kind": "result",
+      "description": "Học sinh quay kim xong (thả tay, chạm vào Thỏ hoặc Rùa, dùng thanh trượt hay nút); báo giờ đồng hồ đang chỉ",
+      "data": {
+        "hours": "Giờ (0 đến 23)",
+        "minutes": "Phút (0 đến 59)",
+        "elapsedMinutes": "Chỉ có khi đang đo thời gian: đã qua bao nhiêu phút kể từ lúc bắt đầu"
+      }
+    },
+    "answered": {
+      "kind": "result",
+      "description": "Học sinh chọn một cách đọc giờ trong trò \"Mấy giờ rồi?\"",
+      "data": {
+        "hours": "Giờ đồng hồ chỉ (0 đến 23)",
+        "minutes": "Phút đồng hồ chỉ",
+        "correct": "1 đúng, 0 sai",
+        "tries": "Lần trả lời thứ mấy của câu này"
+      }
+    },
+    "span-measured": {
+      "kind": "result",
+      "description": "Học sinh quay kim tới đúng lúc xong việc, biết việc đó kéo dài bao lâu",
+      "data": {
+        "minutes": "Thời gian đúng (phút)",
+        "guess": "Thời gian đã đoán (phút), −1 nếu không đoán",
+        "correct": "1 đoán đúng, 0 đoán sai hoặc không đoán"
+      }
+    },
+    "target-reached": {
+      "kind": "goal",
+      "description": "Đồng hồ vừa chỉ đúng giờ của việc tiếp theo trong ngày, đúng cả buổi (mỗi việc báo một lần)",
+      "data": {
+        "hours": "Giờ (0 đến 23)",
+        "minutes": "Phút",
+        "step": "Việc thứ mấy trong ngày, đếm từ 1",
+        "level": "Mức 1–3"
+      }
+    },
+    "prediction-correct": {
+      "kind": "goal",
+      "description": "Học sinh đoán đúng một việc kéo dài bao lâu, trước khi quay kim (mỗi câu báo một lần)",
+      "data": {
+        "minutes": "Thời gian (phút)"
+      }
+    },
+    "mission-done": {
+      "kind": "goal",
+      "description": "Học sinh làm xong hết các câu của một trò (mỗi trò ở mỗi mức báo một lần)",
+      "data": {
+        "mission": "1 quay kim cho đúng giờ, 2 đọc giờ, 3 bao lâu",
+        "level": "Mức 1–3"
+      }
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành một ngày của bạn nhỏ: quay kim thì trời sáng, trời tối, bạn nhỏ ngủ dậy, vào lớp, ăn, đá bóng, tắm, đọc sách, đi ngủ. Kim có tay cầm Thỏ (dài, nhanh) và Rùa (ngắn, chậm) ở hai khoảng cách khác nhau nên khi trùng nhau vẫn cầm được; giờ màu xanh, phút màu đỏ ở mọi nơi. Ba trò chơi, mỗi trò ba mức theo lớp 2 và lớp 3: quay kim đúng giờ (đúng cả buổi), đọc giờ với các câu sai hay gặp và lời giải thích, đoán rồi đo thời gian bằng cung quét trên mặt đồng hồ, qua cả trưa và nửa đêm. Đổi được bạn nhỏ và hình đồng hồ. Bản cũ chỉ có một mặt đồng hồ trơn, vài thanh trượt và dòng chữ, không có câu chuyện, không có đích, không nói vì sao sai."
   }
 }

@@ -8,23 +8,104 @@
     8,
     9
   ],
-  "description": "Chọn một phản ứng rồi tăng, giảm hệ số của từng chất. Hình vẽ phân tử và các thanh đếm số nguyên tử cho thấy mỗi nguyên tố ở hai vế đã bằng nhau hay chưa. Phương trình chỉ được coi là cân bằng khi các hệ số là bộ số nguyên nhỏ nhất.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Khoa học tự nhiên",
+    "grade": 8,
+    "topic": "Phản ứng hóa học",
+    "content": "Định luật bảo toàn khối lượng. Phương trình hóa học",
+    "requirements": [
+      "Nêu được trong phản ứng hóa học có sự thay đổi liên kết giữa các nguyên tử làm chất này biến đổi thành chất khác, số nguyên tử của mỗi nguyên tố không đổi.",
+      "Nêu được khái niệm phương trình hóa học và các bước lập phương trình hóa học.",
+      "Trình bày được ý nghĩa của phương trình hóa học.",
+      "Lập được sơ đồ phản ứng hóa học dạng chữ và phương trình hóa học (dùng công thức hóa học) của một số phản ứng hóa học cụ thể."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Một số phản ứng trong danh sách (ethylic alcohol, kim loại với nước và acid, luyện gang) thuộc nội dung lớp 9; phản ứng N₂ + H₂ học kĩ ở lớp 11. Tên chất viết theo cách gọi trong sách hiện hành, cần đối chiếu lại: diphosphorus pentoxide, iron(II, III) oxide, ethylic alcohol."
+  },
+  "description": "Xưởng nguyên tử. Kéo phân tử chất tham gia từ thẻ xuống khay Trước, kéo khuôn sản phẩm xuống khay Sau: số phân tử trên khay chính là hệ số. Đoán xem nguyên tử có vừa khít không rồi bấm Phản ứng: máy tháo phân tử thành từng nguyên tử, các nguyên tử đó bay sang lắp vào khuôn. Nguyên tử thừa nằm lại, chỗ thiếu nhấp nháy đỏ, kèm gợi ý vì sao phải đổi hệ số. Kéo nguyên tử thừa gắn vào một phân tử thì bị từ chối: làm vậy là đổi chỉ số, thành chất khác. Khi vừa khít với bộ hệ số nhỏ nhất, cửa sổ mở ra cho xem phản ứng ngoài đời (bóng hydrogen nổ, natri chạy trên mặt nước, sắt cháy trong oxygen…) và một bóng đèn của xưởng sáng lên. Bộ hệ số gấp bội như 4 : 2 : 4 cũng vừa khít nhưng được tách thành các nhóm giống nhau để thấy cần rút gọn. Có 13 phản ứng từ dễ đến khó. Mỗi khay chứa tối đa 6 phân tử mỗi chất. Hình mang tính minh họa: cỡ và màu nguyên tử là quy ước; kim loại, hợp chất của kim loại được vẽ theo công thức hóa học chứ không phải phân tử riêng; phản ứng thật không diễn ra bằng cách tách hết thành nguyên tử rời.",
   "learningGoals": [
+    "Giải thích được vì sao phải cân bằng phương trình: trong phản ứng, nguyên tử không tự sinh ra hay mất đi, chỉ sắp xếp lại thành chất mới.",
     "Đếm đúng số nguyên tử của mỗi nguyên tố từ công thức hóa học và hệ số.",
-    "Hiểu rằng cân bằng phương trình là làm cho số nguyên tử mỗi nguyên tố ở hai vế bằng nhau (bảo toàn nguyên tố), chỉ thay đổi hệ số chứ không thay đổi chỉ số.",
-    "Lập được phương trình hóa học với bộ hệ số nguyên tối giản."
+    "Phân biệt hệ số với chỉ số: chỉ đổi hệ số (số phân tử), không đổi chỉ số vì như vậy là thành chất khác.",
+    "Lập được phương trình hóa học với bộ hệ số nguyên nhỏ nhất, biết rút gọn khi các hệ số có ước chung."
   ],
   "state": {
-    "reaction": "Mã phản ứng đang chọn, ví dụ \"ch4-o2\" là CH₄ + O₂ → CO₂ + H₂O (h2-o2, n2-h2, ch4-o2, fe-o2, al-hcl, p-o2, al-o2, kclo3, na-h2o, zn-hcl, fe2o3-co, feoh3, c2h5oh-o2)",
-    "c1": "Hệ số của chất thứ nhất, đếm từ trái sang phải qua cả hai vế (số nguyên từ 1 đến 10)",
+    "reaction": "Mã phản ứng đang chọn, ví dụ \"ch4-o2\" là CH₄ + O₂ → CO₂ + H₂O (h2-o2, zn-hcl, n2-h2, ch4-o2, fe-o2, feoh3, na-h2o, kclo3, al-o2, fe2o3-co, c2h5oh-o2, p-o2, al-hcl)",
+    "c1": "Số phân tử (hệ số) của chất thứ nhất, đếm từ trái sang phải qua cả hai vế (số nguyên từ 1 đến 6)",
     "c2": "Hệ số của chất thứ hai",
     "c3": "Hệ số của chất thứ ba",
-    "c4": "Hệ số của chất thứ tư; bị bỏ qua nếu phản ứng chỉ có ba chất"
+    "c4": "Hệ số của chất thứ tư; luôn là 1 và bị bỏ qua nếu phản ứng chỉ có ba chất",
+    "guess": "Dự đoán của học sinh cho lần thử này: fit (vừa khít), extra (có nguyên tử thừa), short (còn chỗ thiếu), none (chưa đoán)",
+    "ran": "true khi các nguyên tử đã được lắp vào khuôn và kết quả đang hiện; false khi phân tử còn nguyên trên khay Trước",
+    "hideCount": "true khi học sinh che bảng đếm nguyên tử để tự đếm (bảng mở ra sau khi thử)",
+    "mission": "Nhiệm vụ đang chọn: none, water (H₂ + O₂ không thừa nguyên tử), biogas (đốt hết 2 CH₄ rồi rút gọn hệ số), master (Al + HCl, bảng đếm bị che)",
+    "missionStep": "Riêng nhiệm vụ biogas: 1 khi đã đốt hết 2 CH₄ và chỉ còn việc rút gọn, còn lại là 0",
+    "solved": "Các phản ứng đã cân bằng, mỗi phản ứng một bit theo thứ tự trong danh sách trên (bit 0 là h2-o2)",
+    "medals": "Các nhiệm vụ đã xong, mỗi nhiệm vụ một bit (bit 0 water, bit 1 biogas, bit 2 master)"
   },
   "events": {
+    "molecule-moved": {
+      "kind": "action",
+      "description": "Học sinh kéo thêm một phân tử hoặc khuôn vào khay, hoặc kéo một cái ra khỏi khay",
+      "data": {
+        "substance": "Chất thứ mấy (1–4, từ trái sang phải trong phương trình)",
+        "change": "1 = thêm, −1 = bớt",
+        "count": "Hệ số mới của chất đó"
+      }
+    },
+    "subscript-tried": {
+      "kind": "action",
+      "description": "Học sinh thử sửa công thức thay vì sửa hệ số, và được giải thích vì sao không được",
+      "data": {
+        "substance": "Chất thứ mấy (1–4)",
+        "how": "1 = gắn nguyên tử thừa vào phân tử, 2 = chạm vào chỉ số trong công thức"
+      }
+    },
+    "rewound": {
+      "kind": "action",
+      "description": "Học sinh xếp các nguyên tử trở lại thành chất tham gia để thử lại",
+      "data": {}
+    },
+    "tested": {
+      "kind": "result",
+      "description": "Máy vừa tháo và lắp xong với bộ hệ số đang chọn",
+      "data": {
+        "c1": "Hệ số chất thứ nhất",
+        "c2": "Hệ số chất thứ hai",
+        "c3": "Hệ số chất thứ ba",
+        "c4": "Hệ số chất thứ tư, 0 nếu phản ứng chỉ có ba chất",
+        "extra": "Số nguyên tử thừa ở khay Trước",
+        "missing": "Số chỗ còn thiếu nguyên tử ở khay Sau",
+        "divisor": "Ước chung lớn nhất của các hệ số (lớn hơn 1 là chưa tối giản)",
+        "guess": "Dự đoán: 0 không đoán, 1 vừa khít, 2 có thừa, 3 còn thiếu"
+      }
+    },
+    "prediction-correct": {
+      "kind": "goal",
+      "description": "Học sinh đoán đúng trước khi máy lắp, với một bộ hệ số chưa từng xem kết quả",
+      "data": {
+        "guess": "1 vừa khít, 2 có thừa, 3 còn thiếu"
+      }
+    },
     "balanced": {
       "kind": "goal",
-      "description": "Học sinh vừa cân bằng xong phương trình với bộ hệ số nguyên nhỏ nhất; data.reaction là mã phản ứng, data.coefficients là mảng hệ số theo thứ tự các chất"
+      "description": "Học sinh vừa cân bằng một phản ứng với bộ hệ số nguyên nhỏ nhất và cho phản ứng chạy (mỗi phản ứng báo một lần)",
+      "data": {
+        "reaction": "Mã phản ứng, như trong state.reaction",
+        "coefficients": "Mảng hệ số theo thứ tự các chất"
+      }
+    },
+    "mission-done": {
+      "kind": "goal",
+      "description": "Học sinh hoàn thành nhiệm vụ đang chọn (mỗi nhiệm vụ báo một lần)",
+      "data": {
+        "mission": "1 lắp nước không thừa oxygen, 2 đốt hết 2 CH₄ rồi rút gọn hệ số, 3 cân bằng Al + HCl khi bảng đếm bị che"
+      }
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành xưởng nguyên tử: kéo phân tử xuống khay Trước và khuôn sản phẩm xuống khay Sau, đoán có vừa khít không, máy tháo rời rồi chính những nguyên tử đó bay sang lắp vào khuôn, nên thấy tận mắt nguyên tử thừa hay chỗ thiếu. Kéo nguyên tử thừa gắn vào phân tử thì bị từ chối kèm lời giải thích về chỉ số; bộ hệ số gấp bội được tách thành nhóm giống nhau; cân bằng xong thì cửa sổ cho xem phản ứng ngoài đời và một bóng đèn sáng lên (13 phản ứng, 13 bóng). Có 3 nhiệm vụ và chế độ che bảng đếm. Bản cũ chỉ có nút cộng trừ và hai thanh màu so sánh số nguyên tử: không kéo được gì, không có phản ứng nào xảy ra, không giải thích vì sao phải đổi hệ số, không nhắc đến lỗi đổi chỉ số."
   }
 }
