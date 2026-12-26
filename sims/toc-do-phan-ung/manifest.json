@@ -8,63 +8,161 @@
     8,
     10
   ],
-  "description": "Các hạt của hai chất A và B chuyển động hỗn loạn trong một bình kín và phản ứng A + B → AB khi va chạm với năng lượng không nhỏ hơn năng lượng hoạt hóa Eₐ. Thay đổi nhiệt độ, nồng độ ban đầu của từng chất và thêm chất xúc tác (làm giảm Eₐ) để xem đồ thị nồng độ theo thời gian, tỉ lệ va chạm hiệu quả và tốc độ đầu đo được thay đổi thế nào. Mô hình minh họa hai chiều: số hạt ít (80 hạt ứng với 1 mol/L), Eₐ chỉ 5 kJ/mol (2,5 kJ/mol khi có xúc tác), nhỏ hơn thực tế rất nhiều; nhiệt độ được giữ không đổi. Vì số hạt ít nên mỗi lần chạy cho kết quả hơi khác nhau.",
+  "description": "Hai bạn Dê và Voọc đứng trên pít-tông của hai xi lanh; khí sinh ra ở cốc nào thì đẩy bạn ấy lên, và bút vẽ ngay đường cong thể tích khí theo thời gian cùng một thước mL. Học sinh đoán trước, rồi kéo búa, nước nóng, nước đá, lọ acid hay thìa MnO₂ vào cốc và cho đua để kiểm tra: đập nhỏ, đun nóng, acid đặc hơn, so sánh công bằng, chất xúc tác, đọc đồ thị, hãm phản ứng cho kịp giờ, và phòng tự do. Kính lúp cho thấy số va chạm và phần va chạm đủ mạnh, đúng hướng. Một mô hình duy nhất đứng sau mọi hình: CaCO₃ + 2HCl với v = k·S·C(HCl), S giảm dần khi đá tan; H₂O₂ phân hủy bậc một, có hoặc không có MnO₂; hệ số nhiệt độ γ = 2 (quy tắc Van't Hoff gần đúng, thường 2–4); khí đo ở 25 °C, 1 bar, 24,79 L/mol. Số đo thời gian, bậc một theo acid, phần va chạm hiệu quả 5 % ở 25 °C và bốn tuần khi không có MnO₂ là số minh họa; nhiệt độ mỗi cốc giữ không đổi, bỏ qua khí tan.",
   "learningGoals": [
-    "Giải thích bằng thuyết va chạm: chỉ những va chạm có năng lượng đủ lớn (va chạm hiệu quả) mới gây ra phản ứng.",
-    "Nêu ảnh hưởng của nồng độ đến tốc độ phản ứng: nồng độ tăng thì số va chạm trong một đơn vị thời gian tăng.",
-    "Nêu ảnh hưởng của nhiệt độ: nhiệt độ tăng thì các hạt chuyển động nhanh hơn và tỉ lệ va chạm hiệu quả tăng.",
-    "Nêu vai trò của chất xúc tác: làm giảm năng lượng hoạt hóa nên tăng tỉ lệ va chạm hiệu quả, không làm thay đổi lượng sản phẩm.",
-    "Đọc đồ thị nồng độ – thời gian, nhận ra tốc độ giảm dần theo thời gian và phản ứng dừng khi một chất phản ứng hết."
+    "Phân biệt tốc độ phản ứng với lượng sản phẩm: đập nhỏ, đun nóng hay thêm chất xúc tác làm nhanh hơn nhưng lượng khí cuối không đổi.",
+    "Nêu và kiểm tra bằng thí nghiệm công bằng ảnh hưởng của diện tích bề mặt, nhiệt độ, nồng độ và chất xúc tác đến tốc độ phản ứng.",
+    "Xác định chất phản ứng hết và lượng khí tối đa từ lượng các chất ban đầu.",
+    "Đọc đường cong thể tích khí theo thời gian: dốc là nhanh, thoải dần là chậm dần, nằm ngang là đã dừng; tính tốc độ trung bình kèm đơn vị.",
+    "Giải thích bằng va chạm: phản ứng cần va chạm đủ mạnh và đúng hướng; nhiệt độ tăng chủ yếu làm tăng phần va chạm đủ mạnh, chất xúc tác mở con đường có năng lượng hoạt hóa thấp hơn và không bị hao đi."
   ],
   "state": {
-    "temperature": "Nhiệt độ (K), 250–600",
-    "concA": "Nồng độ ban đầu của A (mol/L), 0,2–1",
-    "concB": "Nồng độ ban đầu của B (mol/L), 0,2–1",
-    "catalyst": "true nếu có chất xúc tác (Eₐ = 2,5 kJ/mol thay vì 5 kJ/mol)",
-    "speed": "Tốc độ phát mô phỏng: 1, 4 hoặc 16 lần",
-    "seed": "Hạt giống của bộ sinh số ngẫu nhiên cho lần chạy này; cùng hạt giống và cùng thông số thì diễn biến giống hệt",
-    "rng": "Trạng thái hiện tại của bộ sinh số ngẫu nhiên (số nguyên không dấu 32 bit)",
-    "time": "Thời gian phản ứng (s); dừng lại khi phản ứng kết thúc",
-    "nA": "Số hạt A còn lại (80 hạt ứng với 1 mol/L)",
-    "nB": "Số hạt B còn lại",
-    "nAB": "Số hạt sản phẩm AB đã tạo thành",
-    "collisions": "Số va chạm giữa A và B từ đầu lần chạy",
-    "effective": "Số va chạm hiệu quả (có phản ứng) từ đầu lần chạy",
-    "halfTime": "Thời điểm một nửa chất thiếu đã phản ứng (s); 0 nếu chưa đạt",
-    "endTime": "Thời điểm một chất phản ứng hết (s); 0 nếu chưa kết thúc",
-    "initialRate": "Tốc độ đầu đo được: Δ[AB]/Δt tính đến khi 25 % chất thiếu đã phản ứng (mol/(L·s)); 0 nếu chưa đo xong"
+    "won": "Các việc đã hoàn thành, cộng dồn theo bit: việc 1 = 1, việc 2 = 2, việc 3 = 4, … việc 7 = 64",
+    "pace": "Tốc độ đồng hồ cuộc đua: 1 = chậm, 2 = vừa, 3 = nhanh",
+    "lens": "Kính lúp cho xem: \"hits\" = các hạt va chạm, \"pass\" = đèo năng lượng (Eₐ)",
+    "advanced": "true nếu hiện công thức (lớp 10): biểu thức tốc độ, hệ số Van't Hoff, tốc độ trung bình",
+    "set": "Bộ ba đường cong ở việc 6: 0, 1 hoặc 2",
+    "job": "Việc đang làm: \"crush\" (đập nhỏ), \"heat\" (đun nóng), \"conc\" (acid đặc), \"fair\" (so công bằng), \"cat\" (xúc tác), \"curves\" (đọc đồ thị), \"timer\" (hãm lại), \"free\" (tự do)",
+    "step": "Câu trong việc đang làm, đếm từ 0",
+    "guess": "Phương án học sinh đã đoán: 1, 2 hoặc 3; 0 = chưa đoán",
+    "phase": "Giai đoạn của cuộc đua: \"ready\" = đang chuẩn bị, \"run\" = đang phản ứng, \"done\" = đã xong",
+    "look": "Thời điểm đang xem, tính theo phần của trục thời gian, 0–1",
+    "ok": "true nếu câu này đã đạt",
+    "lane": "Cốc đang chọn khi được đổi cả hai cốc: \"A\" = Dê, \"B\" = Voọc",
+    "weighed": "true nếu đã lọc, sấy và cân lại MnO₂ sau lần đua này",
+    "miss": "true nếu lần chốt khung đo gần nhất chưa phải chỗ dốc nhất (việc 6)",
+    "grainTest": "true nếu đã đua công bằng 1 viên với 8 mảnh (việc 4)",
+    "heatTest": "true nếu đã đua công bằng 25 °C với 45 °C (việc 4)",
+    "p1": "Cốc đặt vào đường cong 1 (việc 6): 1 = M, 2 = N, 3 = P, 0 = chưa có",
+    "p2": "Cốc đặt vào đường cong 2: 1 = M, 2 = N, 3 = P, 0 = chưa có",
+    "p3": "Cốc đặt vào đường cong 3: 1 = M, 2 = N, 3 = P, 0 = chưa có",
+    "rxn": "Phản ứng: \"stone\" = CaCO₃ và acid HCl, \"perox\" = H₂O₂ phân hủy (10 mL, 0,5 mol/L)",
+    "gA": "Độ nhỏ của đá, cốc Dê (cốc mốc): 0 = 1 viên, 1 = 8 mảnh, 2 = 64 mảnh, 3 = 512 mảnh vụn (mỗi mức, mọi cạnh gãy đôi)",
+    "gB": "Độ nhỏ của đá, cốc Voọc: 0 = 1 viên, 1 = 8 mảnh, 2 = 64 mảnh, 3 = 512 mảnh vụn (mỗi mức, mọi cạnh gãy đôi)",
+    "tA": "Nhiệt độ cốc Dê (cốc mốc) (°C), 5–55",
+    "tB": "Nhiệt độ cốc Voọc (°C), 5–55",
+    "cA": "Nồng độ acid HCl cốc Dê (cốc mốc) (mol/L), 0,1–2; mỗi cốc 20 mL",
+    "cB": "Nồng độ acid HCl cốc Voọc (mol/L), 0,1–2; mỗi cốc 20 mL",
+    "mA": "Khối lượng đá vôi cốc Dê (cốc mốc) (g), 0,1–0,4",
+    "mB": "Khối lượng đá vôi cốc Voọc (g), 0,1–0,4",
+    "kA": "Khối lượng MnO₂ cốc Dê (cốc mốc) (g), 0–0,4",
+    "kB": "Khối lượng MnO₂ cốc Voọc (g), 0–0,4"
   },
   "events": {
-    "rerun": {
+    "guessed": {
       "kind": "action",
-      "description": "Học sinh bấm chạy lại thí nghiệm với vị trí và vận tốc ban đầu khác của các hạt",
+      "description": "Học sinh chọn một phương án đoán trước khi thử",
       "data": {
-        "seed": "Hạt giống mới của bộ sinh số ngẫu nhiên"
+        "job": "Việc, 1–7",
+        "step": "Câu trong việc, đếm từ 1",
+        "option": "Phương án đã chọn, 1–3"
       }
     },
-    "half-complete": {
-      "kind": "result",
-      "description": "Một nửa chất thiếu (chất hết trước) đã phản ứng",
+    "beaker-changed": {
+      "kind": "action",
+      "description": "Học sinh dùng một dụng cụ để đổi một cốc (đập đá, đun, làm lạnh, đổi acid, thêm bớt đá, rắc MnO₂)",
       "data": {
-        "time": "Thời gian từ đầu phản ứng (s)",
-        "temperature": "Nhiệt độ (K)",
-        "concA": "Nồng độ ban đầu của A (mol/L)",
-        "concB": "Nồng độ ban đầu của B (mol/L)",
-        "catalyst": "1 nếu có chất xúc tác, 0 nếu không",
-        "initialRate": "Tốc độ đầu đo được (mol/(L·s)), 0 nếu chưa đo xong"
+        "lane": "1 = cốc Dê, 2 = cốc Voọc",
+        "factor": "1 = độ nhỏ của đá, 2 = nhiệt độ (°C), 3 = nồng độ acid (mol/L), 4 = khối lượng đá (g), 5 = khối lượng MnO₂ (g)",
+        "value": "Giá trị mới, theo đơn vị của yếu tố đó"
       }
     },
-    "finished": {
-      "kind": "result",
-      "description": "Phản ứng kết thúc vì một chất phản ứng đã hết",
+    "race-started": {
+      "kind": "action",
+      "description": "Học sinh cho hai cốc phản ứng cùng lúc",
       "data": {
-        "time": "Thời gian từ đầu phản ứng đến khi kết thúc (s)",
-        "temperature": "Nhiệt độ (K)",
-        "concA": "Nồng độ ban đầu của A (mol/L)",
-        "concB": "Nồng độ ban đầu của B (mol/L)",
-        "catalyst": "1 nếu có chất xúc tác, 0 nếu không",
-        "initialRate": "Tốc độ đầu đo được (mol/(L·s))"
+        "factors": "Số yếu tố khác nhau giữa hai cốc; 1 là so sánh công bằng"
+      }
+    },
+    "next-step": {
+      "kind": "action",
+      "description": "Học sinh sang câu tiếp, việc tiếp theo hoặc bộ đường cong khác",
+      "data": {
+        "job": "Việc mới, 1–8",
+        "step": "Câu trong việc, đếm từ 1"
+      }
+    },
+    "cup-placed": {
+      "kind": "action",
+      "description": "Học sinh đặt một cốc vào một đường cong, hoặc lấy ra (việc 6)",
+      "data": {
+        "curve": "Đường cong, 1–3",
+        "cup": "1 = M, 2 = N, 3 = P, 0 = lấy ra"
+      }
+    },
+    "curves-cleared": {
+      "kind": "action",
+      "description": "Học sinh gỡ cả ba cốc khỏi đường cong để xếp lại",
+      "data": {}
+    },
+    "race-finished": {
+      "kind": "result",
+      "description": "Cuộc đua do học sinh cho chạy đã tới cuối trục thời gian",
+      "data": {
+        "volumeA": "Khí thu được ở cốc Dê (mL)",
+        "volumeB": "Khí thu được ở cốc Voọc (mL)",
+        "timeA": "Thời gian cốc Dê có đủ 99 % khí (s); 0 nếu chưa xong trong trục thời gian",
+        "timeB": "Thời gian cốc Voọc có đủ 99 % khí (s); 0 nếu chưa xong trong trục thời gian",
+        "factors": "Số yếu tố khác nhau giữa hai cốc"
+      }
+    },
+    "catalyst-weighed": {
+      "kind": "result",
+      "description": "Đã lọc, sấy và cân lại MnO₂",
+      "data": {
+        "before": "Khối lượng MnO₂ trước phản ứng (g)",
+        "after": "Khối lượng MnO₂ sau phản ứng (g)"
+      }
+    },
+    "curves-matched": {
+      "kind": "result",
+      "description": "Cả ba đường cong đã có cốc; cho biết đúng mấy",
+      "data": {
+        "right": "Số cốc đặt đúng, 0–3"
+      }
+    },
+    "rate-read": {
+      "kind": "result",
+      "description": "Học sinh chốt khung đo trên đường cong; tốc độ trung bình trong khung",
+      "data": {
+        "from": "Đầu khung (s)",
+        "to": "Cuối khung (s)",
+        "rate": "Tốc độ trung bình (mL/s)"
+      }
+    },
+    "prediction-correct": {
+      "kind": "goal",
+      "description": "Phép thử vừa xác nhận điều học sinh đoán trước là đúng",
+      "data": {
+        "job": "Việc, 1–7",
+        "step": "Câu trong việc, đếm từ 1"
+      }
+    },
+    "mission-done": {
+      "kind": "goal",
+      "description": "Học sinh hoàn thành câu cuối của một việc lần đầu",
+      "data": {
+        "mission": "Việc vừa xong: 1 đập nhỏ, 2 đun nóng, 3 acid đặc, 4 so công bằng, 5 xúc tác, 6 đọc đồ thị, 7 hãm lại"
       }
     }
+  },
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Khoa học tự nhiên (lớp 8), Hóa học (lớp 10)",
+    "grade": 8,
+    "topic": "Tốc độ phản ứng và chất xúc tác",
+    "content": "Khái niệm tốc độ phản ứng; các yếu tố ảnh hưởng: diện tích bề mặt, nhiệt độ, nồng độ, chất xúc tác; lớp 10: tốc độ trung bình, biểu thức tốc độ, hệ số nhiệt độ Van't Hoff, năng lượng hoạt hóa và va chạm hiệu quả",
+    "requirements": [
+      "Nêu được khái niệm về tốc độ phản ứng (chỉ mức độ nhanh hay chậm của phản ứng hóa học).",
+      "Trình bày được một số yếu tố ảnh hưởng đến tốc độ phản ứng và nêu được một số ứng dụng thực tế.",
+      "Nêu được khái niệm về chất xúc tác.",
+      "Lớp 10: tính được tốc độ trung bình của phản ứng; giải thích được ảnh hưởng của nồng độ, nhiệt độ, diện tích bề mặt, chất xúc tác; nêu được ý nghĩa của hệ số nhiệt độ Van't Hoff và vai trò của năng lượng hoạt hóa."
+    ],
+    "verified": false,
+    "note": "Viết theo trí nhớ, chưa đối chiếu với văn bản chương trình hay sách giáo khoa, nên không ghi số bài. Việc 1–5 và 7 hướng tới lớp 8; công thức và đèo năng lượng (tùy chọn “Hiện công thức”, kính lúp Eₐ) dành cho lớp 10. Tên chất theo danh pháp mới: acid, oxygen, hydrochloric acid."
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành cuộc đua thang khí giữa Dê và Voọc trên núi đá vôi: phản ứng thật (đá vôi với acid, H₂O₂ với MnO₂), 7 việc có đoán trước rồi tự kéo dụng cụ và cho đua để kiểm tra, thêm phòng tự do; điều bất ngờ là nhanh hơn không có nghĩa là nhiều khí hơn. Cốc mốc giữ nguyên để so sánh công bằng, cân lại chất xúc tác, ghép cốc với đường cong, kéo khung đo tốc độ trung bình, xem lại từng lúc. Bản cũ là một hộp hạt A + B → AB tưởng tượng với vài thanh trượt: không có phản ứng thật, không có lượng khí, không có yếu tố diện tích bề mặt, không có việc để làm hay điều để đoán."
   }
 }
