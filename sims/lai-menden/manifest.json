@@ -8,47 +8,169 @@
     9,
     12
   ],
-  "description": "Chọn kiểu gene của bố và mẹ cho một cặp gene (AA, Aa, aa) hoặc hai cặp gene phân li độc lập (AaBb, …), trội hoàn toàn hoặc trội không hoàn toàn ở gene A. Mô phỏng viết giao tử, lập sơ đồ lai (bảng Punnett), cho tỉ lệ kiểu gene và tỉ lệ kiểu hình lí thuyết; sau đó lai tạo một số cá thể con ngẫu nhiên và so sánh tỉ lệ kiểu hình quan sát được với tỉ lệ lí thuyết trên biểu đồ cột. Ví dụ ở cây đậu hà lan: gene A quy định màu hoa, gene B quy định chiều cao thân.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Khoa học tự nhiên",
+    "grade": 9,
+    "topic": "Di truyền: các quy luật di truyền của Mendel",
+    "content": "Lai một cặp tính trạng, lai phân tích, lai hai cặp tính trạng",
+    "requirements": [
+      "Dựa vào thí nghiệm lai một cặp tính trạng, nêu và dùng được các thuật ngữ: tính trạng, cặp tính trạng tương phản, tính trạng trội, tính trạng lặn, kiểu hình, kiểu gene, allele, cơ thể thuần chủng; các kí hiệu P, F1, F2.",
+      "Dựa vào công thức lai và kết quả thí nghiệm lai một cặp tính trạng của Mendel, giải thích được kết quả và phát biểu được quy luật phân li.",
+      "Trình bày được thí nghiệm lai phân tích và vai trò của phép lai phân tích.",
+      "Dựa vào kết quả thí nghiệm lai hai cặp tính trạng, giải thích được kết quả và phát biểu được quy luật phân li độc lập.",
+      "Sinh học 12: giải thích được kết quả các phép lai của Mendel; nêu được trội không hoàn toàn."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018 (KHTN 9 và Sinh học 12), chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Trội không hoàn toàn ở hoa phấn (đỏ × trắng ra hồng) là ví dụ quen thuộc của sách cũ, cần đối chiếu xem KHTN 9 mới có yêu cầu hay chỉ là mở rộng."
+  },
+  "description": "Vườn đậu trong tu viện. Học sinh kéo cọ lấy phấn hoa cây này chấm sang hoa cây kia (hoặc trùm túi giấy để cây tự thụ phấn), kéo chốt gỗ đoán số hạt mỗi loại, rồi mở quả: 4, 40 hoặc 400 hạt được sinh ngẫu nhiên từ giao tử của bố mẹ và tự xếp theo loại. Kéo một hạt trong khay lên luống để gieo đời sau. Kiểu gene không bao giờ hiện ra; học sinh chỉ thấy màu và hình, rồi vào sổ lai đoán kiểu gene bố mẹ, tự kéo giao tử vào bảng Punnett và thử xem sơ đồ có khớp với hạt đã hái. Bốn khách bốn việc: đem hạt xanh đã biến mất ở F1 trở lại; xét cây hạt vàng là AA hay Aa bằng lai phân tích; tìm hạt vừa xanh vừa trơn từ giống vàng, trơn và xanh, nhăn; trồng một luống toàn hoa hồng (trội không hoàn toàn). Vườn tự do cho chọn cây và loại tính trạng. Màu và hình hạt là tính trạng của phôi (đời con) nên thấy ngay trong quả trên cây mẹ; màu hoa chỉ thấy khi cây con nở hoa. Hình không theo tỉ lệ, thời gian rút ngắn, mỗi quả vẽ 8 hạt (hoặc 4).",
   "learningGoals": [
-    "Viết được các loại giao tử của một kiểu gene và lập sơ đồ lai cho phép lai một cặp và hai cặp tính trạng.",
-    "Giải thích tỉ lệ 1 : 2 : 1 về kiểu gene và 3 : 1 về kiểu hình của phép lai Aa × Aa; tỉ lệ 1 : 1 của phép lai phân tích Aa × aa.",
-    "Giải thích tỉ lệ kiểu hình 9 : 3 : 3 : 1 của phép lai AaBb × AaBb bằng quy luật phân li độc lập.",
-    "Phân biệt trội hoàn toàn với trội không hoàn toàn (tỉ lệ kiểu hình 1 : 2 : 1).",
-    "Nhận ra tỉ lệ quan sát chỉ xấp xỉ tỉ lệ lí thuyết và càng gần lí thuyết khi số cá thể con càng lớn."
+    "Giải thích vì sao tính trạng lặn biến mất ở F1 rồi trở lại ở F2: cây F1 mang một allele lặn ẩn bên trong.",
+    "Viết được các loại giao tử của một kiểu gene và lập sơ đồ lai cho phép lai một cặp và hai cặp tính trạng; dùng sơ đồ để kiểm tra một giả thuyết với số liệu thật.",
+    "Giải thích tỉ lệ 1 : 2 : 1 về kiểu gene và 3 : 1 về kiểu hình của Aa × Aa; hiểu 3 : 1 là khả năng của từng hạt, nên hái ít thì lệch nhiều, hái nhiều thì thường sát.",
+    "Dùng lai phân tích để xét kiểu gene: một hạt con lặn đủ chứng minh Aa; toàn hạt con trội chỉ làm AA ngày càng đáng tin, với khả năng nhầm (1/2)ⁿ, chứ không chứng minh.",
+    "Giải thích tỉ lệ 9 : 3 : 3 : 1 của AaBb × AaBb và biến dị tổ hợp bằng sự phân li độc lập của hai cặp allele khi tạo giao tử.",
+    "Phân biệt trội hoàn toàn với trội không hoàn toàn (kiểu hình 1 : 2 : 1); phân biệt kiểu gene với kiểu hình; nhận ra trội không có nghĩa là nhiều hơn."
   ],
   "state": {
-    "genes": "Số cặp gene xét: 1 (A, a) hoặc 2 (A, a và B, b phân li độc lập)",
-    "incomplete": "true nếu allele A trội không hoàn toàn so với a (Aa có kiểu hình trung gian); gene B luôn trội hoàn toàn",
-    "motherA": "Kiểu gene của mẹ ở cặp gene A: \"AA\", \"Aa\" hoặc \"aa\"",
-    "motherB": "Kiểu gene của mẹ ở cặp gene B: \"BB\", \"Bb\" hoặc \"bb\"; chỉ có tác dụng khi genes = 2",
-    "fatherA": "Kiểu gene của bố ở cặp gene A: \"AA\", \"Aa\" hoặc \"aa\"",
-    "fatherB": "Kiểu gene của bố ở cặp gene B: \"BB\", \"Bb\" hoặc \"bb\"; chỉ có tác dụng khi genes = 2",
-    "batch": "Số cá thể con tạo ra mỗi lần bấm nút lai (10 đến 1000)",
-    "seed": "Hạt giống của bộ sinh số ngẫu nhiên (số nguyên không âm 32 bit); cùng seed, cùng bố mẹ thì đời con giống hệt nhau",
-    "bred": "Tổng số cá thể con đã tạo với seed hiện tại (0 đến 10000); kiểu gene của từng cá thể được tính lại từ seed"
+    "mission": "Việc đang làm: green (đem hạt xanh trở lại), mystery (cây 1 và cây 3 là AA hay Aa), combo (tìm hạt vừa xanh vừa trơn), pink (luống toàn hoa hồng), free (vườn tự do)",
+    "kind": "Loại tính trạng: color (màu hạt đậu, A vàng trội, a xanh), two (thêm hình hạt, B trơn trội, b nhăn), flower (màu hoa phấn, AA đỏ, Aa hồng, aa trắng)",
+    "round": "Cặp cây bí ẩn thứ mấy của việc mystery (0 đến 3)",
+    "plants": "Ba luống, mỗi luống null (trống) hoặc { g: kiểu gene thật; from: nguồn gốc P thuần chủng, F1, F2, con, ? cây bí ẩn; kids: số hạt con đã xem; test: số hạt con trong phép lai với cây aa; self: số hạt con do tự thụ phấn; hit: số hạt con màu xanh; verdict: kết luận đã chốt \"\", \"Aa\" hoặc \"AA\" (nghĩa là rất có thể AA) }. BÍ MẬT: g của cây có from là \"?\" là đáp án của việc mystery, gia sư không được nói; hãy hỏi học sinh đã có bằng chứng gì",
+    "father": "Luống lấy phấn (♂) đang chọn ở bảng điều khiển, 1 đến 3",
+    "mother": "Luống nhận phấn (♀) đang chọn ở bảng điều khiển, 1 đến 3; trùng với father là tự thụ phấn",
+    "cross": "Phép lai đang xem, null nếu chưa thụ phấn: { mother, father: luống của mẹ và bố, 0 nếu cây đã nhổ; gm, gf: kiểu gene thật của mẹ và bố (cũng là bí mật như g); self: tự thụ phấn; pm, pf: mẹ, bố thuần chủng; gen: đời con P, F1, F2 hoặc con; seed: hạt giống sinh số ngẫu nhiên; harvests: số hạt của từng lần hái; explained: sơ đồ của học sinh đã khớp }. Từng hạt con được tính lại từ seed",
+    "batch": "Số hạt của lần hái tới: 4, 40 hoặc 400",
+    "guess": "Học sinh đoán có bao nhiêu hạt thuộc loại bên trái (vàng; xanh, trơn; hoa hồng) trong batch hạt; -1 là chưa đoán",
+    "shown": "true khi khay đang bày hạt của lần hái cuối, false khi quả chưa mở",
+    "opened": "true nếu đã từng mở quả (sổ lai chỉ mở được sau đó)",
+    "seed": "Hạt giống ngẫu nhiên hiện tại (số nguyên 32 bit); mỗi lần thụ phấn chuyển sang hạt giống kế tiếp",
+    "book": "true khi sổ lai đang mở",
+    "page": "Trang sổ trên màn hình hẹp: square (sơ đồ lai) hoặc plot (các lần hái)",
+    "hm": "Kiểu gene của cây mẹ do học sinh đoán, ?? là cặp chưa đoán",
+    "hf": "Kiểu gene của cây bố do học sinh đoán, ?? là cặp chưa đoán",
+    "rows": "Giao tử của cây mẹ học sinh đã ghi vào sơ đồ, \"\" là ô trống",
+    "cols": "Giao tử của cây bố học sinh đã ghi vào sơ đồ, \"\" là ô trống",
+    "won": "true nếu đã xong việc đang làm",
+    "done": "Danh sách các việc đã xong"
   },
   "events": {
-    "breed": {
+    "pollinated": {
       "kind": "action",
-      "description": "Học sinh bấm nút lai tạo một đợt cá thể con",
+      "description": "Học sinh thụ phấn: kéo cọ từ hoa này sang hoa kia, hoặc trùm túi giấy để tự thụ phấn",
       "data": {
-        "count": "Số cá thể con của đợt lai"
+        "father": "Luống cho phấn (1 đến 3)",
+        "mother": "Luống nhận phấn (1 đến 3)",
+        "self": "1 nếu tự thụ phấn, 0 nếu lai hai cây"
       }
     },
-    "batch-result": {
-      "kind": "result",
-      "description": "Kết quả của một đợt lai: tỉ lệ kiểu hình trội quan sát được so với lí thuyết",
+    "seed-sown": {
+      "kind": "action",
+      "description": "Học sinh gieo một hạt trong khay vào luống",
       "data": {
-        "count": "Số cá thể con của đợt lai",
-        "observed": "Tỉ lệ cá thể của đợt này có kiểu hình trội ở mọi tính trạng đang xét (0 đến 1); khi trội không hoàn toàn thì chỉ tính kiểu gene AA",
-        "expected": "Tỉ lệ lí thuyết của kiểu hình đó (0 đến 1)",
-        "total": "Tổng số cá thể con đã tạo sau đợt này"
+        "bed": "Luống (1 đến 3)",
+        "trait": "Loại hạt theo thứ tự trong khay: màu hạt 1 vàng, 2 xanh; hai cặp 1 xanh trơn, 2 vàng trơn, 3 vàng nhăn, 4 xanh nhăn; hoa 1 hồng, 2 đỏ, 3 trắng"
       }
     },
-    "clear-offspring": {
+    "packet-sown": {
       "kind": "action",
-      "description": "Học sinh xoá các cá thể con đã tạo để lai lại với mẫu ngẫu nhiên mới",
+      "description": "Vườn tự do: học sinh đổi cây trong một luống",
+      "data": {
+        "bed": "Luống (1 đến 3)",
+        "empty": "1 nếu để trống luống"
+      }
+    },
+    "pair-changed": {
+      "kind": "action",
+      "description": "Học sinh xin một cặp cây bí ẩn khác",
       "data": {}
+    },
+    "book-opened": {
+      "kind": "action",
+      "description": "Học sinh mở sổ lai",
+      "data": {
+        "seeds": "Số hạt đã hái của phép lai đang xem"
+      }
+    },
+    "crop-opened": {
+      "kind": "result",
+      "description": "Một lần hái đã mở và đếm xong",
+      "data": {
+        "count": "Số hạt của lần hái",
+        "target": "Số hạt thuộc loại bên trái: hạt vàng, hạt xanh trơn hoặc cây hoa hồng",
+        "expected": "Tỉ lệ lí thuyết của loại đó (0 đến 1). Với cây bí ẩn, số này lộ đáp án: đừng đọc cho học sinh",
+        "guess": "Số học sinh đã đoán, -1 nếu không đoán",
+        "total": "Tổng số hạt đã hái của phép lai này"
+      }
+    },
+    "plant-judged": {
+      "kind": "result",
+      "description": "Học sinh trả lời một cây bí ẩn là Aa hay rất có thể AA; chỉ xét theo bằng chứng đã có, không theo kiểu gene thật",
+      "data": {
+        "bed": "Luống (1 hoặc 3)",
+        "answer": "1 là Aa, 2 là rất có thể AA",
+        "sound": "1 nếu bằng chứng đủ, 0 nếu chưa",
+        "seeds": "Số hạt con của cây đó đã xem"
+      }
+    },
+    "square-checked": {
+      "kind": "result",
+      "description": "Học sinh ghi xong mọi giao tử của sơ đồ lai và sơ đồ được so với hạt đã hái",
+      "data": {
+        "fits": "1 khớp, 0 chưa có hạt để so, -1 không khớp",
+        "seeds": "Số hạt đã hái của phép lai này"
+      }
+    },
+    "prediction-close": {
+      "kind": "goal",
+      "description": "Đoán sát ở lần hái đầu tiên của một cặp kiểu gene chưa từng xem: lệch không quá 1,5 độ lệch chuẩn (ít nhất 1 hạt), hoặc đúng hẳn khi đời con chỉ có một loại",
+      "data": {
+        "guess": "Số đã đoán",
+        "actual": "Số thật",
+        "count": "Số hạt của lần hái"
+      }
+    },
+    "green-returned": {
+      "kind": "goal",
+      "description": "Xong việc 1: có hạt xanh từ bố mẹ đều mọc từ hạt vàng",
+      "data": {
+        "green": "Số hạt xanh của lần hái",
+        "count": "Số hạt của lần hái"
+      }
+    },
+    "plants-identified": {
+      "kind": "goal",
+      "description": "Xong việc 2: cả hai cây bí ẩn đều có kết luận đủ bằng chứng (Aa khi đã thấy hạt con xanh; rất có thể AA khi khả năng một cây Aa cho toàn hạt vàng như vậy dưới 1 %)",
+      "data": {
+        "round": "Cặp cây thứ mấy (1 đến 4)"
+      }
+    },
+    "new-combination": {
+      "kind": "goal",
+      "description": "Xong việc 3: hái được hạt vừa xanh vừa trơn",
+      "data": {
+        "greenRound": "Số hạt xanh, trơn của lần hái",
+        "count": "Số hạt của lần hái"
+      }
+    },
+    "all-pink": {
+      "kind": "goal",
+      "description": "Xong việc 4: một luống từ 40 cây trở lên toàn hoa hồng",
+      "data": {
+        "count": "Số cây của lần trồng"
+      }
+    },
+    "square-explains": {
+      "kind": "goal",
+      "description": "Sơ đồ lai do học sinh tự ghi khớp với ít nhất 40 hạt đã hái (mỗi phép lai báo một lần)",
+      "data": {
+        "seeds": "Số hạt đã hái của phép lai này"
+      }
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành vườn đậu trong tu viện: kéo cọ lấy phấn hoa này chấm sang hoa kia, trùm túi giấy để tự thụ phấn, đoán bằng chốt gỗ rồi mở quả, hạt lăn ra và tự xếp loại, kéo một hạt lên luống để gieo đời sau. Kiểu gene không hiện: học sinh chỉ thấy màu, tự đoán trong sổ lai, tự kéo giao tử vào bảng và được trả lời bằng chính số hạt đã hái. Hái 4, 40, 400 hạt để thấy may rủi; bốn khách bốn việc, có lai phân tích với kết luận chỉ dựa vào bằng chứng, biến dị tổ hợp và luống toàn hoa hồng. Bản cũ chỉ có các ô chọn kiểu gene, bảng Punnett điền sẵn và biểu đồ cột: đáp án hiện trước câu hỏi, không có mục đích, không đoán, không có gì để kéo. Tính trạng đổi từ màu hoa và chiều cao thân (thấy ở cây con) sang màu và hình hạt (thấy ngay trong quả); màu hoa giữ lại ở luống hoa phấn."
   }
 }

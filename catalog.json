@@ -4386,56 +4386,166 @@
     "grades": [
       8
     ],
-    "description": "Đường độ tan theo nhiệt độ của KNO₃, NaCl, CuSO₄, KCl (g chất tan trong 100 g nước) và của khí O₂ (mg trong 100 g nước, trục riêng). Hòa tan một khối lượng chất rắn vào nước ở nhiệt độ t₁, rồi đưa dung dịch về nhiệt độ t₂: khi làm nguội, phần chất tan vượt quá độ tan ở t₂ kết tinh ở đáy cốc. Học sinh dự đoán khối lượng kết tinh rồi kiểm tra. Có thể bỏ mầm tinh thể để thấy dung dịch quá bão hòa. Quy ước: số liệu độ tan làm tròn, cách nhau 10 °C và nối thẳng giữa hai điểm; CuSO₄ tính theo muối khan, bỏ qua nước kết tinh; O₂ ở áp suất 1 atm.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Khoa học tự nhiên",
+      "grade": 8,
+      "topic": "Phản ứng hóa học",
+      "content": "Dung dịch, nồng độ dung dịch: dung dịch bão hòa, độ tan",
+      "requirements": [
+        "Nêu được dung dịch là hỗn hợp lỏng đồng nhất của các chất đã tan trong nhau.",
+        "Nêu được định nghĩa độ tan của một chất trong nước.",
+        "Tính được độ tan của một chất trong nước theo công thức."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Tính khối lượng kết tinh khi làm nguội, dung dịch quá bão hòa và mầm tinh thể là phần mở rộng, cần giáo viên xác nhận mức độ cho lớp 8."
+    },
+    "description": "Tiệm trồng tinh thể một tối mùa đông. Học sinh kéo thìa muối từ lọ vào cốc nước, kéo tay nắm trên nhiệt kế để đun hoặc làm nguội, khuấy bằng đũa thủy tinh, thêm nước hoặc quạt cho nước bay hơi, rồi xem tinh thể mọc trên ngôi sao giấy, chiếc lá hay sợi chỉ và kéo nó sang tủ kính để bày. Trên ô kính bên cạnh, chấm sáng là cốc của em (số gam đã tan trong 100 g nước), vòng tròn là lượng đã cho vào, khoảng cách giữa hai dấu là phần còn rắn. Đường độ tan lúc đầu bị ẩn, chỉ hiện ra ở những nhiệt độ mà dung dịch của em đã bão hòa. Bốn đơn hàng: tinh thể 40 g, chai dung dịch không rơi hạt nào, ba lọ muối mất nhãn, bể cá ngày nóng (O₂, trục riêng, mg trong 100 g nước). Khối lượng kết tinh = khối lượng đã tan − S(t) × khối lượng nước : 100. Quy ước: số liệu độ tan làm tròn, cách nhau 10 °C và nối thẳng; CuSO₄ tính theo muối khan (có ghi khối lượng CuSO₄·5H₂O thật để so sánh); coi như phần thừa bám hết lên vật treo khi nguội chậm và rơi thành hạt vụn khi ngâm nước đá; O₂ hòa tan từ không khí lấy bằng 0,21 lần độ tan ở 1 atm. Thời gian được tua nhanh và có ghi trên hình; tốc độ tan, tốc độ mọc và nhiệt độ cá ngáp chỉ để minh họa; hình không theo tỉ lệ.",
     "learningGoals": [
-      "Nêu được độ tan của một chất trong nước là số gam chất đó tan trong 100 g nước để tạo dung dịch bão hòa ở một nhiệt độ xác định.",
-      "Đọc đường độ tan: độ tan của phần lớn chất rắn tăng khi nhiệt độ tăng (KNO₃ tăng mạnh, NaCl hầu như không đổi), độ tan của chất khí giảm khi nhiệt độ tăng.",
-      "Phân biệt dung dịch chưa bão hòa, bão hòa và quá bão hòa.",
-      "Tính khối lượng chất kết tinh khi làm nguội: m kết tinh = m đã tan − S(t₂) · m nước / 100."
+      "Nêu được độ tan của một chất trong nước là số gam chất đó tan trong 100 g nước (không phải 100 g dung dịch) để tạo dung dịch bão hòa ở một nhiệt độ xác định.",
+      "Nhận ra dung dịch chưa bão hòa, bão hòa và quá bão hòa qua chất rắn còn lại và vị trí của chấm sáng so với đường độ tan.",
+      "Tính khối lượng chất kết tinh khi làm nguội: m kết tinh = m đã tan − S(t₂) · m nước / 100, và dùng nó để chọn lượng muối, lượng nước.",
+      "Phân biệt: khuấy và nghiền mịn làm tan nhanh hơn chứ không tan nhiều hơn; đun nóng làm đa số chất rắn tan nhanh hơn và nhiều hơn.",
+      "So sánh các chất: độ tan của KNO₃ tăng mạnh theo nhiệt độ, NaCl hầu như không đổi nên phải cho nước bay hơi mới thu được nhiều muối; độ tan của khí O₂ giảm khi nước ấm lên.",
+      "Giải thích được muối tan không biến mất: khối lượng cốc bằng khối lượng nước cộng khối lượng muối."
     ],
     "state": {
-      "solute": "Chất tan: KNO3, NaCl, CuSO4 hoặc KCl",
-      "water": "Khối lượng nước (g), 50–200",
-      "added": "Khối lượng chất tan cho vào (g), 0–250",
-      "t1": "Nhiệt độ lúc hòa tan t₁ (°C), 0–100",
-      "t2": "Nhiệt độ lúc sau t₂ (°C), 0–100; t₂ < t₁ là làm nguội",
-      "seed": "true: có mầm tinh thể, chất tan kết tinh ngay khi vượt quá độ tan; false: dung dịch có thể ở trạng thái quá bão hòa",
-      "showGas": "Hiện đường độ tan của khí O₂ (trục bên phải, mg/100 g nước)",
-      "guess": "Khối lượng kết tinh do học sinh dự đoán (g)",
-      "checked": "true: đã kiểm tra dự đoán, đáp án đang hiện; false: đáp án đang ẩn chờ dự đoán"
+      "mission": "Đơn hàng đang làm: free (tự do), star (tinh thể 40 g, lệch tối đa 3 g), clear (chai 60 g KNO₃ từ 60 °C xuống 20 °C không rơi hạt nào), jars (tìm trong ba lọ mất nhãn một muối cho tinh thể 50 g sau một lần làm nguội), fish (bể cá cần 0,9 mg O₂ trong 100 g nước)",
+      "solute": "Muối trong cốc khi không làm đơn 3: KNO3, NaCl, KCl hoặc CuSO4",
+      "jar": "Đơn 3: lọ mất nhãn đang dùng, A, B hoặc C",
+      "mixNo": "BÍ MẬT ở đơn 3 khi done.jars = false: cách xếp muối vào ba lọ (1–6). Gia sư không nói tên muối trong lọ trước khi học sinh làm xong",
+      "water": "Khối lượng nước trong cốc (g), 50–200",
+      "added": "Khối lượng muối đang có trong cốc, cả tan lẫn rắn (g), 0–250",
+      "dissolved": "Khối lượng muối đang tan (g)",
+      "grown": "Khối lượng tinh thể trên vật treo (g). Phần rắn dưới đáy = added − dissolved − grown",
+      "fine": "Phần hạt dưới đáy đã nhỏ mịn, 0–1 (hạt mịn tan nhanh hơn)",
+      "temp": "Nhiệt độ hiện tại của cốc (°C), 0–80",
+      "target": "Nhiệt độ học sinh muốn đạt (°C), 0–80, bước 10",
+      "cooling": "Cách làm nguội: slow (để nguội chậm, tinh thể mọc trên vật treo), fast (ngâm nước đá, rơi thành hạt vụn)",
+      "hang": "Vật treo trong cốc: star, leaf, thread, none",
+      "seed": "true: đã thả hạt mầm vào dung dịch quá bão hòa",
+      "spoon": "Cỡ thìa (g): 5, 10 hoặc 20",
+      "crushed": "true: các thìa muối tiếp theo được nghiền mịn",
+      "regrown": "true: tinh thể đang treo đã qua một lần đun lại (đơn 3 không nhận)",
+      "fell": "Đơn 2: true khi đã có hạt rơi ra kể từ lúc dung dịch còn nóng ở 60 °C trở lên",
+      "minutes": "Thời gian thí nghiệm đã trôi qua (phút, đã tua nhanh)",
+      "traced": "Các đoạn nhiệt độ [từ, đến] (°C) mà học sinh đã đưa dung dịch tới bão hòa, theo từng chất: KNO3, NaCl, KCl, CuSO4, lọ A, B, C và O2",
+      "showCurve": "true: hiện sẵn cả đường độ tan",
+      "tank": "Nhiệt độ bể cá (°C), 10–40",
+      "tankTarget": "Nhiệt độ bể cá muốn đạt (°C), bước 5",
+      "guess": "Dự đoán cho câu hỏi của đơn đang làm: none hoặc free: all, some, same; star: full, less; clear: stays, falls; jars: alike, differ; fish: more, same, less. Đáp án: same, less, falls, differ, more; đừng nói trước khi verdict khác none",
+      "verdict": "Kết quả dự đoán sau khi đã làm thử: none, right, wrong",
+      "shelf": "Tối đa 3 tinh thể đang bày: [{ solute, jar, shape, mass (g) }], cũ nhất đứng đầu. Khi jar khác rỗng, solute là BÍ MẬT cho tới khi xong đơn 3",
+      "done": "Các đơn đã xong: { star, clear, jars, fish }",
+      "told": "Các câu hỏi đã từng đoán đúng: { free, star, clear, jars, fish }"
     },
     "events": {
-      "cooled": {
-        "kind": "result",
-        "description": "Kết quả thí nghiệm sau khi học sinh chỉnh xong nhiệt độ (hoặc chất tan, lượng nước, lượng chất tan, mầm tinh thể)",
+      "salt-added": {
+        "kind": "action",
+        "description": "Học sinh thả một thìa muối vào cốc",
         "data": {
-          "dissolved": "Khối lượng chất tan còn trong dung dịch ở t₂ (g)",
-          "crystallised": "Khối lượng chất kết tinh khi đi từ t₁ đến t₂ (g)",
-          "dissolvedHot": "Khối lượng chất tan đã tan ở t₁ (g)",
-          "solubility": "Độ tan ở t₂ (g/100 g nước)",
-          "t1": "Nhiệt độ hòa tan (°C)",
-          "t2": "Nhiệt độ lúc sau (°C)",
+          "mass": "Khối lượng vừa cho vào (g)",
+          "added": "Tổng khối lượng muối trong cốc (g)",
+          "solute": "1 KNO3, 2 NaCl, 3 KCl, 4 CuSO4, 0 lọ mất nhãn",
+          "temp": "Nhiệt độ lúc đó (°C)"
+        }
+      },
+      "water-changed": {
+        "kind": "action",
+        "description": "Học sinh rót thêm nước hoặc quạt cho nước bay hơi trong cảnh (chỉnh ở bảng bên thì có sự kiện param)",
+        "data": {
+          "change": "Lượng nước thay đổi (g), âm là bay hơi",
+          "water": "Khối lượng nước sau đó (g)"
+        }
+      },
+      "stirred": {
+        "kind": "action",
+        "description": "Học sinh vừa khuấy xong một lượt",
+        "data": {
+          "seconds": "Thời gian khuấy trên màn hình (s)",
+          "dissolved": "Khối lượng đang tan (g)",
+          "solid": "Khối lượng còn rắn (g)"
+        }
+      },
+      "seed-dropped": {
+        "kind": "action",
+        "description": "Học sinh thả một hạt mầm vào dung dịch",
+        "data": {
+          "excess": "Phần muối tan vượt quá mức bão hòa lúc đó (g), 0 nếu chưa quá bão hòa"
+        }
+      },
+      "beaker-emptied": {
+        "kind": "action",
+        "description": "Học sinh đổ đi và làm cốc mới",
+        "data": {}
+      },
+      "settled": {
+        "kind": "result",
+        "description": "Cốc vừa đứng yên ở một trạng thái mới sau khi học sinh thay đổi nhiệt độ, muối, nước hoặc mầm",
+        "data": {
+          "temp": "Nhiệt độ (°C)",
           "water": "Khối lượng nước (g)",
-          "status": "Trạng thái dung dịch ở t₂: 0 chưa bão hòa, 1 bão hòa, 2 quá bão hòa"
+          "added": "Khối lượng muối trong cốc (g)",
+          "dissolved": "Khối lượng đang tan (g)",
+          "solid": "Khối lượng còn rắn, kể cả tinh thể (g)",
+          "solubility": "Độ tan ở nhiệt độ này (g/100 g nước)",
+          "status": "0 chưa bão hòa, 1 bão hòa, 2 quá bão hòa"
+        }
+      },
+      "harvested": {
+        "kind": "result",
+        "description": "Học sinh vớt tinh thể ra bày ở tủ kính",
+        "data": {
+          "mass": "Khối lượng tinh thể (g)",
+          "solute": "1 KNO3, 2 NaCl, 3 KCl, 4 CuSO4, 0 lọ mất nhãn chưa đạt đơn",
+          "left": "Khối lượng còn tan trong cốc (g)",
+          "temp": "Nhiệt độ lúc vớt (°C)",
+          "water": "Khối lượng nước (g)"
+        }
+      },
+      "tank-settled": {
+        "kind": "result",
+        "description": "Bể cá vừa đạt nhiệt độ học sinh chọn",
+        "data": {
+          "temp": "Nhiệt độ nước (°C)",
+          "oxygen": "O₂ hòa tan từ không khí (mg trong 100 g nước)"
         }
       },
       "prediction-checked": {
-        "kind": "action",
-        "description": "Học sinh bấm kiểm tra dự đoán khối lượng kết tinh",
+        "kind": "result",
+        "description": "Thí nghiệm vừa cho thấy đáp án của câu hỏi mà học sinh đã đoán",
         "data": {
-          "guess": "Khối lượng dự đoán (g)",
-          "crystallised": "Khối lượng kết tinh đúng (g)",
-          "error": "Sai lệch dự đoán − đúng (g)"
+          "question": "0 khuấy mạnh, 1 tinh thể từ 40 g muối, 2 để nguội chai 60 g, 3 ba lọ mất nhãn, 4 bể cá",
+          "correct": "1 đúng, 0 sai"
         }
       },
       "prediction-correct": {
         "kind": "goal",
-        "description": "Dự đoán khối lượng kết tinh đúng (sai lệch không quá 1 g hoặc 3 %), với lượng kết tinh lớn hơn 0",
+        "description": "Học sinh đoán đúng trước khi thấy kết quả (mỗi câu báo một lần)",
         "data": {
-          "guess": "Khối lượng dự đoán (g)",
-          "crystallised": "Khối lượng kết tinh đúng (g)"
+          "question": "Số câu hỏi như ở prediction-checked"
+        }
+      },
+      "curve-found": {
+        "kind": "goal",
+        "description": "Học sinh đã đưa dung dịch bão hòa đi suốt từ 20 °C đến 60 °C nên vẽ được đoạn đường độ tan đó (mỗi chất một lần)",
+        "data": {
+          "solute": "1 KNO3, 2 NaCl, 3 KCl, 4 CuSO4, 0 lọ mất nhãn",
+          "from": "Đầu đoạn đã tìm được (°C)",
+          "to": "Cuối đoạn đã tìm được (°C)"
+        }
+      },
+      "mission-done": {
+        "kind": "goal",
+        "description": "Học sinh hoàn thành đơn hàng đang làm (mỗi đơn báo một lần)",
+        "data": {
+          "mission": "1 tinh thể 40 g, 2 chai không rơi hạt nào, 3 lọ mất nhãn cho tinh thể 50 g, 4 bể cá đủ O₂"
         }
       }
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành tiệm trồng tinh thể: kéo thìa muối, đũa khuấy, bình nước, quạt, hạt mầm vào cốc; kéo tay nắm nhiệt kế để đun hoặc làm nguội; tinh thể mọc dần trên ngôi sao, chiếc lá hay sợi chỉ (KNO₃ hình kim, NaCl hình khối, CuSO₄ xanh) rồi kéo sang tủ kính. Đường độ tan được giấu đi, học sinh tự tìm ra bằng chấm sáng là cốc của mình. Có 4 đơn hàng, mỗi đơn hỏi đoán trước một hiểu lầm hay gặp (khuấy mãi thì tan thêm, cho 40 g thì được tinh thể 40 g, chất nào nóng lên cũng tan thêm như nhau); dung dịch quá bão hòa chờ hạt mầm; cân cho thấy muối không biến mất. Bản cũ chỉ có đồ thị vẽ sẵn, cốc nhỏ với vài hình thoi và các thanh trượt t₁, t₂: không có việc để làm, không có mục đích, đường độ tan cho sẵn nên không có gì để tìm."
     },
     "url": "/do-tan-ket-tinh/1.0.0/index.html",
     "thumbnailUrl": "/do-tan-ket-tinh/1.0.0/thumb.png"
@@ -7289,48 +7399,170 @@
       9,
       12
     ],
-    "description": "Chọn kiểu gene của bố và mẹ cho một cặp gene (AA, Aa, aa) hoặc hai cặp gene phân li độc lập (AaBb, …), trội hoàn toàn hoặc trội không hoàn toàn ở gene A. Mô phỏng viết giao tử, lập sơ đồ lai (bảng Punnett), cho tỉ lệ kiểu gene và tỉ lệ kiểu hình lí thuyết; sau đó lai tạo một số cá thể con ngẫu nhiên và so sánh tỉ lệ kiểu hình quan sát được với tỉ lệ lí thuyết trên biểu đồ cột. Ví dụ ở cây đậu hà lan: gene A quy định màu hoa, gene B quy định chiều cao thân.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Khoa học tự nhiên",
+      "grade": 9,
+      "topic": "Di truyền: các quy luật di truyền của Mendel",
+      "content": "Lai một cặp tính trạng, lai phân tích, lai hai cặp tính trạng",
+      "requirements": [
+        "Dựa vào thí nghiệm lai một cặp tính trạng, nêu và dùng được các thuật ngữ: tính trạng, cặp tính trạng tương phản, tính trạng trội, tính trạng lặn, kiểu hình, kiểu gene, allele, cơ thể thuần chủng; các kí hiệu P, F1, F2.",
+        "Dựa vào công thức lai và kết quả thí nghiệm lai một cặp tính trạng của Mendel, giải thích được kết quả và phát biểu được quy luật phân li.",
+        "Trình bày được thí nghiệm lai phân tích và vai trò của phép lai phân tích.",
+        "Dựa vào kết quả thí nghiệm lai hai cặp tính trạng, giải thích được kết quả và phát biểu được quy luật phân li độc lập.",
+        "Sinh học 12: giải thích được kết quả các phép lai của Mendel; nêu được trội không hoàn toàn."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018 (KHTN 9 và Sinh học 12), chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Trội không hoàn toàn ở hoa phấn (đỏ × trắng ra hồng) là ví dụ quen thuộc của sách cũ, cần đối chiếu xem KHTN 9 mới có yêu cầu hay chỉ là mở rộng."
+    },
+    "description": "Vườn đậu trong tu viện. Học sinh kéo cọ lấy phấn hoa cây này chấm sang hoa cây kia (hoặc trùm túi giấy để cây tự thụ phấn), kéo chốt gỗ đoán số hạt mỗi loại, rồi mở quả: 4, 40 hoặc 400 hạt được sinh ngẫu nhiên từ giao tử của bố mẹ và tự xếp theo loại. Kéo một hạt trong khay lên luống để gieo đời sau. Kiểu gene không bao giờ hiện ra; học sinh chỉ thấy màu và hình, rồi vào sổ lai đoán kiểu gene bố mẹ, tự kéo giao tử vào bảng Punnett và thử xem sơ đồ có khớp với hạt đã hái. Bốn khách bốn việc: đem hạt xanh đã biến mất ở F1 trở lại; xét cây hạt vàng là AA hay Aa bằng lai phân tích; tìm hạt vừa xanh vừa trơn từ giống vàng, trơn và xanh, nhăn; trồng một luống toàn hoa hồng (trội không hoàn toàn). Vườn tự do cho chọn cây và loại tính trạng. Màu và hình hạt là tính trạng của phôi (đời con) nên thấy ngay trong quả trên cây mẹ; màu hoa chỉ thấy khi cây con nở hoa. Hình không theo tỉ lệ, thời gian rút ngắn, mỗi quả vẽ 8 hạt (hoặc 4).",
     "learningGoals": [
-      "Viết được các loại giao tử của một kiểu gene và lập sơ đồ lai cho phép lai một cặp và hai cặp tính trạng.",
-      "Giải thích tỉ lệ 1 : 2 : 1 về kiểu gene và 3 : 1 về kiểu hình của phép lai Aa × Aa; tỉ lệ 1 : 1 của phép lai phân tích Aa × aa.",
-      "Giải thích tỉ lệ kiểu hình 9 : 3 : 3 : 1 của phép lai AaBb × AaBb bằng quy luật phân li độc lập.",
-      "Phân biệt trội hoàn toàn với trội không hoàn toàn (tỉ lệ kiểu hình 1 : 2 : 1).",
-      "Nhận ra tỉ lệ quan sát chỉ xấp xỉ tỉ lệ lí thuyết và càng gần lí thuyết khi số cá thể con càng lớn."
+      "Giải thích vì sao tính trạng lặn biến mất ở F1 rồi trở lại ở F2: cây F1 mang một allele lặn ẩn bên trong.",
+      "Viết được các loại giao tử của một kiểu gene và lập sơ đồ lai cho phép lai một cặp và hai cặp tính trạng; dùng sơ đồ để kiểm tra một giả thuyết với số liệu thật.",
+      "Giải thích tỉ lệ 1 : 2 : 1 về kiểu gene và 3 : 1 về kiểu hình của Aa × Aa; hiểu 3 : 1 là khả năng của từng hạt, nên hái ít thì lệch nhiều, hái nhiều thì thường sát.",
+      "Dùng lai phân tích để xét kiểu gene: một hạt con lặn đủ chứng minh Aa; toàn hạt con trội chỉ làm AA ngày càng đáng tin, với khả năng nhầm (1/2)ⁿ, chứ không chứng minh.",
+      "Giải thích tỉ lệ 9 : 3 : 3 : 1 của AaBb × AaBb và biến dị tổ hợp bằng sự phân li độc lập của hai cặp allele khi tạo giao tử.",
+      "Phân biệt trội hoàn toàn với trội không hoàn toàn (kiểu hình 1 : 2 : 1); phân biệt kiểu gene với kiểu hình; nhận ra trội không có nghĩa là nhiều hơn."
     ],
     "state": {
-      "genes": "Số cặp gene xét: 1 (A, a) hoặc 2 (A, a và B, b phân li độc lập)",
-      "incomplete": "true nếu allele A trội không hoàn toàn so với a (Aa có kiểu hình trung gian); gene B luôn trội hoàn toàn",
-      "motherA": "Kiểu gene của mẹ ở cặp gene A: \"AA\", \"Aa\" hoặc \"aa\"",
-      "motherB": "Kiểu gene của mẹ ở cặp gene B: \"BB\", \"Bb\" hoặc \"bb\"; chỉ có tác dụng khi genes = 2",
-      "fatherA": "Kiểu gene của bố ở cặp gene A: \"AA\", \"Aa\" hoặc \"aa\"",
-      "fatherB": "Kiểu gene của bố ở cặp gene B: \"BB\", \"Bb\" hoặc \"bb\"; chỉ có tác dụng khi genes = 2",
-      "batch": "Số cá thể con tạo ra mỗi lần bấm nút lai (10 đến 1000)",
-      "seed": "Hạt giống của bộ sinh số ngẫu nhiên (số nguyên không âm 32 bit); cùng seed, cùng bố mẹ thì đời con giống hệt nhau",
-      "bred": "Tổng số cá thể con đã tạo với seed hiện tại (0 đến 10000); kiểu gene của từng cá thể được tính lại từ seed"
+      "mission": "Việc đang làm: green (đem hạt xanh trở lại), mystery (cây 1 và cây 3 là AA hay Aa), combo (tìm hạt vừa xanh vừa trơn), pink (luống toàn hoa hồng), free (vườn tự do)",
+      "kind": "Loại tính trạng: color (màu hạt đậu, A vàng trội, a xanh), two (thêm hình hạt, B trơn trội, b nhăn), flower (màu hoa phấn, AA đỏ, Aa hồng, aa trắng)",
+      "round": "Cặp cây bí ẩn thứ mấy của việc mystery (0 đến 3)",
+      "plants": "Ba luống, mỗi luống null (trống) hoặc { g: kiểu gene thật; from: nguồn gốc P thuần chủng, F1, F2, con, ? cây bí ẩn; kids: số hạt con đã xem; test: số hạt con trong phép lai với cây aa; self: số hạt con do tự thụ phấn; hit: số hạt con màu xanh; verdict: kết luận đã chốt \"\", \"Aa\" hoặc \"AA\" (nghĩa là rất có thể AA) }. BÍ MẬT: g của cây có from là \"?\" là đáp án của việc mystery, gia sư không được nói; hãy hỏi học sinh đã có bằng chứng gì",
+      "father": "Luống lấy phấn (♂) đang chọn ở bảng điều khiển, 1 đến 3",
+      "mother": "Luống nhận phấn (♀) đang chọn ở bảng điều khiển, 1 đến 3; trùng với father là tự thụ phấn",
+      "cross": "Phép lai đang xem, null nếu chưa thụ phấn: { mother, father: luống của mẹ và bố, 0 nếu cây đã nhổ; gm, gf: kiểu gene thật của mẹ và bố (cũng là bí mật như g); self: tự thụ phấn; pm, pf: mẹ, bố thuần chủng; gen: đời con P, F1, F2 hoặc con; seed: hạt giống sinh số ngẫu nhiên; harvests: số hạt của từng lần hái; explained: sơ đồ của học sinh đã khớp }. Từng hạt con được tính lại từ seed",
+      "batch": "Số hạt của lần hái tới: 4, 40 hoặc 400",
+      "guess": "Học sinh đoán có bao nhiêu hạt thuộc loại bên trái (vàng; xanh, trơn; hoa hồng) trong batch hạt; -1 là chưa đoán",
+      "shown": "true khi khay đang bày hạt của lần hái cuối, false khi quả chưa mở",
+      "opened": "true nếu đã từng mở quả (sổ lai chỉ mở được sau đó)",
+      "seed": "Hạt giống ngẫu nhiên hiện tại (số nguyên 32 bit); mỗi lần thụ phấn chuyển sang hạt giống kế tiếp",
+      "book": "true khi sổ lai đang mở",
+      "page": "Trang sổ trên màn hình hẹp: square (sơ đồ lai) hoặc plot (các lần hái)",
+      "hm": "Kiểu gene của cây mẹ do học sinh đoán, ?? là cặp chưa đoán",
+      "hf": "Kiểu gene của cây bố do học sinh đoán, ?? là cặp chưa đoán",
+      "rows": "Giao tử của cây mẹ học sinh đã ghi vào sơ đồ, \"\" là ô trống",
+      "cols": "Giao tử của cây bố học sinh đã ghi vào sơ đồ, \"\" là ô trống",
+      "won": "true nếu đã xong việc đang làm",
+      "done": "Danh sách các việc đã xong"
     },
     "events": {
-      "breed": {
+      "pollinated": {
         "kind": "action",
-        "description": "Học sinh bấm nút lai tạo một đợt cá thể con",
+        "description": "Học sinh thụ phấn: kéo cọ từ hoa này sang hoa kia, hoặc trùm túi giấy để tự thụ phấn",
         "data": {
-          "count": "Số cá thể con của đợt lai"
+          "father": "Luống cho phấn (1 đến 3)",
+          "mother": "Luống nhận phấn (1 đến 3)",
+          "self": "1 nếu tự thụ phấn, 0 nếu lai hai cây"
         }
       },
-      "batch-result": {
-        "kind": "result",
-        "description": "Kết quả của một đợt lai: tỉ lệ kiểu hình trội quan sát được so với lí thuyết",
+      "seed-sown": {
+        "kind": "action",
+        "description": "Học sinh gieo một hạt trong khay vào luống",
         "data": {
-          "count": "Số cá thể con của đợt lai",
-          "observed": "Tỉ lệ cá thể của đợt này có kiểu hình trội ở mọi tính trạng đang xét (0 đến 1); khi trội không hoàn toàn thì chỉ tính kiểu gene AA",
-          "expected": "Tỉ lệ lí thuyết của kiểu hình đó (0 đến 1)",
-          "total": "Tổng số cá thể con đã tạo sau đợt này"
+          "bed": "Luống (1 đến 3)",
+          "trait": "Loại hạt theo thứ tự trong khay: màu hạt 1 vàng, 2 xanh; hai cặp 1 xanh trơn, 2 vàng trơn, 3 vàng nhăn, 4 xanh nhăn; hoa 1 hồng, 2 đỏ, 3 trắng"
         }
       },
-      "clear-offspring": {
+      "packet-sown": {
         "kind": "action",
-        "description": "Học sinh xoá các cá thể con đã tạo để lai lại với mẫu ngẫu nhiên mới",
+        "description": "Vườn tự do: học sinh đổi cây trong một luống",
+        "data": {
+          "bed": "Luống (1 đến 3)",
+          "empty": "1 nếu để trống luống"
+        }
+      },
+      "pair-changed": {
+        "kind": "action",
+        "description": "Học sinh xin một cặp cây bí ẩn khác",
         "data": {}
+      },
+      "book-opened": {
+        "kind": "action",
+        "description": "Học sinh mở sổ lai",
+        "data": {
+          "seeds": "Số hạt đã hái của phép lai đang xem"
+        }
+      },
+      "crop-opened": {
+        "kind": "result",
+        "description": "Một lần hái đã mở và đếm xong",
+        "data": {
+          "count": "Số hạt của lần hái",
+          "target": "Số hạt thuộc loại bên trái: hạt vàng, hạt xanh trơn hoặc cây hoa hồng",
+          "expected": "Tỉ lệ lí thuyết của loại đó (0 đến 1). Với cây bí ẩn, số này lộ đáp án: đừng đọc cho học sinh",
+          "guess": "Số học sinh đã đoán, -1 nếu không đoán",
+          "total": "Tổng số hạt đã hái của phép lai này"
+        }
+      },
+      "plant-judged": {
+        "kind": "result",
+        "description": "Học sinh trả lời một cây bí ẩn là Aa hay rất có thể AA; chỉ xét theo bằng chứng đã có, không theo kiểu gene thật",
+        "data": {
+          "bed": "Luống (1 hoặc 3)",
+          "answer": "1 là Aa, 2 là rất có thể AA",
+          "sound": "1 nếu bằng chứng đủ, 0 nếu chưa",
+          "seeds": "Số hạt con của cây đó đã xem"
+        }
+      },
+      "square-checked": {
+        "kind": "result",
+        "description": "Học sinh ghi xong mọi giao tử của sơ đồ lai và sơ đồ được so với hạt đã hái",
+        "data": {
+          "fits": "1 khớp, 0 chưa có hạt để so, -1 không khớp",
+          "seeds": "Số hạt đã hái của phép lai này"
+        }
+      },
+      "prediction-close": {
+        "kind": "goal",
+        "description": "Đoán sát ở lần hái đầu tiên của một cặp kiểu gene chưa từng xem: lệch không quá 1,5 độ lệch chuẩn (ít nhất 1 hạt), hoặc đúng hẳn khi đời con chỉ có một loại",
+        "data": {
+          "guess": "Số đã đoán",
+          "actual": "Số thật",
+          "count": "Số hạt của lần hái"
+        }
+      },
+      "green-returned": {
+        "kind": "goal",
+        "description": "Xong việc 1: có hạt xanh từ bố mẹ đều mọc từ hạt vàng",
+        "data": {
+          "green": "Số hạt xanh của lần hái",
+          "count": "Số hạt của lần hái"
+        }
+      },
+      "plants-identified": {
+        "kind": "goal",
+        "description": "Xong việc 2: cả hai cây bí ẩn đều có kết luận đủ bằng chứng (Aa khi đã thấy hạt con xanh; rất có thể AA khi khả năng một cây Aa cho toàn hạt vàng như vậy dưới 1 %)",
+        "data": {
+          "round": "Cặp cây thứ mấy (1 đến 4)"
+        }
+      },
+      "new-combination": {
+        "kind": "goal",
+        "description": "Xong việc 3: hái được hạt vừa xanh vừa trơn",
+        "data": {
+          "greenRound": "Số hạt xanh, trơn của lần hái",
+          "count": "Số hạt của lần hái"
+        }
+      },
+      "all-pink": {
+        "kind": "goal",
+        "description": "Xong việc 4: một luống từ 40 cây trở lên toàn hoa hồng",
+        "data": {
+          "count": "Số cây của lần trồng"
+        }
+      },
+      "square-explains": {
+        "kind": "goal",
+        "description": "Sơ đồ lai do học sinh tự ghi khớp với ít nhất 40 hạt đã hái (mỗi phép lai báo một lần)",
+        "data": {
+          "seeds": "Số hạt đã hái của phép lai này"
+        }
       }
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành vườn đậu trong tu viện: kéo cọ lấy phấn hoa này chấm sang hoa kia, trùm túi giấy để tự thụ phấn, đoán bằng chốt gỗ rồi mở quả, hạt lăn ra và tự xếp loại, kéo một hạt lên luống để gieo đời sau. Kiểu gene không hiện: học sinh chỉ thấy màu, tự đoán trong sổ lai, tự kéo giao tử vào bảng và được trả lời bằng chính số hạt đã hái. Hái 4, 40, 400 hạt để thấy may rủi; bốn khách bốn việc, có lai phân tích với kết luận chỉ dựa vào bằng chứng, biến dị tổ hợp và luống toàn hoa hồng. Bản cũ chỉ có các ô chọn kiểu gene, bảng Punnett điền sẵn và biểu đồ cột: đáp án hiện trước câu hỏi, không có mục đích, không đoán, không có gì để kéo. Tính trạng đổi từ màu hoa và chiều cao thân (thấy ở cây con) sang màu và hình hạt (thấy ngay trong quả); màu hoa giữ lại ở luống hoa phấn."
     },
     "url": "/lai-menden/1.0.0/index.html",
     "thumbnailUrl": "/lai-menden/1.0.0/thumb.png"
@@ -9712,45 +9944,116 @@
       6,
       6
     ],
-    "description": "Hình nhìn từ trên cực Bắc xuống cho thấy ánh sáng Mặt Trời, Trái Đất và Mặt Trăng trên quỹ đạo; bên cạnh là hình dạng Mặt Trăng nhìn từ Trái Đất (Bắc bán cầu). Kéo Mặt Trăng hoặc cho chạy theo ngày. Góc θ = 360°·ngày/29,5 tính từ trăng mới; phần đĩa được chiếu sáng là (1 − cos θ)/2. Tám pha theo sách KHTN 6, mỗi pha ứng với 45°: không trăng, lưỡi liềm, bán nguyệt, khuyết đầu tháng, trăng tròn, khuyết, bán nguyệt, lưỡi liềm cuối tháng. Ngày âm lịch: mùng 1 lúc trăng mới, trăng tròn vào khoảng ngày 15. Trăng đầu tháng sáng ở bên phải, cuối tháng sáng ở bên trái. Kích thước và khoảng cách không theo tỉ lệ. Có chế độ câu hỏi: đặt Mặt Trăng để thấy pha được hỏi.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Khoa học tự nhiên",
+      "grade": 6,
+      "topic": "Trái Đất và bầu trời",
+      "content": "Chuyển động nhìn thấy của Mặt Trăng, các hình dạng nhìn thấy của Mặt Trăng",
+      "requirements": [
+        "Giải thích được các hình dạng nhìn thấy của Mặt Trăng bằng hình vẽ hoặc mô hình.",
+        "Liên hệ: phân biệt vật tự phát sáng (Mặt Trời, sao) với vật phản chiếu ánh sáng Mặt Trời (Mặt Trăng).",
+        "Mở rộng: bóng của Trái Đất gây ra nguyệt thực, không gây ra các pha của Mặt Trăng."
+      ],
+      "verified": false,
+      "note": "Chủ đề, nội dung và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Tên các pha (không trăng, lưỡi liềm, bán nguyệt, trăng khuyết, trăng tròn, đầu tháng và cuối tháng) cũng ghi theo trí nhớ về sách Khoa học tự nhiên 6; các bộ sách có thể gọi pha đầu tiên là trăng non, trăng mới, trăng mồng 1 hoặc không trăng. Nguyệt thực là phần mở rộng, có thể không nằm trong yêu cầu của lớp 6."
+    },
+    "description": "Học sinh vừa ở ngoài vũ trụ vừa ở trong sân nhà mình. Bên trái là hình nhìn từ phía trên cực Bắc: Mặt Trời, Trái Đất có ngôi nhà nhỏ, và Mặt Trăng mà học sinh kéo đi quanh quỹ đạo. Bên phải là bầu trời trên sân nhà (Bắc bán cầu, nhìn về hướng nam): trăng đổi hình ngay theo tay kéo, đứng ở phía tây lúc chập tối, trên cao lúc nửa đêm hay phía đông lúc gần sáng. Trước khi đưa Mặt Trăng tới chỗ có dấu ?, học sinh đoán hình trăng sẽ thấy. Tấm thẻ cho thấy Mặt Trăng luôn được chiếu sáng một nửa, chỉ phần sáng quay về phía ta thay đổi: k = (1 − cos θ)/2, với θ = 0 lúc không trăng. Tờ lịch trăng ghi lại tám hình đã gặp. Bốn nhiệm vụ: trăng tròn cho đêm Trung thu, đêm tối cho thuyền câu mực, tìm đêm chụp một tấm ảnh, và tìm một đêm bóng Trái Đất che được Mặt Trăng. Hai hiểu lầm được đem ra thử: bật bóng Trái Đất để thấy trăng bán nguyệt nằm ngoài bóng, và tắt thử Mặt Trời để thấy trăng không tự phát sáng. Kích thước và khoảng cách không theo tỉ lệ; đường chân trời, bóng Trái Đất dọc quỹ đạo và thời gian nguyệt thực được phóng to để dễ nhìn; giờ mọc, lặn là gần đúng (coi Mặt Trời mọc 6 giờ, lặn 18 giờ); trăng vẽ thẳng đứng, trong khi trăng thật nhìn từ Việt Nam thường nằm nghiêng. Vị trí mười hai kỳ trăng tròn so với bóng là của một năm minh họa, không phải lịch thật.",
     "learningGoals": [
-      "Giải thích được Mặt Trăng luôn được Mặt Trời chiếu sáng một nửa, nhưng phần nhìn thấy từ Trái Đất thay đổi theo vị trí của Mặt Trăng trên quỹ đạo.",
-      "Nêu được tên và thứ tự các pha của Mặt Trăng trong một tháng âm lịch (khoảng 29,5 ngày).",
-      "Nhận ra trăng mới vào đầu tháng âm lịch, trăng tròn vào khoảng giữa tháng; trăng đầu tháng sáng ở bên phải, cuối tháng sáng ở bên trái (khi quan sát ở Bắc bán cầu).",
-      "Xác định vị trí của Mặt Trăng so với Trái Đất và Mặt Trời ứng với một pha cho trước."
+      "Giải thích được Mặt Trăng luôn được Mặt Trời chiếu sáng một nửa, nhưng phần sáng nhìn thấy từ Trái Đất thay đổi theo vị trí của Mặt Trăng trên quỹ đạo.",
+      "Nêu được tên và thứ tự các pha của Mặt Trăng trong một tháng âm lịch (khoảng 29,5 ngày): không trăng khoảng mùng 1, bán nguyệt khoảng mùng 7–8 và ngày 22–23, trăng tròn khoảng ngày 15–16.",
+      "Nhận ra trăng đầu tháng sáng ở bên phải, cuối tháng sáng ở bên trái (khi quan sát ở Bắc bán cầu).",
+      "Xác định vị trí của Mặt Trăng so với Trái Đất và Mặt Trời ứng với một hình dạng cho trước.",
+      "Giải thích được các pha không phải do bóng Trái Đất: bóng chỉ che được Mặt Trăng lúc trăng tròn và hiếm khi trúng, khi đó là nguyệt thực.",
+      "Nêu được Mặt Trăng không tự phát sáng mà phản chiếu ánh sáng Mặt Trời, và luôn quay một mặt về phía Trái Đất."
     ],
     "state": {
-      "day": "Số ngày kể từ trăng mới (0 đến 29,5); góc θ = 360°·day/29,5",
-      "speed": "Tốc độ khi chạy (ngày/giây, 0,5 đến 5)",
-      "quiz": "true khi đang ở chế độ câu hỏi (tên pha bị ẩn cho đến khi trả lời đúng)",
-      "target": "Chỉ số pha được hỏi (0 đến 7): 0 không trăng, 1 lưỡi liềm đầu tháng, 2 bán nguyệt đầu tháng, 3 khuyết đầu tháng, 4 trăng tròn, 5 khuyết cuối tháng, 6 bán nguyệt cuối tháng, 7 lưỡi liềm cuối tháng",
-      "solved": "true khi học sinh đã đặt Mặt Trăng đúng pha được hỏi"
+      "day": "Số ngày kể từ lúc không trăng (0 đến 29,5); góc θ = 360°·day/29,5",
+      "speed": "Tốc độ khi cho chạy một tháng (ngày/giây, 1 đến 8)",
+      "quiz": "true khi đang chơi câu đoán: một chỗ trên quỹ đạo được đánh dấu ?",
+      "target": "Chỗ được đánh dấu ? (0 đến 7), cũng là chỉ số pha thấy được ở đó: 0 không trăng, 1 lưỡi liềm đầu tháng, 2 bán nguyệt đầu tháng, 3 khuyết đầu tháng, 4 trăng tròn, 5 khuyết cuối tháng, 6 bán nguyệt cuối tháng, 7 lưỡi liềm cuối tháng",
+      "solved": "true khi Mặt Trăng đã được đưa tới chỗ có dấu ?",
+      "guess": "Pha học sinh đoán sẽ thấy ở chỗ có dấu ?: none (chưa đoán) hoặc \"0\" đến \"7\" như state.target",
+      "mission": "Nhiệm vụ đang chọn: none, lantern (trăng tròn cho đêm Trung thu), boat (đêm không trăng cho thuyền câu mực), photo (trăng giống tấm ảnh), shadow (tìm đêm nguyệt thực)",
+      "photo": "Pha trong tấm ảnh của nhiệm vụ photo (1, 2, 3, 5, 6 hoặc 7)",
+      "shadow": "true khi đang hiện bóng Trái Đất và hình nhìn từ bên cạnh",
+      "month": "Kỳ trăng tròn đang xem trong thí nghiệm bóng Trái Đất (1 đến 12); kỳ 4 và 10 có nguyệt thực trong năm minh họa này",
+      "sun": "false khi học sinh tắt thử Mặt Trời (tưởng tượng)",
+      "seen": "Các hình trăng đã gặp trên tờ lịch, số 0 đến 255: cộng 2^i cho pha i",
+      "lantern": "Đèn lồng của bạn nhỏ: star (ông sao), carp (cá chép), paper (giấy xếp)"
     },
     "events": {
       "moon-placed": {
         "kind": "result",
-        "description": "Học sinh đặt Mặt Trăng tại một vị trí (thả tay khi kéo, hoặc thả thanh trượt ngày)",
+        "description": "Mặt Trăng dừng lại ở một vị trí do học sinh đưa tới (thả tay khi kéo, thả thanh trượt, chạm tờ lịch, xem câu đoán, dừng chạy)",
         "data": {
-          "day": "Số ngày kể từ trăng mới (ngày)",
+          "day": "Số ngày kể từ lúc không trăng (ngày)",
           "phase": "Chỉ số pha nhìn thấy (0 đến 7, như state.target)",
-          "lit": "Phần đĩa được chiếu sáng nhìn từ Trái Đất (0 đến 1)"
-        }
-      },
-      "phase-matched": {
-        "kind": "goal",
-        "description": "Ở chế độ câu hỏi, học sinh đặt Mặt Trăng đúng pha được hỏi",
-        "data": {
-          "target": "Chỉ số pha được hỏi (0 đến 7)",
-          "day": "Số ngày kể từ trăng mới khi trả lời đúng (ngày)"
+          "lit": "Phần đĩa trăng nhìn thấy được Mặt Trời chiếu (0 đến 1), chưa tính bóng Trái Đất lúc nguyệt thực; 0 khi Mặt Trời đang tắt"
         }
       },
       "new-question": {
         "kind": "action",
-        "description": "Học sinh bấm Câu hỏi mới",
+        "description": "Học sinh bấm Câu đoán khác",
         "data": {
-          "target": "Chỉ số pha mới được hỏi (0 đến 7)"
+          "target": "Chỗ mới được đánh dấu ? (0 đến 7)"
+        }
+      },
+      "guess-checked": {
+        "kind": "result",
+        "description": "Mặt Trăng tới chỗ có dấu ? sau khi học sinh đã đoán",
+        "data": {
+          "position": "Chỗ được hỏi, cũng là pha đúng (0 đến 7)",
+          "guess": "Pha học sinh đoán (0 đến 7)",
+          "correct": "1 đúng, 0 sai"
+        }
+      },
+      "prediction-correct": {
+        "kind": "goal",
+        "description": "Học sinh đoán đúng hình trăng khi chưa từng đưa Mặt Trăng qua chỗ được hỏi",
+        "data": {
+          "position": "Chỗ được hỏi (0 đến 7)"
+        }
+      },
+      "month-run": {
+        "kind": "action",
+        "description": "Học sinh cho Mặt Trăng tự đi hết một vòng",
+        "data": {
+          "speed": "Tốc độ (ngày/giây)"
+        }
+      },
+      "month-collected": {
+        "kind": "goal",
+        "description": "Tờ lịch đã đủ cả tám hình trăng (báo một lần)",
+        "data": {}
+      },
+      "photo-changed": {
+        "kind": "action",
+        "description": "Học sinh đổi sang tấm ảnh khác ở nhiệm vụ 3",
+        "data": {
+          "photo": "Pha trong tấm ảnh mới (1, 2, 3, 5, 6 hoặc 7)"
+        }
+      },
+      "full-moon-checked": {
+        "kind": "result",
+        "description": "Khi đang hiện bóng Trái Đất, học sinh xem trăng tròn của một kỳ (mỗi kỳ báo một lần)",
+        "data": {
+          "month": "Kỳ trăng tròn (1 đến 12)",
+          "latitude": "Mặt Trăng đi cao hơn (+) hay thấp hơn (−) tâm bóng bao nhiêu độ (°)",
+          "eclipse": "0 không chạm bóng, 1 bị che một phần, 2 lọt hẳn vào bóng"
+        }
+      },
+      "mission-done": {
+        "kind": "goal",
+        "description": "Học sinh hoàn thành nhiệm vụ đang chọn (mỗi nhiệm vụ báo một lần)",
+        "data": {
+          "mission": "1 trăng tròn đêm Trung thu, 2 đêm tối cho thuyền câu mực, 3 trăng giống tấm ảnh, 4 tìm được đêm nguyệt thực"
         }
       }
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành hai cảnh cắt giấy gắn với nhau: kéo Mặt Trăng quanh Trái Đất ngoài vũ trụ và thấy ngay trăng đổi hình trên sân nhà có mái ngói, cau, biển, thuyền câu và bạn nhỏ cầm đèn ông sao; ngôi nhà trên Trái Đất và tia nhìn cho biết ta đang nhìn từ đâu, lúc mấy giờ. Có câu đoán trước bằng hình, tờ lịch trăng ghi các hình đã gặp, bốn nhiệm vụ (Trung thu, thuyền câu mực, tấm ảnh, nguyệt thực), và hai phép thử cho hai hiểu lầm hay gặp: bật bóng Trái Đất, tắt Mặt Trời. Bản cũ chỉ là sơ đồ phẳng với tám chấm nhỏ cho sẵn đáp án, một đĩa trăng nhỏ và thanh trượt ngày: không có mục đích, không đoán trước, không nói tới bóng Trái Đất."
     },
     "url": "/pha-mat-trang/1.0.0/index.html",
     "thumbnailUrl": "/pha-mat-trang/1.0.0/thumb.png"
@@ -14386,41 +14689,147 @@
       11,
       12
     ],
-    "description": "Các viên bi rơi qua n hàng đinh; ở mỗi hàng viên bi rẽ phải với xác suất p rồi rơi vào ô ứng với số lần rẽ phải. Chọn số hàng đinh, xác suất p và thả 1, 10, 100 viên bi hoặc thả liên tục để so sánh biểu đồ tần suất thực nghiệm với phân phối nhị thức B(n; p), và so sánh trung bình, độ lệch chuẩn của mẫu với np và √(np(1 − p)).",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Toán",
+      "grade": 12,
+      "topic": "Thống kê và Xác suất",
+      "content": "Biến ngẫu nhiên rời rạc và các số đặc trưng; phân bố nhị thức (chuyên đề học tập Toán 12)",
+      "requirements": [
+        "Nhận biết được phân bố nhị thức và ý nghĩa của nó trong các phép thử lặp lại, độc lập.",
+        "Vận dụng được phân bố nhị thức để giải quyết một số bài toán đơn giản.",
+        "Nhận biết và tính được kì vọng, phương sai, độ lệch chuẩn của biến ngẫu nhiên rời rạc; nêu được ý nghĩa của kì vọng trong tình huống thực tế.",
+        "Liên hệ Toán 11: nhận biết biến cố độc lập và dùng công thức nhân xác suất cho các biến cố độc lập.",
+        "Liên hệ Toán 10: tổ hợp và nhị thức Newton (đếm số đường đi tới một ô)."
+      ],
+      "verified": false,
+      "note": "Viết theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc và sách giáo khoa; chưa gắn số bài. Theo trí nhớ, phân bố nhị thức nằm ở chuyên đề học tập lớp 12, không ở phần bắt buộc; phần bắt buộc lớp 11 chỉ có biến cố độc lập và quy tắc nhân. Chương trình 2018 dùng \"phân bố nhị thức\", tên mô phỏng giữ \"phân phối nhị thức\" như bản cũ: cần thống nhất cách gọi khi duyệt. Kí hiệu tổ hợp viết C với n ở dưới, k ở trên."
+    },
+    "description": "Quầy bảng đinh ở hội chợ, chú Tễu dẫn trò, bốn tấm vé là bốn trò. Vé 1: chọn một ô, tự tay kéo viên bi thả vào phễu rồi nhìn nó rẽ trái, rẽ phải ở từng chiếc đinh; đủ 5 lượt thì trả lời xem viên sau có \"nhớ\" viên trước không. Vé 2: đoán trước hình của đống bi rồi đổ 100 hoặc 1.000 viên; mỗi hạt trong ô là một viên bi thật, vạch vàng là số viên theo lí thuyết, bảng nhỏ ghi ô lệch nhiều nhất tính bằng số viên và bằng điểm phần trăm khi có 10, 100, 1.000 viên; dốc bi ra đổ mẻ khác thì hình cũ còn lại thành nét đứt. Vé 3: dẫn viên bi luồn qua bảng 2 đến 5 hàng đinh để tìm đủ mọi đường tới một ô, các đường xếp thành cột 1, 4, 6, 4, 1 và hiện thành tam giác Pascal. Vé 4: làm chủ quầy, đặt giải (bằng điểm) cho từng ô, xem vì sao 8 trong 9 ô có giải mà quầy vẫn lãi, rồi chỉnh cho công bằng. Kéo tay nắm hai bên để nghiêng bảng (đổi p từ 0,1 đến 0,9), thêm bớt hàng đinh (3 đến 12). Mô hình: ở mỗi hàng đinh viên bi rẽ phải với xác suất p, độc lập với các hàng khác và các viên khác; số của ô là số lần rẽ phải, nên X có phân phối nhị thức B(n; p). Đường viên bi đi trên màn hình chính là đường quyết định ô của nó. Độ nghiêng của bảng và nhịp rơi chỉ để minh họa.",
     "learningGoals": [
-      "Hiểu số lần rẽ phải của một viên bi là biến ngẫu nhiên có phân phối nhị thức: P(X = k) = C(n, k)·p^k·(1 − p)^(n − k).",
-      "So sánh tần suất thực nghiệm với xác suất lí thuyết và thấy chúng càng gần nhau khi số viên bi càng lớn.",
-      "Kiểm chứng kì vọng np và độ lệch chuẩn √(np(1 − p)) bằng trung bình và độ lệch chuẩn của mẫu.",
-      "Nhận xét hình dạng phân phối: đối xứng khi p = 0,5, lệch về một phía khi p khác 0,5."
+      "Giải thích được vì sao không đoán chắc được một viên bi, nhưng đoán được hình dạng của cả đống bi.",
+      "Hiểu số lần rẽ phải X sau n hàng đinh có phân phối nhị thức: P(X = k) = C(n, k)·p^k·(1 − p)^(n − k), trong đó C(n, k) là số đường tới ô k.",
+      "Giải thích ô giữa đông bi vì có nhiều đường dẫn tới, không phải vì viên bi \"thích\" ô đó.",
+      "Phân biệt tần suất và xác suất; thấy khi số bi tăng, độ lệch tính bằng số viên thường không giảm nhưng độ lệch so với tổng số bi giảm dần.",
+      "Nhận ra các lần thả độc lập: kết quả trước không làm thay đổi xác suất của lần sau.",
+      "Tính số điểm trả trung bình Σ P(X = k)·giải(k) và dùng nó để biết một trò chơi có công bằng không."
     ],
     "state": {
-      "rows": "Số hàng đinh n (1 đến 12), cũng là số phép thử của mỗi viên bi",
-      "p": "Xác suất viên bi rẽ phải ở mỗi hàng đinh (0 đến 1)",
-      "seed": "Trạng thái của bộ sinh số ngẫu nhiên (số nguyên không âm 32 bit); cùng seed thì các viên bi tiếp theo rơi giống hệt nhau",
-      "bins": "Mảng n + 1 số nguyên: bins[k] là số viên bi đã rẽ phải k lần (ô thứ k), tính cả viên đang rơi",
-      "pending": "Số viên bi còn chờ được thả trong đợt hiện tại",
-      "continuous": "true nếu đang thả liên tục",
-      "showTheory": "true nếu hiện đường phân phối nhị thức lí thuyết trên biểu đồ"
+      "task": "Trò đang chơi: luck (đoán một viên), law (đổ nghìn viên), paths (dò đường), stall (làm chủ quầy)",
+      "rows": "Số hàng đinh n (3 đến 12), cũng là số lần rẽ của mỗi viên bi",
+      "p": "Xác suất rẽ phải ở mỗi hàng đinh (0,1 đến 0,9, bước 0,05); bảng nghiêng theo p",
+      "seed": "Trạng thái của bộ sinh số ngẫu nhiên (số nguyên không âm 32 bit); cùng seed thì các viên bi tiếp theo rơi giống hệt nhau. Seed ban đầu được chọn để 9 viên có sẵn trông lộn xộn",
+      "bins": "Mảng n + 1 số nguyên: bins[k] là số viên bi rẽ phải k lần (ô k), tính cả viên đang rơi; tổng tối đa 10.000",
+      "again": "Mảng n + 1 số nguyên: again[k] là số viên vào ô k ngay sau một viên cũng vào ô k (để kiểm tra bi không có trí nhớ)",
+      "last": "Ô của viên bi gần nhất, −1 nếu chưa có",
+      "marks": "Các bản chụp bins khi tổng số bi vừa đạt 10, 100, 1.000 viên",
+      "prev": "bins của mẻ trước (từ 100 viên), vẽ bằng nét đứt để so sánh; mảng rỗng nếu chưa có",
+      "prevP": "Giá trị p của mẻ trước",
+      "pending": "Số viên bi còn chờ rơi; khi mở lại trạng thái đã lưu, chúng rơi ngay thành đúng những viên đáng lẽ học sinh sẽ thấy",
+      "pick": "Ô học sinh đang chọn (0 đến n), −1 nếu chưa chọn: ô đoán ở trò 1, ô đang xem ở trò 2, ô đang sửa giải ở trò 4",
+      "showTheory": "true nếu hiện vạch vàng: số viên theo lí thuyết ở từng ô",
+      "showPascal": "true nếu hiện số đường tới mỗi đinh (tam giác Pascal)",
+      "tries": "Các lượt đoán của trò 1 (tối đa 5), mỗi số = 100 × ô đã đoán + ô bi rơi vào",
+      "quiz": "Câu trả lời về viên tiếp theo: none, hot (dễ vào lại ô vừa rồi hơn), due (khó hơn), same (vẫn như cũ, đáp án đúng)",
+      "shapeGuess": "Dự đoán hình của đống bi: none, flat (bằng nhau), bell (hình chuông), random (mỗi lần một kiểu)",
+      "traceRows": "Số hàng đinh khi dò đường (2 đến 5)",
+      "target": "Ô cần tìm đủ đường (0 đến traceRows)",
+      "trace": "Đường đang đi dở: mảng 0 (rẽ trái) và 1 (rẽ phải)",
+      "found": "Các đường đã tìm được, mỗi đường là một số nhị phân: bit i bằng 1 nếu rẽ phải ở hàng i",
+      "pathGuess": "Số đường học sinh đoán, 0 nếu chưa đoán",
+      "prizes": "Mảng n + 1 số: giải của từng ô (0 đến 200 điểm, bước 5)",
+      "prize": "Giải của ô đang chọn, luôn bằng prizes[pick]",
+      "stallGuess": "Dự đoán khi đông khách: none, gain (quầy lãi), even (hòa), loss (quầy lỗ)",
+      "revealed": "true khi học sinh đã mời từ 100 khách, từ đó hiện số điểm trả trung bình theo lí thuyết",
+      "done": "4 giá trị true/false: nhiệm vụ của từng vé đã xong chưa",
+      "right": "4 giá trị true/false: lời đoán của từng vé đã từng đúng chưa (để chỉ báo một lần)"
     },
     "events": {
       "drop": {
         "kind": "action",
-        "description": "Học sinh bấm nút thả một đợt viên bi",
+        "description": "Học sinh thả một viên bi hoặc đổ một mẻ vào phễu",
         "data": {
-          "count": "Số viên bi của đợt thả (1, 10 hoặc 100)"
+          "count": "Số viên bi (1, 100, 1.000 hoặc ít hơn nếu các ô sắp đầy)",
+          "pick": "Ô đang chọn, −1 nếu chưa chọn"
+        }
+      },
+      "emptied": {
+        "kind": "action",
+        "description": "Học sinh dốc hết bi ra để đổ mẻ mới",
+        "data": {}
+      },
+      "path-traced": {
+        "kind": "action",
+        "description": "Học sinh dẫn viên bi đi hết một đường ở trò dò đường",
+        "data": {
+          "slot": "Ô tới được",
+          "fresh": "1 nếu là đường mới, 0 nếu đã đi rồi",
+          "foundInSlot": "Số đường khác nhau đã tìm được tới ô này"
+        }
+      },
+      "paths-filled": {
+        "kind": "action",
+        "description": "Sau khi tìm đủ đường tới một ô, học sinh cho hiện mọi đường còn lại",
+        "data": {
+          "paths": "Tổng số đường của bảng, bằng 2 mũ số hàng đinh"
+        }
+      },
+      "landed": {
+        "kind": "result",
+        "description": "Viên bi thả bằng tay đã vào ô",
+        "data": {
+          "slot": "Ô bi rơi vào, bằng số lần rẽ phải",
+          "pick": "Ô học sinh đã đoán, −1 nếu không đoán",
+          "hit": "1 nếu trúng, 0 nếu trượt"
+        }
+      },
+      "quiz-answered": {
+        "kind": "result",
+        "description": "Học sinh trả lời câu hỏi viên tiếp theo có phụ thuộc viên trước không",
+        "data": {
+          "correct": "1 nếu chọn \"vẫn như mọi lần\", 0 nếu chọn câu khác"
         }
       },
       "batch-done": {
         "kind": "result",
-        "description": "Một đợt thả (hoặc lần thả liên tục) vừa kết thúc, mọi viên bi đã vào ô; số liệu tính trên toàn bộ các viên bi đang có trong các ô",
+        "description": "Một mẻ đổ vừa kết thúc, mọi viên bi đã vào ô; số liệu tính trên toàn bộ bi đang có trong các ô",
         "data": {
-          "balls": "Tổng số viên bi N trong các ô",
+          "balls": "Tổng số viên bi N",
           "mean": "Trung bình mẫu của số lần rẽ phải (lần)",
           "sd": "Độ lệch chuẩn mẫu, chia cho N (lần)",
           "expectedMean": "Kì vọng lí thuyết np (lần)",
-          "expectedSd": "Độ lệch chuẩn lí thuyết √(np(1 − p)) (lần)"
+          "expectedSd": "Độ lệch chuẩn lí thuyết √(np(1 − p)) (lần)",
+          "maxGap": "Độ lệch giữa tần suất và xác suất ở ô lệch nhiều nhất (điểm phần trăm)"
+        }
+      },
+      "stall-result": {
+        "kind": "result",
+        "description": "Ở trò làm chủ quầy, một đợt khách vừa chơi xong",
+        "data": {
+          "guests": "Số khách đã chơi, bằng số bi trong các ô",
+          "profit": "Số điểm quầy lãi, âm nếu lỗ",
+          "averagePaid": "Số điểm đã trả trung bình cho mỗi khách",
+          "expectedPaid": "Số điểm trả trung bình theo lí thuyết Σ P(X = k)·giải(k)"
+        }
+      },
+      "prediction-correct": {
+        "kind": "goal",
+        "description": "Lời đoán trước của học sinh đúng với kết quả (mỗi vé báo một lần)",
+        "data": {
+          "task": "2 hình của đống bi, 3 số đường tới ô, 4 quầy lãi hay lỗ (xét khi đã có từ 1.000 khách)"
+        }
+      },
+      "mission-done": {
+        "kind": "goal",
+        "description": "Học sinh hoàn thành nhiệm vụ của một tấm vé (mỗi vé báo một lần)",
+        "data": {
+          "mission": "1 đoán đủ 5 viên và trả lời đúng câu về trí nhớ, 2 từ 500 viên và mọi ô lệch không quá 2 điểm phần trăm, 3 tìm đủ mọi đường tới một ô có từ 6 đường, 4 đặt giải công bằng (trung bình 10 ± 0,2 điểm, có giải từ 50 điểm) rồi mời từ 300 khách"
         }
       }
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành quầy bảng đinh ở hội chợ đêm có chú Tễu dẫn trò: kéo viên bi, bát hoặc xô thả vào phễu; nhìn từng viên nảy qua đinh, đường thấy được chính là đường quyết định ô; bi xếp thành đống thật trong ô. Có 4 vé với nhiệm vụ và lời đoán trước: đoán một viên và câu hỏi về trí nhớ của bi, đổ nghìn viên để tần suất tiến về xác suất, tự tay dò đủ các đường tới một ô, làm chủ quầy đặt giải công bằng. Nghiêng bảng bằng tay nắm để đổi p, thêm bớt hàng đinh. Bản cũ chỉ là tam giác chấm đinh và biểu đồ cột có sẵn 100 viên, bấm nút để thả, không có mục đích, không có dự đoán, không giải thích vì sao ô giữa cao."
     },
     "url": "/xac-suat-galton/1.0.0/index.html",
     "thumbnailUrl": "/xac-suat-galton/1.0.0/thumb.png"

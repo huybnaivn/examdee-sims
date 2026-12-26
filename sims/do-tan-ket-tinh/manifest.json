@@ -7,55 +7,165 @@
   "grades": [
     8
   ],
-  "description": "Đường độ tan theo nhiệt độ của KNO₃, NaCl, CuSO₄, KCl (g chất tan trong 100 g nước) và của khí O₂ (mg trong 100 g nước, trục riêng). Hòa tan một khối lượng chất rắn vào nước ở nhiệt độ t₁, rồi đưa dung dịch về nhiệt độ t₂: khi làm nguội, phần chất tan vượt quá độ tan ở t₂ kết tinh ở đáy cốc. Học sinh dự đoán khối lượng kết tinh rồi kiểm tra. Có thể bỏ mầm tinh thể để thấy dung dịch quá bão hòa. Quy ước: số liệu độ tan làm tròn, cách nhau 10 °C và nối thẳng giữa hai điểm; CuSO₄ tính theo muối khan, bỏ qua nước kết tinh; O₂ ở áp suất 1 atm.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Khoa học tự nhiên",
+    "grade": 8,
+    "topic": "Phản ứng hóa học",
+    "content": "Dung dịch, nồng độ dung dịch: dung dịch bão hòa, độ tan",
+    "requirements": [
+      "Nêu được dung dịch là hỗn hợp lỏng đồng nhất của các chất đã tan trong nhau.",
+      "Nêu được định nghĩa độ tan của một chất trong nước.",
+      "Tính được độ tan của một chất trong nước theo công thức."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Tính khối lượng kết tinh khi làm nguội, dung dịch quá bão hòa và mầm tinh thể là phần mở rộng, cần giáo viên xác nhận mức độ cho lớp 8."
+  },
+  "description": "Tiệm trồng tinh thể một tối mùa đông. Học sinh kéo thìa muối từ lọ vào cốc nước, kéo tay nắm trên nhiệt kế để đun hoặc làm nguội, khuấy bằng đũa thủy tinh, thêm nước hoặc quạt cho nước bay hơi, rồi xem tinh thể mọc trên ngôi sao giấy, chiếc lá hay sợi chỉ và kéo nó sang tủ kính để bày. Trên ô kính bên cạnh, chấm sáng là cốc của em (số gam đã tan trong 100 g nước), vòng tròn là lượng đã cho vào, khoảng cách giữa hai dấu là phần còn rắn. Đường độ tan lúc đầu bị ẩn, chỉ hiện ra ở những nhiệt độ mà dung dịch của em đã bão hòa. Bốn đơn hàng: tinh thể 40 g, chai dung dịch không rơi hạt nào, ba lọ muối mất nhãn, bể cá ngày nóng (O₂, trục riêng, mg trong 100 g nước). Khối lượng kết tinh = khối lượng đã tan − S(t) × khối lượng nước : 100. Quy ước: số liệu độ tan làm tròn, cách nhau 10 °C và nối thẳng; CuSO₄ tính theo muối khan (có ghi khối lượng CuSO₄·5H₂O thật để so sánh); coi như phần thừa bám hết lên vật treo khi nguội chậm và rơi thành hạt vụn khi ngâm nước đá; O₂ hòa tan từ không khí lấy bằng 0,21 lần độ tan ở 1 atm. Thời gian được tua nhanh và có ghi trên hình; tốc độ tan, tốc độ mọc và nhiệt độ cá ngáp chỉ để minh họa; hình không theo tỉ lệ.",
   "learningGoals": [
-    "Nêu được độ tan của một chất trong nước là số gam chất đó tan trong 100 g nước để tạo dung dịch bão hòa ở một nhiệt độ xác định.",
-    "Đọc đường độ tan: độ tan của phần lớn chất rắn tăng khi nhiệt độ tăng (KNO₃ tăng mạnh, NaCl hầu như không đổi), độ tan của chất khí giảm khi nhiệt độ tăng.",
-    "Phân biệt dung dịch chưa bão hòa, bão hòa và quá bão hòa.",
-    "Tính khối lượng chất kết tinh khi làm nguội: m kết tinh = m đã tan − S(t₂) · m nước / 100."
+    "Nêu được độ tan của một chất trong nước là số gam chất đó tan trong 100 g nước (không phải 100 g dung dịch) để tạo dung dịch bão hòa ở một nhiệt độ xác định.",
+    "Nhận ra dung dịch chưa bão hòa, bão hòa và quá bão hòa qua chất rắn còn lại và vị trí của chấm sáng so với đường độ tan.",
+    "Tính khối lượng chất kết tinh khi làm nguội: m kết tinh = m đã tan − S(t₂) · m nước / 100, và dùng nó để chọn lượng muối, lượng nước.",
+    "Phân biệt: khuấy và nghiền mịn làm tan nhanh hơn chứ không tan nhiều hơn; đun nóng làm đa số chất rắn tan nhanh hơn và nhiều hơn.",
+    "So sánh các chất: độ tan của KNO₃ tăng mạnh theo nhiệt độ, NaCl hầu như không đổi nên phải cho nước bay hơi mới thu được nhiều muối; độ tan của khí O₂ giảm khi nước ấm lên.",
+    "Giải thích được muối tan không biến mất: khối lượng cốc bằng khối lượng nước cộng khối lượng muối."
   ],
   "state": {
-    "solute": "Chất tan: KNO3, NaCl, CuSO4 hoặc KCl",
-    "water": "Khối lượng nước (g), 50–200",
-    "added": "Khối lượng chất tan cho vào (g), 0–250",
-    "t1": "Nhiệt độ lúc hòa tan t₁ (°C), 0–100",
-    "t2": "Nhiệt độ lúc sau t₂ (°C), 0–100; t₂ < t₁ là làm nguội",
-    "seed": "true: có mầm tinh thể, chất tan kết tinh ngay khi vượt quá độ tan; false: dung dịch có thể ở trạng thái quá bão hòa",
-    "showGas": "Hiện đường độ tan của khí O₂ (trục bên phải, mg/100 g nước)",
-    "guess": "Khối lượng kết tinh do học sinh dự đoán (g)",
-    "checked": "true: đã kiểm tra dự đoán, đáp án đang hiện; false: đáp án đang ẩn chờ dự đoán"
+    "mission": "Đơn hàng đang làm: free (tự do), star (tinh thể 40 g, lệch tối đa 3 g), clear (chai 60 g KNO₃ từ 60 °C xuống 20 °C không rơi hạt nào), jars (tìm trong ba lọ mất nhãn một muối cho tinh thể 50 g sau một lần làm nguội), fish (bể cá cần 0,9 mg O₂ trong 100 g nước)",
+    "solute": "Muối trong cốc khi không làm đơn 3: KNO3, NaCl, KCl hoặc CuSO4",
+    "jar": "Đơn 3: lọ mất nhãn đang dùng, A, B hoặc C",
+    "mixNo": "BÍ MẬT ở đơn 3 khi done.jars = false: cách xếp muối vào ba lọ (1–6). Gia sư không nói tên muối trong lọ trước khi học sinh làm xong",
+    "water": "Khối lượng nước trong cốc (g), 50–200",
+    "added": "Khối lượng muối đang có trong cốc, cả tan lẫn rắn (g), 0–250",
+    "dissolved": "Khối lượng muối đang tan (g)",
+    "grown": "Khối lượng tinh thể trên vật treo (g). Phần rắn dưới đáy = added − dissolved − grown",
+    "fine": "Phần hạt dưới đáy đã nhỏ mịn, 0–1 (hạt mịn tan nhanh hơn)",
+    "temp": "Nhiệt độ hiện tại của cốc (°C), 0–80",
+    "target": "Nhiệt độ học sinh muốn đạt (°C), 0–80, bước 10",
+    "cooling": "Cách làm nguội: slow (để nguội chậm, tinh thể mọc trên vật treo), fast (ngâm nước đá, rơi thành hạt vụn)",
+    "hang": "Vật treo trong cốc: star, leaf, thread, none",
+    "seed": "true: đã thả hạt mầm vào dung dịch quá bão hòa",
+    "spoon": "Cỡ thìa (g): 5, 10 hoặc 20",
+    "crushed": "true: các thìa muối tiếp theo được nghiền mịn",
+    "regrown": "true: tinh thể đang treo đã qua một lần đun lại (đơn 3 không nhận)",
+    "fell": "Đơn 2: true khi đã có hạt rơi ra kể từ lúc dung dịch còn nóng ở 60 °C trở lên",
+    "minutes": "Thời gian thí nghiệm đã trôi qua (phút, đã tua nhanh)",
+    "traced": "Các đoạn nhiệt độ [từ, đến] (°C) mà học sinh đã đưa dung dịch tới bão hòa, theo từng chất: KNO3, NaCl, KCl, CuSO4, lọ A, B, C và O2",
+    "showCurve": "true: hiện sẵn cả đường độ tan",
+    "tank": "Nhiệt độ bể cá (°C), 10–40",
+    "tankTarget": "Nhiệt độ bể cá muốn đạt (°C), bước 5",
+    "guess": "Dự đoán cho câu hỏi của đơn đang làm: none hoặc free: all, some, same; star: full, less; clear: stays, falls; jars: alike, differ; fish: more, same, less. Đáp án: same, less, falls, differ, more; đừng nói trước khi verdict khác none",
+    "verdict": "Kết quả dự đoán sau khi đã làm thử: none, right, wrong",
+    "shelf": "Tối đa 3 tinh thể đang bày: [{ solute, jar, shape, mass (g) }], cũ nhất đứng đầu. Khi jar khác rỗng, solute là BÍ MẬT cho tới khi xong đơn 3",
+    "done": "Các đơn đã xong: { star, clear, jars, fish }",
+    "told": "Các câu hỏi đã từng đoán đúng: { free, star, clear, jars, fish }"
   },
   "events": {
-    "cooled": {
-      "kind": "result",
-      "description": "Kết quả thí nghiệm sau khi học sinh chỉnh xong nhiệt độ (hoặc chất tan, lượng nước, lượng chất tan, mầm tinh thể)",
+    "salt-added": {
+      "kind": "action",
+      "description": "Học sinh thả một thìa muối vào cốc",
       "data": {
-        "dissolved": "Khối lượng chất tan còn trong dung dịch ở t₂ (g)",
-        "crystallised": "Khối lượng chất kết tinh khi đi từ t₁ đến t₂ (g)",
-        "dissolvedHot": "Khối lượng chất tan đã tan ở t₁ (g)",
-        "solubility": "Độ tan ở t₂ (g/100 g nước)",
-        "t1": "Nhiệt độ hòa tan (°C)",
-        "t2": "Nhiệt độ lúc sau (°C)",
+        "mass": "Khối lượng vừa cho vào (g)",
+        "added": "Tổng khối lượng muối trong cốc (g)",
+        "solute": "1 KNO3, 2 NaCl, 3 KCl, 4 CuSO4, 0 lọ mất nhãn",
+        "temp": "Nhiệt độ lúc đó (°C)"
+      }
+    },
+    "water-changed": {
+      "kind": "action",
+      "description": "Học sinh rót thêm nước hoặc quạt cho nước bay hơi trong cảnh (chỉnh ở bảng bên thì có sự kiện param)",
+      "data": {
+        "change": "Lượng nước thay đổi (g), âm là bay hơi",
+        "water": "Khối lượng nước sau đó (g)"
+      }
+    },
+    "stirred": {
+      "kind": "action",
+      "description": "Học sinh vừa khuấy xong một lượt",
+      "data": {
+        "seconds": "Thời gian khuấy trên màn hình (s)",
+        "dissolved": "Khối lượng đang tan (g)",
+        "solid": "Khối lượng còn rắn (g)"
+      }
+    },
+    "seed-dropped": {
+      "kind": "action",
+      "description": "Học sinh thả một hạt mầm vào dung dịch",
+      "data": {
+        "excess": "Phần muối tan vượt quá mức bão hòa lúc đó (g), 0 nếu chưa quá bão hòa"
+      }
+    },
+    "beaker-emptied": {
+      "kind": "action",
+      "description": "Học sinh đổ đi và làm cốc mới",
+      "data": {}
+    },
+    "settled": {
+      "kind": "result",
+      "description": "Cốc vừa đứng yên ở một trạng thái mới sau khi học sinh thay đổi nhiệt độ, muối, nước hoặc mầm",
+      "data": {
+        "temp": "Nhiệt độ (°C)",
         "water": "Khối lượng nước (g)",
-        "status": "Trạng thái dung dịch ở t₂: 0 chưa bão hòa, 1 bão hòa, 2 quá bão hòa"
+        "added": "Khối lượng muối trong cốc (g)",
+        "dissolved": "Khối lượng đang tan (g)",
+        "solid": "Khối lượng còn rắn, kể cả tinh thể (g)",
+        "solubility": "Độ tan ở nhiệt độ này (g/100 g nước)",
+        "status": "0 chưa bão hòa, 1 bão hòa, 2 quá bão hòa"
+      }
+    },
+    "harvested": {
+      "kind": "result",
+      "description": "Học sinh vớt tinh thể ra bày ở tủ kính",
+      "data": {
+        "mass": "Khối lượng tinh thể (g)",
+        "solute": "1 KNO3, 2 NaCl, 3 KCl, 4 CuSO4, 0 lọ mất nhãn chưa đạt đơn",
+        "left": "Khối lượng còn tan trong cốc (g)",
+        "temp": "Nhiệt độ lúc vớt (°C)",
+        "water": "Khối lượng nước (g)"
+      }
+    },
+    "tank-settled": {
+      "kind": "result",
+      "description": "Bể cá vừa đạt nhiệt độ học sinh chọn",
+      "data": {
+        "temp": "Nhiệt độ nước (°C)",
+        "oxygen": "O₂ hòa tan từ không khí (mg trong 100 g nước)"
       }
     },
     "prediction-checked": {
-      "kind": "action",
-      "description": "Học sinh bấm kiểm tra dự đoán khối lượng kết tinh",
+      "kind": "result",
+      "description": "Thí nghiệm vừa cho thấy đáp án của câu hỏi mà học sinh đã đoán",
       "data": {
-        "guess": "Khối lượng dự đoán (g)",
-        "crystallised": "Khối lượng kết tinh đúng (g)",
-        "error": "Sai lệch dự đoán − đúng (g)"
+        "question": "0 khuấy mạnh, 1 tinh thể từ 40 g muối, 2 để nguội chai 60 g, 3 ba lọ mất nhãn, 4 bể cá",
+        "correct": "1 đúng, 0 sai"
       }
     },
     "prediction-correct": {
       "kind": "goal",
-      "description": "Dự đoán khối lượng kết tinh đúng (sai lệch không quá 1 g hoặc 3 %), với lượng kết tinh lớn hơn 0",
+      "description": "Học sinh đoán đúng trước khi thấy kết quả (mỗi câu báo một lần)",
       "data": {
-        "guess": "Khối lượng dự đoán (g)",
-        "crystallised": "Khối lượng kết tinh đúng (g)"
+        "question": "Số câu hỏi như ở prediction-checked"
+      }
+    },
+    "curve-found": {
+      "kind": "goal",
+      "description": "Học sinh đã đưa dung dịch bão hòa đi suốt từ 20 °C đến 60 °C nên vẽ được đoạn đường độ tan đó (mỗi chất một lần)",
+      "data": {
+        "solute": "1 KNO3, 2 NaCl, 3 KCl, 4 CuSO4, 0 lọ mất nhãn",
+        "from": "Đầu đoạn đã tìm được (°C)",
+        "to": "Cuối đoạn đã tìm được (°C)"
+      }
+    },
+    "mission-done": {
+      "kind": "goal",
+      "description": "Học sinh hoàn thành đơn hàng đang làm (mỗi đơn báo một lần)",
+      "data": {
+        "mission": "1 tinh thể 40 g, 2 chai không rơi hạt nào, 3 lọ mất nhãn cho tinh thể 50 g, 4 bể cá đủ O₂"
       }
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành tiệm trồng tinh thể: kéo thìa muối, đũa khuấy, bình nước, quạt, hạt mầm vào cốc; kéo tay nắm nhiệt kế để đun hoặc làm nguội; tinh thể mọc dần trên ngôi sao, chiếc lá hay sợi chỉ (KNO₃ hình kim, NaCl hình khối, CuSO₄ xanh) rồi kéo sang tủ kính. Đường độ tan được giấu đi, học sinh tự tìm ra bằng chấm sáng là cốc của mình. Có 4 đơn hàng, mỗi đơn hỏi đoán trước một hiểu lầm hay gặp (khuấy mãi thì tan thêm, cho 40 g thì được tinh thể 40 g, chất nào nóng lên cũng tan thêm như nhau); dung dịch quá bão hòa chờ hạt mầm; cân cho thấy muối không biến mất. Bản cũ chỉ có đồ thị vẽ sẵn, cốc nhỏ với vài hình thoi và các thanh trượt t₁, t₂: không có việc để làm, không có mục đích, đường độ tan cho sẵn nên không có gì để tìm."
   }
 }
