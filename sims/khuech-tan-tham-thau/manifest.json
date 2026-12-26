@@ -8,64 +8,164 @@
     8,
     10
   ],
-  "description": "Hai thí nghiệm. (1) Hai ngăn dung dịch cách nhau bởi một màng: học sinh chọn màng thấm (cho cả nước và chất tan đi qua) hoặc màng bán thấm (chỉ cho nước đi qua) và số hạt chất tan mỗi bên. Các hạt chất tan chuyển động hỗn loạn; qua màng thấm, chất tan khuếch tán từ nơi nồng độ cao sang nơi nồng độ thấp cho đến khi nồng độ hai bên bằng nhau. Qua màng bán thấm, nước thẩm thấu sang bên có nồng độ chất tan cao hơn, làm mực chất lỏng bên đó dâng lên, đến khi áp suất của cột chất lỏng cao hơn cân bằng với chênh lệch nồng độ. Mô hình minh hoạ: mỗi ngăn ban đầu 10 mL, nồng độ C = số hạt / thể tích; dòng nước từ trái sang phải J = 0,15·[(C phải − C trái) − 0,2·(V phải − V trái)] mL/s. (2) Một tế bào (hồng cầu hoặc tế bào thực vật, nồng độ chất tan bên trong 0,9 %) đặt trong dung dịch có nồng độ tuỳ chọn: môi trường đẳng trương thì tế bào giữ nguyên; nhược trương thì nước đi vào, hồng cầu trương lên và vỡ khi thể tích đạt 1,8 lần ban đầu (nồng độ ngoài từ 0,5 % trở xuống), còn tế bào thực vật trương nước nhưng thành tế bào giữ cho không vỡ; ưu trương thì nước đi ra, hồng cầu teo lại, tế bào thực vật co nguyên sinh. Học sinh dự đoán kết quả trước khi chạy.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Khoa học tự nhiên",
+    "grade": 8,
+    "topic": "Sinh học cơ thể người: máu và môi trường trong cơ thể (liên hệ); Sinh học 10: trao đổi chất qua màng sinh chất",
+    "content": "Khuếch tán, thẩm thấu và sự trao đổi nước của tế bào",
+    "requirements": [
+      "Liên hệ Khoa học tự nhiên 8: nêu được khái niệm môi trường trong của cơ thể và ý nghĩa của việc giữ ổn định các chỉ số của máu, qua ví dụ nồng độ muối quanh hồng cầu.",
+      "Liên hệ Sinh học 10: phân biệt được các hình thức vận chuyển thụ động qua màng sinh chất (khuếch tán, thẩm thấu) và lấy được ví dụ.",
+      "Liên hệ Sinh học 10: giải thích được hiện tượng co và phản co nguyên sinh, tan bào khi tế bào ở trong các dung dịch có nồng độ khác nhau.",
+      "Vận dụng hiểu biết về sự vận chuyển các chất qua màng để giải thích một số hiện tượng thực tiễn (ngâm rau héo, trộn nộm ra nước, dùng nước muối sinh lí)."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc hay sách giáo khoa. Nội dung thẩm thấu, ưu trương, nhược trương, đẳng trương thuộc Sinh học 10 là chính; ở lớp 8 chỉ là phần liên hệ. Sự trao đổi nước ở tế bào cũng có thể được nhắc tới ở Khoa học tự nhiên 7 (trao đổi chất ở thực vật), cần đối chiếu. Không ghi số bài."
+  },
+  "description": "Học sinh chăm sóc các tế bào sống ở ba nơi. (1) Kính hiển vi: trên lam kính có một hồng cầu và một tế bào thực vật nằm chung trong một giọt nước bị đổ muối, cả hai đã mất nửa lượng nước. Kéo ống nhỏ giọt (nước cất, nước muối 0,9 %, bình tự pha 0 đến 3,5 %, nước muối 0,9 % giàu O₂) lên giọt nước để nhỏ; thước đo độ mặn so sánh nước ngoài với bên trong từng tế bào. Kính lúp cho thấy phân tử nước đi qua kênh màng theo cả hai chiều, số hạt vào và ra mỗi giây lấy đúng từ mô hình. Nhỏ quá nhiều nước cất thì hồng cầu vỡ, còn tế bào thực vật chỉ căng lên vì có thành. (2) Bếp: kéo bó rau héo vào chậu nước sạch, nước muối 0,9 % hoặc nước tự pha, xem tế bào lá và cả bó rau đổi theo. (3) Phòng bệnh: treo từng túi dịch cho chảy vào một ống máu mô phỏng (không phải người bệnh) để tìm loại dịch giữ hồng cầu nguyên vẹn, rồi trả lời vì sao không bao giờ được truyền nước cất; sim ghi rõ bác sĩ là người quyết định loại dịch. Quy tắc của mô hình: lượng nước V trong tế bào (1 = lúc khỏe) đổi theo dV/dt = 0,5·(c trong − c ngoài − P), c trong = 0,9/V, P = 8·(V − 1) là sức ép của thành khi V > 1 (hồng cầu không có P); hồng cầu vỡ khi V đạt 1,8, tức nước ngoài dưới khoảng 0,5 %, và không hồi phục; tế bào thực vật co nguyên sinh hồi phục được nếu có nước trở lại, nhưng chết nếu V dưới 0,4 liên tục 30 giây. Nước rời tế bào thì xuất hiện ở bên ngoài, tổng chất tan không đổi; giọt nước chứa tối đa 10 phần nước, phần thừa do giấy thấm hút. Mốc 0,9 % đẳng trương với hồng cầu và mốc vỡ gần 0,5 % là số liệu quen dùng; tốc độ, số hạt, độ cứng của thành và thời gian chịu khô là số minh họa. Diện tích tế bào vẽ theo lượng nước, các hình khác không theo tỉ lệ.",
   "learningGoals": [
-    "Phân biệt khuếch tán (chất tan đi từ nơi nồng độ cao đến nơi nồng độ thấp) với thẩm thấu (nước đi qua màng bán thấm sang nơi có nồng độ chất tan cao hơn).",
-    "Nhận ra khuếch tán qua màng thấm dừng lại khi nồng độ hai bên bằng nhau; các hạt vẫn chuyển động nhưng số hạt qua lại hai chiều như nhau.",
-    "Xác định môi trường đẳng trương, nhược trương, ưu trương so với tế bào và dự đoán chiều di chuyển của nước.",
-    "Giải thích vì sao hồng cầu vỡ trong nước cất còn tế bào thực vật thì không, và hiện tượng co nguyên sinh ở tế bào thực vật trong môi trường ưu trương."
+    "Mô tả được nước luôn đi qua màng theo cả hai chiều; khi cân bằng các phân tử không dừng lại mà số vào bằng số ra.",
+    "Dự đoán được chiều nước đi: từ bên có nồng độ chất tan thấp (nhiều nước tự do, thế nước cao) sang bên có nồng độ chất tan cao.",
+    "Phân biệt thẩm thấu của nước với khuếch tán của chất tan nhỏ như O₂; giải thích vì sao muối không qua được màng lại làm nước di chuyển.",
+    "Dùng đúng các từ ưu trương, đẳng trương, nhược trương để gọi dung dịch bên ngoài khi so với tế bào.",
+    "Giải thích được vì sao trong nước cất hồng cầu vỡ còn tế bào thực vật chỉ căng lên, và nhận ra hiện tượng co nguyên sinh, phản co nguyên sinh.",
+    "Vận dụng để cứu rau héo và giải thích vì sao không bao giờ được truyền nước cất vào máu."
   ],
   "state": {
-    "scene": "Thí nghiệm: membrane (hai dung dịch ngăn bởi một màng) hoặc cell (tế bào trong dung dịch)",
-    "membrane": "Loại màng: semi (bán thấm, chỉ cho nước qua) hoặc permeable (cho cả nước và chất tan qua)",
-    "left0": "Số hạt chất tan bên trái lúc đầu (0 đến 60)",
-    "right0": "Số hạt chất tan bên phải lúc đầu (0 đến 60)",
-    "cell": "Loại tế bào: rbc (hồng cầu) hoặc plant (tế bào thực vật)",
-    "outside": "Nồng độ chất tan của dung dịch bên ngoài tế bào (%, 0 đến 3); bên trong tế bào lúc đầu là 0,9 %",
-    "prediction": "Dự đoán của học sinh về tế bào: same (không đổi), swell (trương nước không vỡ), burst (trương rồi vỡ), shrink (mất nước, co lại); rỗng nếu chưa dự đoán",
-    "seed": "Hạt giống của bộ sinh số ngẫu nhiên (số nguyên 32 bit); mỗi lần bắt đầu lại, thí nghiệm màng chạy từ hạt giống này",
-    "rng": "Trạng thái hiện tại của bộ sinh số ngẫu nhiên (số nguyên 32 bit)",
-    "time": "Thời gian đã trôi qua trong thí nghiệm hiện tại (s)",
-    "nL": "Số hạt chất tan bên trái hiện tại",
-    "nR": "Số hạt chất tan bên phải hiện tại",
-    "vL": "Thể tích dung dịch bên trái (mL); tổng hai bên luôn là 20 mL",
-    "vR": "Thể tích dung dịch bên phải (mL)",
-    "equilibrium": "true khi thí nghiệm màng đã đạt cân bằng",
-    "eqTime": "Thời điểm đạt cân bằng (s), 0 nếu chưa đạt",
-    "volume": "Thể tích tế bào so với ban đầu (với tế bào thực vật là thể tích phần nguyên sinh chất); 1 là ban đầu",
-    "burst": "true nếu hồng cầu đã vỡ",
-    "cellDone": "true khi tế bào đã ổn định hoặc đã vỡ"
+    "place": "Nơi đang làm việc, cũng là nhiệm vụ: lab (1, kính hiển vi), kitchen (2, bếp), ward (3, phòng bệnh)",
+    "liquid": "Ống nhỏ giọt đang chọn trong bảng điều khiển: fresh (nước cất), iso (nước muối 0,9 %), mix (bình tự pha), gas (nước muối 0,9 % giàu O₂)",
+    "mix": "Độ mặn của bình, chậu và túi tự pha (%, 0 đến 3,5)",
+    "lens": "Kính lúp đang soi màng của: rbc (hồng cầu) hoặc plant (tế bào thực vật)",
+    "faces": "true thì vẽ gương mặt cho tế bào",
+    "guessFlow": "Dự đoán khi nhỏ nước cất vào giọt nước bị mặn: in (nước vào tế bào), out (ra khỏi tế bào), stay (đứng yên), none (chưa đoán)",
+    "guessBurst": "Dự đoán tế bào nào vỡ khi nhỏ mãi nước cất: rbc, plant, both, none (chưa đoán)",
+    "water": "Lượng nước của giọt nước trên lam kính (1 = nước trong một tế bào khỏe; tối đa khoảng 10)",
+    "salt": "Lượng muối trong giọt nước (% × phần nước); độ mặn bên ngoài = salt / water",
+    "gas": "Lượng O₂ hòa tan trong giọt nước (đơn vị tùy ý)",
+    "rbc": "Lượng nước trong hồng cầu so với lúc khỏe (1 = khỏe, 1,8 = vỡ)",
+    "rbcBurst": "true nếu hồng cầu trên lam kính đã vỡ",
+    "rbcGas": "Lượng O₂ trong hồng cầu (đơn vị tùy ý)",
+    "plant": "Lượng nước trong tế bào thực vật so với lúc khỏe; dưới 1 là co nguyên sinh, trên 1 là trương nước",
+    "plantDry": "Số giây tế bào thực vật đã ở mức quá khô (dưới 0,4); đủ 30 giây thì chết",
+    "plantDead": "true nếu tế bào thực vật trên lam kính đã chết",
+    "plantGas": "Lượng O₂ trong tế bào thực vật (đơn vị tùy ý)",
+    "basin": "Bó rau đang ở: board (thớt), fresh (chậu nước sạch), iso (chậu 0,9 %), mix (chậu tự pha)",
+    "leaf": "Lượng nước trong mỗi tế bào lá so với lúc khỏe",
+    "leafDry": "Số giây tế bào lá đã ở mức quá khô; đủ 30 giây thì chết",
+    "leafDead": "true nếu tế bào lá đã chết",
+    "bag": "Túi dịch đang treo: none, fresh (nước cất), iso (NaCl 0,9 %), mix (NaCl tự pha)",
+    "bagClock": "Thời gian từ lúc treo túi (s)",
+    "bagDrops": "Số giọt đã chảy vào ống máu mô phỏng (0 đến 20)",
+    "bloodWater": "Lượng nước quanh hồng cầu trong ống máu mô phỏng",
+    "bloodSalt": "Lượng muối quanh hồng cầu trong ống máu mô phỏng (% × phần nước)",
+    "blood": "Lượng nước trong mỗi hồng cầu của ống máu mô phỏng so với lúc khỏe",
+    "bloodBurst": "true nếu hồng cầu trong ống máu mô phỏng đã vỡ",
+    "resFresh": "Kết quả thử túi nước cất: none (chưa thử), ok (hồng cầu giữ nguyên), burst (vỡ), shrink (nhăn lại), swell (phồng lên)",
+    "resIso": "Kết quả thử túi NaCl 0,9 %, cùng quy ước",
+    "resMix": "Kết quả thử túi tự pha, cùng quy ước; xóa khi đổi độ mặn tự pha",
+    "why": "Câu trả lời vì sao không được truyền nước cất: none, burst (nước tràn vào làm hồng cầu vỡ, đúng), shrink (hồng cầu mất nước), food (không có chất dinh dưỡng)",
+    "knowHypo": "true khi học sinh đã thấy tác dụng của môi trường nhược trương, từ đó tên gọi hiện trên thước",
+    "knowIso": "true khi đã thấy tác dụng của môi trường đẳng trương",
+    "knowHyper": "true khi đã thấy tác dụng của môi trường ưu trương"
   },
   "events": {
-    "equilibrium": {
-      "kind": "result",
-      "description": "Thí nghiệm màng vừa đạt cân bằng: nước ngừng di chuyển và, với màng thấm, nồng độ hai bên xấp xỉ bằng nhau",
+    "dripped": {
+      "kind": "action",
+      "description": "Học sinh vừa nhỏ xong một lượt giọt lên lam kính",
       "data": {
-        "time": "Thời gian đến lúc cân bằng (s)",
-        "cLeft": "Nồng độ bên trái lúc cân bằng (hạt/mL)",
-        "cRight": "Nồng độ bên phải lúc cân bằng (hạt/mL)",
-        "vLeft": "Thể tích bên trái (mL)",
-        "vRight": "Thể tích bên phải (mL)"
+        "liquid": "1 nước cất, 2 nước muối 0,9 %, 3 bình tự pha, 4 nước muối giàu O₂",
+        "drops": "Số giọt trong lượt này",
+        "outside": "Độ mặn của giọt nước sau khi nhỏ (%)"
       }
     },
-    "cell-settled": {
-      "kind": "result",
-      "description": "Tế bào vừa ổn định (hoặc hồng cầu vừa vỡ) trong dung dịch đã chọn",
+    "new-sample": {
+      "kind": "action",
+      "description": "Học sinh lấy mẫu mới",
       "data": {
-        "time": "Thời gian đến lúc ổn định (s)",
-        "inside": "Nồng độ chất tan trong tế bào lúc cuối (%)",
-        "outside": "Nồng độ dung dịch bên ngoài (%)",
-        "volume": "Thể tích tế bào so với ban đầu",
-        "burst": "1 nếu hồng cầu vỡ, 0 nếu không"
+        "place": "1 lam kính, 2 bó rau",
+        "salty": "1 nếu là mẫu bị đổ muối, 0 nếu không"
+      }
+    },
+    "vegetable-moved": {
+      "kind": "action",
+      "description": "Học sinh chuyển bó rau sang chỗ khác",
+      "data": {
+        "basin": "0 thớt, 1 nước sạch, 2 nước muối 0,9 %, 3 nước tự pha",
+        "outside": "Độ mặn quanh rau (%), −1 nếu ở trên thớt"
+      }
+    },
+    "bag-hung": {
+      "kind": "action",
+      "description": "Học sinh treo một túi dịch để thử trên ống máu mô phỏng",
+      "data": {
+        "bag": "1 nước cất, 2 NaCl 0,9 %, 3 NaCl tự pha",
+        "concentration": "Nồng độ của túi (%)"
+      }
+    },
+    "cells-settled": {
+      "kind": "result",
+      "description": "Hai tế bào trên lam kính vừa ổn định sau lượt nhỏ gần nhất",
+      "data": {
+        "outside": "Độ mặn bên ngoài (%)",
+        "blood": "Lượng nước trong hồng cầu so với lúc khỏe, 0 nếu đã vỡ",
+        "plant": "Lượng nước trong tế bào thực vật so với lúc khỏe",
+        "burst": "1 nếu hồng cầu đã vỡ",
+        "dead": "1 nếu tế bào thực vật đã chết"
+      }
+    },
+    "oxygen-even": {
+      "kind": "result",
+      "description": "O₂ đã khuếch tán đều giữa trong và ngoài tế bào",
+      "data": {
+        "outside": "Nồng độ O₂ bên ngoài (đơn vị tùy ý)",
+        "blood": "Nồng độ O₂ trong hồng cầu, 0 nếu đã vỡ",
+        "plant": "Nồng độ O₂ trong tế bào thực vật"
+      }
+    },
+    "vegetable-settled": {
+      "kind": "result",
+      "description": "Tế bào lá vừa ổn định trong chậu đã chọn",
+      "data": {
+        "outside": "Độ mặn quanh rau (%)",
+        "volume": "Lượng nước trong tế bào lá so với lúc khỏe",
+        "firmness": "Độ căng cứng từ 0 (mềm) đến 1 (cứng nhất trong nước sạch)"
+      }
+    },
+    "bag-tested": {
+      "kind": "result",
+      "description": "Thử xong một túi dịch trên ống máu mô phỏng",
+      "data": {
+        "concentration": "Nồng độ của túi (%)",
+        "volume": "Lượng nước trong hồng cầu so với lúc khỏe, 0 nếu đã vỡ",
+        "burst": "1 nếu hồng cầu vỡ"
+      }
+    },
+    "answered": {
+      "kind": "result",
+      "description": "Học sinh trả lời vì sao không được truyền nước cất",
+      "data": {
+        "answer": "1 nước tràn vào làm hồng cầu vỡ, 2 hồng cầu mất nước, 3 không có chất dinh dưỡng, 0 bỏ câu trả lời",
+        "correct": "1 đúng, 0 sai"
       }
     },
     "prediction-correct": {
       "kind": "goal",
-      "description": "Dự đoán của học sinh về tế bào trùng với kết quả thí nghiệm",
+      "description": "Học sinh đoán đúng trước khi thử (mỗi câu báo một lần)",
       "data": {
-        "outside": "Nồng độ dung dịch bên ngoài (%)",
-        "plant": "1 nếu là tế bào thực vật, 0 nếu là hồng cầu"
+        "question": "1 nước đi đâu khi nhỏ nước cất, 2 tế bào nào vỡ khi nhỏ mãi nước cất"
+      }
+    },
+    "mission-done": {
+      "kind": "goal",
+      "description": "Học sinh hoàn thành một nhiệm vụ (mỗi nhiệm vụ báo một lần)",
+      "data": {
+        "mission": "1 đưa cả hai tế bào trở lại cỡ khỏe mà không vỡ, 2 làm bó rau héo cứng lại, 3 tìm được túi an toàn và giải thích vì sao không truyền nước cất"
       }
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành ba nơi chăm sóc tế bào dùng chung một mô hình: lam kính với hồng cầu và tế bào thực vật (kéo ống nhỏ giọt, thước độ mặn, kính lúp soi kênh nước với số hạt vào ra đúng theo mô hình), bếp với bó rau héo và ba chậu nước, phòng bệnh với ba túi dịch thử trên ống máu mô phỏng. Có hai câu đoán trước, ba nhiệm vụ, bình tự pha chỉnh được độ mặn, tên gọi ưu trương, nhược trương, đẳng trương chỉ hiện sau khi đã thấy tác dụng; thêm quy tắc co nguyên sinh hồi phục được nếu kịp, bảo toàn nước và muối, O₂ khuếch tán qua màng. Bản cũ là một hộp chữ nhật với chấm cam và một tế bào đứng yên chờ bấm nút Chạy: không kéo được gì, không có mục đích, nước chỉ hiện bằng mũi tên một chiều nên dễ hiểu lầm rằng khi cân bằng thì nước đứng yên. Thí nghiệm hai ngăn có màng và cột nước của bản cũ đã bỏ, thay bằng tế bào thật."
   }
 }
