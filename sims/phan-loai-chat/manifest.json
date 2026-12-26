@@ -9,48 +9,119 @@
     7,
     8
   ],
-  "description": "Quan sát hình vẽ các hạt (nguyên tử, phân tử, ion) của tám mẫu chất quen thuộc như khí oxygen, sắt, nước cất, muối ăn, không khí, nước muối, cát lẫn bột sắt, nước lẫn cát, rồi kéo từng mẫu vào sơ đồ phân loại: chất tinh khiết (đơn chất, hợp chất) hoặc hỗn hợp (đồng nhất, không đồng nhất).",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Khoa học tự nhiên",
+    "grade": 6,
+    "topic": "Chất tinh khiết, hỗn hợp, dung dịch",
+    "content": "Phân biệt chất tinh khiết với hỗn hợp; hỗn hợp đồng nhất và không đồng nhất; đơn chất và hợp chất",
+    "requirements": [
+      "Nêu được khái niệm hỗn hợp, chất tinh khiết.",
+      "Phân biệt được hỗn hợp đồng nhất, hỗn hợp không đồng nhất.",
+      "Liên hệ Khoa học tự nhiên 7: nêu được khái niệm phân tử, đơn chất, hợp chất; đưa ra được một số ví dụ về đơn chất và hợp chất.",
+      "Liên hệ Khoa học tự nhiên 8: chỉ ra được sự sắp xếp khác nhau của các nguyên tử trong chất đầu và sản phẩm của phản ứng hoá học."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Chuyến 1 và 2 hợp lớp 6; chuyến 3 và 5 cần kiến thức nguyên tử, nguyên tố của lớp 7; chuyến 4 hợp lớp 7–8. Kí hiệu ion Na⁺, Cl⁻, Ca²⁺, HCO₃⁻ đi trước chương trình lớp 6, giáo viên có thể chỉ gọi là hạt muối, hạt khoáng. Sữa được xếp là nhũ tương, hỗn hợp không đồng nhất, cần đối chiếu cách viết trong sách đang dùng."
+  },
+  "description": "Quầy hải quan ở sân bay, nơi thanh tra Mực (một chú chó) kiểm tra xem mỗi món hàng thật ra LÀ gì. Học sinh kéo đồ vật quen thuộc từ băng chuyền lên bàn soi, đọc lời khai của chủ hàng (nhiều lời khai là hiểu lầm hay gặp, như \"nước thiên nhiên trong vắt thì tinh khiết\", \"có cả H lẫn O nên nước đá là hỗn hợp\") và đoán tin hay không tin. Sau đó đẩy cần kính để phóng từ vật tới hạt, kéo trong kính để dời chỗ soi, chạm vào một hạt để biết tên, thử nhiệt hoặc thử nam châm, rồi kéo món đó vào ngăn. Xếp nhầm thì món đó nằm lại với dấu ? và Mực giải thích bằng chính các hạt trong kính; học sinh kéo sang ngăn khác để sửa. Có 5 chuyến hàng, mỗi chuyến thêm một ý mới: (1) chất tinh khiết hay hỗn hợp; (2) hỗn hợp đồng nhất hay không; (3) đơn chất kim loại, đơn chất phi kim hay hợp chất; (4) vụ án sắt và lưu huỳnh: trộn thì nam châm vẫn hút được sắt, nung xong thành iron(II) sulfide thì không, dù vẫn đúng 192 nguyên tử Fe và 192 nguyên tử S; (5) xưởng pha khí: tự mở vòi N₂, O₂, CO₂ để pha một bình đơn chất, một bình hợp chất và một hỗn hợp chỉ gồm đơn chất. Đường nhiệt độ dùng số liệu ở 1 atm: nước cất sôi ở 100 °C và đứng yên, nước biển (35 g muối trong 1 kg) sôi từ khoảng 100,6 °C và tăng dần, đồng thau 70/30 nóng chảy từ 915 đến 955 °C, không khí hoá lỏng sôi từ khoảng −194 °C và ấm dần. Nước khoáng được nói thật là nhiệt kế này không phân biệt được, phải cô cạn mới thấy cặn. Quy ước: màu và cỡ nguyên tử không theo tỉ lệ; hạt đường và chất béo vẽ gọn; muối, chất khoáng, đường hoà tan vẽ nhiều hơn thật; không khí khô vẽ đúng 78 N₂, 21 O₂, 1 Ar trong 100 hạt; thời gian đun tua nhanh.",
   "learningGoals": [
-    "Phân biệt chất tinh khiết với hỗn hợp dựa vào số loại chất có trong mẫu.",
-    "Phân biệt đơn chất (một nguyên tố) với hợp chất (nhiều nguyên tố liên kết theo tỉ lệ xác định).",
-    "Phân biệt hỗn hợp đồng nhất với hỗn hợp không đồng nhất qua cách các hạt phân bố trong mẫu."
+    "Phân biệt chất tinh khiết với hỗn hợp bằng số chất có trong mẫu, không dựa vào vẻ ngoài trong, sạch hay đều màu.",
+    "Phân biệt hỗn hợp đồng nhất với không đồng nhất bằng cách so sánh các chỗ khác nhau trong mẫu.",
+    "Phân biệt đơn chất với hợp chất bằng số nguyên tố, và giải thích vì sao hợp chất vẫn là một chất tinh khiết.",
+    "Dùng nhiệt độ sôi, nhiệt độ nóng chảy để nhận ra hỗn hợp: chất tinh khiết giữ một nhiệt độ, hỗn hợp thường thì không; biết khi nào phép thử này chưa đủ.",
+    "Giải thích được trộn lẫn khác phản ứng hoá học ở chỗ nào qua ví dụ sắt và lưu huỳnh."
   ],
   "state": {
-    "sel": "Mẫu đang được phóng to: oxygen, sat, nuoc, muoi, khongkhi, nuocmuoi, catsat, nuoccat",
-    "bin": "Nhóm đang chọn cho nút xếp bằng bàn phím: don-chat, hop-chat, dong-nhat, khong-dong-nhat",
-    "at_oxygen": "Nhóm học sinh đã xếp mẫu khí oxygen vào (chuỗi rỗng nếu chưa xếp)",
-    "at_sat": "Nhóm học sinh đã xếp mẫu sắt vào (chuỗi rỗng nếu chưa xếp)",
-    "at_nuoc": "Nhóm học sinh đã xếp mẫu nước cất vào (chuỗi rỗng nếu chưa xếp)",
-    "at_muoi": "Nhóm học sinh đã xếp mẫu muối ăn vào (chuỗi rỗng nếu chưa xếp)",
-    "at_khongkhi": "Nhóm học sinh đã xếp mẫu không khí vào (chuỗi rỗng nếu chưa xếp)",
-    "at_nuocmuoi": "Nhóm học sinh đã xếp mẫu nước muối vào (chuỗi rỗng nếu chưa xếp)",
-    "at_catsat": "Nhóm học sinh đã xếp mẫu cát lẫn bột sắt vào (chuỗi rỗng nếu chưa xếp)",
-    "at_nuoccat": "Nhóm học sinh đã xếp mẫu nước lẫn cát vào (chuỗi rỗng nếu chưa xếp)"
+    "stage": "Chuyến hàng đang làm (1–5): 1 = một chất hay nhiều chất, 2 = đồng nhất hay không, 3 = đơn chất hay hợp chất, 4 = vụ án sắt và lưu huỳnh, 5 = xưởng pha khí",
+    "item": "Món đang ở trên bàn soi (mã như trong at), none = bàn trống, jar = bình khí tự pha ở chuyến 5",
+    "zoom": "Cần kính soi, 0 = mắt thường, 100 = tới hạt; từ 60 trở lên thì đọc được hạt",
+    "pan": "Chỗ đang soi trên mẫu, 0–100 (trái sang phải)",
+    "view": "Sổ ghi đang hiện: hat (các chất thấy trong kính), nhiet (đường nhiệt độ), nam-cham",
+    "at": "Món đã xếp vào ngăn nào, ví dụ {\"vang\": \"tinh-khiet\"}. Mã món: khongkhi, vang, dongthau, nuoc, nuockhoang, nuocbien, nuoccat (nước lẫn cát), sua, nuocduong, catsat, dong, oxygen, nuocda, dakho, muoi, duong, sat, luuhuynh, tron, nung. Mã ngăn: tinh-khiet, hon-hop, kim-loai, phi-kim, hop-chat, dong-nhat, khong-dong-nhat. Có thể là ngăn sai",
+    "believe": "Học sinh có tin lời khai của chủ hàng không, trả lời trước khi soi: yes hoặc no cho từng món",
+    "seen": "Các món đã soi tới hạt hoặc đã thử (sau đó không đoán lời khai được nữa)",
+    "miss": "Số lần xếp nhầm ngăn trong từng chuyến",
+    "burnt": "true khi đã nung hộp sắt trộn lưu huỳnh (chuyến 4)",
+    "cleared": "Các chuyến đã thông quan",
+    "n2": "Số lần mở vòi khí nitrogen vào bình tự pha (0–4, mỗi lần vẽ 3 phân tử)",
+    "o2": "Số lần mở vòi khí oxygen (0–4)",
+    "co2": "Số lần mở vòi khí carbon dioxide (0–4)",
+    "made": "Chuyến 5: thành phần [n2, o2, co2] của bình đã giao đúng cho từng ngăn (phi-kim, hop-chat, dong-nhat)",
+    "sky": "Cảnh ngoài cửa sổ: sang, chieu, dem; chỉ để trang trí",
+    "letters": "Có ghi kí hiệu nguyên tố lên nguyên tử không"
   },
   "events": {
+    "inspect": {
+      "kind": "action",
+      "description": "Học sinh đẩy kính tới mức nhìn thấy hạt của một món (mỗi lần đặt lên bàn báo một lần)",
+      "data": {
+        "item": "Món: 1 = lọ không khí, 2 = nhẫn vàng 9999, 3 = chìa khoá đồng thau, 4 = nước cất, 5 = nước khoáng, 6 = nước biển đã lọc, 7 = nước lẫn cát, 8 = cốc sữa, 9 = nước đường, 10 = cát lẫn bột sắt, 11 = cuộn dây đồng, 12 = bình khí oxygen, 13 = viên nước đá, 14 = đá khô, 15 = muối tinh khiết, 16 = đường tinh luyện, 17 = bột sắt, 18 = bột lưu huỳnh, 19 = sắt trộn lưu huỳnh, 20 = hộp đã nung, 21 = bình khí học sinh tự pha"
+      }
+    },
+    "claim": {
+      "kind": "action",
+      "description": "Học sinh cho biết có tin lời khai của chủ hàng không, trước khi soi; có thể đổi ý",
+      "data": {
+        "item": "Món (1–20, như ở inspect)",
+        "believe": "1 = tin, 0 = không tin"
+      }
+    },
+    "test": {
+      "kind": "action",
+      "description": "Học sinh thử một món bằng nhiệt hoặc nam châm; thử nhiệt món 19 lần đầu là nung sắt với lưu huỳnh",
+      "data": {
+        "item": "Món (1–20)",
+        "test": "1 = thử nhiệt, 2 = thử nam châm"
+      }
+    },
     "sort": {
       "kind": "action",
-      "description": "Học sinh xếp một mẫu vào một nhóm, đổi nhóm hoặc lấy mẫu ra khỏi nhóm",
+      "description": "Học sinh thả một món vào một ngăn",
       "data": {
-        "sample": "Số thứ tự mẫu (1 = khí oxygen, 2 = sắt, 3 = nước cất, 4 = muối ăn, 5 = không khí, 6 = nước muối, 7 = cát lẫn bột sắt, 8 = nước lẫn cát)",
-        "bin": "Nhóm được chọn (1 = đơn chất, 2 = hợp chất, 3 = hỗn hợp đồng nhất, 4 = hỗn hợp không đồng nhất, 0 = lấy ra khỏi nhóm)",
-        "correct": "1 nếu mẫu nằm đúng nhóm, 0 nếu sai hoặc đã lấy ra"
+        "item": "Món (1–21, như ở inspect)",
+        "bin": "Ngăn: 1 = chất tinh khiết, 2 = hỗn hợp, 3 = đơn chất kim loại, 4 = đơn chất phi kim, 5 = hợp chất, 6 = hỗn hợp đồng nhất, 7 = hỗn hợp không đồng nhất",
+        "correct": "1 nếu đúng ngăn (với món 21: đúng đơn hàng), 0 nếu chưa"
       }
     },
-    "all-sorted": {
+    "jar-emptied": {
+      "kind": "action",
+      "description": "Học sinh xả bình khí để pha lại",
+      "data": {}
+    },
+    "shipment-restarted": {
+      "kind": "action",
+      "description": "Học sinh làm lại chuyến đang làm từ đầu",
+      "data": {}
+    },
+    "shipment-sorted": {
       "kind": "result",
-      "description": "Cả tám mẫu đều đã được xếp vào nhóm; phát lại mỗi lần học sinh đổi nhóm một mẫu khi tất cả vẫn đang được xếp",
+      "description": "Mọi món của chuyến đều vừa nằm đúng ngăn; báo lại nếu học sinh lấy ra rồi xếp lại cho đủ",
       "data": {
-        "correct": "Số mẫu xếp đúng",
-        "total": "Tổng số mẫu"
+        "shipment": "Chuyến hàng: 1 = một chất hay nhiều chất, 2 = đồng nhất hay không, 3 = đơn chất hay hợp chất, 4 = vụ án sắt và lưu huỳnh, 5 = xưởng pha khí",
+        "items": "Số món (chuyến 5: số đơn hàng)",
+        "wrongDrops": "Số lần xếp nhầm trong chuyến này",
+        "claimsAnswered": "Số lời khai đã trả lời",
+        "claimsRight": "Số lời khai đoán trúng"
       }
     },
-    "all-correct": {
+    "shipment-cleared": {
       "kind": "goal",
-      "description": "Tất cả các mẫu đều được phân loại đúng",
+      "description": "Học sinh xếp đúng cả chuyến lần đầu tiên (mỗi chuyến báo một lần)",
       "data": {
-        "total": "Tổng số mẫu"
+        "shipment": "Chuyến hàng: 1 = một chất hay nhiều chất, 2 = đồng nhất hay không, 3 = đơn chất hay hợp chất, 4 = vụ án sắt và lưu huỳnh, 5 = xưởng pha khí"
+      }
+    },
+    "all-cleared": {
+      "kind": "goal",
+      "description": "Học sinh vừa hoàn thành chuyến cuối cùng trong cả 5 chuyến (báo một lần)",
+      "data": {
+        "shipments": "Tổng số chuyến"
       }
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành quầy hải quan sân bay: kéo đồ vật thật từ băng chuyền lên bàn soi, đẩy cần kính phóng từ vật tới hạt đang chuyển động, dời chỗ soi, thử nhiệt, thử nam châm, rồi kéo vào ngăn. Lời khai của chủ hàng là các hiểu lầm hay gặp để học sinh đoán trước khi soi. 5 chuyến hàng thêm dần từng khái niệm; xếp nhầm được giải thích bằng hạt và sửa lại được; có phần tự pha bình khí. Bản cũ chỉ có 8 nhãn chữ kéo vào 4 ô, một hình tròn hạt đứng yên, và chỉ chấm đúng sai khi đã xếp hết. Sửa một chỗ sai khoa học: bản cũ vẽ cát là các phân tử SiO₂ rời, thẳng hàng; nay vẽ là mạng Si và O nối liền."
   }
 }

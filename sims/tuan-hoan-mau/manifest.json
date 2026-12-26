@@ -8,57 +8,163 @@
     8,
     11
   ],
-  "description": "Sơ đồ tim bốn ngăn với các van tim hoạt động theo chu kì tim (pha co tâm nhĩ 0,1 s, pha co tâm thất 0,3 s, pha dãn chung 0,4 s khi nhịp tim 75 nhịp/phút; các pha giữ tỉ lệ này ở mọi nhịp tim). Máu giàu O₂ (đỏ) và nghèo O₂ (xanh) chảy qua vòng tuần hoàn nhỏ và vòng tuần hoàn lớn. Học sinh chỉnh nhịp tim, thể tích tâm thu và mức độ vận động để xem lưu lượng tim = nhịp tim × thể tích tâm thu và thời gian một chu kì tim = 60 / nhịp tim. Mô hình đơn giản, chỉ có tính minh hoạ: khi vận động ở mức e (0 đến 1), nhịp tim = f₀ + (190 − f₀)·e, thể tích tâm thu = V₀·(1 + 0,4·e); huyết áp trung bình = lưu lượng tim × sức cản, sức cản = R₀/(1 + 2e); hiệu số huyết áp tỉ lệ với thể tích tâm thu; R₀ và hệ số được chọn để lúc nghỉ (75 nhịp/phút, 70 mL) huyết áp khoảng 120/80 mmHg. Học sinh lần theo đường đi của một hồng cầu bằng cách chạm vào các chặng theo thứ tự.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Khoa học tự nhiên",
+    "grade": 8,
+    "topic": "Sinh học cơ thể người",
+    "content": "Máu và hệ tuần hoàn của cơ thể người",
+    "requirements": [
+      "Nêu được các cơ quan của hệ tuần hoàn, chức năng của mỗi cơ quan và sự phối hợp giữa chúng.",
+      "Nêu được một số bệnh về máu, tim mạch và cách phòng (sim chỉ chạm tới: động mạch bị hẹp, hiến máu).",
+      "Liên hệ Sinh học 11 (tuần hoàn ở động vật): trình bày được cấu tạo, hoạt động của tim, chu kì tim và hoạt động của hệ mạch.",
+      "Liên hệ Sinh học 11: mô tả được huyết áp, vận tốc máu và tổng tiết diện mạch thay đổi thế nào từ động mạch qua mao mạch tới tĩnh mạch."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018 (KHTN 8 và Sinh học 11), chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Nhiệm vụ 4 và công thức lưu lượng tim thiên về lớp 11; ở lớp 8 nên dừng ở nhiệm vụ 1, 2 và phần so sánh nhanh, chậm của nhiệm vụ 3."
+  },
+  "description": "Cơ thể là một thị trấn, mạch máu là kênh, học sinh là người giao hàng đi trên bè hồng cầu. Nhiệm vụ 1: đoán bè qua tim mấy lần trong một vòng, rồi kéo bè qua từng chặng để lấy O₂ ở phổi, giao cho cơ quan đang gọi và mang CO₂ về; thả sai chỗ thì bè quay lại kèm lí do (van một chiều, vách ngăn, bỏ sót chặng). Nhiệm vụ 2: tự bóp tâm nhĩ rồi tâm thất, đủ 5 nhịp đầy liên tiếp; so hai ống đo của hai nửa tim; cho tim bơm 1 phút để biết máu ở đâu ra. Nhiệm vụ 3: giữ nhịp tim cho Minh chạy đuổi xe buýt, bố vừa hiến máu, ông có động mạch bị hẹp. Nhiệm vụ 4 (lớp 11): kéo bè đo từ động mạch chủ tới tĩnh mạch chủ, đọc huyết áp, tốc độ và tổng tiết diện. Tim nhìn từ phía trước nên nửa phải của cơ thể ở bên trái màn hình; màu chỉ cho biết máu giàu O₂ (đỏ tươi) hay nghèo O₂ (đỏ thẫm). Mô hình đơn giản, số liệu trung bình của người lớn, đã làm tròn: lúc nghỉ 75 nhịp/phút × 70 mL = 5,25 L/phút, khoảng 120/80 mmHg, 5 L máu; một chu kì 0,8 s gồm nhĩ co 0,1 s, thất co 0,3 s, dãn chung 0,4 s, giữ tỉ lệ này ở mọi nhịp tim (thật ra khi tim đập nhanh, pha dãn ngắn lại nhiều hơn). Vận động ở mức e: nhịp tim cần = 75 + (190 − 75)·e, thể tích tâm thu = 70·(1 + 0,4·e). Các cơ quan mắc song song: huyết áp trung bình = lưu lượng tim / tổng độ dẫn; khi tim bơm thiếu, mạch ở cơ co bớt để giữ huyết áp. Chỗ hẹp có sức cản tỉ lệ nghịch với luỹ thừa bậc bốn của bán kính. Tốc độ máu = lưu lượng tim / tổng tiết diện. Hình vẽ, tốc độ hạt và độ cao hai đồ thị dưới của nhiệm vụ 4 không theo tỉ lệ. Không phải lời khuyên y tế.",
   "learningGoals": [
-    "Mô tả cấu tạo tim bốn ngăn và vai trò của van nhĩ – thất (van ba lá, van hai lá) và van động mạch giúp máu chảy theo một chiều.",
-    "Trình bày chu kì tim gồm pha co tâm nhĩ, pha co tâm thất và pha dãn chung; trạng thái đóng, mở của các van trong từng pha.",
-    "Trình bày đường đi của máu trong vòng tuần hoàn nhỏ và vòng tuần hoàn lớn.",
-    "Tính lưu lượng tim = nhịp tim × thể tích tâm thu và thời gian một chu kì tim = 60 / nhịp tim; giải thích vì sao khi vận động lưu lượng tim tăng."
+    "Kể được đường đi của máu theo đúng thứ tự và nêu được: trong một vòng, máu qua tim hai lần, nửa phải rồi nửa trái.",
+    "Phân biệt động mạch (đưa máu rời tim) và tĩnh mạch (đưa máu về tim) theo chiều đi, không theo màu máu; nêu được động mạch phổi mang máu nghèo O₂.",
+    "Giải thích được van tim và vách ngăn giữ cho máu chảy một chiều và không trộn lẫn; tâm nhĩ co trước, tâm thất co sau, hai bên co cùng lúc.",
+    "Nêu được hai nửa tim đẩy đi lượng máu bằng nhau dù thành tâm thất trái dày hơn, và máu được dùng lại chứ không tạo mới mỗi vòng.",
+    "Tính được lưu lượng tim = nhịp tim × thể tích tâm thu và thời gian một chu kì tim = 60 / nhịp tim; giải thích vì sao tim đập nhanh hơn khi chạy và sau khi hiến máu.",
+    "Lớp 11: mô tả được huyết áp giảm dần dọc hệ mạch, còn tốc độ máu chậm nhất ở mao mạch vì tổng tiết diện ở đó lớn nhất."
   ],
   "state": {
-    "restRate": "Nhịp tim lúc nghỉ f₀ (nhịp/phút, 50 đến 100)",
-    "restSV": "Thể tích tâm thu lúc nghỉ V₀ (mL, 50 đến 100)",
-    "exercise": "Mức độ vận động (%, 0 đến 100); làm tăng cả nhịp tim và thể tích tâm thu",
-    "slow": "true nếu chiếu chậm 4 lần",
+    "place": "Nhiệm vụ đang mở: ride (giao một vòng), pump (làm trái tim), day (một ngày của nhà Minh), river (đo dọc đường)",
+    "driver": "Tài xế trên bè: ti, na hoặc bo; chỉ để vẽ",
+    "organ": "Cơ quan đang gọi O₂ (0 = não, 1 = cơ bắp, 2 = ruột, 3 = thận, 4 = nơi khác)",
+    "traceStart": "Chặng xuất phát của chuyến này: 9 (tĩnh mạch chủ), hoặc −1 nếu bè chưa rời chỗ",
+    "traceLen": "Số chặng đã đi đúng thứ tự, kể cả chỗ xuất phát (0 đến 10). Thứ tự: 0 = tâm nhĩ phải, 1 = tâm thất phải, 2 = động mạch phổi, 3 = mao mạch phổi, 4 = tĩnh mạch phổi, 5 = tâm nhĩ trái, 6 = tâm thất trái, 7 = động mạch chủ, 8 = mao mạch các cơ quan, 9 = tĩnh mạch chủ",
+    "traceMistakes": "Số lần thả bè sai chỗ trong chuyến này",
+    "rounds": "Số chuyến đã giao xong",
+    "namedA": "true khi học sinh đã đi qua mạch A và biết tên động mạch phổi",
+    "namedB": "true khi học sinh đã đi qua mạch B và biết tên tĩnh mạch phổi",
+    "guessPass": "Đoán số lần qua tim trong một vòng: one, two, four (none = chưa đoán)",
+    "guessA": "Đoán mạch A là gì: artery (động mạch), vein (tĩnh mạch) (none = chưa đoán)",
+    "pick": "Ô chọn chặng bằng bàn phím; luôn trở về −1 sau khi chọn",
+    "guessHeart": "Đoán tim nằm ở đâu trong ngực: right, middle, left (none = chưa đoán)",
+    "guessSide": "Đoán bên nào đẩy nhiều máu hơn mỗi nhịp: right, same, left (none = chưa đoán)",
+    "beat": "Tim đang bóp tay ở pha nào: rest (dãn), atria (nhĩ co), vent (thất co)",
+    "beatT": "Thời gian đã trôi qua trong pha đang co (s)",
+    "fill": "Máu trong mỗi tâm thất (mL, 50 đến 120)",
+    "atr": "Máu trong mỗi tâm nhĩ (mL, 20 đến 70)",
+    "kicked": "true nếu tâm nhĩ đã co từ sau nhịp trước",
+    "streak": "Số nhịp đầy liên tiếp",
+    "beats": "Số nhịp đã bóp",
+    "pumped": "Tổng thể tích máu mỗi bên đã đẩy ra (mL)",
+    "lastStroke": "Thể tích máu mỗi bên đẩy ra ở nhịp gần nhất (mL)",
+    "guessBlood": "Đoán máu ở đâu ra: new (tim tạo máu mới), same (chính máu đó quay vòng) (none = chưa đoán)",
+    "minute": "true khi đã xem tim tự bơm trọn 1 phút",
+    "scene": "Cảnh ở nhiệm vụ 3: run (chạy đuổi xe buýt), give (hiến máu), narrow (động mạch bị hẹp)",
+    "guessRun": "Đoán nhịp tim khi chạy: faster, same, slower (none = chưa đoán)",
+    "guessGive": "Đoán nhịp tim sau khi hiến máu: faster, same, slower (none = chưa đoán)",
+    "guessNarrow": "Đoán tim đập nhanh hơn thì cơ chân đủ máu không: enough, short (none = chưa đoán)",
+    "doneRun": "true khi đã giữ đúng nhịp ở cảnh chạy",
+    "doneGive": "true khi đã giữ đúng nhịp ở cảnh hiến máu",
+    "doneNarrow": "true khi đã đưa đủ máu qua chỗ hẹp",
+    "rate": "Nhịp tim học sinh đang giữ ở nhiệm vụ 3 (nhịp/phút, 50 đến 200; hiến máu tối đa 120, mạch hẹp tối đa 110)",
+    "lumen": "Bán kính lòng mạch còn mở ở chỗ hẹp (%, 40 đến 100)",
+    "guessSlow": "Đoán máu chảy chậm nhất ở đâu: aorta, cap, cava (none = chưa đoán)",
+    "probe": "Vị trí bè đo từ động mạch chủ (0) tới cuối tĩnh mạch chủ (100), %",
+    "seen": "Các đoạn mạch đã đo, ghi thành bit (127 = đủ bảy đoạn)",
+    "whySlow": "Câu trả lời vì sao chậm nhất ở mao mạch: far (xa tim), tiny (mỗi mao mạch quá bé), area (tổng tiết diện lớn nhất), none = chưa trả lời",
     "t": "Thời gian đã trôi qua trong chu kì tim hiện tại (s)",
-    "flow": "Vị trí của các hồng cầu trên vòng tuần hoàn (0 đến 1), chỉ để vẽ",
-    "traceStart": "Chặng học sinh bắt đầu lần theo (0 = tâm nhĩ phải, 1 = tâm thất phải, 2 = động mạch phổi, 3 = mao mạch phổi, 4 = tĩnh mạch phổi, 5 = tâm nhĩ trái, 6 = tâm thất trái, 7 = động mạch chủ, 8 = mao mạch các cơ quan, 9 = tĩnh mạch chủ); −1 nếu chưa bắt đầu",
-    "traceLen": "Số chặng đã lần theo đúng thứ tự (0 đến 10)",
-    "traceMistakes": "Số lần chọn sai chặng trong lần theo hiện tại",
-    "pick": "Ô chọn chặng bằng bàn phím; luôn trở về −1 sau khi chọn"
+    "flow": "Vị trí của các hồng cầu trong kênh (0 đến 1), chỉ để vẽ"
   },
   "events": {
+    "trace-step": {
+      "kind": "action",
+      "description": "Học sinh thả bè (hoặc chọn trong bảng điều khiển) vào một chặng",
+      "data": {
+        "station": "Chặng được chọn (1 đến 10, theo thứ tự ở traceLen cộng 1)",
+        "correct": "1 nếu đúng chặng tiếp theo, 0 nếu sai"
+      }
+    },
+    "path-traced": {
+      "kind": "goal",
+      "description": "Bè đi trọn một vòng và giao xong một đơn; phát một lần cho mỗi chuyến",
+      "data": {
+        "mistakes": "Số lần thả sai trong chuyến"
+      }
+    },
+    "squeezed": {
+      "kind": "action",
+      "description": "Học sinh vừa bóp một phần của tim (chỉ phát khi tim co được)",
+      "data": {
+        "part": "1 = hai tâm nhĩ, 2 = hai tâm thất"
+      }
+    },
+    "beat": {
+      "kind": "result",
+      "description": "Một nhịp bóp tay vừa xong",
+      "data": {
+        "stroke": "Máu mỗi bên đẩy ra ở nhịp này (mL)",
+        "eachSide": "Tổng máu mỗi bên đã đẩy ra (mL)",
+        "streak": "Số nhịp đầy liên tiếp"
+      }
+    },
+    "minute-pumped": {
+      "kind": "result",
+      "description": "Tim vừa tự bơm trọn một phút lúc nghỉ",
+      "data": {
+        "eachSide": "Máu mỗi bên đẩy ra trong một phút (L)",
+        "blood": "Máu có trong cơ thể (L)",
+        "lap": "Thời gian trung bình để một hồng cầu đi hết một vòng (s)",
+        "beats": "Số nhịp"
+      }
+    },
     "cardiac-output": {
       "kind": "result",
-      "description": "Học sinh vừa chỉnh xong nhịp tim, thể tích tâm thu hoặc mức độ vận động",
+      "description": "Ở nhiệm vụ 3, học sinh vừa thả tay khỏi nhịp tim hoặc chỗ hẹp",
       "data": {
         "heartRate": "Nhịp tim (nhịp/phút)",
         "strokeVolume": "Thể tích tâm thu (mL)",
         "cardiacOutput": "Lưu lượng tim (L/phút)",
         "cycleDuration": "Thời gian một chu kì tim (s)",
-        "exercise": "Mức độ vận động (%)",
-        "meanPressure": "Huyết áp trung bình theo mô hình (mmHg)"
+        "need": "Lưu lượng cơ thể cần (L/phút)",
+        "meanPressure": "Huyết áp trung bình theo mô hình (mmHg)",
+        "lumen": "Bán kính lòng mạch còn mở (%), 100 nếu không bị hẹp"
       }
     },
-    "trace-step": {
-      "kind": "action",
-      "description": "Học sinh chạm (hoặc chọn) một chặng khi lần theo đường đi của hồng cầu",
-      "data": {
-        "station": "Chặng được chọn (1 đến 10, thứ tự như trong traceStart + 1)",
-        "correct": "1 nếu đúng chặng tiếp theo, 0 nếu sai"
-      }
-    },
-    "trace-cleared": {
-      "kind": "action",
-      "description": "Học sinh xoá đường đã lần theo để làm lại",
-      "data": {}
-    },
-    "path-traced": {
+    "day-solved": {
       "kind": "goal",
-      "description": "Học sinh lần theo đủ 10 chặng của một vòng tuần hoàn theo đúng thứ tự",
+      "description": "Học sinh giữ được nhịp tim hợp lí cho một cảnh; mỗi cảnh một lần",
       "data": {
-        "mistakes": "Số lần chọn sai trong lúc lần theo"
+        "scene": "1 = chạy đuổi xe buýt, 2 = hiến máu, 3 = động mạch bị hẹp",
+        "heartRate": "Nhịp tim (nhịp/phút)",
+        "cardiacOutput": "Lưu lượng tim (L/phút)"
+      }
+    },
+    "measured": {
+      "kind": "result",
+      "description": "Bè đo vừa đo xong một đoạn mạch lần đầu; số liệu lấy ở giữa đoạn",
+      "data": {
+        "vessel": "Đoạn mạch (1 = động mạch chủ, 2 = động mạch, 3 = tiểu động mạch, 4 = mao mạch, 5 = tiểu tĩnh mạch, 6 = tĩnh mạch, 7 = tĩnh mạch chủ)",
+        "pressure": "Huyết áp trung bình (mmHg)",
+        "speed": "Tốc độ máu (mm/giây)",
+        "area": "Tổng tiết diện (cm²)"
+      }
+    },
+    "prediction-correct": {
+      "kind": "goal",
+      "description": "Học sinh vừa thấy kết quả và điều đã đoán trước là đúng; mỗi câu một lần",
+      "data": {
+        "question": "1 = số lần qua tim, 2 = mạch A là gì, 3 = bên nào đẩy nhiều hơn, 4 = máu ở đâu ra, 5 = nhịp tim khi chạy, 6 = nhịp tim sau hiến máu, 7 = tim đập nhanh có bù được mạch hẹp không, 8 = chậm nhất ở đâu, 9 = tim nằm ở đâu"
+      }
+    },
+    "mission-done": {
+      "kind": "goal",
+      "description": "Học sinh hoàn thành một nhiệm vụ; mỗi nhiệm vụ một lần",
+      "data": {
+        "mission": "1 = giao một vòng, 2 = năm nhịp đầy liên tiếp, 3 = đủ ba cảnh trong ngày, 4 = đo đủ bảy đoạn và giải thích đúng"
       }
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành thị trấn giao hàng: kéo bè hồng cầu qua từng chặng để lấy O₂ ở phổi và giao cho cơ quan, thả sai thì nghe lí do; tự tay bóp tim trong tranh phóng to rồi cho tim bơm một phút; giữ nhịp tim cho ba người trong ba cảnh đời thường; kéo bè đo dọc hệ mạch. Mỗi nhiệm vụ đều hỏi đoán trước, có đích rõ và lời giải thích ngay trong hình; hai mạch nối tim với phổi mang tên đố cho tới khi học sinh tự đi qua. Bản cũ chỉ có ba thanh trượt bên một sơ đồ tự chạy và trò chạm chặng theo thứ tự: không có gì để đoán, không giải thích vì sao sai, không có tình huống thật. Sửa hai lỗi hình của bản cũ: động mạch chủ và van động mạch chủ vẽ đi ra từ đáy tâm thất trái (thật ra ở phía trên rồi vòng xuống), và máu nghèo O₂ tô xanh (giờ là đỏ thẫm)."
   }
 }

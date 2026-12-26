@@ -3842,7 +3842,7 @@
     "slug": "dien-tich-chu-vi",
     "version": "1.0.0",
     "status": "needs-rework",
-    "title": "Diện tích và chu vi hình chữ nhật",
+    "title": "Diện tích và chu vi",
     "subject": "math",
     "grades": [
       3,
@@ -3850,38 +3850,209 @@
       5,
       6
     ],
-    "description": "Một hình chữ nhật trên lưới ô vuông đơn vị (mỗi ô có cạnh 1 cm). Kéo góc hình hoặc dùng nút − + để đổi hai cạnh, đếm số ô vuông, xem diện tích S = a × b và chu vi P = (a + b) × 2. Phần thử thách yêu cầu tìm hình có diện tích cho trước với chu vi nhỏ nhất, hoặc chu vi cho trước với diện tích lớn nhất.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Toán",
+      "grade": 3,
+      "topic": "Hình học và đo lường",
+      "content": "Chu vi và diện tích của hình chữ nhật, hình vuông; hình ghép từ các hình chữ nhật",
+      "requirements": [
+        "Lớp 3: tính được chu vi của hình tam giác, hình tứ giác, hình chữ nhật, hình vuông khi biết độ dài các cạnh (sim chỉ có hình chữ nhật, hình vuông và hình ghép từ hình chữ nhật).",
+        "Lớp 3: làm quen với diện tích của một hình qua việc đếm ô vuông; tính được diện tích hình chữ nhật, hình vuông.",
+        "Lớp 4: dùng được mét vuông (m²) khi đo diện tích; giải quyết được vấn đề thực tiễn đơn giản về đo diện tích.",
+        "Lớp 5 và 6 (liên hệ): tính được chu vi và diện tích của một hình bằng cách chia thành các hình đã biết cách tính."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc, chưa gắn số bài của bộ sách nào. Cần kiểm tra: ở lớp 3 học sinh thường mới dùng cm², còn m² có thể đến lớp 4 mới học; sim dùng m và m² vì gắn với hàng rào thật. Việc so sánh các hình cùng chu vi hoặc cùng diện tích có thể nằm ngoài yêu cầu bắt buộc của lớp 3, nên coi là phần khám phá."
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại toàn bộ thành một nông trại nhìn từ trên cao. Học sinh kéo góc và cạnh hàng rào, thêm bớt từng ô cỏ, và làm chuồng theo ý con vật: thỏ có 16 m rào muốn nhiều cỏ nhất, vịt cần ao 12 m² với rào ngắn nhất, 18 chú gà cần mỗi chú 1 m rào mà cỏ vẫn 12 m² (buộc phải cắt góc). Mở đầu bằng trò đoán: cùng cắt 4 ô cỏ, rào có lúc như cũ, có lúc dài ra, có lúc ngắn đi. Ốc sên đi quanh rào đếm từng mét, từng ô cỏ sáng lên khi đếm, công thức hiện ra với số của chính học sinh. Thêm phần đo chuồng chữ L, T, U và bậc thang, trong đó mỗi đáp án sai là một lỗi quen thuộc được giải thích. Bản cũ chỉ có một hình chữ nhật trên lưới, công thức in sẵn ở trên, không có bối cảnh, không đoán trước, không có hình ghép."
+    },
+    "description": "Nông trại nhìn từ trên cao, mỗi ô vuông là 1 m². Hàng rào đi vòng quanh chuồng là chu vi (m), cỏ phủ bên trong là diện tích (m²). Học sinh đoán xem hàng rào thay đổi thế nào khi cắt hoặc lắp một mảnh cỏ, kéo góc và cạnh của rào, thêm bớt từng ô để làm chuồng theo ý thỏ, vịt và gà, rồi tính số mét rào và số mét vuông cỏ cho chuồng chữ nhật, chữ L, chữ T, chữ U và bậc thang. Ốc sên đi một vòng để đếm rào, các ô sáng lên lần lượt để đếm diện tích. Điều bất ngờ: diện tích và chu vi không đi cùng nhau, cái này tăng mà cái kia có thể giảm.",
     "learningGoals": [
-      "Hiểu diện tích hình chữ nhật là số ô vuông đơn vị phủ kín hình: S = a × b.",
-      "Tính chu vi hình chữ nhật: P = (a + b) × 2, và phân biệt chu vi với diện tích.",
+      "Phân biệt chu vi (độ dài đường viền, đo bằng m, cm) với diện tích (phần mặt bên trong, đo bằng m², cm²), kể cả khi hai số bằng nhau như ở hình vuông cạnh 4.",
+      "Hiểu diện tích hình chữ nhật là số ô vuông đơn vị phủ kín hình, đếm theo hàng: S = a × b.",
+      "Tính chu vi hình chữ nhật: P = (a + b) × 2, và chu vi hình ghép bằng cách cộng đủ mọi cạnh, kể cả cạnh không ghi số.",
+      "Tính diện tích hình chữ L, chữ T, chữ U bằng cách chia thành các hình chữ nhật.",
       "Nhận ra các hình chữ nhật cùng diện tích có thể có chu vi khác nhau; hình càng gần hình vuông thì chu vi càng nhỏ.",
-      "Nhận ra trong các hình chữ nhật cùng chu vi, hình vuông có diện tích lớn nhất."
+      "Nhận ra trong các hình chữ nhật cùng chu vi, hình vuông có diện tích lớn nhất.",
+      "Nhận ra cắt một góc thì diện tích giảm mà chu vi giữ nguyên; khoét vào giữa cạnh thì diện tích giảm mà chu vi lại tăng."
     ],
     "state": {
-      "a": "Độ dài cạnh ngang (cm, số nguyên từ 1 đến 12)",
-      "b": "Độ dài cạnh dọc (cm, số nguyên từ 1 đến 10)",
-      "challenge": "Thử thách đang chọn: \"free\" (tự do), \"a24\" và \"a36\" (diện tích 24 hoặc 36 cm², chu vi nhỏ nhất), \"p20\" và \"p22\" (chu vi 20 hoặc 22 cm, diện tích lớn nhất), \"a12p16\" (diện tích 12 cm² và chu vi 16 cm)",
-      "showCount": "true nếu đánh số từng ô vuông đơn vị trong hình",
-      "met": "true nếu hình hiện tại đang đạt mục tiêu của thử thách"
+      "mode": "Trò chơi đang mở: \"guess\" (đoán hàng rào), \"rabbit\" (chuồng thỏ: cùng chu vi, diện tích lớn nhất), \"duck\" (ao vịt: cùng diện tích, chu vi nhỏ nhất), \"chick\" (gà đậu rào: đúng cả diện tích và chu vi), \"order\" (tính chu vi, diện tích của hình cho sẵn), \"free\" (tự do)",
+      "pen": "Hình của chuồng: 8 chuỗi, mỗi chuỗi 12 ký tự, \"#\" là ô bên trong, \".\" là ô ngoài; chuỗi đầu là hàng xa nhất. Mỗi ô 1 m × 1 m. Chuồng luôn liền một mảnh và không có lỗ",
+      "a": "Chiều ngang lớn nhất của chuồng (m, từ 1 đến 12), đọc từ pen",
+      "b": "Chiều dọc lớn nhất của chuồng (m, từ 1 đến 8), đọc từ pen",
+      "round": "Câu đoán đang mở (1 đến 5): 1 cắt góc, 2 cắt giữa cạnh, 3 cắt cả cột cuối, 4 lắp vào góc lõm, 5 lấp chỗ lõm ở giữa",
+      "guess": "Học sinh đoán hàng rào sẽ: \"shorter\" (ngắn đi), \"same\" (như cũ), \"longer\" (dài ra), \"none\" (chưa đoán)",
+      "cut": "true nếu mảnh cỏ của câu đoán đã được cắt ra hoặc lắp vào",
+      "rabbitWish": "Đề của thỏ: \"p16\", \"p20\" hoặc \"p22\" (có 16, 20 hoặc 22 m rào, cần diện tích lớn nhất)",
+      "duckWish": "Đề của vịt: \"a12\", \"a24\" hoặc \"a36\" (ao 12, 24 hoặc 36 m², cần chu vi nhỏ nhất)",
+      "chickWish": "Đề của gà: \"a12p18\", \"a12p16\" hoặc \"a12p22\" (diện tích 12 m² và chu vi 18, 16 hoặc 22 m). Không hình chữ nhật nào cạnh nguyên đạt a12p18 hay a12p22",
+      "orderNo": "Hình cần đo (1 đến 5): chữ nhật, chữ L, chữ T, chữ U, bậc thang",
+      "fenceAnswer": "Đáp án chu vi chọn gần nhất: \"none\", \"right\", \"unit\" (đúng số, sai đơn vị), \"hidden\" (quên cạnh không ghi số), \"border\" (đếm ô sát rào), \"area\" (lấy số ô)",
+      "grassAnswer": "Đáp án diện tích chọn gần nhất: \"none\", \"right\", \"unit\" (sai đơn vị), \"box\" (tính cả phần đất trống), \"fence\" (lấy số mét rào), \"plus\" (lấy dài cộng rộng)",
+      "tool": "Khi kéo trên hình: \"pull\" (kéo góc, cạnh của rào) hoặc \"tiles\" (thêm, bớt ô)",
+      "col": "Cột của ô đang chọn ở bảng điều khiển (1 đến 12, từ trái)",
+      "row": "Hàng của ô đang chọn ở bảng điều khiển (1 đến 8, từ trên)",
+      "animal": "Con vật ở phần Tự do: \"sheep\", \"rabbit\", \"duck\", \"chick\" hoặc \"pig\"",
+      "ground": "Nền chuồng ở phần Tự do: \"grass\" (cỏ), \"water\" (nước) hoặc \"brick\" (gạch)",
+      "fence": "Kiểu hàng rào: \"wood\", \"white\" hoặc \"candy\"",
+      "showSides": "true nếu ghi độ dài các cạnh",
+      "showCount": "true nếu đánh số từng ô bên trong",
+      "showSplit": "true nếu tô màu các hình chữ nhật mà chuồng được chia ra",
+      "showMath": "true nếu hiện phép tính; tự bật sau lần đếm đầu tiên"
     },
     "events": {
+      "block-moved": {
+        "kind": "action",
+        "description": "Học sinh cắt mảnh cỏ ra hoặc lắp vào sau khi đã đoán",
+        "data": {
+          "round": "Câu đoán (1 đến 5)",
+          "guess": "Điều đã đoán về hàng rào: -1 ngắn đi, 0 như cũ, 1 dài ra"
+        }
+      },
+      "guessed": {
+        "kind": "result",
+        "description": "Ốc sên đã đếm xong hàng rào mới và so với điều học sinh đoán",
+        "data": {
+          "round": "Câu đoán (1 đến 5)",
+          "guess": "Điều đã đoán: -1 ngắn đi, 0 như cũ, 1 dài ra",
+          "answer": "Kết quả thật: -1 ngắn đi, 0 như cũ, 1 dài ra",
+          "correct": "1 nếu đoán đúng, 0 nếu sai"
+        }
+      },
+      "guess-right": {
+        "kind": "goal",
+        "description": "Đoán đúng một câu (mỗi câu báo một lần)",
+        "data": {
+          "round": "Câu đoán (1 đến 5)",
+          "perimeterBefore": "Chu vi trước khi cắt hoặc lắp (m)",
+          "perimeterAfter": "Chu vi sau khi cắt hoặc lắp (m)"
+        }
+      },
+      "guesses-done": {
+        "kind": "goal",
+        "description": "Đã đoán đúng 3 câu khác nhau",
+        "data": {
+          "right": "Số câu đúng"
+        }
+      },
+      "next-round": {
+        "kind": "action",
+        "description": "Sang câu đoán khác",
+        "data": {
+          "round": "Câu mới (1 đến 5)"
+        }
+      },
       "resize": {
         "kind": "action",
-        "description": "Học sinh kéo góc hình chữ nhật trên lưới rồi thả, làm đổi kích thước hình",
+        "description": "Học sinh kéo góc hoặc cạnh hàng rào rồi thả (hoặc đổi chiều ngang, chiều dọc ở bảng điều khiển), làm đổi hình của chuồng",
         "data": {
-          "width": "Cạnh ngang a (cm)",
-          "height": "Cạnh dọc b (cm)",
-          "area": "Diện tích (cm²)",
-          "perimeter": "Chu vi (cm)"
+          "width": "Chiều ngang lớn nhất (m)",
+          "height": "Chiều dọc lớn nhất (m)",
+          "area": "Diện tích (m²)",
+          "perimeter": "Chu vi (m)"
+        }
+      },
+      "tiles-changed": {
+        "kind": "action",
+        "description": "Học sinh thêm hoặc bớt ô của chuồng",
+        "data": {
+          "width": "Chiều ngang lớn nhất (m)",
+          "height": "Chiều dọc lớn nhất (m)",
+          "area": "Diện tích (m²)",
+          "perimeter": "Chu vi (m)"
+        }
+      },
+      "pen-moved": {
+        "kind": "action",
+        "description": "Học sinh dời cả chuồng hoặc đổi hình mà diện tích và chu vi đều không đổi",
+        "data": {}
+      },
+      "pen-restarted": {
+        "kind": "action",
+        "description": "Làm lại chuồng hiện tại từ hình ban đầu",
+        "data": {}
+      },
+      "snail-sent": {
+        "kind": "action",
+        "description": "Học sinh cho ốc sên đi quanh hàng rào để đếm",
+        "data": {}
+      },
+      "walked": {
+        "kind": "result",
+        "description": "Ốc sên do học sinh cho đi đã đếm xong một vòng rào",
+        "data": {
+          "perimeter": "Chu vi đếm được (m)",
+          "sides": "Số cạnh của hình"
+        }
+      },
+      "count-started": {
+        "kind": "action",
+        "description": "Học sinh bắt đầu đếm từng ô bên trong",
+        "data": {}
+      },
+      "counted": {
+        "kind": "result",
+        "description": "Đã đếm xong các ô bên trong",
+        "data": {
+          "area": "Diện tích đếm được (m²)",
+          "rectangles": "Số hình chữ nhật mà hình được chia ra"
+        }
+      },
+      "invited": {
+        "kind": "result",
+        "description": "Học sinh mời con vật vào chuồng và nghe nhận xét",
+        "data": {
+          "area": "Diện tích (m²)",
+          "perimeter": "Chu vi (m)",
+          "ok": "1 nếu đúng ý con vật, 0 nếu chưa"
         }
       },
       "target-met": {
         "kind": "goal",
-        "description": "Hình chữ nhật vừa đạt mục tiêu của thử thách đang chọn (báo một lần mỗi lần đạt)",
+        "description": "Chuồng do học sinh làm đạt đúng ý con vật (mỗi đề báo một lần)",
         "data": {
-          "target": "Mã thử thách: a24, a36, p20, p22 hoặc a12p16",
-          "width": "Cạnh ngang a (cm)",
-          "height": "Cạnh dọc b (cm)"
+          "target": "Mã đề: p16, p20, p22, a12, a24, a36, a12p16, a12p18 hoặc a12p22",
+          "width": "Chiều ngang lớn nhất (m)",
+          "height": "Chiều dọc lớn nhất (m)",
+          "area": "Diện tích (m²)",
+          "perimeter": "Chu vi (m)"
+        }
+      },
+      "order-answer": {
+        "kind": "result",
+        "description": "Học sinh chọn một đáp án ở phần Đo chuồng",
+        "data": {
+          "order": "Hình đang đo (1 đến 5)",
+          "question": "1 là hỏi chu vi (mét rào), 2 là hỏi diện tích (mét vuông cỏ)",
+          "correct": "1 nếu đúng, 0 nếu sai"
+        }
+      },
+      "order-filled": {
+        "kind": "goal",
+        "description": "Tính đúng cả chu vi và diện tích của một hình (mỗi hình báo một lần)",
+        "data": {
+          "order": "Hình đã đo (1 đến 5)",
+          "perimeter": "Chu vi (m)",
+          "area": "Diện tích (m²)",
+          "tries": "Số lần chọn đáp án cho hình này"
+        }
+      },
+      "orders-done": {
+        "kind": "goal",
+        "description": "Đã đo xong 3 hình khác nhau",
+        "data": {
+          "orders": "Số hình"
+        }
+      },
+      "next-order": {
+        "kind": "action",
+        "description": "Sang hình cần đo khác",
+        "data": {
+          "order": "Hình mới (1 đến 5)"
         }
       }
     },
@@ -8020,42 +8191,188 @@
     "grades": [
       8
     ],
-    "description": "Thả một vật vào bình chất lỏng. Thay đổi khối lượng, thể tích của vật và loại chất lỏng (nước, dầu, nước muối, thủy ngân hoặc tự chọn khối lượng riêng) để xem vật nổi, lơ lửng hay chìm, phần thể tích chìm, trọng lượng, lực đẩy Ác-si-mét và mực chất lỏng dâng lên đúng bằng thể tích bị chiếm chỗ.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Khoa học tự nhiên",
+      "grade": 8,
+      "topic": "Khối lượng riêng và áp suất",
+      "content": "Lực đẩy Ác-si-mét (Archimedes), điều kiện vật nổi, vật chìm",
+      "requirements": [
+        "Thực hiện thí nghiệm khảo sát tác dụng của chất lỏng lên vật đặt trong chất lỏng, rút ra được điều kiện định tính về vật nổi, vật chìm và định luật Archimedes (Acsimet).",
+        "Liên hệ nội dung khối lượng riêng: dùng khối lượng riêng của vật và của chất lỏng để giải thích vật nổi, lơ lửng hay chìm."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc hay sách giáo khoa; không ghi số bài. Các bộ sách viết tên khác nhau (Archimedes, Acsimet, Ác-si-mét), cần đối chiếu cách viết đang dùng. Yêu cầu của chương trình về nổi và chìm là định tính; các phép tính số túi khí, số thùng hàng và lượng nước dằn là phần vận dụng F_A = d·V."
+    },
+    "description": "Bến cảng của chú rái cá, chọn việc bằng 4 lá cờ hiệu. (1) Bàn đo: vật treo dưới cần cẩu có lực kế, kéo xuống bình tràn; nước tràn qua vòi vào cốc đặt trên cân. Hai thanh màu ở mặt sàn so sánh số niutơn lực kế bị giảm với trọng lượng phần chất lỏng tràn ra. Có khối đá và khối thép to bằng nhau, khúc gỗ, viên sỏi, trứng đà điểu, thùng tự chọn khối lượng và thể tích; 6 loại chất lỏng (nước, nước biển, dầu hỏa, nước muối đặc, thủy ngân, tự pha). Vật nổi thì phải lấy tay ấn mới ngập, thả ra thì bập bềnh rồi đứng yên. (2) Vớt đồ cổ dưới đáy bằng ít túi khí nhất: buộc túi, bơm khí, xem đủ nổi chưa. (3) Đập khối thép 780 kg thành lòng tàu, thả xuống nước, xếp thùng hàng nhiều nhất có thể mà không chìm. (4) Tàu ngầm bơm nước vào, ra để lơ lửng ngang hai chiếc bình cổ ở hai độ sâu. Ở việc 2, 3, 4 có hai cột P và F_A, phần do đáy hoặc bệ đỡ được xếp chồng lên F_A nên khi đứng yên hai cột luôn bằng nhau; chọn được nước sông, nước biển hoặc nước Biển Chết. Quy ước: g = 10 N/kg, d = 10·D, khối lượng riêng làm tròn ở khoảng 20 °C (nước 1000, nước biển 1030, dầu hỏa 800, nước muối đặc 1200, Biển Chết 1240, thủy ngân 13600 kg/m³). Bình đo, vật và cốc vẽ đúng tỉ lệ; mực nước, phần tràn và phần ngập tính từ thể tích thật. Bỏ qua ma sát ròng rọc, khối lượng túi khí; túi khí hở đáy nên thể tích không đổi khi nổi lên. Lực cản và tốc độ chuyển động là minh họa.",
     "learningGoals": [
-      "Vận dụng công thức F_A = d·V, trong đó d = 10·D là trọng lượng riêng của chất lỏng, V là thể tích phần chất lỏng bị vật chiếm chỗ.",
-      "Nêu điều kiện vật nổi, lơ lửng, chìm bằng cách so sánh khối lượng riêng của vật với khối lượng riêng của chất lỏng.",
-      "Giải thích vì sao khi vật nổi thì F_A = P và phần thể tích chìm bằng D vật / D lỏng.",
-      "Nhận ra thể tích chất lỏng dâng lên bằng thể tích phần vật chìm trong chất lỏng."
+      "Đo được lực đẩy Ác-si-mét bằng số chỉ lực kế giảm đi và nhận ra nó bằng trọng lượng phần chất lỏng bị vật chiếm chỗ.",
+      "Vận dụng công thức F_A = d·V, trong đó d là trọng lượng riêng của chất lỏng, V là thể tích phần chất lỏng bị vật chiếm chỗ.",
+      "Nhận ra khi vật đã ngập hết trong chất lỏng đồng nhất thì lực đẩy không phụ thuộc độ sâu, khối lượng hay chất liệu của vật.",
+      "Nêu điều kiện nổi, lơ lửng, chìm bằng cách so sánh P với F_A, hoặc khối lượng riêng của vật với khối lượng riêng của chất lỏng; khi nổi thì F_A = P và phần ngập bằng D vật / D lỏng.",
+      "Giải thích vì sao tàu thép nổi còn khối thép đặc cùng khối lượng thì chìm, và vì sao tàu chở quá tải thì chìm."
     ],
     "state": {
-      "mass": "Khối lượng của vật (kg)",
-      "volume": "Thể tích của vật (dm³)",
-      "liquid": "Chất lỏng: \"water\" (nước, 1000 kg/m³), \"oil\" (dầu, 800), \"brine\" (nước muối, 1200), \"mercury\" (thủy ngân, 13600) hoặc \"custom\" (dùng customDensity)",
-      "customDensity": "Khối lượng riêng chất lỏng tự chọn (kg/m³), chỉ dùng khi liquid = \"custom\"",
-      "z": "Độ cao mặt đáy của vật so với đáy bình (m)",
-      "v": "Vận tốc của vật (m/s, dương khi đi lên)",
-      "settled": "true khi vật đã đứng yên ở vị trí cân bằng",
-      "quiet": "Thời gian vật gần như đứng yên (s), dùng để nhận biết lúc vật đã ổn định"
+      "place": "Việc đang làm: bench (1, bàn đo), chest (2, vớt đồ cổ), ship (3, tàu thép), sub (4, tàu ngầm)",
+      "item": "Vật trên cần cẩu: stone (khối đá), steel (khối thép), wood (khúc gỗ), pebble (viên sỏi), egg (trứng đà điểu), box (thùng tự chế)",
+      "liquid": "Chất lỏng trong bình: water, sea, oil, brine, mercury hoặc custom (dùng customDensity)",
+      "customDensity": "Khối lượng riêng chất lỏng tự pha (kg/m³, 500 đến 14000), chỉ dùng khi liquid = custom",
+      "boxMass": "Khối lượng thùng tự chế (kg)",
+      "boxVolume": "Thể tích thùng tự chế (dm³)",
+      "hang": "Vị trí thấp nhất dây cho phép: khoảng cách từ đáy vật tới đáy bình (cm)",
+      "z": "Khoảng cách thật từ đáy vật tới đáy bình (cm); lớn hơn hang khi vật nổi và dây chùng",
+      "spill": "Thể tích chất lỏng đang ở trong cốc hứng (dm³)",
+      "benchStep": "Số câu hỏi của việc 1 đã kiểm tra xong (0 đến 3); 3 là xong việc 1",
+      "guessDip": "Dự đoán số chỉ lực kế khi nhúng vật: more, same, less, none (chưa đoán)",
+      "guessDeep": "Dự đoán lực đẩy khi vật đã ngập hết xuống sâu hơn: more, same, less, none",
+      "guessSame": "Dự đoán khối nào bị đẩy mạnh hơn khi thép và đá to bằng nhau: steel, stone, same, none",
+      "water": "Nước ở bến cho việc 2, 3, 4: river (1000 kg/m³), sea (1030), dead (Biển Chết, 1240)",
+      "load": "Món đồ cần vớt: coins (rương tiền), cannon (súng đồng), statue (tượng nghê đá), log (thân gỗ lim ngấm nước)",
+      "bags": "Số túi khí 0,2 m³ đã buộc (0 đến 10)",
+      "air": "true nếu các túi đã được bơm đầy khí",
+      "guessLift": "Dự đoán riêng các túi khí phải đẩy bao nhiêu so với trọng lượng P: more, same, less, none",
+      "chestDone": "true khi đã xong việc 2",
+      "hull": "Số nhát búa đã đập (0 = khối thép đặc, 6 = lòng tàu rộng nhất)",
+      "crates": "Số thùng hàng 200 kg trên tàu (0 đến 14)",
+      "spot": "Tàu ở đâu: yard (trên bệ), water (dưới nước)",
+      "sunk": "true nếu tàu đã chìm và đầy nước",
+      "guessHull": "Dự đoán khối thép đập thành lòng tàu có nổi được không: no, yes, none",
+      "hullDone": "true khi đã thấy vỏ thép nổi và kiểm tra dự đoán",
+      "shipDone": "true khi đã xong việc 3",
+      "ballast": "Lượng nước trong khoang tàu ngầm (kg, 0 đến 800, bước 20)",
+      "depth": "Độ sâu của giữa thân tàu ngầm (m)",
+      "guessHover": "Dự đoán P so với F_A khi tàu đứng yên giữa nước: less, same, more, none",
+      "photo1": "true khi đã chụp chiếc bình ở độ sâu 1,75 m",
+      "photo2": "true khi đã chụp chiếc bình ở độ sâu 3,75 m",
+      "paint": "Màu sơn tàu: red, teal, yellow, purple",
+      "arrows": "true thì vẽ mũi tên lực"
     },
     "events": {
-      "release": {
+      "object-moved": {
         "kind": "action",
-        "description": "Học sinh kéo vật rồi thả tay, hoặc bấm nút nhấc vật lên rồi thả",
+        "description": "Học sinh kéo vật trên cần cẩu tới độ cao mới rồi thả tay",
         "data": {
-          "height": "Độ cao mặt đáy của vật so với đáy bình lúc thả (m)",
-          "submergedFraction": "Phần thể tích vật đang chìm lúc thả (0–1)"
+          "item": "1 đá, 2 thép, 3 gỗ, 4 sỏi, 5 trứng, 6 thùng tự chế",
+          "height": "Khoảng cách từ đáy vật tới đáy bình lúc thả (cm)",
+          "submergedFraction": "Phần thể tích vật đang ngập lúc thả (0 đến 1)"
         }
       },
-      "settled": {
-        "kind": "result",
-        "description": "Vật vừa đứng yên sau khi thả, hoặc sau khi đổi xong một thông số (thả thanh trượt, chọn chất lỏng); một lần cho mỗi lần thay đổi",
+      "bags-tied": {
+        "kind": "action",
+        "description": "Học sinh buộc thêm hoặc tháo bớt túi khí trong cảnh",
         "data": {
-          "state": "Trạng thái: 1 = nổi, 0 = lơ lửng, −1 = chìm xuống đáy",
-          "submergedFraction": "Phần thể tích vật chìm trong chất lỏng (0–1)",
+          "bags": "Số túi khí đang buộc"
+        }
+      },
+      "air-pumped": {
+        "kind": "action",
+        "description": "Học sinh bơm khí vào các túi để thử nâng món đồ",
+        "data": {
+          "bags": "Số túi khí đang buộc"
+        }
+      },
+      "air-released": {
+        "kind": "action",
+        "description": "Học sinh xả khí khỏi các túi",
+        "data": {}
+      },
+      "hull-struck": {
+        "kind": "action",
+        "description": "Học sinh đập một nhát búa làm vỏ tàu rộng ra",
+        "data": {
+          "step": "Số nhát búa đã đập (1 đến 6)",
+          "volume": "Thể tích vỏ tàu tính tới mép (m³)"
+        }
+      },
+      "launched": {
+        "kind": "action",
+        "description": "Học sinh thả khối thép hoặc vỏ tàu xuống nước",
+        "data": {
+          "step": "Số nhát búa đã đập (0 là khối đặc)"
+        }
+      },
+      "hauled-out": {
+        "kind": "action",
+        "description": "Học sinh kéo tàu lên bệ",
+        "data": {}
+      },
+      "crates-loaded": {
+        "kind": "action",
+        "description": "Học sinh xếp thêm hoặc bớt thùng hàng trong cảnh",
+        "data": {
+          "crates": "Số thùng hàng trên tàu"
+        }
+      },
+      "sailed": {
+        "kind": "action",
+        "description": "Học sinh bấm nhổ neo với số thùng hàng hiện tại",
+        "data": {
+          "crates": "Số thùng hàng trên tàu",
+          "most": "Số thùng nhiều nhất vỏ tàu này chở được trong loại nước này"
+        }
+      },
+      "weighed": {
+        "kind": "result",
+        "description": "Vật trên cần cẩu vừa đứng yên và chất lỏng đã ngừng tràn (một lần cho mỗi lần thả tay)",
+        "data": {
+          "weight": "Trọng lượng P của vật (N)",
+          "reading": "Số chỉ lực kế (N)",
           "buoyantForce": "Lực đẩy Ác-si-mét (N)",
-          "weight": "Trọng lượng của vật (N)"
+          "spilledWeight": "Trọng lượng chất lỏng trong cốc hứng (N)",
+          "submergedFraction": "Phần thể tích vật đang ngập (0 đến 1)"
+        }
+      },
+      "lift-tried": {
+        "kind": "result",
+        "description": "Kết quả một lần bơm khí để nâng món đồ",
+        "data": {
+          "bags": "Số túi khí",
+          "risen": "1 nổi lên, 0 còn nằm đáy",
+          "weight": "Trọng lượng P của món đồ (N)",
+          "buoyantForce": "Lực đẩy lên món đồ và các túi khi tất cả đều ngập (N)"
+        }
+      },
+      "ship-settled": {
+        "kind": "result",
+        "description": "Tàu vừa đứng yên trong nước sau khi hạ thủy, đổi số thùng hàng hoặc đổi loại nước",
+        "data": {
+          "afloat": "1 nổi, 0 đã chìm",
+          "crates": "Số thùng hàng",
+          "draught": "Độ chìm sâu của đáy tàu (m)",
+          "weight": "Trọng lượng P của tàu và hàng (N)",
+          "buoyantForce": "Lực đẩy Ác-si-mét (N)",
+          "displaced": "Thể tích nước bị chiếm chỗ (m³)"
+        }
+      },
+      "jar-photographed": {
+        "kind": "result",
+        "description": "Tàu ngầm lơ lửng đủ lâu ngang một chiếc bình cổ và chụp được ảnh (mỗi bình một lần)",
+        "data": {
+          "jar": "1 bình ở độ sâu 1,75 m, 2 bình ở độ sâu 3,75 m",
+          "depth": "Độ sâu của giữa thân tàu (m)",
+          "ballast": "Lượng nước trong khoang (kg)",
+          "weight": "Trọng lượng P (N)",
+          "buoyantForce": "Lực đẩy Ác-si-mét (N)"
+        }
+      },
+      "prediction-correct": {
+        "kind": "goal",
+        "description": "Kết quả thí nghiệm cho thấy học sinh đã đoán đúng, với câu hỏi chưa từng xem kết quả",
+        "data": {
+          "question": "1 số chỉ lực kế khi nhúng, 2 lực đẩy theo độ sâu, 3 đá và thép to bằng nhau, 4 lực đẩy riêng của các túi khí, 5 vỏ thép có nổi không, 6 điều kiện lơ lửng"
+        }
+      },
+      "mission-done": {
+        "kind": "goal",
+        "description": "Học sinh hoàn thành một việc (mỗi việc báo một lần)",
+        "data": {
+          "mission": "1 tìm ra số niutơn mất đi bằng trọng lượng chất lỏng tràn, 2 vớt món đồ bằng số túi khí ít nhất, 3 chở số thùng nhiều nhất mà không chìm, 4 lơ lửng chụp ảnh ở cả hai độ sâu"
         }
       }
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành một bến cảng với 4 việc: dìm vật treo trên cần cẩu vào bình tràn và thấy lực kế giảm đúng bằng trọng lượng nước tràn; vớt đồ cổ bằng ít túi khí nhất; đập khối thép thành tàu rồi chở hàng tới sát mức chìm; giữ tàu ngầm lơ lửng ở hai độ sâu. Có 6 câu đoán trước, kéo thả trực tiếp trong cảnh, lực luôn cộng lại đúng (kể cả đáy đỡ, tay ấn), tùy chỉnh vật, chất lỏng, loại nước, màu tàu, bảng đo của riêng em. Bản cũ chỉ có một ô vuông trong bình với thanh trượt khối lượng và thể tích: không có lực kế, không có nước tràn để so sánh, không có mục đích, không đoán trước."
     },
     "url": "/luc-day-acsimet/1.0.0/index.html",
     "thumbnailUrl": "/luc-day-acsimet/1.0.0/thumb.png"
@@ -10069,49 +10386,120 @@
       7,
       8
     ],
-    "description": "Quan sát hình vẽ các hạt (nguyên tử, phân tử, ion) của tám mẫu chất quen thuộc như khí oxygen, sắt, nước cất, muối ăn, không khí, nước muối, cát lẫn bột sắt, nước lẫn cát, rồi kéo từng mẫu vào sơ đồ phân loại: chất tinh khiết (đơn chất, hợp chất) hoặc hỗn hợp (đồng nhất, không đồng nhất).",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Khoa học tự nhiên",
+      "grade": 6,
+      "topic": "Chất tinh khiết, hỗn hợp, dung dịch",
+      "content": "Phân biệt chất tinh khiết với hỗn hợp; hỗn hợp đồng nhất và không đồng nhất; đơn chất và hợp chất",
+      "requirements": [
+        "Nêu được khái niệm hỗn hợp, chất tinh khiết.",
+        "Phân biệt được hỗn hợp đồng nhất, hỗn hợp không đồng nhất.",
+        "Liên hệ Khoa học tự nhiên 7: nêu được khái niệm phân tử, đơn chất, hợp chất; đưa ra được một số ví dụ về đơn chất và hợp chất.",
+        "Liên hệ Khoa học tự nhiên 8: chỉ ra được sự sắp xếp khác nhau của các nguyên tử trong chất đầu và sản phẩm của phản ứng hoá học."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Chuyến 1 và 2 hợp lớp 6; chuyến 3 và 5 cần kiến thức nguyên tử, nguyên tố của lớp 7; chuyến 4 hợp lớp 7–8. Kí hiệu ion Na⁺, Cl⁻, Ca²⁺, HCO₃⁻ đi trước chương trình lớp 6, giáo viên có thể chỉ gọi là hạt muối, hạt khoáng. Sữa được xếp là nhũ tương, hỗn hợp không đồng nhất, cần đối chiếu cách viết trong sách đang dùng."
+    },
+    "description": "Quầy hải quan ở sân bay, nơi thanh tra Mực (một chú chó) kiểm tra xem mỗi món hàng thật ra LÀ gì. Học sinh kéo đồ vật quen thuộc từ băng chuyền lên bàn soi, đọc lời khai của chủ hàng (nhiều lời khai là hiểu lầm hay gặp, như \"nước thiên nhiên trong vắt thì tinh khiết\", \"có cả H lẫn O nên nước đá là hỗn hợp\") và đoán tin hay không tin. Sau đó đẩy cần kính để phóng từ vật tới hạt, kéo trong kính để dời chỗ soi, chạm vào một hạt để biết tên, thử nhiệt hoặc thử nam châm, rồi kéo món đó vào ngăn. Xếp nhầm thì món đó nằm lại với dấu ? và Mực giải thích bằng chính các hạt trong kính; học sinh kéo sang ngăn khác để sửa. Có 5 chuyến hàng, mỗi chuyến thêm một ý mới: (1) chất tinh khiết hay hỗn hợp; (2) hỗn hợp đồng nhất hay không; (3) đơn chất kim loại, đơn chất phi kim hay hợp chất; (4) vụ án sắt và lưu huỳnh: trộn thì nam châm vẫn hút được sắt, nung xong thành iron(II) sulfide thì không, dù vẫn đúng 192 nguyên tử Fe và 192 nguyên tử S; (5) xưởng pha khí: tự mở vòi N₂, O₂, CO₂ để pha một bình đơn chất, một bình hợp chất và một hỗn hợp chỉ gồm đơn chất. Đường nhiệt độ dùng số liệu ở 1 atm: nước cất sôi ở 100 °C và đứng yên, nước biển (35 g muối trong 1 kg) sôi từ khoảng 100,6 °C và tăng dần, đồng thau 70/30 nóng chảy từ 915 đến 955 °C, không khí hoá lỏng sôi từ khoảng −194 °C và ấm dần. Nước khoáng được nói thật là nhiệt kế này không phân biệt được, phải cô cạn mới thấy cặn. Quy ước: màu và cỡ nguyên tử không theo tỉ lệ; hạt đường và chất béo vẽ gọn; muối, chất khoáng, đường hoà tan vẽ nhiều hơn thật; không khí khô vẽ đúng 78 N₂, 21 O₂, 1 Ar trong 100 hạt; thời gian đun tua nhanh.",
     "learningGoals": [
-      "Phân biệt chất tinh khiết với hỗn hợp dựa vào số loại chất có trong mẫu.",
-      "Phân biệt đơn chất (một nguyên tố) với hợp chất (nhiều nguyên tố liên kết theo tỉ lệ xác định).",
-      "Phân biệt hỗn hợp đồng nhất với hỗn hợp không đồng nhất qua cách các hạt phân bố trong mẫu."
+      "Phân biệt chất tinh khiết với hỗn hợp bằng số chất có trong mẫu, không dựa vào vẻ ngoài trong, sạch hay đều màu.",
+      "Phân biệt hỗn hợp đồng nhất với không đồng nhất bằng cách so sánh các chỗ khác nhau trong mẫu.",
+      "Phân biệt đơn chất với hợp chất bằng số nguyên tố, và giải thích vì sao hợp chất vẫn là một chất tinh khiết.",
+      "Dùng nhiệt độ sôi, nhiệt độ nóng chảy để nhận ra hỗn hợp: chất tinh khiết giữ một nhiệt độ, hỗn hợp thường thì không; biết khi nào phép thử này chưa đủ.",
+      "Giải thích được trộn lẫn khác phản ứng hoá học ở chỗ nào qua ví dụ sắt và lưu huỳnh."
     ],
     "state": {
-      "sel": "Mẫu đang được phóng to: oxygen, sat, nuoc, muoi, khongkhi, nuocmuoi, catsat, nuoccat",
-      "bin": "Nhóm đang chọn cho nút xếp bằng bàn phím: don-chat, hop-chat, dong-nhat, khong-dong-nhat",
-      "at_oxygen": "Nhóm học sinh đã xếp mẫu khí oxygen vào (chuỗi rỗng nếu chưa xếp)",
-      "at_sat": "Nhóm học sinh đã xếp mẫu sắt vào (chuỗi rỗng nếu chưa xếp)",
-      "at_nuoc": "Nhóm học sinh đã xếp mẫu nước cất vào (chuỗi rỗng nếu chưa xếp)",
-      "at_muoi": "Nhóm học sinh đã xếp mẫu muối ăn vào (chuỗi rỗng nếu chưa xếp)",
-      "at_khongkhi": "Nhóm học sinh đã xếp mẫu không khí vào (chuỗi rỗng nếu chưa xếp)",
-      "at_nuocmuoi": "Nhóm học sinh đã xếp mẫu nước muối vào (chuỗi rỗng nếu chưa xếp)",
-      "at_catsat": "Nhóm học sinh đã xếp mẫu cát lẫn bột sắt vào (chuỗi rỗng nếu chưa xếp)",
-      "at_nuoccat": "Nhóm học sinh đã xếp mẫu nước lẫn cát vào (chuỗi rỗng nếu chưa xếp)"
+      "stage": "Chuyến hàng đang làm (1–5): 1 = một chất hay nhiều chất, 2 = đồng nhất hay không, 3 = đơn chất hay hợp chất, 4 = vụ án sắt và lưu huỳnh, 5 = xưởng pha khí",
+      "item": "Món đang ở trên bàn soi (mã như trong at), none = bàn trống, jar = bình khí tự pha ở chuyến 5",
+      "zoom": "Cần kính soi, 0 = mắt thường, 100 = tới hạt; từ 60 trở lên thì đọc được hạt",
+      "pan": "Chỗ đang soi trên mẫu, 0–100 (trái sang phải)",
+      "view": "Sổ ghi đang hiện: hat (các chất thấy trong kính), nhiet (đường nhiệt độ), nam-cham",
+      "at": "Món đã xếp vào ngăn nào, ví dụ {\"vang\": \"tinh-khiet\"}. Mã món: khongkhi, vang, dongthau, nuoc, nuockhoang, nuocbien, nuoccat (nước lẫn cát), sua, nuocduong, catsat, dong, oxygen, nuocda, dakho, muoi, duong, sat, luuhuynh, tron, nung. Mã ngăn: tinh-khiet, hon-hop, kim-loai, phi-kim, hop-chat, dong-nhat, khong-dong-nhat. Có thể là ngăn sai",
+      "believe": "Học sinh có tin lời khai của chủ hàng không, trả lời trước khi soi: yes hoặc no cho từng món",
+      "seen": "Các món đã soi tới hạt hoặc đã thử (sau đó không đoán lời khai được nữa)",
+      "miss": "Số lần xếp nhầm ngăn trong từng chuyến",
+      "burnt": "true khi đã nung hộp sắt trộn lưu huỳnh (chuyến 4)",
+      "cleared": "Các chuyến đã thông quan",
+      "n2": "Số lần mở vòi khí nitrogen vào bình tự pha (0–4, mỗi lần vẽ 3 phân tử)",
+      "o2": "Số lần mở vòi khí oxygen (0–4)",
+      "co2": "Số lần mở vòi khí carbon dioxide (0–4)",
+      "made": "Chuyến 5: thành phần [n2, o2, co2] của bình đã giao đúng cho từng ngăn (phi-kim, hop-chat, dong-nhat)",
+      "sky": "Cảnh ngoài cửa sổ: sang, chieu, dem; chỉ để trang trí",
+      "letters": "Có ghi kí hiệu nguyên tố lên nguyên tử không"
     },
     "events": {
+      "inspect": {
+        "kind": "action",
+        "description": "Học sinh đẩy kính tới mức nhìn thấy hạt của một món (mỗi lần đặt lên bàn báo một lần)",
+        "data": {
+          "item": "Món: 1 = lọ không khí, 2 = nhẫn vàng 9999, 3 = chìa khoá đồng thau, 4 = nước cất, 5 = nước khoáng, 6 = nước biển đã lọc, 7 = nước lẫn cát, 8 = cốc sữa, 9 = nước đường, 10 = cát lẫn bột sắt, 11 = cuộn dây đồng, 12 = bình khí oxygen, 13 = viên nước đá, 14 = đá khô, 15 = muối tinh khiết, 16 = đường tinh luyện, 17 = bột sắt, 18 = bột lưu huỳnh, 19 = sắt trộn lưu huỳnh, 20 = hộp đã nung, 21 = bình khí học sinh tự pha"
+        }
+      },
+      "claim": {
+        "kind": "action",
+        "description": "Học sinh cho biết có tin lời khai của chủ hàng không, trước khi soi; có thể đổi ý",
+        "data": {
+          "item": "Món (1–20, như ở inspect)",
+          "believe": "1 = tin, 0 = không tin"
+        }
+      },
+      "test": {
+        "kind": "action",
+        "description": "Học sinh thử một món bằng nhiệt hoặc nam châm; thử nhiệt món 19 lần đầu là nung sắt với lưu huỳnh",
+        "data": {
+          "item": "Món (1–20)",
+          "test": "1 = thử nhiệt, 2 = thử nam châm"
+        }
+      },
       "sort": {
         "kind": "action",
-        "description": "Học sinh xếp một mẫu vào một nhóm, đổi nhóm hoặc lấy mẫu ra khỏi nhóm",
+        "description": "Học sinh thả một món vào một ngăn",
         "data": {
-          "sample": "Số thứ tự mẫu (1 = khí oxygen, 2 = sắt, 3 = nước cất, 4 = muối ăn, 5 = không khí, 6 = nước muối, 7 = cát lẫn bột sắt, 8 = nước lẫn cát)",
-          "bin": "Nhóm được chọn (1 = đơn chất, 2 = hợp chất, 3 = hỗn hợp đồng nhất, 4 = hỗn hợp không đồng nhất, 0 = lấy ra khỏi nhóm)",
-          "correct": "1 nếu mẫu nằm đúng nhóm, 0 nếu sai hoặc đã lấy ra"
+          "item": "Món (1–21, như ở inspect)",
+          "bin": "Ngăn: 1 = chất tinh khiết, 2 = hỗn hợp, 3 = đơn chất kim loại, 4 = đơn chất phi kim, 5 = hợp chất, 6 = hỗn hợp đồng nhất, 7 = hỗn hợp không đồng nhất",
+          "correct": "1 nếu đúng ngăn (với món 21: đúng đơn hàng), 0 nếu chưa"
         }
       },
-      "all-sorted": {
+      "jar-emptied": {
+        "kind": "action",
+        "description": "Học sinh xả bình khí để pha lại",
+        "data": {}
+      },
+      "shipment-restarted": {
+        "kind": "action",
+        "description": "Học sinh làm lại chuyến đang làm từ đầu",
+        "data": {}
+      },
+      "shipment-sorted": {
         "kind": "result",
-        "description": "Cả tám mẫu đều đã được xếp vào nhóm; phát lại mỗi lần học sinh đổi nhóm một mẫu khi tất cả vẫn đang được xếp",
+        "description": "Mọi món của chuyến đều vừa nằm đúng ngăn; báo lại nếu học sinh lấy ra rồi xếp lại cho đủ",
         "data": {
-          "correct": "Số mẫu xếp đúng",
-          "total": "Tổng số mẫu"
+          "shipment": "Chuyến hàng: 1 = một chất hay nhiều chất, 2 = đồng nhất hay không, 3 = đơn chất hay hợp chất, 4 = vụ án sắt và lưu huỳnh, 5 = xưởng pha khí",
+          "items": "Số món (chuyến 5: số đơn hàng)",
+          "wrongDrops": "Số lần xếp nhầm trong chuyến này",
+          "claimsAnswered": "Số lời khai đã trả lời",
+          "claimsRight": "Số lời khai đoán trúng"
         }
       },
-      "all-correct": {
+      "shipment-cleared": {
         "kind": "goal",
-        "description": "Tất cả các mẫu đều được phân loại đúng",
+        "description": "Học sinh xếp đúng cả chuyến lần đầu tiên (mỗi chuyến báo một lần)",
         "data": {
-          "total": "Tổng số mẫu"
+          "shipment": "Chuyến hàng: 1 = một chất hay nhiều chất, 2 = đồng nhất hay không, 3 = đơn chất hay hợp chất, 4 = vụ án sắt và lưu huỳnh, 5 = xưởng pha khí"
+        }
+      },
+      "all-cleared": {
+        "kind": "goal",
+        "description": "Học sinh vừa hoàn thành chuyến cuối cùng trong cả 5 chuyến (báo một lần)",
+        "data": {
+          "shipments": "Tổng số chuyến"
         }
       }
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành quầy hải quan sân bay: kéo đồ vật thật từ băng chuyền lên bàn soi, đẩy cần kính phóng từ vật tới hạt đang chuyển động, dời chỗ soi, thử nhiệt, thử nam châm, rồi kéo vào ngăn. Lời khai của chủ hàng là các hiểu lầm hay gặp để học sinh đoán trước khi soi. 5 chuyến hàng thêm dần từng khái niệm; xếp nhầm được giải thích bằng hạt và sửa lại được; có phần tự pha bình khí. Bản cũ chỉ có 8 nhãn chữ kéo vào 4 ô, một hình tròn hạt đứng yên, và chỉ chấm đúng sai khi đã xếp hết. Sửa một chỗ sai khoa học: bản cũ vẽ cát là các phân tử SiO₂ rời, thẳng hàng; nay vẽ là mạng Si và O nối liền."
     },
     "url": "/phan-loai-chat/1.0.0/index.html",
     "thumbnailUrl": "/phan-loai-chat/1.0.0/thumb.png"
@@ -14250,58 +14638,164 @@
       8,
       11
     ],
-    "description": "Sơ đồ tim bốn ngăn với các van tim hoạt động theo chu kì tim (pha co tâm nhĩ 0,1 s, pha co tâm thất 0,3 s, pha dãn chung 0,4 s khi nhịp tim 75 nhịp/phút; các pha giữ tỉ lệ này ở mọi nhịp tim). Máu giàu O₂ (đỏ) và nghèo O₂ (xanh) chảy qua vòng tuần hoàn nhỏ và vòng tuần hoàn lớn. Học sinh chỉnh nhịp tim, thể tích tâm thu và mức độ vận động để xem lưu lượng tim = nhịp tim × thể tích tâm thu và thời gian một chu kì tim = 60 / nhịp tim. Mô hình đơn giản, chỉ có tính minh hoạ: khi vận động ở mức e (0 đến 1), nhịp tim = f₀ + (190 − f₀)·e, thể tích tâm thu = V₀·(1 + 0,4·e); huyết áp trung bình = lưu lượng tim × sức cản, sức cản = R₀/(1 + 2e); hiệu số huyết áp tỉ lệ với thể tích tâm thu; R₀ và hệ số được chọn để lúc nghỉ (75 nhịp/phút, 70 mL) huyết áp khoảng 120/80 mmHg. Học sinh lần theo đường đi của một hồng cầu bằng cách chạm vào các chặng theo thứ tự.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Khoa học tự nhiên",
+      "grade": 8,
+      "topic": "Sinh học cơ thể người",
+      "content": "Máu và hệ tuần hoàn của cơ thể người",
+      "requirements": [
+        "Nêu được các cơ quan của hệ tuần hoàn, chức năng của mỗi cơ quan và sự phối hợp giữa chúng.",
+        "Nêu được một số bệnh về máu, tim mạch và cách phòng (sim chỉ chạm tới: động mạch bị hẹp, hiến máu).",
+        "Liên hệ Sinh học 11 (tuần hoàn ở động vật): trình bày được cấu tạo, hoạt động của tim, chu kì tim và hoạt động của hệ mạch.",
+        "Liên hệ Sinh học 11: mô tả được huyết áp, vận tốc máu và tổng tiết diện mạch thay đổi thế nào từ động mạch qua mao mạch tới tĩnh mạch."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018 (KHTN 8 và Sinh học 11), chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Nhiệm vụ 4 và công thức lưu lượng tim thiên về lớp 11; ở lớp 8 nên dừng ở nhiệm vụ 1, 2 và phần so sánh nhanh, chậm của nhiệm vụ 3."
+    },
+    "description": "Cơ thể là một thị trấn, mạch máu là kênh, học sinh là người giao hàng đi trên bè hồng cầu. Nhiệm vụ 1: đoán bè qua tim mấy lần trong một vòng, rồi kéo bè qua từng chặng để lấy O₂ ở phổi, giao cho cơ quan đang gọi và mang CO₂ về; thả sai chỗ thì bè quay lại kèm lí do (van một chiều, vách ngăn, bỏ sót chặng). Nhiệm vụ 2: tự bóp tâm nhĩ rồi tâm thất, đủ 5 nhịp đầy liên tiếp; so hai ống đo của hai nửa tim; cho tim bơm 1 phút để biết máu ở đâu ra. Nhiệm vụ 3: giữ nhịp tim cho Minh chạy đuổi xe buýt, bố vừa hiến máu, ông có động mạch bị hẹp. Nhiệm vụ 4 (lớp 11): kéo bè đo từ động mạch chủ tới tĩnh mạch chủ, đọc huyết áp, tốc độ và tổng tiết diện. Tim nhìn từ phía trước nên nửa phải của cơ thể ở bên trái màn hình; màu chỉ cho biết máu giàu O₂ (đỏ tươi) hay nghèo O₂ (đỏ thẫm). Mô hình đơn giản, số liệu trung bình của người lớn, đã làm tròn: lúc nghỉ 75 nhịp/phút × 70 mL = 5,25 L/phút, khoảng 120/80 mmHg, 5 L máu; một chu kì 0,8 s gồm nhĩ co 0,1 s, thất co 0,3 s, dãn chung 0,4 s, giữ tỉ lệ này ở mọi nhịp tim (thật ra khi tim đập nhanh, pha dãn ngắn lại nhiều hơn). Vận động ở mức e: nhịp tim cần = 75 + (190 − 75)·e, thể tích tâm thu = 70·(1 + 0,4·e). Các cơ quan mắc song song: huyết áp trung bình = lưu lượng tim / tổng độ dẫn; khi tim bơm thiếu, mạch ở cơ co bớt để giữ huyết áp. Chỗ hẹp có sức cản tỉ lệ nghịch với luỹ thừa bậc bốn của bán kính. Tốc độ máu = lưu lượng tim / tổng tiết diện. Hình vẽ, tốc độ hạt và độ cao hai đồ thị dưới của nhiệm vụ 4 không theo tỉ lệ. Không phải lời khuyên y tế.",
     "learningGoals": [
-      "Mô tả cấu tạo tim bốn ngăn và vai trò của van nhĩ – thất (van ba lá, van hai lá) và van động mạch giúp máu chảy theo một chiều.",
-      "Trình bày chu kì tim gồm pha co tâm nhĩ, pha co tâm thất và pha dãn chung; trạng thái đóng, mở của các van trong từng pha.",
-      "Trình bày đường đi của máu trong vòng tuần hoàn nhỏ và vòng tuần hoàn lớn.",
-      "Tính lưu lượng tim = nhịp tim × thể tích tâm thu và thời gian một chu kì tim = 60 / nhịp tim; giải thích vì sao khi vận động lưu lượng tim tăng."
+      "Kể được đường đi của máu theo đúng thứ tự và nêu được: trong một vòng, máu qua tim hai lần, nửa phải rồi nửa trái.",
+      "Phân biệt động mạch (đưa máu rời tim) và tĩnh mạch (đưa máu về tim) theo chiều đi, không theo màu máu; nêu được động mạch phổi mang máu nghèo O₂.",
+      "Giải thích được van tim và vách ngăn giữ cho máu chảy một chiều và không trộn lẫn; tâm nhĩ co trước, tâm thất co sau, hai bên co cùng lúc.",
+      "Nêu được hai nửa tim đẩy đi lượng máu bằng nhau dù thành tâm thất trái dày hơn, và máu được dùng lại chứ không tạo mới mỗi vòng.",
+      "Tính được lưu lượng tim = nhịp tim × thể tích tâm thu và thời gian một chu kì tim = 60 / nhịp tim; giải thích vì sao tim đập nhanh hơn khi chạy và sau khi hiến máu.",
+      "Lớp 11: mô tả được huyết áp giảm dần dọc hệ mạch, còn tốc độ máu chậm nhất ở mao mạch vì tổng tiết diện ở đó lớn nhất."
     ],
     "state": {
-      "restRate": "Nhịp tim lúc nghỉ f₀ (nhịp/phút, 50 đến 100)",
-      "restSV": "Thể tích tâm thu lúc nghỉ V₀ (mL, 50 đến 100)",
-      "exercise": "Mức độ vận động (%, 0 đến 100); làm tăng cả nhịp tim và thể tích tâm thu",
-      "slow": "true nếu chiếu chậm 4 lần",
+      "place": "Nhiệm vụ đang mở: ride (giao một vòng), pump (làm trái tim), day (một ngày của nhà Minh), river (đo dọc đường)",
+      "driver": "Tài xế trên bè: ti, na hoặc bo; chỉ để vẽ",
+      "organ": "Cơ quan đang gọi O₂ (0 = não, 1 = cơ bắp, 2 = ruột, 3 = thận, 4 = nơi khác)",
+      "traceStart": "Chặng xuất phát của chuyến này: 9 (tĩnh mạch chủ), hoặc −1 nếu bè chưa rời chỗ",
+      "traceLen": "Số chặng đã đi đúng thứ tự, kể cả chỗ xuất phát (0 đến 10). Thứ tự: 0 = tâm nhĩ phải, 1 = tâm thất phải, 2 = động mạch phổi, 3 = mao mạch phổi, 4 = tĩnh mạch phổi, 5 = tâm nhĩ trái, 6 = tâm thất trái, 7 = động mạch chủ, 8 = mao mạch các cơ quan, 9 = tĩnh mạch chủ",
+      "traceMistakes": "Số lần thả bè sai chỗ trong chuyến này",
+      "rounds": "Số chuyến đã giao xong",
+      "namedA": "true khi học sinh đã đi qua mạch A và biết tên động mạch phổi",
+      "namedB": "true khi học sinh đã đi qua mạch B và biết tên tĩnh mạch phổi",
+      "guessPass": "Đoán số lần qua tim trong một vòng: one, two, four (none = chưa đoán)",
+      "guessA": "Đoán mạch A là gì: artery (động mạch), vein (tĩnh mạch) (none = chưa đoán)",
+      "pick": "Ô chọn chặng bằng bàn phím; luôn trở về −1 sau khi chọn",
+      "guessHeart": "Đoán tim nằm ở đâu trong ngực: right, middle, left (none = chưa đoán)",
+      "guessSide": "Đoán bên nào đẩy nhiều máu hơn mỗi nhịp: right, same, left (none = chưa đoán)",
+      "beat": "Tim đang bóp tay ở pha nào: rest (dãn), atria (nhĩ co), vent (thất co)",
+      "beatT": "Thời gian đã trôi qua trong pha đang co (s)",
+      "fill": "Máu trong mỗi tâm thất (mL, 50 đến 120)",
+      "atr": "Máu trong mỗi tâm nhĩ (mL, 20 đến 70)",
+      "kicked": "true nếu tâm nhĩ đã co từ sau nhịp trước",
+      "streak": "Số nhịp đầy liên tiếp",
+      "beats": "Số nhịp đã bóp",
+      "pumped": "Tổng thể tích máu mỗi bên đã đẩy ra (mL)",
+      "lastStroke": "Thể tích máu mỗi bên đẩy ra ở nhịp gần nhất (mL)",
+      "guessBlood": "Đoán máu ở đâu ra: new (tim tạo máu mới), same (chính máu đó quay vòng) (none = chưa đoán)",
+      "minute": "true khi đã xem tim tự bơm trọn 1 phút",
+      "scene": "Cảnh ở nhiệm vụ 3: run (chạy đuổi xe buýt), give (hiến máu), narrow (động mạch bị hẹp)",
+      "guessRun": "Đoán nhịp tim khi chạy: faster, same, slower (none = chưa đoán)",
+      "guessGive": "Đoán nhịp tim sau khi hiến máu: faster, same, slower (none = chưa đoán)",
+      "guessNarrow": "Đoán tim đập nhanh hơn thì cơ chân đủ máu không: enough, short (none = chưa đoán)",
+      "doneRun": "true khi đã giữ đúng nhịp ở cảnh chạy",
+      "doneGive": "true khi đã giữ đúng nhịp ở cảnh hiến máu",
+      "doneNarrow": "true khi đã đưa đủ máu qua chỗ hẹp",
+      "rate": "Nhịp tim học sinh đang giữ ở nhiệm vụ 3 (nhịp/phút, 50 đến 200; hiến máu tối đa 120, mạch hẹp tối đa 110)",
+      "lumen": "Bán kính lòng mạch còn mở ở chỗ hẹp (%, 40 đến 100)",
+      "guessSlow": "Đoán máu chảy chậm nhất ở đâu: aorta, cap, cava (none = chưa đoán)",
+      "probe": "Vị trí bè đo từ động mạch chủ (0) tới cuối tĩnh mạch chủ (100), %",
+      "seen": "Các đoạn mạch đã đo, ghi thành bit (127 = đủ bảy đoạn)",
+      "whySlow": "Câu trả lời vì sao chậm nhất ở mao mạch: far (xa tim), tiny (mỗi mao mạch quá bé), area (tổng tiết diện lớn nhất), none = chưa trả lời",
       "t": "Thời gian đã trôi qua trong chu kì tim hiện tại (s)",
-      "flow": "Vị trí của các hồng cầu trên vòng tuần hoàn (0 đến 1), chỉ để vẽ",
-      "traceStart": "Chặng học sinh bắt đầu lần theo (0 = tâm nhĩ phải, 1 = tâm thất phải, 2 = động mạch phổi, 3 = mao mạch phổi, 4 = tĩnh mạch phổi, 5 = tâm nhĩ trái, 6 = tâm thất trái, 7 = động mạch chủ, 8 = mao mạch các cơ quan, 9 = tĩnh mạch chủ); −1 nếu chưa bắt đầu",
-      "traceLen": "Số chặng đã lần theo đúng thứ tự (0 đến 10)",
-      "traceMistakes": "Số lần chọn sai chặng trong lần theo hiện tại",
-      "pick": "Ô chọn chặng bằng bàn phím; luôn trở về −1 sau khi chọn"
+      "flow": "Vị trí của các hồng cầu trong kênh (0 đến 1), chỉ để vẽ"
     },
     "events": {
+      "trace-step": {
+        "kind": "action",
+        "description": "Học sinh thả bè (hoặc chọn trong bảng điều khiển) vào một chặng",
+        "data": {
+          "station": "Chặng được chọn (1 đến 10, theo thứ tự ở traceLen cộng 1)",
+          "correct": "1 nếu đúng chặng tiếp theo, 0 nếu sai"
+        }
+      },
+      "path-traced": {
+        "kind": "goal",
+        "description": "Bè đi trọn một vòng và giao xong một đơn; phát một lần cho mỗi chuyến",
+        "data": {
+          "mistakes": "Số lần thả sai trong chuyến"
+        }
+      },
+      "squeezed": {
+        "kind": "action",
+        "description": "Học sinh vừa bóp một phần của tim (chỉ phát khi tim co được)",
+        "data": {
+          "part": "1 = hai tâm nhĩ, 2 = hai tâm thất"
+        }
+      },
+      "beat": {
+        "kind": "result",
+        "description": "Một nhịp bóp tay vừa xong",
+        "data": {
+          "stroke": "Máu mỗi bên đẩy ra ở nhịp này (mL)",
+          "eachSide": "Tổng máu mỗi bên đã đẩy ra (mL)",
+          "streak": "Số nhịp đầy liên tiếp"
+        }
+      },
+      "minute-pumped": {
+        "kind": "result",
+        "description": "Tim vừa tự bơm trọn một phút lúc nghỉ",
+        "data": {
+          "eachSide": "Máu mỗi bên đẩy ra trong một phút (L)",
+          "blood": "Máu có trong cơ thể (L)",
+          "lap": "Thời gian trung bình để một hồng cầu đi hết một vòng (s)",
+          "beats": "Số nhịp"
+        }
+      },
       "cardiac-output": {
         "kind": "result",
-        "description": "Học sinh vừa chỉnh xong nhịp tim, thể tích tâm thu hoặc mức độ vận động",
+        "description": "Ở nhiệm vụ 3, học sinh vừa thả tay khỏi nhịp tim hoặc chỗ hẹp",
         "data": {
           "heartRate": "Nhịp tim (nhịp/phút)",
           "strokeVolume": "Thể tích tâm thu (mL)",
           "cardiacOutput": "Lưu lượng tim (L/phút)",
           "cycleDuration": "Thời gian một chu kì tim (s)",
-          "exercise": "Mức độ vận động (%)",
-          "meanPressure": "Huyết áp trung bình theo mô hình (mmHg)"
+          "need": "Lưu lượng cơ thể cần (L/phút)",
+          "meanPressure": "Huyết áp trung bình theo mô hình (mmHg)",
+          "lumen": "Bán kính lòng mạch còn mở (%), 100 nếu không bị hẹp"
         }
       },
-      "trace-step": {
-        "kind": "action",
-        "description": "Học sinh chạm (hoặc chọn) một chặng khi lần theo đường đi của hồng cầu",
-        "data": {
-          "station": "Chặng được chọn (1 đến 10, thứ tự như trong traceStart + 1)",
-          "correct": "1 nếu đúng chặng tiếp theo, 0 nếu sai"
-        }
-      },
-      "trace-cleared": {
-        "kind": "action",
-        "description": "Học sinh xoá đường đã lần theo để làm lại",
-        "data": {}
-      },
-      "path-traced": {
+      "day-solved": {
         "kind": "goal",
-        "description": "Học sinh lần theo đủ 10 chặng của một vòng tuần hoàn theo đúng thứ tự",
+        "description": "Học sinh giữ được nhịp tim hợp lí cho một cảnh; mỗi cảnh một lần",
         "data": {
-          "mistakes": "Số lần chọn sai trong lúc lần theo"
+          "scene": "1 = chạy đuổi xe buýt, 2 = hiến máu, 3 = động mạch bị hẹp",
+          "heartRate": "Nhịp tim (nhịp/phút)",
+          "cardiacOutput": "Lưu lượng tim (L/phút)"
+        }
+      },
+      "measured": {
+        "kind": "result",
+        "description": "Bè đo vừa đo xong một đoạn mạch lần đầu; số liệu lấy ở giữa đoạn",
+        "data": {
+          "vessel": "Đoạn mạch (1 = động mạch chủ, 2 = động mạch, 3 = tiểu động mạch, 4 = mao mạch, 5 = tiểu tĩnh mạch, 6 = tĩnh mạch, 7 = tĩnh mạch chủ)",
+          "pressure": "Huyết áp trung bình (mmHg)",
+          "speed": "Tốc độ máu (mm/giây)",
+          "area": "Tổng tiết diện (cm²)"
+        }
+      },
+      "prediction-correct": {
+        "kind": "goal",
+        "description": "Học sinh vừa thấy kết quả và điều đã đoán trước là đúng; mỗi câu một lần",
+        "data": {
+          "question": "1 = số lần qua tim, 2 = mạch A là gì, 3 = bên nào đẩy nhiều hơn, 4 = máu ở đâu ra, 5 = nhịp tim khi chạy, 6 = nhịp tim sau hiến máu, 7 = tim đập nhanh có bù được mạch hẹp không, 8 = chậm nhất ở đâu, 9 = tim nằm ở đâu"
+        }
+      },
+      "mission-done": {
+        "kind": "goal",
+        "description": "Học sinh hoàn thành một nhiệm vụ; mỗi nhiệm vụ một lần",
+        "data": {
+          "mission": "1 = giao một vòng, 2 = năm nhịp đầy liên tiếp, 3 = đủ ba cảnh trong ngày, 4 = đo đủ bảy đoạn và giải thích đúng"
         }
       }
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành thị trấn giao hàng: kéo bè hồng cầu qua từng chặng để lấy O₂ ở phổi và giao cho cơ quan, thả sai thì nghe lí do; tự tay bóp tim trong tranh phóng to rồi cho tim bơm một phút; giữ nhịp tim cho ba người trong ba cảnh đời thường; kéo bè đo dọc hệ mạch. Mỗi nhiệm vụ đều hỏi đoán trước, có đích rõ và lời giải thích ngay trong hình; hai mạch nối tim với phổi mang tên đố cho tới khi học sinh tự đi qua. Bản cũ chỉ có ba thanh trượt bên một sơ đồ tự chạy và trò chạm chặng theo thứ tự: không có gì để đoán, không giải thích vì sao sai, không có tình huống thật. Sửa hai lỗi hình của bản cũ: động mạch chủ và van động mạch chủ vẽ đi ra từ đáy tâm thất trái (thật ra ở phía trên rồi vòng xuống), và máu nghèo O₂ tô xanh (giờ là đỏ thẫm)."
     },
     "url": "/tuan-hoan-mau/1.0.0/index.html",
     "thumbnailUrl": "/tuan-hoan-mau/1.0.0/thumb.png"
