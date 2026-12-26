@@ -7,64 +7,214 @@
   "grades": [
     8
   ],
-  "description": "Một bữa ăn gồm tinh bột, protein, lipid và nước đi lần lượt qua miệng (pH ≈ 7,2; khoảng 1 phút), dạ dày (pH ≈ 2; khoảng 4 giờ), ruột non (pH ≈ 8; khoảng 4 giờ) và ruột già (pH ≈ 6,5; khoảng 15 giờ). Bảng enzyme của mô hình: amylase nước bọt ở miệng biến một phần tinh bột thành maltose; pepsin ở dạ dày cắt một phần protein thành peptide; ở ruột non, amylase tụy biến tinh bột thành maltose, maltase biến maltose thành glucose, trypsin cắt protein thành peptide, peptidase biến peptide thành amino acid, lipase biến lipid (đã được dịch mật nhũ tương hóa) thành glycerol và acid béo; ruột già không có enzyme tiêu hóa. Mỗi enzyme chỉ hoạt động khi pH của cơ quan nằm trong khoảng pH của nó. Glucose, amino acid, glycerol và acid béo chỉ được hấp thụ ở ruột non; nước được hấp thụ khoảng 90 % ở ruột non, phần lớn lượng còn lại ở ruột già. Các thanh cho thấy mỗi chất đang ở dạng nào (chưa tiêu hóa, chất trung gian, sản phẩm cuối, đã hấp thụ). Ở chế độ thử thách, học sinh tự đặt 5 enzyme vào các cơ quan rồi xem bữa ăn được tiêu hóa đến đâu. pH và thời gian là giá trị điển hình; tốc độ phản ứng chỉ có tính minh họa.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Khoa học tự nhiên",
+    "grade": 8,
+    "topic": "Sinh học cơ thể người: dinh dưỡng và tiêu hóa ở người",
+    "content": "Cấu tạo, chức năng của hệ tiêu hóa và quá trình tiêu hóa, hấp thụ thức ăn",
+    "requirements": [
+      "Nêu được khái niệm dinh dưỡng, chất dinh dưỡng và mối quan hệ giữa tiêu hóa và dinh dưỡng.",
+      "Trình bày được chức năng của hệ tiêu hóa.",
+      "Quan sát hình vẽ (hoặc mô hình) hệ tiêu hóa ở người, kể tên được các cơ quan của hệ tiêu hóa, nêu được chức năng của mỗi cơ quan và sự phối hợp các cơ quan thể hiện chức năng của cả hệ tiêu hóa."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình KHTN 8 (2018), chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Tên từng enzyme ở ruột non (trypsin, peptidase, maltase, lactase) và con số diện tích lông ruột là phần mở rộng so với yêu cầu tối thiểu."
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu. Bản cũ chỉ cho thức ăn tự trôi qua các ô cơ quan và vẽ thanh phần trăm, học sinh ngồi xem, phần thử thách là chọn enzyme trong danh sách. Bản mới là nhà hát giấy cắt: bạn Bo nhìn xuyên được ở bên trái, học sinh tự làm việc của từng cơ quan bằng tay (nhai với nước bọt hoặc nước lọc, đậy nắp thanh quản rồi kéo vòng nhu động lúc đứng và lúc trồng cây chuối, thêm HCl và pepsin rồi nhào, tách mỡ bằng dịch mật, kéo từng mảnh qua lông ruột vào máu hay bạch huyết), rồi bày một bữa ăn, cho một cơ quan nghỉ và đoán thứ sẽ lọt xuống ruột già. Mỗi chặng đều đoán trước rồi mới thử. Giữ bảng enzyme, pH và thời gian của bản cũ, thêm lactase; đổi phần trăm thành số hạt đếm được, tổng luôn không đổi."
+  },
+  "description": "Nhà hát giấy cắt về đường đi của một miếng ăn, 6 chặng, chặng nào cũng đoán trước. (1) Khoang miệng: nhai bánh mì với nước lọc rồi với nước bọt; chỉ nước bọt (amylase) cắt được 2 trong 6 chuỗi tinh bột thành maltose. (2) Thực quản: đậy nắp thanh quản, kéo vòng cơ ở sau miếng bánh; nhu động đưa bánh tới dạ dày cả khi trồng cây chuối. (3) Dạ dày: cần cả HCl lẫn pepsin mới cắt được một phần protein thành chuỗi ngắn; thành dạ dày hầu như không hấp thụ chất dinh dưỡng. (4) Tá tràng: dịch mật do gan làm ra, chứa ở túi mật, không có enzyme, chỉ tách mỡ thành giọt nhỏ; so ba ống chỉ mật, chỉ lipase, cả hai (0/8, 1/8, 7/8 phần mỡ bị cắt). (5) Ruột non: đường đơn, amino acid vào máu, acid béo vào bạch huyết; lông ruột dựng hết hấp thụ 23/24 mảnh, ép phẳng còn 2/24. (6) Cả bữa ăn: chọn tối đa 3 trong 8 món, để mọi cơ quan làm việc hoặc cho một nơi nghỉ (không nhai, bỏ dạ dày, tắc ống mật, thiếu dịch tụy, thiếu lactase), đoán thứ lọt xuống ruột già rồi xem bữa ăn đi hết ống. Mọi chất đếm bằng hạt, số hạt trong ống, trong máu, trong bạch huyết và ra ngoài luôn cộng lại bằng cả bữa. Con số chỉ minh họa: tinh bột và protein thật dài hơn rất nhiều, bề mặt ruột dùng hệ số quen thuộc của sách × 3 × 10 × 20 ≈ × 600 (các phép đo gần đây cho số nhỏ hơn), chưa kể nước của dịch tiêu hóa; glycerol được tính là vào máu, acid béo vào bạch huyết. Thời gian được rút ngắn, giờ thật ghi khoảng; hình không theo tỉ lệ.",
   "learningGoals": [
-    "Kể tên các cơ quan của ống tiêu hóa theo thứ tự thức ăn đi qua và thời gian thức ăn lưu lại ở mỗi cơ quan.",
-    "Nêu được enzyme tiêu hóa chính ở miệng, dạ dày, ruột non, cơ chất và sản phẩm của từng enzyme.",
-    "Nhận ra tinh bột, protein, lipid chỉ được tiêu hóa hoàn toàn ở ruột non, thành glucose, amino acid, glycerol và acid béo.",
-    "Giải thích vì sao mỗi enzyme chỉ hoạt động ở cơ quan có pH phù hợp (pepsin trong môi trường acid của dạ dày, enzyme ruột non trong môi trường kiềm nhẹ).",
-    "Nhận ra chất dinh dưỡng được hấp thụ chủ yếu ở ruột non, ruột già chủ yếu hấp thụ nước."
+    "Phân biệt tiêu hóa cơ học (nhai, nhào trộn, tách mỡ thành giọt nhỏ) và tiêu hóa hóa học (enzyme cắt chuỗi dài thành mảnh nhỏ).",
+    "Giải thích vì sao thức ăn đi được trong ống tiêu hóa: nhu động, không phải trọng lực; nêu vai trò của nắp thanh quản khi nuốt.",
+    "Chỉ ra nơi tinh bột, protein, mỡ bắt đầu và hoàn tất tiêu hóa, enzyme và sản phẩm: đường đơn, amino acid, glycerol và acid béo; nhận ra dạ dày không làm hết mọi việc.",
+    "Nêu vai trò của dịch mật (gan làm ra, túi mật chứa, không có enzyme) và dịch tụy; nhận ra gan và tụy thuộc hệ tiêu hóa dù thức ăn không đi qua.",
+    "Giải thích vì sao ruột non là nơi hấp thụ chính nhờ lông ruột làm tăng bề mặt; chất nào vào máu, chất nào vào bạch huyết; ruột già chủ yếu hút lại nước.",
+    "Dự đoán chất nào lọt xuống ruột già khi một cơ quan hay một enzyme không làm việc."
   ],
   "state": {
-    "mode": "Chế độ: \"body\" (enzyme ở đúng vị trí như trong cơ thể) hoặc \"quiz\" (học sinh tự đặt enzyme)",
-    "pAmylase": "Nơi học sinh đặt amylase nước bọt: \"none\", \"mieng\", \"da-day\", \"ruot-non\" hoặc \"ruot-gia\" (chỉ dùng ở chế độ quiz; đúng là \"mieng\")",
-    "pPepsin": "Nơi học sinh đặt pepsin, cùng các giá trị như pAmylase (đúng là \"da-day\")",
-    "pMaltase": "Nơi học sinh đặt maltase (đúng là \"ruot-non\")",
-    "pTrypsin": "Nơi học sinh đặt trypsin (đúng là \"ruot-non\")",
-    "pLipase": "Nơi học sinh đặt lipase (đúng là \"ruot-non\")",
-    "speed": "Tốc độ mô phỏng (hệ số nhân, 0,5 đến 4)",
-    "t": "Thời gian từ lúc thức ăn vào miệng (giờ, 0 đến khoảng 23,02): miệng đến 1/60, dạ dày đến 4,02, ruột non đến 8,02, sau đó là ruột già",
-    "starch": "Phần tinh bột chưa tiêu hóa (0 đến 1)",
-    "maltose": "Phần tinh bột đang ở dạng maltose (0 đến 1)",
-    "glucose": "Phần tinh bột đã thành glucose nhưng chưa hấp thụ (0 đến 1)",
-    "absGlucose": "Phần tinh bột đã được hấp thụ dưới dạng glucose (0 đến 1)",
-    "protein": "Phần protein chưa tiêu hóa (0 đến 1)",
-    "peptide": "Phần protein đang ở dạng peptide (0 đến 1)",
-    "amino": "Phần protein đã thành amino acid nhưng chưa hấp thụ (0 đến 1)",
-    "absAmino": "Phần protein đã được hấp thụ dưới dạng amino acid (0 đến 1)",
-    "lipid": "Phần lipid chưa tiêu hóa (0 đến 1)",
-    "glyFat": "Phần lipid đã thành glycerol và acid béo nhưng chưa hấp thụ (0 đến 1)",
-    "absGlyFat": "Phần lipid đã được hấp thụ dưới dạng glycerol và acid béo (0 đến 1)",
-    "water": "Phần nước chưa hấp thụ (0 đến 1)",
-    "absWaterSmall": "Phần nước đã hấp thụ ở ruột non (0 đến 1)",
-    "absWaterLarge": "Phần nước đã hấp thụ ở ruột già (0 đến 1)"
+    "job": "Chặng đang mở, 1 đến 6: khoang miệng, thực quản, dạ dày, tá tràng, ruột non, cả bữa ăn",
+    "g1": "Câu đoán của chặng 1 (0 là chưa đoán, 1 đến 3 là thứ tự câu trả lời; đúng là 2: nước bọt tạo ra). Khóa lại khi thí nghiệm đã bắt đầu",
+    "g2": "Câu đoán của chặng 2 (0 đến 3; đúng là 1: vẫn tới dạ dày)",
+    "g3": "Câu đoán của chặng 3 (0 đến 3; đúng là 2: chỉ protein)",
+    "g4": "Câu đoán của chặng 4 (0 đến 3; đúng là 2: tách thành giọt nhỏ)",
+    "g5": "Câu đoán của chặng 5 (0 đến 3; đúng là 3: chỉ một ít)",
+    "liquid": "Chất lỏng trong miệng: none, water (nước lọc), saliva (nước bọt)",
+    "chews": "Số lần đã nhai miếng bánh này (0 đến 12)",
+    "wet": "Số lần nhai kể từ khi có chất lỏng (0 đến 6); đủ 6 thì nếm được",
+    "sawWater": "true khi đã nếm bánh nhai với nước lọc",
+    "sawSaliva": "true khi đã nếm bánh nhai với nước bọt",
+    "upside": "true khi bạn Bo đang trồng cây chuối",
+    "lid": "true khi nắp thanh quản đang đậy đường thở",
+    "bolus": "Vị trí viên thức ăn trên đường nuốt, 0 (lưỡi) đến 1 (dạ dày)",
+    "coughs": "Số lần bị sặc vì nuốt khi nắp thanh quản còn mở (0 đến 99)",
+    "sawUp": "true khi đã nuốt tới dạ dày lúc đứng",
+    "sawFlip": "true khi đã nuốt tới dạ dày lúc trồng cây chuối",
+    "acid": "true khi dạ dày có HCl",
+    "pepsin": "true khi dạ dày có pepsin",
+    "mix": "Số lần nhào có đủ HCl và pepsin (0 đến 6)",
+    "sawMix": "true khi đã nhào xong một dạ dày đủ dịch vị",
+    "sawWall": "true khi đã thử kéo một mảnh qua thành dạ dày",
+    "bile": "true khi ống tá tràng có dịch mật",
+    "lipase": "true khi ống tá tràng có dịch tụy chứa lipase",
+    "squeezes": "Số lần đã bóp ống tá tràng (0 đến 4)",
+    "sawBile": "true khi đã xem ống chỉ có dịch mật",
+    "sawLipase": "true khi đã xem ống chỉ có lipase",
+    "sawBoth": "true khi đã xem ống có cả hai",
+    "sawDuct": "true khi đã thử đẩy mỡ ngược lên gan hay tụy",
+    "fold": "Lông ruột dựng bao nhiêu phần trăm (0 là ép phẳng, 100 là dựng hết)",
+    "waveFold": "Giá trị fold của đợt thức ăn trôi qua gần nhất (-1 là chưa có đợt nào)",
+    "inG": "true khi đã kéo đường đơn vào máu",
+    "inA": "true khi đã kéo amino acid vào máu",
+    "inF": "true khi đã kéo acid béo vào bạch huyết",
+    "sawFull": "true khi đã xem một đợt trôi qua lúc lông ruột dựng hết",
+    "sawFlat": "true khi đã xem một đợt trôi qua lúc lông ruột bị ép phẳng",
+    "plate": "Các món trên mâm, tối đa 3, cách nhau bởi dấu phẩy: banhmi, com, trung, ca, lac, rau, dua, sua (luôn kèm một cốc nước)",
+    "trouble": "Sự cố của chặng 6: none, gulp (nuốt chửng), stomach (bỏ dạ dày), bile (tắc ống mật), pancreas (thiếu dịch tụy), lactase (thiếu lactase)",
+    "g6": "Câu đoán thứ lọt xuống ruột già: ? (chưa đoán), none, T (tinh bột), P (protein), L (mỡ), S (đường sữa), many (từ hai thứ)",
+    "phase": "Bước của chặng 6: set (bày mâm), ask (đang hỏi), run (thức ăn đang đi), end (xong). Khi khôi phục, run quay về set",
+    "sawNormal": "true khi đã xem một bữa với mọi cơ quan làm việc",
+    "sawNoStomach": "true khi đã xem một bữa không có dạ dày",
+    "sawOther": "true khi đã xem một bữa với sự cố khác"
   },
   "events": {
+    "juice-added": {
+      "kind": "action",
+      "description": "Học sinh cho một chất lỏng hoặc một dịch tiêu hóa vào",
+      "data": {
+        "job": "Chặng (1, 3 hoặc 4)",
+        "juice": "1 nước lọc, 2 nước bọt, 3 HCl, 4 pepsin, 5 dịch mật, 6 dịch tụy có lipase"
+      }
+    },
+    "coughed": {
+      "kind": "action",
+      "description": "Nuốt khi nắp thanh quản còn mở: bạn Bo bị sặc",
+      "data": {
+        "coughs": "Tổng số lần sặc"
+      }
+    },
+    "airway-closed": {
+      "kind": "action",
+      "description": "Học sinh đậy nắp thanh quản",
+      "data": {}
+    },
+    "turned": {
+      "kind": "action",
+      "description": "Học sinh lộn bạn Bo lại (có miếng bánh mới)",
+      "data": {
+        "upsideDown": "1 trồng cây chuối, 0 đứng"
+      }
+    },
+    "wall-tried": {
+      "kind": "action",
+      "description": "Học sinh thử kéo thức ăn ra khỏi ống tiêu hóa",
+      "data": {
+        "job": "3 qua thành dạ dày, 4 ngược lên gan hay tụy, 5 qua thành ruột non",
+        "piece": "Chỉ ở chặng 5: 1 đường đơn, 2 amino acid, 3 acid béo, 4 tinh bột, 5 chất xơ",
+        "door": "Chỉ ở chặng 5: 1 máu, 2 bạch huyết",
+        "passed": "1 nếu mảnh đó qua được"
+      }
+    },
+    "new-sample": {
+      "kind": "action",
+      "description": "Học sinh lấy mẫu mới (miếng bánh, dạ dày, ống tá tràng, bữa ăn)",
+      "data": {
+        "job": "Chặng"
+      }
+    },
+    "plate-changed": {
+      "kind": "action",
+      "description": "Học sinh đặt một món lên mâm hoặc cất đi",
+      "data": {
+        "dish": "Thứ tự món: 1 bánh mì, 2 cơm, 3 trứng, 4 cá, 5 lạc, 6 rau muống, 7 dưa hấu, 8 sữa",
+        "on": "1 đặt lên, 0 cất đi"
+      }
+    },
+    "meal-eaten": {
+      "kind": "action",
+      "description": "Học sinh đã đoán và cho bạn Bo ăn",
+      "data": {
+        "dishes": "Số món",
+        "trouble": "0 không sự cố, 1 nuốt chửng, 2 bỏ dạ dày, 3 tắc ống mật, 4 thiếu dịch tụy, 5 thiếu lactase"
+      }
+    },
+    "bite-tested": {
+      "kind": "result",
+      "description": "Nhai đủ rồi nếm miếng bánh",
+      "data": {
+        "saliva": "1 nếu nhai với nước bọt, 0 với nước lọc",
+        "starch": "Số chuỗi tinh bột còn lại",
+        "maltose": "Số phân tử maltose tạo ra"
+      }
+    },
+    "swallowed": {
+      "kind": "result",
+      "description": "Miếng bánh tới dạ dày",
+      "data": {
+        "upsideDown": "1 nếu đang trồng cây chuối",
+        "coughs": "Tổng số lần sặc tới lúc đó"
+      }
+    },
+    "stomach-mixed": {
+      "kind": "result",
+      "description": "Nhào xong một dạ dày có đủ HCl và pepsin",
+      "data": {
+        "proteinCut": "Số chuỗi protein đã bị cắt",
+        "protein": "Số chuỗi protein còn nguyên",
+        "starch": "Số chuỗi tinh bột",
+        "fat": "Số phần mỡ"
+      }
+    },
+    "fat-tested": {
+      "kind": "result",
+      "description": "Bóp đủ 4 lần một ống tá tràng có dịch",
+      "data": {
+        "bile": "1 nếu có dịch mật",
+        "lipase": "1 nếu có lipase",
+        "cut": "Số phần mỡ bị cắt trong 8",
+        "surface": "Diện tích bề mặt giọt mỡ so với một giọt to"
+      }
+    },
+    "wave-passed": {
+      "kind": "result",
+      "description": "Một đợt thức ăn trôi qua thành ruột non",
+      "data": {
+        "fold": "Lông ruột dựng bao nhiêu phần trăm",
+        "surface": "Bề mặt so với ống nhẵn (lần)",
+        "absorbed": "Số mảnh hấp thụ được",
+        "sent": "Số mảnh đã cho trôi qua"
+      }
+    },
     "meal-digested": {
       "kind": "result",
-      "description": "Bữa ăn đi hết ống tiêu hóa (đến cuối ruột già)",
+      "description": "Bữa ăn đi hết ống tiêu hóa",
       "data": {
-        "starchDigested": "Phần tinh bột đã tiêu hóa hoàn toàn thành glucose (0 đến 1)",
-        "proteinDigested": "Phần protein đã tiêu hóa hoàn toàn thành amino acid (0 đến 1)",
-        "lipidDigested": "Phần lipid đã tiêu hóa hoàn toàn thành glycerol và acid béo (0 đến 1)",
-        "starchAbsorbed": "Phần tinh bột đã được hấp thụ dưới dạng glucose (0 đến 1)",
-        "proteinAbsorbed": "Phần protein đã được hấp thụ dưới dạng amino acid (0 đến 1)",
-        "lipidAbsorbed": "Phần lipid đã được hấp thụ dưới dạng glycerol và acid béo (0 đến 1)",
-        "waterAbsorbed": "Phần nước đã được hấp thụ (0 đến 1)",
-        "hours": "Tổng thời gian trong ống tiêu hóa (giờ)"
+        "trouble": "Mã sự cố như ở meal-eaten",
+        "blood": "Số hạt vào máu",
+        "lymph": "Số hạt vào bạch huyết",
+        "out": "Số hạt ra ngoài",
+        "total": "Tổng số hạt của bữa ăn, bằng tổng ba số trên",
+        "starchLeft": "Số chuỗi tinh bột lọt xuống ruột già",
+        "proteinLeft": "Số chuỗi protein lọt xuống",
+        "fatLeft": "Số phần mỡ lọt xuống",
+        "lactoseLeft": "Số phân tử đường sữa lọt xuống"
       }
     },
-    "enzymes-matched": {
+    "prediction-correct": {
       "kind": "goal",
-      "description": "Ở chế độ thử thách, học sinh đã đặt cả 5 enzyme vào đúng cơ quan",
+      "description": "Thí nghiệm cho thấy câu đoán của học sinh là đúng (chặng 1 đến 5 một lần; chặng 6 một lần cho mỗi sự cố)",
       "data": {
-        "enzymes": "Số enzyme đã đặt đúng (5)"
+        "question": "Chặng (1 đến 6)"
       }
     },
-    "new-meal": {
-      "kind": "action",
-      "description": "Học sinh bấm Ăn bữa mới để cho một bữa ăn mới đi từ miệng",
-      "data": {}
+    "mission-done": {
+      "kind": "goal",
+      "description": "Học sinh đã làm đủ các phép thử của một chặng",
+      "data": {
+        "mission": "Chặng (1 đến 6)"
+      }
     }
   }
 }
