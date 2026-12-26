@@ -7,62 +7,178 @@
   "grades": [
     6
   ],
-  "description": "Chọn hai số nguyên từ −10 đến 10 và phép cộng hoặc trừ. Phép tính được vẽ thành các mũi tên trên trục số: bắt đầu từ số thứ nhất rồi đi thêm số thứ hai; phép trừ được đổi thành cộng với số đối. Có thể xem thêm các thẻ (+), (−) triệt tiêu nhau theo từng cặp, và luyện tập với các câu hỏi ngẫu nhiên.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Toán",
+    "grade": 6,
+    "topic": "Số nguyên",
+    "content": "Số nguyên âm, thứ tự trong tập hợp các số nguyên; phép cộng và phép trừ số nguyên",
+    "requirements": [
+      "Biểu diễn được số nguyên trên trục số.",
+      "Nhận biết được thứ tự trong tập hợp các số nguyên; so sánh được hai số nguyên cho trước.",
+      "Nhận biết được số đối của một số nguyên.",
+      "Thực hiện được các phép tính cộng, trừ trong tập hợp các số nguyên.",
+      "Nhận biết được ý nghĩa của số nguyên âm trong một số bài toán thực tiễn (độ cao so với mực nước biển)."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Theo trí nhớ, kí hiệu giá trị tuyệt đối |a| được học ở lớp 7 trong chương trình 2018, nên ở đây ý chính là \"khoảng cách tới 0\" (cách mặt nước mấy bậc), kí hiệu |a| chỉ ghi kèm và tắt được; cần đối chiếu."
+  },
+  "description": "Chiếc tàu nhỏ vừa lặn vừa bay được, đứng cạnh cột đo gắn trên vách đá, mặt nước là số 0. Mỗi quả bóng (+1) kéo tàu lên một bậc, mỗi vật nặng (−1) kéo xuống một bậc: tàu luôn ở số bằng số bóng trừ số vật nặng. Kéo đồ từ cầu tàu lên tàu là cộng, kéo đồ ra khỏi tàu là trừ, nên bỏ vật nặng ra, tức là trừ một số âm, thì tàu nổi lên. Khi trên tàu không có vật nặng để bỏ, học sinh mang cặp 0 (1 bóng và 1 vật nặng) vào trước: tàu đứng yên mà lại có thứ để bỏ. Phép tính đang làm được viết với đủ dấu ngoặc, gọi tên kiểu phép tính, nói vì sao tàu dừng ở đó, và vẽ lại trên trục số nằm ngang như trong sách. Mở đầu là một câu đoán: cắm cờ vào số em nghĩ rồi tự tay làm thử. Có 4 nhiệm vụ: rương vàng ở số nhỏ hơn (−7 hay −3), tìm hải âu ở số đối, nổi lên khi cầu tàu đã hết bóng, và đi từ 2 tới 6 bằng hai cách 2 + 4 và 2 − (−4). Cột đo từ −10 đến 10, tàu có 10 móc cho bóng và 10 móc cho vật nặng. Đây là mô hình để đếm, không phải lực nổi thật; hình không theo tỉ lệ.",
   "learningGoals": [
-    "Biểu diễn phép cộng hai số nguyên bằng cách di chuyển trên trục số: cộng số dương đi sang phải, cộng số âm đi sang trái.",
-    "Hiểu quy tắc trừ số nguyên: a − b = a + (−b).",
-    "Giải thích kết quả phép cộng hai số nguyên khác dấu bằng các cặp thẻ (+) và (−) triệt tiêu nhau.",
-    "Tính nhẩm đúng tổng và hiệu của hai số nguyên."
+    "Đọc và so sánh số nguyên trên trục số: càng xuống dưới (càng sang trái) thì số càng nhỏ, ví dụ −7 < −3.",
+    "Cộng hai số nguyên cùng dấu, khác dấu, đối nhau và cộng với 0 bằng cách thêm đồ rồi xem tàu dừng ở đâu.",
+    "Giải thích vì sao trừ một số âm lại làm kết quả lớn lên: a − (−b) = a + b.",
+    "Dùng cặp 0 (một số dương và số đối của nó) để trừ được cả khi chưa có gì để bỏ ra.",
+    "Nhận ra hai số đối nhau cách 0 một khoảng bằng nhau, ở hai phía."
   ],
   "state": {
-    "a": "Số thứ nhất a (số nguyên từ −10 đến 10)",
-    "b": "Số thứ hai b (số nguyên từ −10 đến 10)",
-    "op": "Phép tính: \"add\" (a + b) hoặc \"sub\" (a − b)",
-    "showCounters": "true nếu hiện các thẻ số (+) và (−)",
-    "practice": "true nếu đang ở chế độ luyện tập",
-    "qa": "Số thứ nhất của câu hỏi luyện tập",
-    "qb": "Số thứ hai của câu hỏi luyện tập",
-    "qop": "Phép tính của câu hỏi luyện tập: 1 là cộng, −1 là trừ",
-    "answer": "Câu trả lời học sinh đang chọn (−20 đến 20)",
-    "status": "Trạng thái câu hỏi: \"\" (chưa kiểm tra), \"right\" (đã trả lời đúng), \"wrong\" (lần kiểm tra gần nhất sai)",
-    "solved": "Số câu hỏi luyện tập đã trả lời đúng"
+    "balloons": "Số bóng trên tàu (0–10), mỗi quả là +1",
+    "weights": "Số vật nặng trên tàu (0–10), mỗi vật là −1. Tàu ở số balloons − weights",
+    "act": "Kiểu thao tác của phép tính đang làm: none (chưa làm gì), balloon-on (thêm bóng, + số dương), weight-on (thêm vật nặng, + số âm), balloon-off (bỏ bóng, − số dương), weight-off (bỏ vật nặng, − số âm), zero (thêm cặp 0, + 0)",
+    "n": "Số đồ đã thêm hoặc bỏ trong phép tính đang làm (0–10). Số bắt đầu của phép tính được suy ngược từ vị trí tàu",
+    "home": "Số mà lượt này xuất phát (−10 đến 10)",
+    "spare": "Số cặp 0 có sẵn trên tàu lúc xuất phát",
+    "grab": "Mỗi lần kéo lấy mấy món (1–5)",
+    "mission": "Việc đang làm: quiz (đoán rồi làm thử), deeper (rương vàng ở số nhỏ hơn), opposite (hải âu ở số đối của −5), nobuoy (nổi lên khi hết bóng), twoways (từ 2 tới 6 bằng hai cách), none (chơi tự do)",
+    "qa": "Số thứ nhất của câu hỏi",
+    "qb": "Số thứ hai của câu hỏi",
+    "qop": "Phép tính của câu hỏi: 1 là cộng, −1 là trừ",
+    "answer": "Số mà học sinh cắm cờ đoán (−10 đến 10); chỉ có nghĩa khi status khác \"\" và khác \"seen\"",
+    "status": "Trạng thái câu hỏi: \"\" (chưa đoán), \"set\" (đã cắm cờ, chưa làm xong), \"right\" (đoán đúng), \"wrong\" (đoán sai), \"seen\" (đã làm xong mà không đoán trước)",
+    "solved": "Số câu đã đoán đúng",
+    "wayAdd": "Nhiệm vụ twoways: true khi đã làm 2 + 4",
+    "wayTake": "Nhiệm vụ twoways: true khi đã làm 2 − (−4)",
+    "won": "Danh sách nhiệm vụ đã hoàn thành",
+    "cases": "Danh sách kiểu phép tính đã gặp: same (cộng cùng dấu), mixed (cộng khác dấu), opposite (cộng hai số đối nhau), zero (cộng với 0), takePos (trừ số dương), takeNeg (trừ số âm)",
+    "showDist": "true nếu hiện khoảng cách tới 0 (và số đối khi chơi tự do)",
+    "captain": "Thuyền trưởng: otter (rái cá), cat (mèo), penguin (chim cánh cụt)",
+    "hull": "Màu tàu: yellow, mint, pink",
+    "sky": "Bầu trời: day, sunset, night"
   },
   "events": {
+    "put-on": {
+      "kind": "action",
+      "description": "Học sinh thêm bóng hoặc vật nặng lên tàu (phép cộng)",
+      "data": {
+        "thing": "1 bóng, −1 vật nặng",
+        "count": "Số món vừa thêm",
+        "height": "Số mà tàu sẽ tới"
+      }
+    },
+    "taken-off": {
+      "kind": "action",
+      "description": "Học sinh bỏ bóng hoặc vật nặng ra khỏi tàu (phép trừ)",
+      "data": {
+        "thing": "1 bóng, −1 vật nặng",
+        "count": "Số món vừa bỏ",
+        "height": "Số mà tàu sẽ tới"
+      }
+    },
+    "pair-added": {
+      "kind": "action",
+      "description": "Học sinh mang cặp 0 (1 bóng và 1 vật nặng) lên tàu, tàu đứng yên",
+      "data": {
+        "count": "Số cặp vừa thêm",
+        "height": "Số mà tàu đang ở"
+      }
+    },
+    "pair-removed": {
+      "kind": "action",
+      "description": "Học sinh gỡ cặp 0 ra khỏi tàu, tàu đứng yên",
+      "data": {
+        "count": "Số cặp vừa gỡ",
+        "height": "Số mà tàu đang ở"
+      }
+    },
+    "move-refused": {
+      "kind": "action",
+      "description": "Thao tác không làm được: không có gì để bỏ, hết móc treo, hoặc cầu tàu hết bóng",
+      "data": {
+        "move": "1 thêm bóng, 2 thêm vật nặng, 3 thêm cặp 0, 4 bỏ bóng, 5 bỏ vật nặng, 6 gỡ cặp 0",
+        "height": "Số mà tàu đang ở"
+      }
+    },
+    "start-moved": {
+      "kind": "action",
+      "description": "Khi chơi tự do, học sinh kéo thân tàu để chọn chỗ xuất phát",
+      "data": {
+        "height": "Số xuất phát mới"
+      }
+    },
+    "restarted": {
+      "kind": "action",
+      "description": "Học sinh đưa tàu về chỗ xuất phát của lượt này",
+      "data": {
+        "height": "Số xuất phát"
+      }
+    },
+    "guessed": {
+      "kind": "action",
+      "description": "Học sinh cắm cờ vào số mình đoán, trước khi làm xong",
+      "data": {
+        "answer": "Số đoán"
+      }
+    },
+    "new-question": {
+      "kind": "action",
+      "description": "Học sinh lấy một câu hỏi mới",
+      "data": {
+        "a": "Số thứ nhất",
+        "b": "Số thứ hai",
+        "operation": "1 là phép cộng, −1 là phép trừ"
+      }
+    },
+    "wrong-answer": {
+      "kind": "action",
+      "description": "Học sinh làm xong phép tính được hỏi và tàu không dừng ở chỗ cờ đoán",
+      "data": {
+        "a": "Số thứ nhất của câu hỏi",
+        "b": "Số thứ hai của câu hỏi",
+        "operation": "1 là phép cộng, −1 là phép trừ",
+        "answer": "Số đã đoán"
+      }
+    },
     "calculation": {
       "kind": "result",
-      "description": "Học sinh vừa chọn xong một phép tính mới và xem kết quả trên trục số",
+      "description": "Tàu vừa dừng lại sau một phép tính học sinh tự tay làm (mỗi phép tính báo một lần)",
       "data": {
         "a": "Số thứ nhất",
         "b": "Số thứ hai",
         "operation": "1 là phép cộng, −1 là phép trừ",
-        "result": "Kết quả của phép tính"
+        "result": "Kết quả, cũng là số mà tàu dừng"
+      }
+    },
+    "case-found": {
+      "kind": "goal",
+      "description": "Lần đầu gặp một kiểu phép tính (mỗi kiểu báo một lần)",
+      "data": {
+        "case": "1 cộng cùng dấu, 2 cộng khác dấu, 3 cộng hai số đối nhau, 4 cộng với 0, 5 trừ số dương, 6 trừ số âm",
+        "a": "Số thứ nhất",
+        "b": "Số thứ hai",
+        "result": "Kết quả"
       }
     },
     "answered-correctly": {
       "kind": "goal",
-      "description": "Học sinh trả lời đúng một câu hỏi luyện tập",
+      "description": "Học sinh đoán đúng trước rồi tự tay làm ra đúng kết quả đó (mỗi câu báo một lần)",
       "data": {
         "a": "Số thứ nhất của câu hỏi",
         "b": "Số thứ hai của câu hỏi",
         "operation": "1 là phép cộng, −1 là phép trừ",
         "result": "Kết quả đúng",
-        "solved": "Tổng số câu đã trả lời đúng"
+        "solved": "Tổng số câu đã đoán đúng"
       }
     },
-    "wrong-answer": {
-      "kind": "action",
-      "description": "Học sinh bấm Kiểm tra với câu trả lời sai",
+    "mission-done": {
+      "kind": "goal",
+      "description": "Học sinh hoàn thành một nhiệm vụ (mỗi nhiệm vụ báo một lần)",
       "data": {
-        "a": "Số thứ nhất của câu hỏi",
-        "b": "Số thứ hai của câu hỏi",
-        "operation": "1 là phép cộng, −1 là phép trừ",
-        "answer": "Câu trả lời sai đã chọn"
+        "mission": "1 rương vàng ở số nhỏ hơn, 2 hải âu ở số đối, 3 nổi lên khi hết bóng, 4 hai cách từ 2 tới 6"
       }
-    },
-    "new-question": {
-      "kind": "action",
-      "description": "Học sinh bấm Câu hỏi khác để nhận một câu hỏi luyện tập mới",
-      "data": {}
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành chiếc tàu vừa lặn vừa bay cạnh vách đá, mặt nước là số 0: kéo bóng (+1), vật nặng (−1), cặp 0 lên tàu hoặc ra khỏi tàu; tàu nổi lên hay chìm xuống đúng số bậc; phép tính, tên kiểu phép tính và trục số nằm ngang như trong sách luôn khớp với hình. Cắm cờ đoán trước rồi tự tay làm thử; 4 nhiệm vụ; sưu tầm 6 kiểu phép tính; chọn thuyền trưởng, màu tàu, bầu trời. Bản cũ chỉ có hai thanh trượt và hai mũi tên trên trục số, quy tắc đổi dấu được viết sẵn thành chữ, không có gì để cầm nắm, không có bất ngờ."
   }
 }
