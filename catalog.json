@@ -2061,58 +2061,131 @@
     "grades": [
       11
     ],
-    "description": "Chuẩn độ dung dịch acid mạnh HCl (hoặc acid yếu CH₃COOH) trong bình tam giác bằng dung dịch NaOH từ burette. Chọn nồng độ, thể tích acid và nồng độ NaOH, nhỏ từng giọt hoặc từng mL, quan sát đường cong pH theo thể tích NaOH và màu của chất chỉ thị (phenolphthalein, methyl da cam, quỳ tím). Dừng lại đúng điểm tương đương rồi so với tính toán C₁V₁ = C₂V₂. pH được tính chính xác từ cân bằng điện tích ở 25 °C (Kw = 10⁻¹⁴, Kₐ của CH₃COOH = 1,75·10⁻⁵), coi hệ số hoạt độ bằng 1 và thể tích cộng được.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Hóa học",
+      "grade": 11,
+      "topic": "Cân bằng hoá học",
+      "content": "Cân bằng trong dung dịch nước: pH, chất chỉ thị và chuẩn độ acid – base",
+      "requirements": [
+        "Nêu được khái niệm và ý nghĩa của pH; biết cách sử dụng các chất chỉ thị để xác định pH bằng các chất chỉ thị phổ biến như giấy chỉ thị màu, quỳ tím, phenolphthalein.",
+        "Nêu được nguyên tắc xác định nồng độ acid, base mạnh bằng phương pháp chuẩn độ.",
+        "Thực hiện được thí nghiệm chuẩn độ acid – base."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Theo trí nhớ, thí nghiệm trong chương trình là chuẩn độ NaOH bằng HCl; ở đây NaOH nằm trong burette và acid trong bình, cần đối chiếu. Phần CH₃COOH, methyl da cam và pH khác 7 tại điểm tương đương là mở rộng."
+    },
+    "description": "Bàn thí nghiệm chuẩn độ. Học sinh kéo lọ chất chỉ thị tới miệng bình tam giác để nhỏ 3 giọt, xoay cần khóa burette (đóng, nhỏ giọt, thành dòng) hoặc chạm khóa để nhỏ đúng 1 giọt, kéo bình qua lại để lắc. Màu loang ở chỗ giọt NaOH chạm nước rồi tan, càng gần lúc đổi màu càng lâu tan, tới khi một giọt làm cả bình đổi màu; đường cong pH tự vẽ bên cạnh. Mục đích: tìm nồng độ một mẫu acid bí ẩn bằng cách dừng đúng giọt rồi tính C = C(NaOH) × V(NaOH) : V(acid), so với nồng độ thật. pH tính chính xác từ cân bằng điện tích ở 25 °C (Kw = 10⁻¹⁴, Kₐ của CH₃COOH = 1,75·10⁻⁵), hệ số hoạt độ bằng 1, thể tích cộng được, 1 giọt = 0,05 mL. Hình không theo tỉ lệ; tốc độ lan màu chỉ minh họa.",
     "learningGoals": [
-      "Mô tả cách tiến hành chuẩn độ acid – base bằng burette và chất chỉ thị.",
-      "Tính thể tích tại điểm tương đương từ C₁V₁ = C₂V₂ và so sánh với thể tích đo được.",
-      "Đọc đường cong chuẩn độ: bước nhảy pH quanh điểm tương đương; pH tại điểm tương đương bằng 7 với acid mạnh – base mạnh và lớn hơn 7 với acid yếu – base mạnh.",
-      "Chọn chất chỉ thị có khoảng đổi màu nằm trong bước nhảy pH.",
-      "Nhận ra pH = pKₐ tại nửa điểm tương đương khi chuẩn độ acid yếu."
+      "Tiến hành chuẩn độ đúng thao tác: thêm chất chỉ thị, cho chảy nhanh lúc đầu, nhỏ từng giọt và lắc đều khi gần đổi màu, dừng khi màu bền.",
+      "Đọc thể tích trên burette và tính nồng độ acid chưa biết từ C₁V₁ = C₂V₂; giải thích vì sao nhỏ quá tay cho kết quả lớn hơn thật.",
+      "Đọc đường cong chuẩn độ: bước nhảy pH quanh điểm tương đương; pH tại đó bằng 7 với HCl và lớn hơn 7 với CH₃COOH.",
+      "Chọn chất chỉ thị có vùng đổi màu nằm trong bước nhảy pH; giải thích vì sao methyl da cam cho kết quả sai với acid yếu.",
+      "Nhận ra không có chất chỉ thị thì dung dịch không đổi màu dù acid đã hết."
     ],
     "state": {
-      "acid": "Acid trong bình: \"strong\" (HCl) hoặc \"weak\" (CH₃COOH)",
-      "ca": "Nồng độ acid (mol/L), 0,05–0,15",
+      "mission": "Nhiệm vụ đang chọn: none, strong (tìm nồng độ HCl, sai số ≤ 1 %), weak (tìm nồng độ CH₃COOH với chỉ thị phù hợp, sai số ≤ 1 %), trap (chuẩn độ CH₃COOH với methyl da cam, chốt khi vừa vàng)",
+      "guess": "Dự đoán pH tại điểm tương đương: none, below (dưới 7), equal (bằng 7), above (trên 7). Đáp án: HCl bằng 7, CH₃COOH trên 7; đừng nói trước khi ended = true",
+      "source": "mystery = mẫu bí ẩn, học sinh phải tìm nồng độ; known = học sinh tự pha nên đã biết nồng độ",
+      "sample": "Số hiệu mẫu bí ẩn (1–30); mỗi số ứng với một nồng độ cố định, nên cả lớp có thể cùng làm một mẫu",
+      "acid": "Acid trong bình: strong (HCl) hoặc weak (CH₃COOH)",
+      "ca": "BÍ MẬT khi source = mystery và ended = false: nồng độ thật của acid (mol/L). Gia sư không được nói hay gợi ý số này, cũng không nói thể tích tương đương ca × va / cb, trước khi học sinh chốt số đọc. Khi source = known thì học sinh đã biết",
       "va": "Thể tích acid trong bình (mL), 10–25",
       "cb": "Nồng độ NaOH trong burette (mol/L), 0,1–0,2",
-      "indicator": "Chất chỉ thị: \"phenolphthalein\" (đổi màu pH 8,2–10), \"methylOrange\" (methyl da cam, pH 3,1–4,4), \"litmus\" (quỳ tím, pH 6–8)",
-      "showCurve": "true nếu hiện đường chuẩn độ lí thuyết (nét đứt)",
-      "added": "Thể tích NaOH đã nhỏ vào bình (mL), 0–50",
-      "ended": "true khi học sinh đã bấm kết thúc chuẩn độ"
+      "indicator": "Chất chỉ thị đã nhỏ vào bình: none (chưa có, bình không đổi màu), phenolphthalein (pH 8,2–10, không màu sang hồng), methylOrange (methyl da cam, pH 3,1–4,4, đỏ sang vàng), litmus (quỳ tím, pH 6–8, đỏ sang xanh)",
+      "tap": "Độ mở khóa burette 0–1: dưới 0,07 là đóng, dưới 0,6 là nhỏ giọt, từ 0,6 là chảy thành dòng. Khi mở lại trạng thái đã lưu, khóa luôn đóng",
+      "stirrer": "true nếu bật máy khuấy từ (thay cho lắc tay)",
+      "meter": "true nếu bật máy đo pH (hiện số pH và đường cong khi đang nhỏ)",
+      "showCurve": "true nếu hiện trước đường cong lí thuyết; chỉ có tác dụng khi source = known",
+      "added": "Thể tích NaOH đã nhỏ vào bình (mL), 0–50, theo từng giọt 0,05 mL; cũng là số đọc trên burette",
+      "ended": "true khi học sinh đã chốt số đọc; lúc này màn hình đã hiện nồng độ thật"
     },
     "events": {
+      "indicator-added": {
+        "kind": "action",
+        "description": "Học sinh kéo một lọ chất chỉ thị thả vào bình",
+        "data": {
+          "indicator": "1 phenolphthalein, 2 methyl da cam, 3 quỳ tím",
+          "volume": "Thể tích NaOH đã nhỏ lúc đó (mL)"
+        }
+      },
+      "tap-turned": {
+        "kind": "action",
+        "description": "Học sinh xoay cần khóa burette trong cảnh",
+        "data": {
+          "opening": "Độ mở sau khi xoay (%), 0 là đóng",
+          "volume": "Thể tích NaOH đã nhỏ lúc đó (mL)"
+        }
+      },
       "add-titrant": {
         "kind": "action",
-        "description": "Học sinh nhỏ thêm dung dịch NaOH từ burette",
+        "description": "Kết thúc một lượt nhỏ NaOH: khóa đã đóng, hoặc đã ngừng nhỏ từng giọt",
         "data": {
-          "amount": "Thể tích vừa thêm (mL): 0,05 (1 giọt), 0,5, 1 hoặc 5",
-          "volume": "Tổng thể tích NaOH đã thêm (mL)",
-          "pH": "pH của dung dịch trong bình sau khi thêm"
+          "amount": "Thể tích thêm trong lượt này (mL)",
+          "volume": "Tổng thể tích NaOH đã nhỏ (mL)",
+          "pH": "pH trong bình khi đã lắc đều. Với HCl bí ẩn, pH lúc đầu gián tiếp cho biết nồng độ: đừng đọc cho học sinh"
         }
+      },
+      "flask-swirled": {
+        "kind": "action",
+        "description": "Học sinh lắc bình (kéo bình hoặc bấm nút); kéo nhiều lần trong 10 giây chỉ báo một lần",
+        "data": {}
       },
       "refill": {
         "kind": "action",
-        "description": "Học sinh làm lại thí nghiệm: bình acid mới, burette nạp đầy",
+        "description": "Học sinh làm lại: bình mới cùng mẫu acid, burette nạp đầy",
         "data": {}
+      },
+      "new-sample": {
+        "kind": "action",
+        "description": "Học sinh lấy mẫu bí ẩn tiếp theo",
+        "data": {
+          "sample": "Số hiệu mẫu mới (1–30)"
+        }
       },
       "titration-ended": {
         "kind": "result",
-        "description": "Học sinh kết thúc chuẩn độ",
+        "description": "Học sinh chốt số đọc; màn hình hiện phép tính và nồng độ thật",
         "data": {
-          "volumeAdded": "Tổng thể tích NaOH đã thêm (mL)",
-          "pH": "pH của dung dịch lúc kết thúc",
-          "equivalenceVolume": "Thể tích NaOH tại điểm tương đương theo C₁V₁ = C₂V₂ (mL)",
-          "error": "Sai số: thể tích đã thêm trừ thể tích tương đương (mL), dương là quá điểm tương đương"
+          "volumeAdded": "Thể tích NaOH đã nhỏ (mL)",
+          "pH": "pH của dung dịch lúc chốt",
+          "equivalenceVolume": "Thể tích NaOH tại điểm tương đương (mL)",
+          "error": "Thể tích đã nhỏ trừ thể tích tương đương (mL), dương là quá tay",
+          "found": "Nồng độ acid học sinh tìm được (mol/L)",
+          "actual": "Nồng độ thật (mol/L)",
+          "errorPercent": "Sai số của nồng độ (%), dương là lớn hơn thật",
+          "acid": "1 HCl, 2 CH₃COOH",
+          "indicator": "0 không có, 1 phenolphthalein, 2 methyl da cam, 3 quỳ tím"
         }
       },
       "end-point-hit": {
         "kind": "goal",
-        "description": "Học sinh kết thúc chuẩn độ trong khoảng ±0,05 mL (1 giọt) quanh điểm tương đương",
+        "description": "Học sinh dừng trong vòng 1 giọt (±0,05 mL) quanh điểm tương đương; mỗi bình báo một lần",
         "data": {
-          "volumeAdded": "Tổng thể tích NaOH đã thêm (mL)",
+          "volumeAdded": "Thể tích NaOH đã nhỏ (mL)",
           "equivalenceVolume": "Thể tích NaOH tại điểm tương đương (mL)",
           "error": "Sai số (mL)"
         }
+      },
+      "mission-done": {
+        "kind": "goal",
+        "description": "Học sinh hoàn thành nhiệm vụ đang chọn (mỗi nhiệm vụ báo một lần)",
+        "data": {
+          "mission": "1 nồng độ HCl, 2 nồng độ CH₃COOH với phenolphthalein, 3 bắt lỗi methyl da cam"
+        }
+      },
+      "prediction-correct": {
+        "kind": "goal",
+        "description": "Học sinh đoán đúng pH tại điểm tương đương trước khi nhỏ NaOH (mỗi loại acid báo một lần)",
+        "data": {
+          "acid": "1 HCl, 2 CH₃COOH",
+          "pH": "pH tại điểm tương đương"
+        }
       }
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại thành bàn thí nghiệm thao tác bằng tay: kéo lọ chỉ thị thả vào bình, xoay khóa burette từ đóng sang nhỏ giọt rồi thành dòng, chạm khóa để nhỏ 1 giọt, kéo bình để lắc; vệt màu loang và tan theo đúng pH tại chỗ, gần điểm cuối thì lâu tan; kính lúp đọc vạch burette; đường cong pH tự vẽ. Có mục đích rõ: tìm nồng độ 30 mẫu bí ẩn, đoán trước pH, 3 nhiệm vụ (kể cả bẫy methyl da cam với acid yếu), phiếu tính nồng độ và giải thích sai số bằng lời. Bản cũ là hình ống và đồ thị vẽ sẵn, chỉ bấm nút thêm mL, biết trước nồng độ nên không có gì để tìm."
     },
     "url": "/chuan-do-acid-base/1.0.0/index.html",
     "thumbnailUrl": "/chuan-do-acid-base/1.0.0/thumb.png"
@@ -2127,25 +2200,71 @@
       8,
       12
     ],
-    "description": "Nối các sinh vật (cỏ, châu chấu, thỏ, chuột, ếch, rắn, cú, vi khuẩn phân giải) bằng mũi tên từ sinh vật bị ăn đến sinh vật ăn nó để tạo chuỗi và lưới thức ăn. Mỗi mũi tên được kiểm tra: mũi tên tạo vòng khép kín bị từ chối trước, sau đó đến mũi tên không đúng với thức ăn của loài. Bậc dinh dưỡng của một loài là độ dài chuỗi dài nhất từ sinh vật sản xuất đến nó (sinh vật sản xuất là bậc 1; vi khuẩn phân giải không tính bậc). Tháp năng lượng: bậc k nhận E₀·eᵏ⁻¹ với E₀ = 10 000 kJ và hiệu suất sinh thái e từ 5 % đến 20 %. Loại bỏ một loài thì các loài chỉ ăn loài đó (trực tiếp hoặc gián tiếp) cũng chết theo.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Khoa học tự nhiên",
+      "grade": 8,
+      "topic": "Sinh vật và môi trường: hệ sinh thái",
+      "content": "Chuỗi thức ăn, lưới thức ăn, tháp sinh thái và trao đổi năng lượng trong hệ sinh thái",
+      "requirements": [
+        "Nêu được khái niệm chuỗi thức ăn, lưới thức ăn, sinh vật sản xuất, sinh vật tiêu thụ, sinh vật phân giải, tháp sinh thái.",
+        "Lấy được ví dụ về chuỗi thức ăn, lưới thức ăn trong quần xã.",
+        "Trình bày được khái quát quá trình trao đổi chất và chuyển hóa năng lượng trong hệ sinh thái.",
+        "Sinh học 12: phân tích được dòng năng lượng qua các bậc dinh dưỡng và tính được hiệu suất sinh thái."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018 (KHTN 8 và Sinh học 12), chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách."
+    },
+    "description": "Một đồng cỏ do học sinh tự dựng. Kéo cỏ, châu chấu, thỏ, chuột, ếch, rắn, cú, vi khuẩn phân giải từ kệ vào đồng cỏ, rồi kéo từ loài bị ăn sang loài ăn nó để nối mũi tên (chiều của dòng năng lượng); nối ngược hay nối sai con mồi thì cảnh giải thích vì sao. Cho mùa trôi qua: loài có thức ăn ở lại, loài hết thức ăn yếu dần rồi biến mất. Kéo một loài (ếch, cỏ…) lên kệ để xem hậu quả lan qua lưới. Loài biến mất được suy ra đúng từ lưới: một loài tiêu thụ mất khi mọi nguồn thức ăn của nó đã mất. Số con tăng hay giảm chỉ minh họa, chỉ đúng chiều. Vi khuẩn phân giải biến xác và chất thải của mọi loài thành chất khoáng cho cỏ; thiếu chúng thì cỏ thưa đi; chúng không xếp vào bậc nào. Một loài có thể giữ nhiều bậc dinh dưỡng, mỗi chuỗi một bậc. Nút Tháp năng lượng xếp chính các loài của một chuỗi học sinh đã nối thành tháp: bậc k nhận E₀·eᵏ⁻¹, giả sử E₀ = 10 000 kJ, hiệu suất sinh thái e từ 5 % đến 20 %, kèm lời giải thích phần còn lại đi đâu.",
     "learningGoals": [
-      "Phân biệt sinh vật sản xuất, sinh vật tiêu thụ và sinh vật phân giải; viết được chuỗi thức ăn bằng mũi tên chỉ chiều của dòng năng lượng.",
-      "Xây dựng lưới thức ăn từ nhiều chuỗi có mắt xích chung và xác định bậc dinh dưỡng của mỗi loài.",
-      "Giải thích năng lượng giảm dần qua các bậc dinh dưỡng (chỉ khoảng 10 % được chuyển lên bậc sau) nên chuỗi thức ăn thường không quá 4–5 mắt xích.",
-      "Dự đoán hậu quả khi một loài bị loại khỏi quần xã, đặc biệt khi mất sinh vật sản xuất."
+      "Phân biệt sinh vật sản xuất, sinh vật tiêu thụ và sinh vật phân giải; nối đúng chuỗi thức ăn bằng mũi tên từ loài bị ăn đến loài ăn nó.",
+      "Dựng lưới thức ăn từ nhiều chuỗi có mắt xích chung và nhận ra một loài có thể ở các bậc dinh dưỡng khác nhau trong các chuỗi khác nhau.",
+      "Dự đoán và giải thích hậu quả khi một loài biến mất: loài chỉ có một nguồn thức ăn dễ mất theo, lưới nhiều mũi tên bền hơn, mất sinh vật sản xuất thì sụp đổ cả lưới.",
+      "Giải thích vì sao năng lượng giảm dần qua các bậc dinh dưỡng (chỉ khoảng 10 % chuyển lên bậc sau, phần còn lại mất qua hô hấp tỏa nhiệt, chất thải, phần không ăn hết) nên chuỗi thức ăn thường ngắn.",
+      "Nêu vai trò của vi khuẩn phân giải: trả chất khoáng từ xác và chất thải về cho cây."
     ],
     "state": {
-      "links": "Các mũi tên, dạng chuỗi \"a>b,c>d\" (a bị b ăn); mã loài: co, chauchau, tho, chuot, ech, ran, cu, vikhuan. Được kiểm tra lại khi đọc: mũi tên sai, trùng hoặc tạo vòng bị bỏ",
-      "removed": "Các loài đã bị loại bỏ, dạng chuỗi mã loài cách nhau bởi dấu phẩy (ví dụ \"co,ran\")",
+      "field": "Các loài có chỗ trong đồng cỏ và vị trí, dạng \"mã:ngang:dọc,…\", ngang (trái sang phải) và dọc (xa đến gần) từ 0 đến 100 %. Mã loài: co, chauchau, tho, chuot, ech, ran, cu, vikhuan. Mã lạ, trùng hoặc số sai bị bỏ; vikhuan luôn nằm trong đất",
+      "links": "Các mũi tên, dạng \"a>b,c>d\" (a bị b ăn). Được kiểm tra lại khi đọc: mũi tên sai thức ăn, trùng, tạo vòng hoặc có loài không ở trong field bị bỏ",
+      "removed": "Các loài học sinh đã lấy ra để thử (vẫn nhớ chỗ và mũi tên), mã loài cách nhau bởi dấu phẩy",
       "efficiency": "Hiệu suất sinh thái e: phần trăm năng lượng của một bậc được chuyển lên bậc sau (5 đến 20 %)",
-      "from": "Mã loài đang chọn làm gốc mũi tên (sinh vật bị ăn)",
-      "to": "Mã loài đang chọn làm đầu mũi tên (sinh vật ăn)",
-      "target": "Mã loài đang chọn để loại bỏ"
+      "pyr": "true khi đang xếp chuỗi thức ăn thành tháp năng lượng",
+      "chain": "Thứ tự (từ 0) của chuỗi thức ăn đang xem, chuỗi dài nhất trước",
+      "mission": "Nhiệm vụ đang theo: survive, resist, domino, tower",
+      "won": "Các nhiệm vụ đã xong, cách nhau bởi dấu phẩy",
+      "guess": "Loài học sinh đoán sẽ biến mất sau mùa: mã loài, nobody (không loài nào), none (chưa đoán)",
+      "done": "true khi mùa đã trôi qua với đồng cỏ hiện tại; mọi thay đổi về loài hoặc mũi tên đưa về đầu mùa",
+      "sp": "Loài đang chọn trong bảng điều khiển để thả vào hoặc lấy ra",
+      "from": "Loài đang chọn làm gốc mũi tên (bị ăn)",
+      "to": "Loài đang chọn làm đầu mũi tên (loài ăn)"
     },
     "events": {
+      "species-placed": {
+        "kind": "action",
+        "description": "Học sinh thả một loài vào đồng cỏ (hoặc trả loài đã lấy ra về chỗ cũ)",
+        "data": {
+          "species": "Mã loài",
+          "count": "Số loài đang có trong đồng cỏ"
+        }
+      },
+      "species-moved": {
+        "kind": "action",
+        "description": "Học sinh kéo một loài sang chỗ khác trong đồng cỏ",
+        "data": {
+          "species": "Mã loài"
+        }
+      },
+      "species-removed": {
+        "kind": "action",
+        "description": "Học sinh lấy một loài ra khỏi đồng cỏ",
+        "data": {
+          "species": "Mã loài",
+          "linked": "1 nếu loài đó đang có mũi tên (thử nghiệm vắng một loài), 0 nếu chỉ cất về kệ"
+        }
+      },
       "link-added": {
         "kind": "action",
-        "description": "Học sinh thêm một mũi tên hợp lệ vào lưới thức ăn",
+        "description": "Học sinh nối một mũi tên đúng",
         "data": {
           "from": "Mã loài bị ăn",
           "to": "Mã loài ăn nó"
@@ -2153,50 +2272,70 @@
       },
       "link-rejected": {
         "kind": "action",
-        "description": "Học sinh thử thêm một mũi tên không hợp lệ",
+        "description": "Học sinh nối một mũi tên không hợp lệ",
         "data": {
           "from": "Mã loài ở gốc mũi tên",
           "to": "Mã loài ở đầu mũi tên",
-          "reason": "Lí do: cycle (tạo vòng), diet (không phải thức ăn của loài), duplicate (đã có), self (cùng một loài), removed (loài đã bị loại bỏ)"
+          "reason": "backwards (nối ngược chiều: từ loài ăn đến loài bị ăn), diet (không phải thức ăn của loài), cycle (tạo vòng), duplicate (đã có), self (cùng một loài), removed hoặc absent (loài không ở trong đồng cỏ)"
         }
       },
       "link-removed": {
         "kind": "action",
-        "description": "Học sinh xoá một mũi tên",
+        "description": "Học sinh xóa một mũi tên",
         "data": {
           "from": "Mã loài bị ăn",
           "to": "Mã loài ăn nó"
         }
       },
-      "species-removed": {
+      "season-rewound": {
         "kind": "action",
-        "description": "Học sinh loại bỏ một loài khỏi quần xã",
-        "data": {
-          "species": "Mã loài bị loại bỏ",
-          "collapsed": "Số loài khác chết theo vì mất hết nguồn thức ăn"
-        }
-      },
-      "species-restored": {
-        "kind": "action",
-        "description": "Học sinh khôi phục tất cả các loài đã bị loại bỏ",
+        "description": "Học sinh đưa đồng cỏ về đầu mùa sau khi xem kết quả",
         "data": {}
+      },
+      "field-cleared": {
+        "kind": "action",
+        "description": "Học sinh dọn trống đồng cỏ",
+        "data": {}
+      },
+      "season-ended": {
+        "kind": "result",
+        "description": "Mùa đã trôi qua hết",
+        "data": {
+          "species": "Số loài có mặt đầu mùa",
+          "survivors": "Số loài còn sống",
+          "lost": "Số loài biến mất vì hết thức ăn",
+          "up": "Số loài đông lên (minh họa)",
+          "down": "Số loài ít đi (minh họa)",
+          "removed": "Số loài học sinh đã lấy ra trước đó"
+        }
       },
       "pyramid": {
         "kind": "result",
-        "description": "Tháp năng lượng sau mỗi thay đổi của lưới thức ăn hoặc của hiệu suất sinh thái",
+        "description": "Tháp năng lượng của chuỗi đang xem, khi mở tháp, đổi chuỗi hoặc đổi hiệu suất",
         "data": {
-          "levels": "Số bậc dinh dưỡng của lưới hiện tại",
+          "levels": "Số bậc dinh dưỡng của chuỗi",
           "topEnergy": "Năng lượng ở bậc cao nhất (kJ), E₀·eᵏ⁻¹",
           "efficiency": "Hiệu suất sinh thái (%)"
         }
       },
-      "chain-complete": {
+      "prediction-correct": {
         "kind": "goal",
-        "description": "Một mũi tên mới làm chuỗi thức ăn dài nhất (từ sinh vật sản xuất) dài thêm và đạt từ 3 bậc dinh dưỡng trở lên",
+        "description": "Học sinh đoán đúng một loài sẽ biến mất (hoặc không loài nào) trước khi chạy một đồng cỏ chưa từng xem",
         "data": {
-          "levels": "Số bậc dinh dưỡng của chuỗi dài nhất"
+          "lost": "Số loài biến mất"
+        }
+      },
+      "mission-done": {
+        "kind": "goal",
+        "description": "Học sinh hoàn thành một nhiệm vụ (mỗi nhiệm vụ báo một lần)",
+        "data": {
+          "mission": "1 đồng cỏ từ 6 loài có vi khuẩn phân giải đều sống qua mùa, 2 lấy ếch đi mà rắn vẫn sống, 3 lấy ra một loài làm ít nhất 4 loài khác biến mất, 4 xếp tháp từ chuỗi 5 bậc"
         }
       }
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành đồng cỏ tự dựng: kéo 8 sinh vật vẽ tay vào đồng cỏ, kéo từ con bị ăn sang con ăn nó để nối mũi tên, nối ngược thì mũi tên đỏ bật lại và chỉ chiều đúng; cho mùa trôi qua thấy loài thiếu thức ăn yếu dần rồi biến mất, cỏ thưa hay dày, vi khuẩn trả chất khoáng; đoán trước bằng cách chạm vào loài; lấy ếch hoặc cỏ đi để xem hậu quả; tháp năng lượng xếp từ chính chuỗi vừa nối; 4 nhiệm vụ. Bản cũ chỉ là các ô chữ nối mũi tên cạnh một biểu đồ tháp, không có cảnh, không có diễn biến, không có mục tiêu."
     },
     "url": "/chuoi-thuc-an/1.0.0/index.html",
     "thumbnailUrl": "/chuoi-thuc-an/1.0.0/thumb.png"
@@ -4455,30 +4594,125 @@
       8,
       10
     ],
-    "description": "Đặt hai vật lên hai bên của một đòn bẩy có trục quay ở chính giữa. Thay đổi khối lượng và khoảng cách từ mỗi vật đến trục quay để xem mômen lực của từng bên, tổng mômen và đòn bẩy nghiêng về bên nào hay nằm cân bằng. Lấy g = 10 m/s², bỏ qua khối lượng của thanh.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Khoa học tự nhiên",
+      "grade": 8,
+      "topic": "Tác dụng làm quay của lực",
+      "content": "Đòn bẩy và mômen lực",
+      "requirements": [
+        "Nêu được tác dụng làm quay của lực lên một vật quanh một điểm hoặc một trục được đặc trưng bằng mômen lực.",
+        "Dùng dụng cụ đơn giản, minh họa được đòn bẩy có thể làm thay đổi hướng tác dụng của lực.",
+        "Nêu được ví dụ về một số loại đòn bẩy khác nhau trong thực tiễn.",
+        "Liên hệ Vật lí 10: phát biểu và vận dụng được quy tắc mômen cho một số trường hợp đơn giản trong thực tế."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Có tài liệu viết là \"moment lực\", cần đối chiếu cách viết trong sách đang dùng. Phép tính M = F·d và điều kiện cân bằng tổng mômen thiên về Vật lí 10; ở lớp 8 nên dùng để so sánh định tính."
+    },
+    "description": "Chiếc bập bênh ở sân chơi. Kéo mèo, xô cát, bạn An, bố, voi con hay hộp quà bí ẩn từ thảm dã ngoại lên thanh, trượt dọc thanh để đổi chỗ (mỗi bên 4 chỗ, cách trục 0,5 đến 2 m, hai bạn có thể ngồi chồng lên nhau). Thanh đang được chống nằm ngang: đoán bên nào xuống rồi bỏ chống ra xem thanh nghiêng thật. Mỗi chỗ ngồi có mũi tên lực, khoảng cách tới trục và mômen lực M = F·d; hai thanh màu phía trên so sánh tổng mômen lực hai bên. Bạn nhỏ 30 kg ngồi xa trục giữ thăng bằng được với voi con 120 kg ngồi sát trục. Lấy F = P = 10·m. Thanh đều, trục ở chính giữa nên trọng lượng của thanh không gây mômen lực; d đo dọc thanh, số liệu tính khi thanh nằm ngang (khi thanh nghiêng, cánh tay đòn hai bên giảm cùng một tỉ lệ nên kết quả so sánh không đổi). Khi hai bên bằng nhau, thanh tự trở về nằm ngang: đây là quy ước hiển thị. Hình vẽ và độ dài mũi tên không theo tỉ lệ.",
     "learningGoals": [
-      "Tính mômen lực M = F·d của trọng lực mỗi vật đối với trục quay.",
-      "Vận dụng quy tắc mômen: đòn bẩy cân bằng khi m₁·d₁ = m₂·d₂.",
-      "Dự đoán đòn bẩy nghiêng về bên có mômen lực lớn hơn.",
-      "Nhận ra vật nhẹ đặt xa trục quay có thể cân bằng với vật nặng đặt gần trục quay."
+      "Nêu được tác dụng làm quay của một lực phụ thuộc cả độ lớn của lực và khoảng cách tới trục quay.",
+      "Tính mômen lực M = F·d của từng vật và cộng mômen lực của các vật ngồi cùng một bên.",
+      "Dự đoán được bên nào của đòn bẩy đi xuống bằng cách so sánh tổng mômen lực hai bên.",
+      "Giải thích vì sao vật nhẹ ở xa trục có thể nâng hoặc giữ thăng bằng vật nặng ở gần trục.",
+      "Dùng điều kiện cân bằng để tìm khối lượng của một vật chưa biết."
     ],
     "state": {
-      "m1": "Khối lượng vật bên trái (kg)",
-      "d1": "Khoảng cách từ vật bên trái đến trục quay (m)",
-      "m2": "Khối lượng vật bên phải (kg)",
-      "d2": "Khoảng cách từ vật bên phải đến trục quay (m)",
-      "angle": "Góc nghiêng hiện tại của thanh (rad, dương khi đầu bên phải hạ xuống; tối đa ±0,2 rad)",
-      "balanced": "true khi m₁·d₁ = m₂·d₂ và thanh đã nằm ngang"
+      "cat": "Chỗ ngồi của mèo (5 kg): 0 = chờ trên thảm; −4 đến −1 = bên trái, 1 đến 4 = bên phải; cách trục |số chỗ| × 0,5 m. Mỗi chỗ tối đa 2 vật",
+      "sand": "Chỗ của xô cát, cùng quy ước",
+      "child": "Chỗ ngồi của bạn An, cùng quy ước",
+      "dad": "Chỗ ngồi của bố (60 kg), cùng quy ước",
+      "elephant": "Chỗ ngồi của voi con, cùng quy ước",
+      "gift": "Chỗ của hộp quà bí ẩn, cùng quy ước",
+      "sandMass": "Khối lượng xô cát (5–20 kg, bước 5)",
+      "childMass": "Khối lượng bạn An (20–50 kg, bước 5)",
+      "elephantMass": "Khối lượng voi con (80–200 kg, bước 10)",
+      "giftNo": "Hộp quà thứ mấy (1–5), khối lượng lần lượt là 40, 15, 90, 25, 45 kg; học sinh không thấy số này trước khi trả lời đúng",
+      "giftAnswer": "Khối lượng hộp quà (kg) học sinh trả lời gần nhất, hoặc đang chọn trên thanh trượt",
+      "giftSolved": "true khi học sinh đã tìm đúng khối lượng hộp quà hiện tại",
+      "held": "true khi thanh đang được chống nằm ngang, false khi đã thả cho quay",
+      "guess": "Dự đoán của học sinh: left (bên trái xuống), level (vẫn nằm ngang), right (bên phải xuống), none (chưa đoán)",
+      "mission": "Nhiệm vụ đang chọn: none, lift (nhấc voi con lên dù bên kia nhẹ hơn), trio (nằm ngang với từ 3 vật, hai bên nặng khác nhau), gift (tìm khối lượng hộp quà)"
     },
     "events": {
-      "place": {
+      "placed": {
         "kind": "action",
-        "description": "Học sinh kéo một vật dọc theo thanh rồi thả; data.side là \"left\" hoặc \"right\", data.distance là khoảng cách mới đến trục quay (m)"
+        "description": "Học sinh kéo một vật tới chỗ ngồi mới trên thanh, hoặc kéo nó về thảm",
+        "data": {
+          "thing": "1 mèo, 2 xô cát, 3 bạn An, 4 bố, 5 voi con, 6 hộp quà",
+          "side": "−1 = bên trái, 1 = bên phải, 0 = về thảm",
+          "distance": "Khoảng cách tới trục quay (m), 0 nếu về thảm"
+        }
       },
-      "balance": {
+      "released": {
+        "kind": "action",
+        "description": "Học sinh bỏ chống để thanh quay tự do",
+        "data": {
+          "guess": "Dự đoán: 0 không đoán, 1 bên trái xuống, 2 vẫn nằm ngang, 3 bên phải xuống"
+        }
+      },
+      "held": {
+        "kind": "action",
+        "description": "Học sinh chống thanh lại cho nằm ngang",
+        "data": {}
+      },
+      "cleared": {
+        "kind": "action",
+        "description": "Học sinh mời tất cả xuống thảm",
+        "data": {}
+      },
+      "gift-changed": {
+        "kind": "action",
+        "description": "Học sinh đổi sang một hộp quà khác",
+        "data": {
+          "gift": "Hộp quà thứ mấy (1–5)"
+        }
+      },
+      "settled": {
+        "kind": "result",
+        "description": "Thanh vừa dừng lại với một cách xếp chỗ mới (mỗi cách xếp báo một lần)",
+        "data": {
+          "momentLeft": "Tổng mômen lực bên trái (N·m)",
+          "momentRight": "Tổng mômen lực bên phải (N·m)",
+          "lean": "−1 bên trái xuống, 0 nằm ngang, 1 bên phải xuống"
+        }
+      },
+      "gift-weighed": {
+        "kind": "result",
+        "description": "Học sinh trả lời khối lượng hộp quà khi thanh đang nằm ngang",
+        "data": {
+          "answer": "Khối lượng học sinh trả lời (kg)",
+          "mass": "Khối lượng thật của hộp (kg)",
+          "correct": "1 đúng, 0 sai"
+        }
+      },
+      "prediction-correct": {
         "kind": "goal",
-        "description": "Đòn bẩy vừa đạt cân bằng; data gồm m1, d1, m2, d2 và data.moment là mômen lực mỗi bên (N·m)"
+        "description": "Học sinh đoán đúng trước khi thả thanh, với một cách xếp chỗ chưa từng xem kết quả",
+        "data": {
+          "lean": "−1 bên trái xuống, 0 nằm ngang, 1 bên phải xuống"
+        }
+      },
+      "balanced": {
+        "kind": "goal",
+        "description": "Thanh dừng ở vị trí nằm ngang khi cả hai bên đều có vật (mỗi cách xếp báo một lần)",
+        "data": {
+          "moment": "Tổng mômen lực mỗi bên (N·m)",
+          "massLeft": "Tổng khối lượng bên trái (kg)",
+          "massRight": "Tổng khối lượng bên phải (kg)"
+        }
+      },
+      "mission-done": {
+        "kind": "goal",
+        "description": "Học sinh hoàn thành nhiệm vụ đang chọn (mỗi nhiệm vụ báo một lần)",
+        "data": {
+          "mission": "1 nhấc voi con lên dù bên kia nhẹ hơn, 2 nằm ngang với từ 3 vật và hai bên nặng khác nhau, 3 tìm đúng khối lượng hộp quà"
+        }
       }
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành chiếc bập bênh ở sân chơi: kéo 6 nhân vật và đồ vật (mèo, xô cát, bạn An, bố, voi con, hộp quà bí ẩn) lên thanh, nhiều vật mỗi bên, ngồi chồng lên nhau được, trượt dọc thanh theo vạch; thanh nghiêng theo mômen lực và quán tính, chạm đất thì nảy; đoán trước khi bỏ chống; mỗi chỗ có mũi tên lực và phép nhân F × d, hai thanh màu so sánh tổng mômen; 3 nhiệm vụ, trong đó có cân hộp quà bằng quy tắc mômen; chỉnh được khối lượng, chạm vào xô để thêm cát. Bản cũ chỉ có hai ô vuông treo hai bên và bốn thanh trượt, không có mục đích, không có bất ngờ, không đoán trước."
     },
     "url": "/don-bay/1.0.0/index.html",
     "thumbnailUrl": "/don-bay/1.0.0/thumb.png"
@@ -9216,49 +9450,127 @@
     "slug": "phan-so",
     "version": "1.0.0",
     "status": "needs-rework",
-    "title": "Phân số",
+    "title": "Phân số ở tiệm bánh",
     "subject": "math",
     "grades": [
       4,
       5,
       6
     ],
-    "description": "Đặt tử số và mẫu số cho hai phân số A và B. Mỗi phân số được minh họa bằng hình tô màu và một điểm trên cùng một tia số; mô phỏng cho biết dấu so sánh, dạng tối giản, hỗn số và các phân số bằng nhau.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Toán",
+      "grade": 4,
+      "topic": "Phân số",
+      "content": "Khái niệm phân số, tính chất cơ bản của phân số, rút gọn và so sánh phân số",
+      "requirements": [
+        "Nhận biết được khái niệm ban đầu về phân số, tử số, mẫu số.",
+        "Nhận biết được tính chất cơ bản của phân số.",
+        "Thực hiện được việc rút gọn phân số trong những trường hợp đơn giản.",
+        "So sánh được hai phân số có cùng mẫu số, hoặc có một mẫu số chia hết cho mẫu số còn lại."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Hỗn số thường học ở lớp 5 (và hỗn số dương ở lớp 6), nên nhiệm vụ \"Hơn một cái bánh\" có thể vượt lớp 4. Vài cặp đơn hàng có hai mẫu số không chia hết cho nhau (1/4 và 1/3, 5/6 và 3/4), hợp với lớp 5 trở lên."
+    },
+    "description": "Tiệm bánh có hai khách, Thỏ và Gấu, mỗi bạn đưa một đơn hàng là phân số. Học sinh cắt cái bánh trên thớt thành các phần bằng nhau (mẫu số), kéo từng miếng vào đĩa của khách (tử số), đoán trước ai được nhiều bánh hơn rồi xem hai đĩa và hai cờ trên tia số. Kéo dao vào đĩa để cắt nhỏ mỗi miếng, kéo túi kem để gộp miếng: số miếng đổi mà lượng bánh không đổi, đó là hai phân số bằng nhau và rút gọn phân số. Đơn hơn một cái bánh cần thêm đĩa thứ hai, viết thành hỗn số. Mọi cái bánh đều to bằng nhau; một đĩa chỉ nhận các miếng cùng cỡ.",
     "learningGoals": [
-      "Hiểu ý nghĩa của tử số và mẫu số qua hình được chia thành các phần bằng nhau.",
-      "So sánh hai phân số bằng tích chéo và bằng vị trí trên tia số.",
-      "Rút gọn phân số về dạng tối giản bằng cách chia cả tử và mẫu cho ước chung lớn nhất.",
-      "Viết phân số lớn hơn 1 dưới dạng hỗn số và nhận ra các phân số bằng nhau."
+      "Nêu được mẫu số là số phần bằng nhau của một cái bánh, tử số là số phần đã lấy.",
+      "So sánh hai phân số bằng cách nhìn lượng bánh, đổi về cùng cỡ miếng và xem vị trí trên tia số.",
+      "Tạo được hai phân số bằng nhau bằng cách cắt nhỏ mỗi miếng (nhân cả tử số và mẫu số với cùng một số).",
+      "Rút gọn được phân số về phân số tối giản bằng cách gộp miếng (chia cả tử số và mẫu số cho cùng một số).",
+      "Viết được phân số lớn hơn 1 thành hỗn số: số cái bánh nguyên và phần lẻ."
     ],
     "state": {
-      "n1": "Tử số của phân số A (số nguyên từ 0 đến 12)",
-      "d1": "Mẫu số của phân số A (số nguyên từ 1 đến 12, không bao giờ bằng 0)",
-      "n2": "Tử số của phân số B (số nguyên từ 0 đến 12)",
-      "d2": "Mẫu số của phân số B (số nguyên từ 1 đến 12, không bao giờ bằng 0)",
-      "shape": "Hình minh họa: \"circle\" (hình tròn) hoặc \"bar\" (băng giấy hình chữ nhật)"
+      "mission": "Việc đang làm: orders (giao đúng đơn), equal (nhiều bằng nhau, miếng khác cỡ), simplest (gộp thành ít miếng nhất), mixed (hơn một cái bánh), free (tự do)",
+      "round": "Cặp đơn hàng đang phục vụ trong việc orders (0–5): 1/2 và 3/8; 1/4 và 1/3; 3/5 và 2/5; 2/3 và 4/6; 5/6 và 3/4; 3/4 và 7/8 (Thỏ trước, Gấu sau)",
+      "cut": "Bánh trên thớt đang cắt thành mấy phần bằng nhau (số nguyên 1–12)",
+      "gone": "Các miếng đã lấy khỏi thớt, dạng mặt nạ bit: bit i bằng 1 nếu miếng thứ i (từ vị trí 12 giờ, theo chiều kim đồng hồ) đã được lấy",
+      "nA, dA": "Đĩa của Thỏ: nA miếng, mỗi miếng là 1/dA cái bánh, tức phân số nA/dA (dA từ 1 đến 12, không bao giờ bằng 0; nhiều nhất 2 cái bánh)",
+      "nB, dB": "Đĩa của Gấu: nB miếng, mỗi miếng là 1/dB cái bánh",
+      "sel": "Khách đang được phục vụ khi chạm hoặc dùng bảng điều khiển: 1 = Thỏ, 2 = Gấu",
+      "factor": "Dao cắt mỗi miếng làm mấy, túi kem gộp mấy miếng làm một (2 hoặc 3)",
+      "guess": "Dự đoán ai được nhiều bánh hơn: none, A (Thỏ), B (Gấu), equal (bằng nhau); khóa lại khi đã giao đủ",
+      "solved": "Việc đang làm đã hoàn thành và đã báo kết quả",
+      "done": "Các việc đã hoàn thành ít nhất một lần, dạng mặt nạ bit: 1 orders, 2 equal, 4 simplest, 8 mixed (bốn ngôi sao trên bảng)",
+      "cake": "Loại bánh, chỉ để trang trí: strawberry, choco, pandan, mango"
     },
     "events": {
-      "comparison": {
-        "kind": "result",
-        "description": "Kết quả so sánh hai phân số sau khi học sinh đổi xong một tử số hoặc mẫu số",
+      "piece-moved": {
+        "kind": "action",
+        "description": "Học sinh đặt một miếng vào đĩa hoặc lấy miếng ra (kéo, chạm, hoặc dùng bảng điều khiển)",
         "data": {
-          "n1": "Tử số của A",
-          "d1": "Mẫu số của A",
-          "n2": "Tử số của B",
-          "d2": "Mẫu số của B",
-          "comparison": "−1 nếu A < B, 0 nếu A = B, 1 nếu A > B"
+          "plate": "Đĩa: 1 Thỏ, 2 Gấu",
+          "change": "Số miếng thêm vào (+1) hoặc bớt đi (−1; dọn sạch đĩa thì bớt hết)",
+          "n": "Số miếng trên đĩa sau đó (tử số)",
+          "d": "Mỗi bánh cắt thành mấy phần (mẫu số của đĩa)"
+        }
+      },
+      "piece-refused": {
+        "kind": "action",
+        "description": "Miếng bánh không được nhận vì khác cỡ với miếng trên đĩa, hoặc vì đĩa đã đủ 2 cái bánh (khi hai mẫu số giống nhau)",
+        "data": {
+          "plate": "Đĩa: 1 Thỏ, 2 Gấu",
+          "plateParts": "Mẫu số của các miếng đang ở trên đĩa",
+          "pieceParts": "Mẫu số của miếng bị từ chối"
+        }
+      },
+      "pieces-recut": {
+        "kind": "action",
+        "description": "Học sinh dùng dao cắt nhỏ mỗi miếng, hoặc dùng túi kem gộp các miếng; lượng bánh không đổi",
+        "data": {
+          "plate": "0 bánh trên thớt, 1 đĩa Thỏ, 2 đĩa Gấu",
+          "factor": "Cắt mỗi miếng làm mấy, hoặc gộp mấy miếng (2 hoặc 3)",
+          "joined": "0 cắt bằng dao, 1 gộp bằng kem",
+          "n": "Số miếng sau đó",
+          "d": "Mẫu số sau đó"
+        }
+      },
+      "next-customers": {
+        "kind": "action",
+        "description": "Học sinh bấm làm việc tiếp theo hoặc đổi khách khác",
+        "data": {}
+      },
+      "customers-served": {
+        "kind": "result",
+        "description": "Cả hai khách vừa hài lòng: việc đang làm hoàn thành, kèm hai phân số trên đĩa lúc đó",
+        "data": {
+          "mission": "1 giao đúng đơn, 2 nhiều bằng nhau, 3 ít miếng nhất, 4 hơn một cái bánh",
+          "n1": "Tử số trên đĩa Thỏ",
+          "d1": "Mẫu số trên đĩa Thỏ",
+          "n2": "Tử số trên đĩa Gấu",
+          "d2": "Mẫu số trên đĩa Gấu",
+          "comparison": "−1 Thỏ ít hơn Gấu, 0 bằng nhau, 1 Thỏ nhiều hơn",
+          "guess": "Dự đoán của học sinh: 0 không đoán, 1 Thỏ, 2 Gấu, 3 bằng nhau"
+        }
+      },
+      "prediction-correct": {
+        "kind": "goal",
+        "description": "Học sinh đã đoán đúng ai được nhiều bánh hơn trước khi giao đủ hai đơn",
+        "data": {
+          "comparison": "−1 Gấu nhiều hơn, 0 bằng nhau, 1 Thỏ nhiều hơn"
         }
       },
       "equal-fractions": {
         "kind": "goal",
-        "description": "Học sinh vừa làm cho hai phân số bằng nhau dù mẫu số khác nhau; báo một lần cho đến khi hai phân số lại khác nhau",
+        "description": "Học sinh vừa làm cho hai đĩa có lượng bánh bằng nhau với miếng khác cỡ; mỗi cặp phân số báo một lần",
         "data": {
-          "n1": "Tử số của A",
-          "d1": "Mẫu số của A",
-          "n2": "Tử số của B",
-          "d2": "Mẫu số của B"
+          "n1": "Tử số trên đĩa Thỏ",
+          "d1": "Mẫu số trên đĩa Thỏ",
+          "n2": "Tử số trên đĩa Gấu",
+          "d2": "Mẫu số trên đĩa Gấu"
+        }
+      },
+      "mission-done": {
+        "kind": "goal",
+        "description": "Học sinh hoàn thành một việc lần đầu tiên (mỗi việc báo một lần)",
+        "data": {
+          "mission": "1 giao đúng đơn, 2 nhiều bằng nhau, 3 ít miếng nhất, 4 hơn một cái bánh"
         }
       }
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành tiệm bánh: cắt bánh thành các phần bằng nhau, kéo từng miếng vào đĩa của Thỏ và Gấu theo đơn; kéo dao để cắt nhỏ miếng, kéo túi kem để gộp miếng (phân số bằng nhau, rút gọn); đĩa thứ hai cho hỗn số; tia số gắn liền với hai đĩa; đoán trước ai nhiều hơn và 4 việc có ngôi sao; đổi 4 loại bánh. Bản cũ chỉ có 4 thanh trượt tử số, mẫu số cạnh hai hình tô màu và các dòng chữ tính sẵn: không có gì để kéo, không có mục đích, học sinh không tự làm ra phân số."
     },
     "url": "/phan-so/1.0.0/index.html",
     "thumbnailUrl": "/phan-so/1.0.0/thumb.png"
