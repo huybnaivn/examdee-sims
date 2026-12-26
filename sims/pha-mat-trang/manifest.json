@@ -8,44 +8,115 @@
     6,
     6
   ],
-  "description": "Hình nhìn từ trên cực Bắc xuống cho thấy ánh sáng Mặt Trời, Trái Đất và Mặt Trăng trên quỹ đạo; bên cạnh là hình dạng Mặt Trăng nhìn từ Trái Đất (Bắc bán cầu). Kéo Mặt Trăng hoặc cho chạy theo ngày. Góc θ = 360°·ngày/29,5 tính từ trăng mới; phần đĩa được chiếu sáng là (1 − cos θ)/2. Tám pha theo sách KHTN 6, mỗi pha ứng với 45°: không trăng, lưỡi liềm, bán nguyệt, khuyết đầu tháng, trăng tròn, khuyết, bán nguyệt, lưỡi liềm cuối tháng. Ngày âm lịch: mùng 1 lúc trăng mới, trăng tròn vào khoảng ngày 15. Trăng đầu tháng sáng ở bên phải, cuối tháng sáng ở bên trái. Kích thước và khoảng cách không theo tỉ lệ. Có chế độ câu hỏi: đặt Mặt Trăng để thấy pha được hỏi.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Khoa học tự nhiên",
+    "grade": 6,
+    "topic": "Trái Đất và bầu trời",
+    "content": "Chuyển động nhìn thấy của Mặt Trăng, các hình dạng nhìn thấy của Mặt Trăng",
+    "requirements": [
+      "Giải thích được các hình dạng nhìn thấy của Mặt Trăng bằng hình vẽ hoặc mô hình.",
+      "Liên hệ: phân biệt vật tự phát sáng (Mặt Trời, sao) với vật phản chiếu ánh sáng Mặt Trời (Mặt Trăng).",
+      "Mở rộng: bóng của Trái Đất gây ra nguyệt thực, không gây ra các pha của Mặt Trăng."
+    ],
+    "verified": false,
+    "note": "Chủ đề, nội dung và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Tên các pha (không trăng, lưỡi liềm, bán nguyệt, trăng khuyết, trăng tròn, đầu tháng và cuối tháng) cũng ghi theo trí nhớ về sách Khoa học tự nhiên 6; các bộ sách có thể gọi pha đầu tiên là trăng non, trăng mới, trăng mồng 1 hoặc không trăng. Nguyệt thực là phần mở rộng, có thể không nằm trong yêu cầu của lớp 6."
+  },
+  "description": "Học sinh vừa ở ngoài vũ trụ vừa ở trong sân nhà mình. Bên trái là hình nhìn từ phía trên cực Bắc: Mặt Trời, Trái Đất có ngôi nhà nhỏ, và Mặt Trăng mà học sinh kéo đi quanh quỹ đạo. Bên phải là bầu trời trên sân nhà (Bắc bán cầu, nhìn về hướng nam): trăng đổi hình ngay theo tay kéo, đứng ở phía tây lúc chập tối, trên cao lúc nửa đêm hay phía đông lúc gần sáng. Trước khi đưa Mặt Trăng tới chỗ có dấu ?, học sinh đoán hình trăng sẽ thấy. Tấm thẻ cho thấy Mặt Trăng luôn được chiếu sáng một nửa, chỉ phần sáng quay về phía ta thay đổi: k = (1 − cos θ)/2, với θ = 0 lúc không trăng. Tờ lịch trăng ghi lại tám hình đã gặp. Bốn nhiệm vụ: trăng tròn cho đêm Trung thu, đêm tối cho thuyền câu mực, tìm đêm chụp một tấm ảnh, và tìm một đêm bóng Trái Đất che được Mặt Trăng. Hai hiểu lầm được đem ra thử: bật bóng Trái Đất để thấy trăng bán nguyệt nằm ngoài bóng, và tắt thử Mặt Trời để thấy trăng không tự phát sáng. Kích thước và khoảng cách không theo tỉ lệ; đường chân trời, bóng Trái Đất dọc quỹ đạo và thời gian nguyệt thực được phóng to để dễ nhìn; giờ mọc, lặn là gần đúng (coi Mặt Trời mọc 6 giờ, lặn 18 giờ); trăng vẽ thẳng đứng, trong khi trăng thật nhìn từ Việt Nam thường nằm nghiêng. Vị trí mười hai kỳ trăng tròn so với bóng là của một năm minh họa, không phải lịch thật.",
   "learningGoals": [
-    "Giải thích được Mặt Trăng luôn được Mặt Trời chiếu sáng một nửa, nhưng phần nhìn thấy từ Trái Đất thay đổi theo vị trí của Mặt Trăng trên quỹ đạo.",
-    "Nêu được tên và thứ tự các pha của Mặt Trăng trong một tháng âm lịch (khoảng 29,5 ngày).",
-    "Nhận ra trăng mới vào đầu tháng âm lịch, trăng tròn vào khoảng giữa tháng; trăng đầu tháng sáng ở bên phải, cuối tháng sáng ở bên trái (khi quan sát ở Bắc bán cầu).",
-    "Xác định vị trí của Mặt Trăng so với Trái Đất và Mặt Trời ứng với một pha cho trước."
+    "Giải thích được Mặt Trăng luôn được Mặt Trời chiếu sáng một nửa, nhưng phần sáng nhìn thấy từ Trái Đất thay đổi theo vị trí của Mặt Trăng trên quỹ đạo.",
+    "Nêu được tên và thứ tự các pha của Mặt Trăng trong một tháng âm lịch (khoảng 29,5 ngày): không trăng khoảng mùng 1, bán nguyệt khoảng mùng 7–8 và ngày 22–23, trăng tròn khoảng ngày 15–16.",
+    "Nhận ra trăng đầu tháng sáng ở bên phải, cuối tháng sáng ở bên trái (khi quan sát ở Bắc bán cầu).",
+    "Xác định vị trí của Mặt Trăng so với Trái Đất và Mặt Trời ứng với một hình dạng cho trước.",
+    "Giải thích được các pha không phải do bóng Trái Đất: bóng chỉ che được Mặt Trăng lúc trăng tròn và hiếm khi trúng, khi đó là nguyệt thực.",
+    "Nêu được Mặt Trăng không tự phát sáng mà phản chiếu ánh sáng Mặt Trời, và luôn quay một mặt về phía Trái Đất."
   ],
   "state": {
-    "day": "Số ngày kể từ trăng mới (0 đến 29,5); góc θ = 360°·day/29,5",
-    "speed": "Tốc độ khi chạy (ngày/giây, 0,5 đến 5)",
-    "quiz": "true khi đang ở chế độ câu hỏi (tên pha bị ẩn cho đến khi trả lời đúng)",
-    "target": "Chỉ số pha được hỏi (0 đến 7): 0 không trăng, 1 lưỡi liềm đầu tháng, 2 bán nguyệt đầu tháng, 3 khuyết đầu tháng, 4 trăng tròn, 5 khuyết cuối tháng, 6 bán nguyệt cuối tháng, 7 lưỡi liềm cuối tháng",
-    "solved": "true khi học sinh đã đặt Mặt Trăng đúng pha được hỏi"
+    "day": "Số ngày kể từ lúc không trăng (0 đến 29,5); góc θ = 360°·day/29,5",
+    "speed": "Tốc độ khi cho chạy một tháng (ngày/giây, 1 đến 8)",
+    "quiz": "true khi đang chơi câu đoán: một chỗ trên quỹ đạo được đánh dấu ?",
+    "target": "Chỗ được đánh dấu ? (0 đến 7), cũng là chỉ số pha thấy được ở đó: 0 không trăng, 1 lưỡi liềm đầu tháng, 2 bán nguyệt đầu tháng, 3 khuyết đầu tháng, 4 trăng tròn, 5 khuyết cuối tháng, 6 bán nguyệt cuối tháng, 7 lưỡi liềm cuối tháng",
+    "solved": "true khi Mặt Trăng đã được đưa tới chỗ có dấu ?",
+    "guess": "Pha học sinh đoán sẽ thấy ở chỗ có dấu ?: none (chưa đoán) hoặc \"0\" đến \"7\" như state.target",
+    "mission": "Nhiệm vụ đang chọn: none, lantern (trăng tròn cho đêm Trung thu), boat (đêm không trăng cho thuyền câu mực), photo (trăng giống tấm ảnh), shadow (tìm đêm nguyệt thực)",
+    "photo": "Pha trong tấm ảnh của nhiệm vụ photo (1, 2, 3, 5, 6 hoặc 7)",
+    "shadow": "true khi đang hiện bóng Trái Đất và hình nhìn từ bên cạnh",
+    "month": "Kỳ trăng tròn đang xem trong thí nghiệm bóng Trái Đất (1 đến 12); kỳ 4 và 10 có nguyệt thực trong năm minh họa này",
+    "sun": "false khi học sinh tắt thử Mặt Trời (tưởng tượng)",
+    "seen": "Các hình trăng đã gặp trên tờ lịch, số 0 đến 255: cộng 2^i cho pha i",
+    "lantern": "Đèn lồng của bạn nhỏ: star (ông sao), carp (cá chép), paper (giấy xếp)"
   },
   "events": {
     "moon-placed": {
       "kind": "result",
-      "description": "Học sinh đặt Mặt Trăng tại một vị trí (thả tay khi kéo, hoặc thả thanh trượt ngày)",
+      "description": "Mặt Trăng dừng lại ở một vị trí do học sinh đưa tới (thả tay khi kéo, thả thanh trượt, chạm tờ lịch, xem câu đoán, dừng chạy)",
       "data": {
-        "day": "Số ngày kể từ trăng mới (ngày)",
+        "day": "Số ngày kể từ lúc không trăng (ngày)",
         "phase": "Chỉ số pha nhìn thấy (0 đến 7, như state.target)",
-        "lit": "Phần đĩa được chiếu sáng nhìn từ Trái Đất (0 đến 1)"
-      }
-    },
-    "phase-matched": {
-      "kind": "goal",
-      "description": "Ở chế độ câu hỏi, học sinh đặt Mặt Trăng đúng pha được hỏi",
-      "data": {
-        "target": "Chỉ số pha được hỏi (0 đến 7)",
-        "day": "Số ngày kể từ trăng mới khi trả lời đúng (ngày)"
+        "lit": "Phần đĩa trăng nhìn thấy được Mặt Trời chiếu (0 đến 1), chưa tính bóng Trái Đất lúc nguyệt thực; 0 khi Mặt Trời đang tắt"
       }
     },
     "new-question": {
       "kind": "action",
-      "description": "Học sinh bấm Câu hỏi mới",
+      "description": "Học sinh bấm Câu đoán khác",
       "data": {
-        "target": "Chỉ số pha mới được hỏi (0 đến 7)"
+        "target": "Chỗ mới được đánh dấu ? (0 đến 7)"
+      }
+    },
+    "guess-checked": {
+      "kind": "result",
+      "description": "Mặt Trăng tới chỗ có dấu ? sau khi học sinh đã đoán",
+      "data": {
+        "position": "Chỗ được hỏi, cũng là pha đúng (0 đến 7)",
+        "guess": "Pha học sinh đoán (0 đến 7)",
+        "correct": "1 đúng, 0 sai"
+      }
+    },
+    "prediction-correct": {
+      "kind": "goal",
+      "description": "Học sinh đoán đúng hình trăng khi chưa từng đưa Mặt Trăng qua chỗ được hỏi",
+      "data": {
+        "position": "Chỗ được hỏi (0 đến 7)"
+      }
+    },
+    "month-run": {
+      "kind": "action",
+      "description": "Học sinh cho Mặt Trăng tự đi hết một vòng",
+      "data": {
+        "speed": "Tốc độ (ngày/giây)"
+      }
+    },
+    "month-collected": {
+      "kind": "goal",
+      "description": "Tờ lịch đã đủ cả tám hình trăng (báo một lần)",
+      "data": {}
+    },
+    "photo-changed": {
+      "kind": "action",
+      "description": "Học sinh đổi sang tấm ảnh khác ở nhiệm vụ 3",
+      "data": {
+        "photo": "Pha trong tấm ảnh mới (1, 2, 3, 5, 6 hoặc 7)"
+      }
+    },
+    "full-moon-checked": {
+      "kind": "result",
+      "description": "Khi đang hiện bóng Trái Đất, học sinh xem trăng tròn của một kỳ (mỗi kỳ báo một lần)",
+      "data": {
+        "month": "Kỳ trăng tròn (1 đến 12)",
+        "latitude": "Mặt Trăng đi cao hơn (+) hay thấp hơn (−) tâm bóng bao nhiêu độ (°)",
+        "eclipse": "0 không chạm bóng, 1 bị che một phần, 2 lọt hẳn vào bóng"
+      }
+    },
+    "mission-done": {
+      "kind": "goal",
+      "description": "Học sinh hoàn thành nhiệm vụ đang chọn (mỗi nhiệm vụ báo một lần)",
+      "data": {
+        "mission": "1 trăng tròn đêm Trung thu, 2 đêm tối cho thuyền câu mực, 3 trăng giống tấm ảnh, 4 tìm được đêm nguyệt thực"
       }
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành hai cảnh cắt giấy gắn với nhau: kéo Mặt Trăng quanh Trái Đất ngoài vũ trụ và thấy ngay trăng đổi hình trên sân nhà có mái ngói, cau, biển, thuyền câu và bạn nhỏ cầm đèn ông sao; ngôi nhà trên Trái Đất và tia nhìn cho biết ta đang nhìn từ đâu, lúc mấy giờ. Có câu đoán trước bằng hình, tờ lịch trăng ghi các hình đã gặp, bốn nhiệm vụ (Trung thu, thuyền câu mực, tấm ảnh, nguyệt thực), và hai phép thử cho hai hiểu lầm hay gặp: bật bóng Trái Đất, tắt Mặt Trời. Bản cũ chỉ là sơ đồ phẳng với tám chấm nhỏ cho sẵn đáp án, một đĩa trăng nhỏ và thanh trượt ngày: không có mục đích, không đoán trước, không nói tới bóng Trái Đất."
   }
 }
