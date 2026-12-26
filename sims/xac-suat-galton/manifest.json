@@ -8,40 +8,146 @@
     11,
     12
   ],
-  "description": "Các viên bi rơi qua n hàng đinh; ở mỗi hàng viên bi rẽ phải với xác suất p rồi rơi vào ô ứng với số lần rẽ phải. Chọn số hàng đinh, xác suất p và thả 1, 10, 100 viên bi hoặc thả liên tục để so sánh biểu đồ tần suất thực nghiệm với phân phối nhị thức B(n; p), và so sánh trung bình, độ lệch chuẩn của mẫu với np và √(np(1 − p)).",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Toán",
+    "grade": 12,
+    "topic": "Thống kê và Xác suất",
+    "content": "Biến ngẫu nhiên rời rạc và các số đặc trưng; phân bố nhị thức (chuyên đề học tập Toán 12)",
+    "requirements": [
+      "Nhận biết được phân bố nhị thức và ý nghĩa của nó trong các phép thử lặp lại, độc lập.",
+      "Vận dụng được phân bố nhị thức để giải quyết một số bài toán đơn giản.",
+      "Nhận biết và tính được kì vọng, phương sai, độ lệch chuẩn của biến ngẫu nhiên rời rạc; nêu được ý nghĩa của kì vọng trong tình huống thực tế.",
+      "Liên hệ Toán 11: nhận biết biến cố độc lập và dùng công thức nhân xác suất cho các biến cố độc lập.",
+      "Liên hệ Toán 10: tổ hợp và nhị thức Newton (đếm số đường đi tới một ô)."
+    ],
+    "verified": false,
+    "note": "Viết theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc và sách giáo khoa; chưa gắn số bài. Theo trí nhớ, phân bố nhị thức nằm ở chuyên đề học tập lớp 12, không ở phần bắt buộc; phần bắt buộc lớp 11 chỉ có biến cố độc lập và quy tắc nhân. Chương trình 2018 dùng \"phân bố nhị thức\", tên mô phỏng giữ \"phân phối nhị thức\" như bản cũ: cần thống nhất cách gọi khi duyệt. Kí hiệu tổ hợp viết C với n ở dưới, k ở trên."
+  },
+  "description": "Quầy bảng đinh ở hội chợ, chú Tễu dẫn trò, bốn tấm vé là bốn trò. Vé 1: chọn một ô, tự tay kéo viên bi thả vào phễu rồi nhìn nó rẽ trái, rẽ phải ở từng chiếc đinh; đủ 5 lượt thì trả lời xem viên sau có \"nhớ\" viên trước không. Vé 2: đoán trước hình của đống bi rồi đổ 100 hoặc 1.000 viên; mỗi hạt trong ô là một viên bi thật, vạch vàng là số viên theo lí thuyết, bảng nhỏ ghi ô lệch nhiều nhất tính bằng số viên và bằng điểm phần trăm khi có 10, 100, 1.000 viên; dốc bi ra đổ mẻ khác thì hình cũ còn lại thành nét đứt. Vé 3: dẫn viên bi luồn qua bảng 2 đến 5 hàng đinh để tìm đủ mọi đường tới một ô, các đường xếp thành cột 1, 4, 6, 4, 1 và hiện thành tam giác Pascal. Vé 4: làm chủ quầy, đặt giải (bằng điểm) cho từng ô, xem vì sao 8 trong 9 ô có giải mà quầy vẫn lãi, rồi chỉnh cho công bằng. Kéo tay nắm hai bên để nghiêng bảng (đổi p từ 0,1 đến 0,9), thêm bớt hàng đinh (3 đến 12). Mô hình: ở mỗi hàng đinh viên bi rẽ phải với xác suất p, độc lập với các hàng khác và các viên khác; số của ô là số lần rẽ phải, nên X có phân phối nhị thức B(n; p). Đường viên bi đi trên màn hình chính là đường quyết định ô của nó. Độ nghiêng của bảng và nhịp rơi chỉ để minh họa.",
   "learningGoals": [
-    "Hiểu số lần rẽ phải của một viên bi là biến ngẫu nhiên có phân phối nhị thức: P(X = k) = C(n, k)·p^k·(1 − p)^(n − k).",
-    "So sánh tần suất thực nghiệm với xác suất lí thuyết và thấy chúng càng gần nhau khi số viên bi càng lớn.",
-    "Kiểm chứng kì vọng np và độ lệch chuẩn √(np(1 − p)) bằng trung bình và độ lệch chuẩn của mẫu.",
-    "Nhận xét hình dạng phân phối: đối xứng khi p = 0,5, lệch về một phía khi p khác 0,5."
+    "Giải thích được vì sao không đoán chắc được một viên bi, nhưng đoán được hình dạng của cả đống bi.",
+    "Hiểu số lần rẽ phải X sau n hàng đinh có phân phối nhị thức: P(X = k) = C(n, k)·p^k·(1 − p)^(n − k), trong đó C(n, k) là số đường tới ô k.",
+    "Giải thích ô giữa đông bi vì có nhiều đường dẫn tới, không phải vì viên bi \"thích\" ô đó.",
+    "Phân biệt tần suất và xác suất; thấy khi số bi tăng, độ lệch tính bằng số viên thường không giảm nhưng độ lệch so với tổng số bi giảm dần.",
+    "Nhận ra các lần thả độc lập: kết quả trước không làm thay đổi xác suất của lần sau.",
+    "Tính số điểm trả trung bình Σ P(X = k)·giải(k) và dùng nó để biết một trò chơi có công bằng không."
   ],
   "state": {
-    "rows": "Số hàng đinh n (1 đến 12), cũng là số phép thử của mỗi viên bi",
-    "p": "Xác suất viên bi rẽ phải ở mỗi hàng đinh (0 đến 1)",
-    "seed": "Trạng thái của bộ sinh số ngẫu nhiên (số nguyên không âm 32 bit); cùng seed thì các viên bi tiếp theo rơi giống hệt nhau",
-    "bins": "Mảng n + 1 số nguyên: bins[k] là số viên bi đã rẽ phải k lần (ô thứ k), tính cả viên đang rơi",
-    "pending": "Số viên bi còn chờ được thả trong đợt hiện tại",
-    "continuous": "true nếu đang thả liên tục",
-    "showTheory": "true nếu hiện đường phân phối nhị thức lí thuyết trên biểu đồ"
+    "task": "Trò đang chơi: luck (đoán một viên), law (đổ nghìn viên), paths (dò đường), stall (làm chủ quầy)",
+    "rows": "Số hàng đinh n (3 đến 12), cũng là số lần rẽ của mỗi viên bi",
+    "p": "Xác suất rẽ phải ở mỗi hàng đinh (0,1 đến 0,9, bước 0,05); bảng nghiêng theo p",
+    "seed": "Trạng thái của bộ sinh số ngẫu nhiên (số nguyên không âm 32 bit); cùng seed thì các viên bi tiếp theo rơi giống hệt nhau. Seed ban đầu được chọn để 9 viên có sẵn trông lộn xộn",
+    "bins": "Mảng n + 1 số nguyên: bins[k] là số viên bi rẽ phải k lần (ô k), tính cả viên đang rơi; tổng tối đa 10.000",
+    "again": "Mảng n + 1 số nguyên: again[k] là số viên vào ô k ngay sau một viên cũng vào ô k (để kiểm tra bi không có trí nhớ)",
+    "last": "Ô của viên bi gần nhất, −1 nếu chưa có",
+    "marks": "Các bản chụp bins khi tổng số bi vừa đạt 10, 100, 1.000 viên",
+    "prev": "bins của mẻ trước (từ 100 viên), vẽ bằng nét đứt để so sánh; mảng rỗng nếu chưa có",
+    "prevP": "Giá trị p của mẻ trước",
+    "pending": "Số viên bi còn chờ rơi; khi mở lại trạng thái đã lưu, chúng rơi ngay thành đúng những viên đáng lẽ học sinh sẽ thấy",
+    "pick": "Ô học sinh đang chọn (0 đến n), −1 nếu chưa chọn: ô đoán ở trò 1, ô đang xem ở trò 2, ô đang sửa giải ở trò 4",
+    "showTheory": "true nếu hiện vạch vàng: số viên theo lí thuyết ở từng ô",
+    "showPascal": "true nếu hiện số đường tới mỗi đinh (tam giác Pascal)",
+    "tries": "Các lượt đoán của trò 1 (tối đa 5), mỗi số = 100 × ô đã đoán + ô bi rơi vào",
+    "quiz": "Câu trả lời về viên tiếp theo: none, hot (dễ vào lại ô vừa rồi hơn), due (khó hơn), same (vẫn như cũ, đáp án đúng)",
+    "shapeGuess": "Dự đoán hình của đống bi: none, flat (bằng nhau), bell (hình chuông), random (mỗi lần một kiểu)",
+    "traceRows": "Số hàng đinh khi dò đường (2 đến 5)",
+    "target": "Ô cần tìm đủ đường (0 đến traceRows)",
+    "trace": "Đường đang đi dở: mảng 0 (rẽ trái) và 1 (rẽ phải)",
+    "found": "Các đường đã tìm được, mỗi đường là một số nhị phân: bit i bằng 1 nếu rẽ phải ở hàng i",
+    "pathGuess": "Số đường học sinh đoán, 0 nếu chưa đoán",
+    "prizes": "Mảng n + 1 số: giải của từng ô (0 đến 200 điểm, bước 5)",
+    "prize": "Giải của ô đang chọn, luôn bằng prizes[pick]",
+    "stallGuess": "Dự đoán khi đông khách: none, gain (quầy lãi), even (hòa), loss (quầy lỗ)",
+    "revealed": "true khi học sinh đã mời từ 100 khách, từ đó hiện số điểm trả trung bình theo lí thuyết",
+    "done": "4 giá trị true/false: nhiệm vụ của từng vé đã xong chưa",
+    "right": "4 giá trị true/false: lời đoán của từng vé đã từng đúng chưa (để chỉ báo một lần)"
   },
   "events": {
     "drop": {
       "kind": "action",
-      "description": "Học sinh bấm nút thả một đợt viên bi",
+      "description": "Học sinh thả một viên bi hoặc đổ một mẻ vào phễu",
       "data": {
-        "count": "Số viên bi của đợt thả (1, 10 hoặc 100)"
+        "count": "Số viên bi (1, 100, 1.000 hoặc ít hơn nếu các ô sắp đầy)",
+        "pick": "Ô đang chọn, −1 nếu chưa chọn"
+      }
+    },
+    "emptied": {
+      "kind": "action",
+      "description": "Học sinh dốc hết bi ra để đổ mẻ mới",
+      "data": {}
+    },
+    "path-traced": {
+      "kind": "action",
+      "description": "Học sinh dẫn viên bi đi hết một đường ở trò dò đường",
+      "data": {
+        "slot": "Ô tới được",
+        "fresh": "1 nếu là đường mới, 0 nếu đã đi rồi",
+        "foundInSlot": "Số đường khác nhau đã tìm được tới ô này"
+      }
+    },
+    "paths-filled": {
+      "kind": "action",
+      "description": "Sau khi tìm đủ đường tới một ô, học sinh cho hiện mọi đường còn lại",
+      "data": {
+        "paths": "Tổng số đường của bảng, bằng 2 mũ số hàng đinh"
+      }
+    },
+    "landed": {
+      "kind": "result",
+      "description": "Viên bi thả bằng tay đã vào ô",
+      "data": {
+        "slot": "Ô bi rơi vào, bằng số lần rẽ phải",
+        "pick": "Ô học sinh đã đoán, −1 nếu không đoán",
+        "hit": "1 nếu trúng, 0 nếu trượt"
+      }
+    },
+    "quiz-answered": {
+      "kind": "result",
+      "description": "Học sinh trả lời câu hỏi viên tiếp theo có phụ thuộc viên trước không",
+      "data": {
+        "correct": "1 nếu chọn \"vẫn như mọi lần\", 0 nếu chọn câu khác"
       }
     },
     "batch-done": {
       "kind": "result",
-      "description": "Một đợt thả (hoặc lần thả liên tục) vừa kết thúc, mọi viên bi đã vào ô; số liệu tính trên toàn bộ các viên bi đang có trong các ô",
+      "description": "Một mẻ đổ vừa kết thúc, mọi viên bi đã vào ô; số liệu tính trên toàn bộ bi đang có trong các ô",
       "data": {
-        "balls": "Tổng số viên bi N trong các ô",
+        "balls": "Tổng số viên bi N",
         "mean": "Trung bình mẫu của số lần rẽ phải (lần)",
         "sd": "Độ lệch chuẩn mẫu, chia cho N (lần)",
         "expectedMean": "Kì vọng lí thuyết np (lần)",
-        "expectedSd": "Độ lệch chuẩn lí thuyết √(np(1 − p)) (lần)"
+        "expectedSd": "Độ lệch chuẩn lí thuyết √(np(1 − p)) (lần)",
+        "maxGap": "Độ lệch giữa tần suất và xác suất ở ô lệch nhiều nhất (điểm phần trăm)"
+      }
+    },
+    "stall-result": {
+      "kind": "result",
+      "description": "Ở trò làm chủ quầy, một đợt khách vừa chơi xong",
+      "data": {
+        "guests": "Số khách đã chơi, bằng số bi trong các ô",
+        "profit": "Số điểm quầy lãi, âm nếu lỗ",
+        "averagePaid": "Số điểm đã trả trung bình cho mỗi khách",
+        "expectedPaid": "Số điểm trả trung bình theo lí thuyết Σ P(X = k)·giải(k)"
+      }
+    },
+    "prediction-correct": {
+      "kind": "goal",
+      "description": "Lời đoán trước của học sinh đúng với kết quả (mỗi vé báo một lần)",
+      "data": {
+        "task": "2 hình của đống bi, 3 số đường tới ô, 4 quầy lãi hay lỗ (xét khi đã có từ 1.000 khách)"
+      }
+    },
+    "mission-done": {
+      "kind": "goal",
+      "description": "Học sinh hoàn thành nhiệm vụ của một tấm vé (mỗi vé báo một lần)",
+      "data": {
+        "mission": "1 đoán đủ 5 viên và trả lời đúng câu về trí nhớ, 2 từ 500 viên và mọi ô lệch không quá 2 điểm phần trăm, 3 tìm đủ mọi đường tới một ô có từ 6 đường, 4 đặt giải công bằng (trung bình 10 ± 0,2 điểm, có giải từ 50 điểm) rồi mời từ 300 khách"
       }
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành quầy bảng đinh ở hội chợ đêm có chú Tễu dẫn trò: kéo viên bi, bát hoặc xô thả vào phễu; nhìn từng viên nảy qua đinh, đường thấy được chính là đường quyết định ô; bi xếp thành đống thật trong ô. Có 4 vé với nhiệm vụ và lời đoán trước: đoán một viên và câu hỏi về trí nhớ của bi, đổ nghìn viên để tần suất tiến về xác suất, tự tay dò đủ các đường tới một ô, làm chủ quầy đặt giải công bằng. Nghiêng bảng bằng tay nắm để đổi p, thêm bớt hàng đinh. Bản cũ chỉ là tam giác chấm đinh và biểu đồ cột có sẵn 100 viên, bấm nút để thả, không có mục đích, không có dự đoán, không giải thích vì sao ô giữa cao."
   }
 }
