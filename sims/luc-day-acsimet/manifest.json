@@ -7,41 +7,187 @@
   "grades": [
     8
   ],
-  "description": "Thả một vật vào bình chất lỏng. Thay đổi khối lượng, thể tích của vật và loại chất lỏng (nước, dầu, nước muối, thủy ngân hoặc tự chọn khối lượng riêng) để xem vật nổi, lơ lửng hay chìm, phần thể tích chìm, trọng lượng, lực đẩy Ác-si-mét và mực chất lỏng dâng lên đúng bằng thể tích bị chiếm chỗ.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Khoa học tự nhiên",
+    "grade": 8,
+    "topic": "Khối lượng riêng và áp suất",
+    "content": "Lực đẩy Ác-si-mét (Archimedes), điều kiện vật nổi, vật chìm",
+    "requirements": [
+      "Thực hiện thí nghiệm khảo sát tác dụng của chất lỏng lên vật đặt trong chất lỏng, rút ra được điều kiện định tính về vật nổi, vật chìm và định luật Archimedes (Acsimet).",
+      "Liên hệ nội dung khối lượng riêng: dùng khối lượng riêng của vật và của chất lỏng để giải thích vật nổi, lơ lửng hay chìm."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc hay sách giáo khoa; không ghi số bài. Các bộ sách viết tên khác nhau (Archimedes, Acsimet, Ác-si-mét), cần đối chiếu cách viết đang dùng. Yêu cầu của chương trình về nổi và chìm là định tính; các phép tính số túi khí, số thùng hàng và lượng nước dằn là phần vận dụng F_A = d·V."
+  },
+  "description": "Bến cảng của chú rái cá, chọn việc bằng 4 lá cờ hiệu. (1) Bàn đo: vật treo dưới cần cẩu có lực kế, kéo xuống bình tràn; nước tràn qua vòi vào cốc đặt trên cân. Hai thanh màu ở mặt sàn so sánh số niutơn lực kế bị giảm với trọng lượng phần chất lỏng tràn ra. Có khối đá và khối thép to bằng nhau, khúc gỗ, viên sỏi, trứng đà điểu, thùng tự chọn khối lượng và thể tích; 6 loại chất lỏng (nước, nước biển, dầu hỏa, nước muối đặc, thủy ngân, tự pha). Vật nổi thì phải lấy tay ấn mới ngập, thả ra thì bập bềnh rồi đứng yên. (2) Vớt đồ cổ dưới đáy bằng ít túi khí nhất: buộc túi, bơm khí, xem đủ nổi chưa. (3) Đập khối thép 780 kg thành lòng tàu, thả xuống nước, xếp thùng hàng nhiều nhất có thể mà không chìm. (4) Tàu ngầm bơm nước vào, ra để lơ lửng ngang hai chiếc bình cổ ở hai độ sâu. Ở việc 2, 3, 4 có hai cột P và F_A, phần do đáy hoặc bệ đỡ được xếp chồng lên F_A nên khi đứng yên hai cột luôn bằng nhau; chọn được nước sông, nước biển hoặc nước Biển Chết. Quy ước: g = 10 N/kg, d = 10·D, khối lượng riêng làm tròn ở khoảng 20 °C (nước 1000, nước biển 1030, dầu hỏa 800, nước muối đặc 1200, Biển Chết 1240, thủy ngân 13600 kg/m³). Bình đo, vật và cốc vẽ đúng tỉ lệ; mực nước, phần tràn và phần ngập tính từ thể tích thật. Bỏ qua ma sát ròng rọc, khối lượng túi khí; túi khí hở đáy nên thể tích không đổi khi nổi lên. Lực cản và tốc độ chuyển động là minh họa.",
   "learningGoals": [
-    "Vận dụng công thức F_A = d·V, trong đó d = 10·D là trọng lượng riêng của chất lỏng, V là thể tích phần chất lỏng bị vật chiếm chỗ.",
-    "Nêu điều kiện vật nổi, lơ lửng, chìm bằng cách so sánh khối lượng riêng của vật với khối lượng riêng của chất lỏng.",
-    "Giải thích vì sao khi vật nổi thì F_A = P và phần thể tích chìm bằng D vật / D lỏng.",
-    "Nhận ra thể tích chất lỏng dâng lên bằng thể tích phần vật chìm trong chất lỏng."
+    "Đo được lực đẩy Ác-si-mét bằng số chỉ lực kế giảm đi và nhận ra nó bằng trọng lượng phần chất lỏng bị vật chiếm chỗ.",
+    "Vận dụng công thức F_A = d·V, trong đó d là trọng lượng riêng của chất lỏng, V là thể tích phần chất lỏng bị vật chiếm chỗ.",
+    "Nhận ra khi vật đã ngập hết trong chất lỏng đồng nhất thì lực đẩy không phụ thuộc độ sâu, khối lượng hay chất liệu của vật.",
+    "Nêu điều kiện nổi, lơ lửng, chìm bằng cách so sánh P với F_A, hoặc khối lượng riêng của vật với khối lượng riêng của chất lỏng; khi nổi thì F_A = P và phần ngập bằng D vật / D lỏng.",
+    "Giải thích vì sao tàu thép nổi còn khối thép đặc cùng khối lượng thì chìm, và vì sao tàu chở quá tải thì chìm."
   ],
   "state": {
-    "mass": "Khối lượng của vật (kg)",
-    "volume": "Thể tích của vật (dm³)",
-    "liquid": "Chất lỏng: \"water\" (nước, 1000 kg/m³), \"oil\" (dầu, 800), \"brine\" (nước muối, 1200), \"mercury\" (thủy ngân, 13600) hoặc \"custom\" (dùng customDensity)",
-    "customDensity": "Khối lượng riêng chất lỏng tự chọn (kg/m³), chỉ dùng khi liquid = \"custom\"",
-    "z": "Độ cao mặt đáy của vật so với đáy bình (m)",
-    "v": "Vận tốc của vật (m/s, dương khi đi lên)",
-    "settled": "true khi vật đã đứng yên ở vị trí cân bằng",
-    "quiet": "Thời gian vật gần như đứng yên (s), dùng để nhận biết lúc vật đã ổn định"
+    "place": "Việc đang làm: bench (1, bàn đo), chest (2, vớt đồ cổ), ship (3, tàu thép), sub (4, tàu ngầm)",
+    "item": "Vật trên cần cẩu: stone (khối đá), steel (khối thép), wood (khúc gỗ), pebble (viên sỏi), egg (trứng đà điểu), box (thùng tự chế)",
+    "liquid": "Chất lỏng trong bình: water, sea, oil, brine, mercury hoặc custom (dùng customDensity)",
+    "customDensity": "Khối lượng riêng chất lỏng tự pha (kg/m³, 500 đến 14000), chỉ dùng khi liquid = custom",
+    "boxMass": "Khối lượng thùng tự chế (kg)",
+    "boxVolume": "Thể tích thùng tự chế (dm³)",
+    "hang": "Vị trí thấp nhất dây cho phép: khoảng cách từ đáy vật tới đáy bình (cm)",
+    "z": "Khoảng cách thật từ đáy vật tới đáy bình (cm); lớn hơn hang khi vật nổi và dây chùng",
+    "spill": "Thể tích chất lỏng đang ở trong cốc hứng (dm³)",
+    "benchStep": "Số câu hỏi của việc 1 đã kiểm tra xong (0 đến 3); 3 là xong việc 1",
+    "guessDip": "Dự đoán số chỉ lực kế khi nhúng vật: more, same, less, none (chưa đoán)",
+    "guessDeep": "Dự đoán lực đẩy khi vật đã ngập hết xuống sâu hơn: more, same, less, none",
+    "guessSame": "Dự đoán khối nào bị đẩy mạnh hơn khi thép và đá to bằng nhau: steel, stone, same, none",
+    "water": "Nước ở bến cho việc 2, 3, 4: river (1000 kg/m³), sea (1030), dead (Biển Chết, 1240)",
+    "load": "Món đồ cần vớt: coins (rương tiền), cannon (súng đồng), statue (tượng nghê đá), log (thân gỗ lim ngấm nước)",
+    "bags": "Số túi khí 0,2 m³ đã buộc (0 đến 10)",
+    "air": "true nếu các túi đã được bơm đầy khí",
+    "guessLift": "Dự đoán riêng các túi khí phải đẩy bao nhiêu so với trọng lượng P: more, same, less, none",
+    "chestDone": "true khi đã xong việc 2",
+    "hull": "Số nhát búa đã đập (0 = khối thép đặc, 6 = lòng tàu rộng nhất)",
+    "crates": "Số thùng hàng 200 kg trên tàu (0 đến 14)",
+    "spot": "Tàu ở đâu: yard (trên bệ), water (dưới nước)",
+    "sunk": "true nếu tàu đã chìm và đầy nước",
+    "guessHull": "Dự đoán khối thép đập thành lòng tàu có nổi được không: no, yes, none",
+    "hullDone": "true khi đã thấy vỏ thép nổi và kiểm tra dự đoán",
+    "shipDone": "true khi đã xong việc 3",
+    "ballast": "Lượng nước trong khoang tàu ngầm (kg, 0 đến 800, bước 20)",
+    "depth": "Độ sâu của giữa thân tàu ngầm (m)",
+    "guessHover": "Dự đoán P so với F_A khi tàu đứng yên giữa nước: less, same, more, none",
+    "photo1": "true khi đã chụp chiếc bình ở độ sâu 1,75 m",
+    "photo2": "true khi đã chụp chiếc bình ở độ sâu 3,75 m",
+    "paint": "Màu sơn tàu: red, teal, yellow, purple",
+    "arrows": "true thì vẽ mũi tên lực"
   },
   "events": {
-    "release": {
+    "object-moved": {
       "kind": "action",
-      "description": "Học sinh kéo vật rồi thả tay, hoặc bấm nút nhấc vật lên rồi thả",
+      "description": "Học sinh kéo vật trên cần cẩu tới độ cao mới rồi thả tay",
       "data": {
-        "height": "Độ cao mặt đáy của vật so với đáy bình lúc thả (m)",
-        "submergedFraction": "Phần thể tích vật đang chìm lúc thả (0–1)"
+        "item": "1 đá, 2 thép, 3 gỗ, 4 sỏi, 5 trứng, 6 thùng tự chế",
+        "height": "Khoảng cách từ đáy vật tới đáy bình lúc thả (cm)",
+        "submergedFraction": "Phần thể tích vật đang ngập lúc thả (0 đến 1)"
       }
     },
-    "settled": {
-      "kind": "result",
-      "description": "Vật vừa đứng yên sau khi thả, hoặc sau khi đổi xong một thông số (thả thanh trượt, chọn chất lỏng); một lần cho mỗi lần thay đổi",
+    "bags-tied": {
+      "kind": "action",
+      "description": "Học sinh buộc thêm hoặc tháo bớt túi khí trong cảnh",
       "data": {
-        "state": "Trạng thái: 1 = nổi, 0 = lơ lửng, −1 = chìm xuống đáy",
-        "submergedFraction": "Phần thể tích vật chìm trong chất lỏng (0–1)",
+        "bags": "Số túi khí đang buộc"
+      }
+    },
+    "air-pumped": {
+      "kind": "action",
+      "description": "Học sinh bơm khí vào các túi để thử nâng món đồ",
+      "data": {
+        "bags": "Số túi khí đang buộc"
+      }
+    },
+    "air-released": {
+      "kind": "action",
+      "description": "Học sinh xả khí khỏi các túi",
+      "data": {}
+    },
+    "hull-struck": {
+      "kind": "action",
+      "description": "Học sinh đập một nhát búa làm vỏ tàu rộng ra",
+      "data": {
+        "step": "Số nhát búa đã đập (1 đến 6)",
+        "volume": "Thể tích vỏ tàu tính tới mép (m³)"
+      }
+    },
+    "launched": {
+      "kind": "action",
+      "description": "Học sinh thả khối thép hoặc vỏ tàu xuống nước",
+      "data": {
+        "step": "Số nhát búa đã đập (0 là khối đặc)"
+      }
+    },
+    "hauled-out": {
+      "kind": "action",
+      "description": "Học sinh kéo tàu lên bệ",
+      "data": {}
+    },
+    "crates-loaded": {
+      "kind": "action",
+      "description": "Học sinh xếp thêm hoặc bớt thùng hàng trong cảnh",
+      "data": {
+        "crates": "Số thùng hàng trên tàu"
+      }
+    },
+    "sailed": {
+      "kind": "action",
+      "description": "Học sinh bấm nhổ neo với số thùng hàng hiện tại",
+      "data": {
+        "crates": "Số thùng hàng trên tàu",
+        "most": "Số thùng nhiều nhất vỏ tàu này chở được trong loại nước này"
+      }
+    },
+    "weighed": {
+      "kind": "result",
+      "description": "Vật trên cần cẩu vừa đứng yên và chất lỏng đã ngừng tràn (một lần cho mỗi lần thả tay)",
+      "data": {
+        "weight": "Trọng lượng P của vật (N)",
+        "reading": "Số chỉ lực kế (N)",
         "buoyantForce": "Lực đẩy Ác-si-mét (N)",
-        "weight": "Trọng lượng của vật (N)"
+        "spilledWeight": "Trọng lượng chất lỏng trong cốc hứng (N)",
+        "submergedFraction": "Phần thể tích vật đang ngập (0 đến 1)"
+      }
+    },
+    "lift-tried": {
+      "kind": "result",
+      "description": "Kết quả một lần bơm khí để nâng món đồ",
+      "data": {
+        "bags": "Số túi khí",
+        "risen": "1 nổi lên, 0 còn nằm đáy",
+        "weight": "Trọng lượng P của món đồ (N)",
+        "buoyantForce": "Lực đẩy lên món đồ và các túi khi tất cả đều ngập (N)"
+      }
+    },
+    "ship-settled": {
+      "kind": "result",
+      "description": "Tàu vừa đứng yên trong nước sau khi hạ thủy, đổi số thùng hàng hoặc đổi loại nước",
+      "data": {
+        "afloat": "1 nổi, 0 đã chìm",
+        "crates": "Số thùng hàng",
+        "draught": "Độ chìm sâu của đáy tàu (m)",
+        "weight": "Trọng lượng P của tàu và hàng (N)",
+        "buoyantForce": "Lực đẩy Ác-si-mét (N)",
+        "displaced": "Thể tích nước bị chiếm chỗ (m³)"
+      }
+    },
+    "jar-photographed": {
+      "kind": "result",
+      "description": "Tàu ngầm lơ lửng đủ lâu ngang một chiếc bình cổ và chụp được ảnh (mỗi bình một lần)",
+      "data": {
+        "jar": "1 bình ở độ sâu 1,75 m, 2 bình ở độ sâu 3,75 m",
+        "depth": "Độ sâu của giữa thân tàu (m)",
+        "ballast": "Lượng nước trong khoang (kg)",
+        "weight": "Trọng lượng P (N)",
+        "buoyantForce": "Lực đẩy Ác-si-mét (N)"
+      }
+    },
+    "prediction-correct": {
+      "kind": "goal",
+      "description": "Kết quả thí nghiệm cho thấy học sinh đã đoán đúng, với câu hỏi chưa từng xem kết quả",
+      "data": {
+        "question": "1 số chỉ lực kế khi nhúng, 2 lực đẩy theo độ sâu, 3 đá và thép to bằng nhau, 4 lực đẩy riêng của các túi khí, 5 vỏ thép có nổi không, 6 điều kiện lơ lửng"
+      }
+    },
+    "mission-done": {
+      "kind": "goal",
+      "description": "Học sinh hoàn thành một việc (mỗi việc báo một lần)",
+      "data": {
+        "mission": "1 tìm ra số niutơn mất đi bằng trọng lượng chất lỏng tràn, 2 vớt món đồ bằng số túi khí ít nhất, 3 chở số thùng nhiều nhất mà không chìm, 4 lơ lửng chụp ảnh ở cả hai độ sâu"
       }
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành một bến cảng với 4 việc: dìm vật treo trên cần cẩu vào bình tràn và thấy lực kế giảm đúng bằng trọng lượng nước tràn; vớt đồ cổ bằng ít túi khí nhất; đập khối thép thành tàu rồi chở hàng tới sát mức chìm; giữ tàu ngầm lơ lửng ở hai độ sâu. Có 6 câu đoán trước, kéo thả trực tiếp trong cảnh, lực luôn cộng lại đúng (kể cả đáy đỡ, tay ấn), tùy chỉnh vật, chất lỏng, loại nước, màu tàu, bảng đo của riêng em. Bản cũ chỉ có một ô vuông trong bình với thanh trượt khối lượng và thể tích: không có lực kế, không có nước tràn để so sánh, không có mục đích, không đoán trước."
   }
 }
