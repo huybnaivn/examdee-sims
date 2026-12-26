@@ -8,29 +8,151 @@
     7,
     11
   ],
-  "description": "Một cành rong đuôi chó trong ống nghiệm chứa nước được chiếu sáng bằng đèn; khí O₂ do quang hợp thải ra thành các bọt khí, số bọt khí mỗi phút là tốc độ quang hợp. Học sinh chỉnh cường độ ánh sáng, nồng độ CO₂ (NaHCO₃ hoà trong nước), nhiệt độ và màu ánh sáng. Mô hình theo quy luật nhân tố giới hạn: mỗi yếu tố đặt một mức trần cho tốc độ và tốc độ quang hợp bằng mức trần thấp nhất. Trần do ánh sáng = 0,6 × cường độ (%) × hiệu quả của màu ánh sáng (đỏ 1,00; xanh tím 0,90; trắng 0,80; xanh lục 0,25, theo phổ hấp thụ của diệp lục); trần do CO₂ = 80 × nồng độ NaHCO₃ (%); trần do nhiệt độ = 70 × g(T), với g = 1 ở nhiệt độ tối ưu 30 °C, giảm chậm khi lạnh hơn và giảm nhanh khi nóng hơn. Đồ thị vẽ tốc độ quang hợp theo một yếu tố đã chọn khi giữ nguyên các yếu tố còn lại, kèm các đường trần của từng yếu tố. Các hằng số chỉ có tính minh hoạ.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Khoa học tự nhiên",
+    "grade": 7,
+    "topic": "Trao đổi chất và chuyển hoá năng lượng ở sinh vật",
+    "content": "Một số yếu tố ảnh hưởng đến quang hợp",
+    "requirements": [
+      "Nêu được một số yếu tố chủ yếu ảnh hưởng đến quang hợp (ánh sáng, khí carbon dioxide, nhiệt độ).",
+      "Tiến hành được thí nghiệm chứng minh quang hợp ở cây xanh (sim thay cho phần đếm bọt khí của cây thuỷ sinh).",
+      "Liên hệ Sinh học 11: phân tích được ảnh hưởng của ánh sáng, CO₂ và nhiệt độ đến quang hợp.",
+      "Liên hệ Sinh học 11: vận dụng hiểu biết về quang hợp để giải thích một số biện pháp nâng cao năng suất cây trồng."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Khái niệm nhân tố giới hạn, phổ ánh sáng và nhiệt độ tối ưu thiên về Sinh học 11; ở lớp 7 nên dùng để so sánh nhiều bọt hay ít bọt."
+  },
+  "description": "Thí nghiệm rong đuôi chó làm bằng tay, trong một góc phòng tối chỉ có một chiếc đèn. Kéo đèn dọc thước (20 đến 60 cm), thả NaHCO₃, nước ấm, đá lạnh hoặc nước đun sôi để nguội vào cốc, thay bóng LED trắng, đỏ, xanh tím, xanh lục; bọt khí giàu O₂ thoát ra từ đầu cành bị cắt. Đoán số bọt khí sẽ nhiều hơn, vẫn thế hay ít hơn, rồi bấm đồng hồ: ống nghiệm úp lên cành, đếm bọt trong 1 phút (chạy nhanh gấp 5, 10 hoặc 20 lần), con số được ghi thành một điểm trong sổ. Câu đố mở đầu: đưa đèn lại gần thêm mà số bọt vẫn là 16, vậy thứ gì đang kìm cây lại? Mô hình theo quy luật nhân tố giới hạn: mỗi yếu tố đặt một mức trần và tốc độ bằng mức trần thấp nhất. Trần do ánh sáng = 0,6 × cường độ (%) × hiệu quả của màu (đỏ 1,00; xanh tím 0,90; trắng 0,80; xanh lục 0,25); trần do CO₂ = 80 × nồng độ NaHCO₃ (%); trần do nhiệt độ = 70 × g(T), g = 1 ở 30 °C, giảm chậm khi lạnh hơn và giảm nhanh khi nóng hơn. Cường độ ánh sáng tỉ lệ nghịch với bình phương khoảng cách (đèn nhỏ, phòng tối), lấy 100 % ở 20 cm. Bốn bóng LED có cùng cường độ: không dùng tấm lọc màu, vì tấm lọc chỉ bớt ánh sáng đi. Số bọt là số nguyên nên bằng tốc độ làm tròn, không thêm sai số ngẫu nhiên nào khác. Tới 40 °C cây còn hồi lại khi nước nguội; từ 45 °C cành rong hỏng hẳn và phải thay cành mới. Các hằng số chỉ có tính minh hoạ; bỏ qua phần O₂ cây tự dùng để hô hấp; hình vẽ không theo tỉ lệ.",
   "learningGoals": [
-    "Trình bày được ảnh hưởng của ánh sáng, nồng độ CO₂ và nhiệt độ đến cường độ quang hợp.",
-    "Giải thích vì sao khi tăng cường độ ánh sáng thì tốc độ quang hợp tăng rồi đạt giá trị không đổi (do CO₂ hoặc nhiệt độ trở thành nhân tố giới hạn).",
-    "Nhận ra chỉ khi tăng nhân tố đang giới hạn thì tốc độ quang hợp mới tăng; tăng nhân tố khác không làm thay đổi tốc độ.",
-    "Nhận ra mỗi loài cây có nhiệt độ tối ưu cho quang hợp; quá nóng thì tốc độ giảm mạnh.",
-    "Giải thích vì sao ánh sáng đỏ và xanh tím hiệu quả cho quang hợp còn ánh sáng xanh lục kém hiệu quả nhất (diệp lục hấp thụ ít, phản xạ nhiều ánh sáng xanh lục)."
+    "Nêu được ảnh hưởng của ánh sáng, nồng độ CO₂ và nhiệt độ đến quang hợp, qua số bọt khí đếm được mỗi phút.",
+    "Giải thích vì sao đưa đèn lại gần thì số bọt khí tăng rồi không tăng nữa: một yếu tố khác đang giới hạn.",
+    "Tìm được nhân tố đang giới hạn và chỉ tăng đúng nhân tố đó thì tốc độ quang hợp mới tăng.",
+    "Biết làm phép so sánh công bằng: mỗi lần chỉ đổi một điều kiện, rồi ghi kết quả thành đồ thị.",
+    "Nhận ra quang hợp có khoảng nhiệt độ thích hợp nhất; nóng quá thì enzyme hỏng và tốc độ giảm rất nhanh.",
+    "Nhận ra ánh sáng đỏ và xanh tím hiệu quả hơn ánh sáng xanh lục; xanh lục kém nhất nhưng không phải vô dụng."
   ],
   "state": {
-    "light": "Cường độ ánh sáng của đèn, % so với cường độ tối đa (0 đến 100)",
-    "co2": "Nồng độ NaHCO₃ hoà trong nước để cung cấp CO₂, % (0 đến 1)",
-    "temp": "Nhiệt độ của nước, °C (0 đến 50)",
-    "colour": "Màu ánh sáng: \"white\" trắng, \"red\" đỏ, \"blue\" xanh tím, \"green\" xanh lục",
-    "plot": "Yếu tố trên trục hoành của đồ thị: \"light\", \"co2\" hoặc \"temp\""
+    "lamp": "true khi đèn đang bật. Tắt đèn thì phòng tối hẳn, cây không quang hợp nhưng vẫn hô hấp",
+    "distance": "Khoảng cách từ bóng đèn tới cành rong, cm (20–60, bước 1); cường độ ánh sáng = 100 × (20 / khoảng cách)² %",
+    "colour": "Bóng LED đang lắp: white trắng, red đỏ, blue xanh tím, green xanh lục; cùng cường độ",
+    "co2": "Nồng độ NaHCO₃ trong nước, nguồn cung cấp CO₂, % (0–1, bước 0,1)",
+    "temp": "Nhiệt độ của nước, °C (5–50, bước 5)",
+    "damaged": "true khi cành rong đã ở trong nước từ 45 °C trở lên: hỏng hẳn, hạ nhiệt không hồi lại, phải thay cành mới",
+    "points": "Sổ ghi: mảng các điều kiện đã đếm, cũ trước mới sau, tối đa 40. Mỗi phần tử { d: khoảng cách cm (0 = đèn tắt), co2: %, temp: °C, colour }. Không lưu số bọt vì số bọt luôn tính lại từ điều kiện",
+    "guess": "Dự đoán so với lần đếm trước: up (nhiều hơn), same (như cũ), down (ít hơn), none (chưa đoán)",
+    "mission": "Nhiệm vụ đang chọn: none, case (tìm thứ đang kìm cây lại), record (đạt 55 bọt khí/phút), curve (tìm nhiệt độ cây thích nhất)",
+    "caseNo": "Cốc thứ mấy của nhiệm vụ 1 (1–4); nhân tố giới hạn lần lượt là CO₂, nước lạnh, bóng xanh lục, nước nóng",
+    "caseSolved": "true khi đã tìm ra nhân tố giới hạn của cốc hiện tại",
+    "doneCase": "true khi đã hoàn thành nhiệm vụ 1 ít nhất một lần",
+    "doneRecord": "true khi đã hoàn thành nhiệm vụ 2",
+    "doneCurve": "true khi đã hoàn thành nhiệm vụ 3",
+    "axis": "Trang sổ đang mở, tức đại lượng trên trục hoành: light, co2, temp hoặc colour",
+    "theory": "true khi đang vẽ đường lí thuyết và các mức trần (cũng cho biết nhân tố đang giới hạn)",
+    "speed": "Thời gian chạy nhanh gấp mấy lần thực tế: 5, 10 hoặc 20"
   },
   "events": {
+    "lamp-moved": {
+      "kind": "action",
+      "description": "Học sinh kéo đèn tới chỗ mới trên thước",
+      "data": {
+        "distance": "Khoảng cách tới cây (cm)",
+        "light": "Cường độ ánh sáng ở chỗ cây (%)"
+      }
+    },
+    "lamp-switched": {
+      "kind": "action",
+      "description": "Học sinh chạm vào đèn để bật hoặc tắt",
+      "data": {
+        "on": "1 bật, 0 tắt"
+      }
+    },
+    "bulb-changed": {
+      "kind": "action",
+      "description": "Học sinh lắp bóng LED khác vào đèn",
+      "data": {
+        "colour": "0 trắng, 1 đỏ, 2 xanh tím, 3 xanh lục"
+      }
+    },
+    "added": {
+      "kind": "action",
+      "description": "Học sinh thêm một thứ vào cốc nước",
+      "data": {
+        "tool": "1 một thìa NaHCO₃, 2 nước ấm, 3 đá lạnh, 4 thay bằng nước đun sôi để nguội",
+        "co2": "Nồng độ NaHCO₃ sau đó (%)",
+        "temp": "Nhiệt độ nước sau đó (°C)"
+      }
+    },
+    "sprig-changed": {
+      "kind": "action",
+      "description": "Học sinh thay cành rong bị hỏng vì nóng bằng cành mới",
+      "data": {}
+    },
+    "count-started": {
+      "kind": "action",
+      "description": "Học sinh bấm đồng hồ để đếm bọt khí trong 1 phút",
+      "data": {
+        "guess": "Dự đoán so với lần trước: 0 không đoán, 1 nhiều hơn, 2 như cũ, 3 ít hơn"
+      }
+    },
+    "restored": {
+      "kind": "action",
+      "description": "Học sinh trả các điều kiện về như lần đếm trước",
+      "data": {}
+    },
+    "beaker-changed": {
+      "kind": "action",
+      "description": "Học sinh chuyển sang cốc khác của nhiệm vụ 1",
+      "data": {
+        "beaker": "Cốc thứ mấy (1–4)"
+      }
+    },
+    "notes-cleared": {
+      "kind": "action",
+      "description": "Học sinh xoá các điểm trong sổ",
+      "data": {}
+    },
     "rate-measured": {
       "kind": "result",
-      "description": "Học sinh vừa chỉnh xong một điều kiện thí nghiệm; tốc độ quang hợp ở điều kiện mới",
+      "description": "Đếm xong 1 phút: tốc độ quang hợp ở điều kiện hiện tại",
       "data": {
-        "rate": "Tốc độ quang hợp (bọt khí O₂/phút)",
-        "limiting": "Nhân tố giới hạn: 0 ánh sáng, 1 nồng độ CO₂, 2 nhiệt độ"
+        "count": "Số bọt khí trong 1 phút",
+        "light": "Cường độ ánh sáng (%)",
+        "co2": "Nồng độ NaHCO₃ (%)",
+        "temp": "Nhiệt độ nước (°C)",
+        "colour": "0 trắng, 1 đỏ, 2 xanh tím, 3 xanh lục",
+        "limiting": "Nhân tố đang giới hạn: 0 ánh sáng, 1 nồng độ CO₂, 2 nhiệt độ",
+        "changed": "Số điều kiện đã đổi so với lần đếm trước; lớn hơn 1 là so sánh chưa công bằng"
+      }
+    },
+    "prediction-correct": {
+      "kind": "goal",
+      "description": "Học sinh đoán đúng số bọt khí tăng, giữ nguyên hay giảm, với một điều kiện chưa từng đếm",
+      "data": {
+        "before": "Số bọt lần đếm trước",
+        "count": "Số bọt lần này"
+      }
+    },
+    "limiter-found": {
+      "kind": "goal",
+      "description": "Học sinh chỉ đổi một điều kiện và làm số bọt khí tăng hẳn so với lúc đầu: tìm ra nhân tố giới hạn (mỗi cốc báo một lần)",
+      "data": {
+        "factor": "Điều kiện đã đổi: 1 cường độ ánh sáng, 2 CO₂, 3 nhiệt độ, 4 màu đèn",
+        "before": "Số bọt lần đếm trước",
+        "after": "Số bọt lần này",
+        "beaker": "Cốc thứ mấy (1–4)"
+      }
+    },
+    "mission-done": {
+      "kind": "goal",
+      "description": "Học sinh hoàn thành nhiệm vụ đang chọn (mỗi nhiệm vụ báo một lần)",
+      "data": {
+        "mission": "1 tìm thứ đang kìm cây lại, 2 đạt 55 bọt khí/phút, 3 đo đường nhiệt độ có cả đoạn lên và đoạn xuống"
       }
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành bàn thí nghiệm rong đuôi chó trong phòng tối: kéo đèn dọc thước, thả NaHCO₃, nước ấm, đá, nước đun sôi để nguội vào cốc, thay bóng LED màu; bọt khí thoát ra từ đầu cành, gom vào ống nghiệm và được đếm trong 1 phút; mỗi lần đếm thành một điểm trong sổ, so với các điểm cùng điều kiện. Có câu đố mở đầu (đèn gần hơn mà bọt không tăng), đoán trước khi đếm, lời giải thích sau mỗi lần đếm, nhắc khi đổi nhiều thứ cùng lúc, 3 nhiệm vụ và 4 cốc với nhân tố giới hạn khác nhau; đường lí thuyết ẩn cho tới khi học sinh bật. Giữ nguyên mô hình ba mức trần; thêm định luật nghịch đảo bình phương cho khoảng cách và quy ước cành hỏng hẳn từ 45 °C. Dùng bóng LED cùng cường độ thay cho tấm lọc màu, vì tấm lọc đỏ không thể cho nhiều bọt hơn đèn trắng. Bản cũ chỉ có bốn thanh trượt cạnh một đồ thị vẽ sẵn, hiện ngay đáp án nhân tố giới hạn, không có gì để làm bằng tay, để đoán hay để tìm."
   }
 }
