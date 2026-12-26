@@ -8,29 +8,124 @@
     8,
     10
   ],
-  "description": "Đặt hai vật lên hai bên của một đòn bẩy có trục quay ở chính giữa. Thay đổi khối lượng và khoảng cách từ mỗi vật đến trục quay để xem mômen lực của từng bên, tổng mômen và đòn bẩy nghiêng về bên nào hay nằm cân bằng. Lấy g = 10 m/s², bỏ qua khối lượng của thanh.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Khoa học tự nhiên",
+    "grade": 8,
+    "topic": "Tác dụng làm quay của lực",
+    "content": "Đòn bẩy và mômen lực",
+    "requirements": [
+      "Nêu được tác dụng làm quay của lực lên một vật quanh một điểm hoặc một trục được đặc trưng bằng mômen lực.",
+      "Dùng dụng cụ đơn giản, minh họa được đòn bẩy có thể làm thay đổi hướng tác dụng của lực.",
+      "Nêu được ví dụ về một số loại đòn bẩy khác nhau trong thực tiễn.",
+      "Liên hệ Vật lí 10: phát biểu và vận dụng được quy tắc mômen cho một số trường hợp đơn giản trong thực tế."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Có tài liệu viết là \"moment lực\", cần đối chiếu cách viết trong sách đang dùng. Phép tính M = F·d và điều kiện cân bằng tổng mômen thiên về Vật lí 10; ở lớp 8 nên dùng để so sánh định tính."
+  },
+  "description": "Chiếc bập bênh ở sân chơi. Kéo mèo, xô cát, bạn An, bố, voi con hay hộp quà bí ẩn từ thảm dã ngoại lên thanh, trượt dọc thanh để đổi chỗ (mỗi bên 4 chỗ, cách trục 0,5 đến 2 m, hai bạn có thể ngồi chồng lên nhau). Thanh đang được chống nằm ngang: đoán bên nào xuống rồi bỏ chống ra xem thanh nghiêng thật. Mỗi chỗ ngồi có mũi tên lực, khoảng cách tới trục và mômen lực M = F·d; hai thanh màu phía trên so sánh tổng mômen lực hai bên. Bạn nhỏ 30 kg ngồi xa trục giữ thăng bằng được với voi con 120 kg ngồi sát trục. Lấy F = P = 10·m. Thanh đều, trục ở chính giữa nên trọng lượng của thanh không gây mômen lực; d đo dọc thanh, số liệu tính khi thanh nằm ngang (khi thanh nghiêng, cánh tay đòn hai bên giảm cùng một tỉ lệ nên kết quả so sánh không đổi). Khi hai bên bằng nhau, thanh tự trở về nằm ngang: đây là quy ước hiển thị. Hình vẽ và độ dài mũi tên không theo tỉ lệ.",
   "learningGoals": [
-    "Tính mômen lực M = F·d của trọng lực mỗi vật đối với trục quay.",
-    "Vận dụng quy tắc mômen: đòn bẩy cân bằng khi m₁·d₁ = m₂·d₂.",
-    "Dự đoán đòn bẩy nghiêng về bên có mômen lực lớn hơn.",
-    "Nhận ra vật nhẹ đặt xa trục quay có thể cân bằng với vật nặng đặt gần trục quay."
+    "Nêu được tác dụng làm quay của một lực phụ thuộc cả độ lớn của lực và khoảng cách tới trục quay.",
+    "Tính mômen lực M = F·d của từng vật và cộng mômen lực của các vật ngồi cùng một bên.",
+    "Dự đoán được bên nào của đòn bẩy đi xuống bằng cách so sánh tổng mômen lực hai bên.",
+    "Giải thích vì sao vật nhẹ ở xa trục có thể nâng hoặc giữ thăng bằng vật nặng ở gần trục.",
+    "Dùng điều kiện cân bằng để tìm khối lượng của một vật chưa biết."
   ],
   "state": {
-    "m1": "Khối lượng vật bên trái (kg)",
-    "d1": "Khoảng cách từ vật bên trái đến trục quay (m)",
-    "m2": "Khối lượng vật bên phải (kg)",
-    "d2": "Khoảng cách từ vật bên phải đến trục quay (m)",
-    "angle": "Góc nghiêng hiện tại của thanh (rad, dương khi đầu bên phải hạ xuống; tối đa ±0,2 rad)",
-    "balanced": "true khi m₁·d₁ = m₂·d₂ và thanh đã nằm ngang"
+    "cat": "Chỗ ngồi của mèo (5 kg): 0 = chờ trên thảm; −4 đến −1 = bên trái, 1 đến 4 = bên phải; cách trục |số chỗ| × 0,5 m. Mỗi chỗ tối đa 2 vật",
+    "sand": "Chỗ của xô cát, cùng quy ước",
+    "child": "Chỗ ngồi của bạn An, cùng quy ước",
+    "dad": "Chỗ ngồi của bố (60 kg), cùng quy ước",
+    "elephant": "Chỗ ngồi của voi con, cùng quy ước",
+    "gift": "Chỗ của hộp quà bí ẩn, cùng quy ước",
+    "sandMass": "Khối lượng xô cát (5–20 kg, bước 5)",
+    "childMass": "Khối lượng bạn An (20–50 kg, bước 5)",
+    "elephantMass": "Khối lượng voi con (80–200 kg, bước 10)",
+    "giftNo": "Hộp quà thứ mấy (1–5), khối lượng lần lượt là 40, 15, 90, 25, 45 kg; học sinh không thấy số này trước khi trả lời đúng",
+    "giftAnswer": "Khối lượng hộp quà (kg) học sinh trả lời gần nhất, hoặc đang chọn trên thanh trượt",
+    "giftSolved": "true khi học sinh đã tìm đúng khối lượng hộp quà hiện tại",
+    "held": "true khi thanh đang được chống nằm ngang, false khi đã thả cho quay",
+    "guess": "Dự đoán của học sinh: left (bên trái xuống), level (vẫn nằm ngang), right (bên phải xuống), none (chưa đoán)",
+    "mission": "Nhiệm vụ đang chọn: none, lift (nhấc voi con lên dù bên kia nhẹ hơn), trio (nằm ngang với từ 3 vật, hai bên nặng khác nhau), gift (tìm khối lượng hộp quà)"
   },
   "events": {
-    "place": {
+    "placed": {
       "kind": "action",
-      "description": "Học sinh kéo một vật dọc theo thanh rồi thả; data.side là \"left\" hoặc \"right\", data.distance là khoảng cách mới đến trục quay (m)"
+      "description": "Học sinh kéo một vật tới chỗ ngồi mới trên thanh, hoặc kéo nó về thảm",
+      "data": {
+        "thing": "1 mèo, 2 xô cát, 3 bạn An, 4 bố, 5 voi con, 6 hộp quà",
+        "side": "−1 = bên trái, 1 = bên phải, 0 = về thảm",
+        "distance": "Khoảng cách tới trục quay (m), 0 nếu về thảm"
+      }
     },
-    "balance": {
+    "released": {
+      "kind": "action",
+      "description": "Học sinh bỏ chống để thanh quay tự do",
+      "data": {
+        "guess": "Dự đoán: 0 không đoán, 1 bên trái xuống, 2 vẫn nằm ngang, 3 bên phải xuống"
+      }
+    },
+    "held": {
+      "kind": "action",
+      "description": "Học sinh chống thanh lại cho nằm ngang",
+      "data": {}
+    },
+    "cleared": {
+      "kind": "action",
+      "description": "Học sinh mời tất cả xuống thảm",
+      "data": {}
+    },
+    "gift-changed": {
+      "kind": "action",
+      "description": "Học sinh đổi sang một hộp quà khác",
+      "data": {
+        "gift": "Hộp quà thứ mấy (1–5)"
+      }
+    },
+    "settled": {
+      "kind": "result",
+      "description": "Thanh vừa dừng lại với một cách xếp chỗ mới (mỗi cách xếp báo một lần)",
+      "data": {
+        "momentLeft": "Tổng mômen lực bên trái (N·m)",
+        "momentRight": "Tổng mômen lực bên phải (N·m)",
+        "lean": "−1 bên trái xuống, 0 nằm ngang, 1 bên phải xuống"
+      }
+    },
+    "gift-weighed": {
+      "kind": "result",
+      "description": "Học sinh trả lời khối lượng hộp quà khi thanh đang nằm ngang",
+      "data": {
+        "answer": "Khối lượng học sinh trả lời (kg)",
+        "mass": "Khối lượng thật của hộp (kg)",
+        "correct": "1 đúng, 0 sai"
+      }
+    },
+    "prediction-correct": {
       "kind": "goal",
-      "description": "Đòn bẩy vừa đạt cân bằng; data gồm m1, d1, m2, d2 và data.moment là mômen lực mỗi bên (N·m)"
+      "description": "Học sinh đoán đúng trước khi thả thanh, với một cách xếp chỗ chưa từng xem kết quả",
+      "data": {
+        "lean": "−1 bên trái xuống, 0 nằm ngang, 1 bên phải xuống"
+      }
+    },
+    "balanced": {
+      "kind": "goal",
+      "description": "Thanh dừng ở vị trí nằm ngang khi cả hai bên đều có vật (mỗi cách xếp báo một lần)",
+      "data": {
+        "moment": "Tổng mômen lực mỗi bên (N·m)",
+        "massLeft": "Tổng khối lượng bên trái (kg)",
+        "massRight": "Tổng khối lượng bên phải (kg)"
+      }
+    },
+    "mission-done": {
+      "kind": "goal",
+      "description": "Học sinh hoàn thành nhiệm vụ đang chọn (mỗi nhiệm vụ báo một lần)",
+      "data": {
+        "mission": "1 nhấc voi con lên dù bên kia nhẹ hơn, 2 nằm ngang với từ 3 vật và hai bên nặng khác nhau, 3 tìm đúng khối lượng hộp quà"
+      }
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành chiếc bập bênh ở sân chơi: kéo 6 nhân vật và đồ vật (mèo, xô cát, bạn An, bố, voi con, hộp quà bí ẩn) lên thanh, nhiều vật mỗi bên, ngồi chồng lên nhau được, trượt dọc thanh theo vạch; thanh nghiêng theo mômen lực và quán tính, chạm đất thì nảy; đoán trước khi bỏ chống; mỗi chỗ có mũi tên lực và phép nhân F × d, hai thanh màu so sánh tổng mômen; 3 nhiệm vụ, trong đó có cân hộp quà bằng quy tắc mômen; chỉnh được khối lượng, chạm vào xô để thêm cát. Bản cũ chỉ có hai ô vuông treo hai bên và bốn thanh trượt, không có mục đích, không có bất ngờ, không đoán trước."
   }
 }
