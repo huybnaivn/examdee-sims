@@ -2,47 +2,145 @@
   "slug": "ti-so-phan-tram",
   "version": "1.0.0",
   "status": "needs-rework",
-  "title": "Tỉ số phần trăm",
+  "title": "Tỉ số phần trăm ở xưởng lụa",
   "subject": "math",
   "grades": [
     5,
     6
   ],
-  "description": "Lưới 100 ô vuông và sơ đồ đoạn thẳng cho ba dạng toán cơ bản về tỉ số phần trăm: tìm giá trị phần trăm của một số, tìm một số biết giá trị phần trăm của nó, tìm tỉ số phần trăm của hai số. Có thêm dạng tăng, giảm theo phần trăm. Mỗi tỉ số phần trăm được viết kèm phân số tối giản và số thập phân bằng nó.",
+  "description": "Xưởng lụa của bạn Tằm có một chiếc thước dãn chia 100 phần. Kẹp 100% của thước vào chỗ nào thì chỗ đó là “cả”, và mọi số phần trăm được tính trên nó. Học sinh đoán trước rồi kéo thước, chổi nhuộm, cuộn lụa để làm sáu việc: so tay nghề thêu khi số bông khác nhau, xem 20% của hai tấm lụa dài khác nhau, làm ba dạng toán cơ bản, tăng rồi giảm cùng số phần trăm, dùng hai phiếu giảm giá liên tiếp. Phần tự do cho đổi cả tấm lụa hoặc số tiền, màu và hoa văn.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Toán",
+    "grade": 5,
+    "topic": "Tỉ số phần trăm",
+    "content": "Tỉ số phần trăm của hai số, giá trị phần trăm của một số, tìm một số khi biết giá trị phần trăm của số đó, bài toán thực tế về tăng, giảm và giảm giá",
+    "requirements": [
+      "Tính được tỉ số phần trăm của hai số.",
+      "Tính được giá trị phần trăm của một số cho trước.",
+      "Tính được một số khi biết giá trị phần trăm của số đó.",
+      "Giải quyết được một số vấn đề thực tiễn gắn với tỉ số phần trăm."
+    ],
+    "verified": false,
+    "note": "Viết theo trí nhớ, chưa đối chiếu với văn bản chương trình. Theo tôi nhớ, tỉ số phần trăm của hai số và giá trị phần trăm của một số có ở lớp 5; việc “tìm một số khi biết giá trị phần trăm của số đó” (việc 4) có thể thuộc lớp 6, cần kiểm tra. Hai lần thay đổi liên tiếp (việc 5, 6) là phần vận dụng. Bản này không dùng lãi suất."
+  },
   "learningGoals": [
-    "Hiểu 1% là một phần trăm của số được coi là 100%.",
-    "Tìm p% của số a: a × p : 100.",
-    "Tìm một số biết p% của nó bằng b: b × 100 : p.",
-    "Tìm tỉ số phần trăm của hai số b và a: b : a × 100%.",
-    "Viết một tỉ số phần trăm dưới dạng phân số tối giản và số thập phân.",
-    "Nhận ra tăng p% rồi giảm p% không trở về số ban đầu, vì hai lần lấy phần trăm của hai số khác nhau."
+    "Hiểu số phần trăm là “bao nhiêu trên mỗi 100”: đưa hai kết quả về cùng 100 rồi mới so sánh.",
+    "Nói được số phần trăm tính trên số nào; cùng 20% nhưng của hai số khác nhau thì ra hai giá trị khác nhau.",
+    "Tìm tỉ số phần trăm của hai số, viết ≈ và “khoảng” khi phép chia không hết.",
+    "Tìm giá trị phần trăm của một số: a × p : 100.",
+    "Tìm một số khi biết giá trị phần trăm của số đó: b × 100 : p.",
+    "Phân biệt “dãn thêm 20%” (bằng 120%) với “bằng 20%”.",
+    "Giải thích vì sao tăng 20% rồi giảm 20% còn 96%, và giảm 50% rồi giảm tiếp 20% là giảm 60%, không phải 70%."
   ],
   "state": {
-    "type": "Dạng bài: \"part\" (tìm giá trị phần trăm của một số), \"whole\" (tìm một số biết giá trị phần trăm của nó), \"percent\" (tìm tỉ số phần trăm của hai số), \"change\" (tăng, giảm theo phần trăm)",
-    "whole": "Số a được coi là 100% (0 đến 200); không dùng khi type = \"whole\" vì đó là số cần tìm",
-    "percent": "Số phần trăm p (0 đến 100); không dùng khi type = \"percent\" vì đó là số cần tìm",
-    "part": "Giá trị phần trăm b (0 đến 200); chỉ dùng khi type = \"whole\" hoặc \"percent\"",
-    "change": "Kiểu thay đổi khi type = \"change\": \"up\" (tăng), \"down\" (giảm), \"updown\" (tăng rồi giảm cùng số phần trăm)"
+    "job": "Việc đang làm: \"skill\" (Ai khéo hơn?), \"same\" (Hai tấm lụa), \"order\" (Đơn nhuộm), \"roll\" (Cuộn kín), \"wash\" (Dãn rồi co), \"sale\" (Hai phiếu), \"free\" (Tự do)",
+    "round": "Câu số mấy của việc đó (1 đến 30); mỗi số luôn ra cùng một câu hỏi",
+    "guess": "Mã lựa chọn học sinh đã đoán, \"none\" khi chưa đoán; mã không có trong câu hỏi bị bỏ",
+    "solved": "Câu này đã xong chưa (true/false)",
+    "done": "Các việc đã xong, mỗi việc một bit: 1, 2, 4, 8, 16, 32 cho việc 1 đến 6 (0 đến 63)",
+    "left": "Việc 1: số bông trên dải lụa của Nhện",
+    "right": "Việc 1: số bông trên dải lụa của Bướm; việc 2: chiều dài tấm dưới (m)",
+    "tape": "Việc 3, 4, 5: vị trí kẹp 100% của thước dãn (m)",
+    "whole": "Việc 5: chiều dài tấm lụa (m); tự do: cả tấm (5 đến 100, đơn vị m hoặc 10.000 đồng)",
+    "part": "Việc 3: phần đã nhuộm (m); tự do khi giữ số mét: phần nhuộm",
+    "percent": "Tự do khi giữ số phần trăm: tỉ số phần trăm (0 đến 100)",
+    "stage": "Việc 5: 0 là lần thay đổi đầu, 1 là lần sau",
+    "used": "Việc 6: số phiếu đã dán (0 đến 2)",
+    "first": "Việc 6: phiếu dán trước, 0 là phiếu bên trái, 1 là phiếu bên phải",
+    "keep": "Tự do: số đứng yên khi kéo cuộn lụa, \"percent\" (số phần trăm) hoặc \"amount\" (phần nhuộm)",
+    "thing": "Tự do: \"silk\" (mét lụa) hoặc \"money\" (tiền)",
+    "dye": "Màu nhuộm: \"indigo\", \"red\", \"green\", \"purple\"",
+    "motif": "Hoa văn: \"lotus\", \"wave\", \"leaf\", \"dot\""
   },
   "events": {
-    "percent-solved": {
-      "kind": "result",
-      "description": "Học sinh vừa chỉnh xong một bài trong ba dạng cơ bản và xem đại lượng thứ ba (không gửi khi phép tính phải chia cho 0)",
+    "guess-made": {
+      "kind": "action",
+      "description": "Học sinh chọn một câu trả lời đoán trước",
       "data": {
-        "whole": "Số được coi là 100%",
-        "percent": "Tỉ số phần trăm (%)",
-        "part": "Giá trị phần trăm"
+        "job": "Việc số mấy (1 đến 6)",
+        "round": "Câu số mấy của việc đó (1 đến 30)",
+        "choice": "Thứ tự của lựa chọn trên màn hình, đếm từ 1"
       }
     },
-    "percent-change": {
-      "kind": "result",
-      "description": "Học sinh vừa chỉnh xong một bài tăng, giảm theo phần trăm",
+    "tape-moved": {
+      "kind": "action",
+      "description": "Học sinh vừa thả kẹp 100% của thước dãn",
       "data": {
-        "start": "Số ban đầu",
-        "percent": "Số phần trăm tăng, giảm (%)",
-        "final": "Số cuối cùng sau khi tăng, giảm",
-        "direction": "1 là tăng, −1 là giảm, 0 là tăng rồi giảm"
+        "at": "Chỗ kẹp (m)"
+      }
+    },
+    "silk-dyed": {
+      "kind": "action",
+      "description": "Học sinh vừa thả chổi nhuộm",
+      "data": {
+        "part": "Phần đã nhuộm (m; đồng khi phần tự do dùng số tiền)"
+      }
+    },
+    "silk-pulled": {
+      "kind": "action",
+      "description": "Học sinh vừa thả đầu cuộn lụa",
+      "data": {
+        "piece": "1 là tấm trên hoặc tấm duy nhất, 2 là tấm dưới",
+        "length": "Độ dài mới: số bông ở việc 1, mét ở các việc khác, đồng khi phần tự do dùng số tiền"
+      }
+    },
+    "coupon-used": {
+      "kind": "action",
+      "description": "Học sinh vừa dán một phiếu giảm giá",
+      "data": {
+        "percent": "Số phần trăm trên phiếu",
+        "order": "1 là phiếu dán trước, 2 là phiếu dán sau"
+      }
+    },
+    "round-restarted": {
+      "kind": "action",
+      "description": "Học sinh đoán lại câu đang làm từ đầu",
+      "data": {}
+    },
+    "next-round": {
+      "kind": "action",
+      "description": "Học sinh sang câu khác hoặc việc khác bằng nút trong cảnh hoặc bảng điều khiển",
+      "data": {
+        "job": "Việc số mấy (1 đến 6), 7 là phần tự do",
+        "round": "Câu số mấy của việc đó (1 đến 30)"
+      }
+    },
+    "round-solved": {
+      "kind": "result",
+      "description": "Học sinh vừa kéo tới kết quả đúng của một câu",
+      "data": {
+        "job": "Việc số mấy (1 đến 6)",
+        "round": "Câu số mấy của việc đó (1 đến 30)",
+        "guess": "1 nếu lần đoán gần nhất đúng, 0 nếu sai",
+        "answer": "Kết quả: việc 1 là tỉ số phần trăm lớn hơn (%), việc 2 là chiều dài tấm dưới (m), việc 3 là % hoặc m tùy câu (% làm tròn 2 chữ số), việc 4 là cả cuộn (m), việc 5 là chiều dài cuối (m), việc 6 là tổng số phần trăm được giảm"
+      }
+    },
+    "guess-right": {
+      "kind": "goal",
+      "description": "Lần đoán đầu tiên của câu này đúng, và học sinh đã tự kiểm tra xong; mỗi câu gửi một lần trong một lượt mở",
+      "data": {
+        "job": "Việc số mấy (1 đến 6)",
+        "round": "Câu số mấy của việc đó (1 đến 30)"
+      }
+    },
+    "job-done": {
+      "kind": "goal",
+      "description": "Lần đầu xong một câu của việc này",
+      "data": {
+        "job": "Việc số mấy (1 đến 6)"
+      }
+    },
+    "all-jobs-done": {
+      "kind": "goal",
+      "description": "Đã xong cả sáu việc",
+      "data": {
+        "jobs": "Số việc đã xong, luôn là 6"
       }
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành xưởng lụa của bạn Tằm: chiếc thước dãn có kẹp đỏ 100%, kẹp vào đâu thì chỗ đó là “cả”; kéo hai dải thêu tới 100 bông để so tay nghề, kéo thước, chổi nhuộm và cuộn lụa cho ba dạng toán cơ bản, dãn rồi co cùng 20%, dán hai phiếu giảm giá. Mỗi câu đoán trước rồi tự kéo để kiểm tra; lựa chọn sai lấy từ lỗi hay gặp và có lời giải thích riêng; 6 việc, mỗi việc 30 câu, thêm phần tự do, 4 màu nhuộm và 4 hoa văn. Bản cũ chỉ có thanh trượt cạnh lưới 100 ô và sơ đồ đoạn thẳng với kết quả tính sẵn: không có gì để kéo, không có mục đích, không cho thấy số phần trăm tính trên số nào."
   }
 }

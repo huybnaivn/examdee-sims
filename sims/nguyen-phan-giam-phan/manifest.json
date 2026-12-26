@@ -8,49 +8,187 @@
     9,
     10
   ],
-  "description": "Một tế bào có bộ NST 2n = 4, 6 hoặc 8 (mỗi cặp NST tương đồng một màu, đậm là NST từ mẹ, nhạt là NST từ bố) đi qua từng kì của nguyên phân (6 bước, gồm kì trung gian trước và sau khi NST nhân đôi) hoặc giảm phân (10 bước). Có thể bấm từng bước hoặc cho chạy. Số NST, trạng thái đơn/kép, số chromatid và số tâm động trong mỗi tế bào được đếm trên chính các tế bào vẽ trong hình (NST đơn tính 0 chromatid). Ở kì giữa I, mỗi cặp NST kép tương đồng xếp ngẫu nhiên về một phía; có thể bật trao đổi chéo ở cặp NST lớn nhất. Nguyên phân tạo 2 tế bào con có 2n NST; giảm phân tạo 4 tế bào con có n NST, với 2ⁿ loại giao tử khi không có trao đổi chéo. Chế độ câu hỏi: học sinh nhập số NST mỗi tế bào bằng nút − / + và chọn đơn hay kép.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Khoa học tự nhiên và Sinh học",
+    "grade": 9,
+    "topic": "Lớp 9: Từ gene đến protein, nhiễm sắc thể và di truyền. Lớp 10: Chu kì tế bào và phân bào",
+    "content": "Nguyên phân và giảm phân",
+    "requirements": [
+      "Lớp 9: dựa vào hình vẽ (hoặc sơ đồ, học liệu điện tử) về quá trình nguyên phân và giảm phân, nêu được khái niệm nguyên phân, giảm phân; phân biệt được nguyên phân và giảm phân.",
+      "Lớp 9: nêu được ý nghĩa của nguyên phân, giảm phân trong di truyền và mối quan hệ giữa hai quá trình này trong sinh sản hữu tính.",
+      "Lớp 10: dựa vào cơ chế nhân đôi và phân li của nhiễm sắc thể để giải thích được quá trình nguyên phân là cơ chế sinh sản của tế bào.",
+      "Lớp 10: dựa vào cơ chế nhân đôi, phân li và tổ hợp của nhiễm sắc thể để giải thích được quá trình giảm phân, thụ tinh cùng với nguyên phân là cơ sở của sinh sản hữu tính ở sinh vật.",
+      "Lớp 10: lập được bảng so sánh quá trình nguyên phân và quá trình giảm phân."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách."
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại toàn bộ. Bản cũ chỉ cho bấm từng bước xem hình tế bào đổi kì rồi nhập số NST: học sinh không làm gì với NST, không có tình huống sai để thấy hậu quả. Bản mới để học sinh tự tay chia tế bào làm bằng len và nỉ: kéo NST vào xích đạo, bắt cặp tương đồng, kéo sợi thoi móc vào tâm động, tách và thắt tế bào; móc sai thì tế bào con thừa hoặc thiếu NST và phải sửa. Sáu việc, việc nào cũng đoán trước: chia tế bào da, vì sao giao tử phải giảm một nửa, một hàng hay từng cặp, đếm kiểu giao tử, trao đổi chéo, nhận ra kì qua ảnh. Giữ nguyên bảng số NST, chromatid, tâm động, DNA của bản cũ và các bài kiểm tra bảng đó."
+  },
+  "description": "Bàn may với tế bào bằng nỉ, nhiễm sắc thể (NST) bằng len và khuy áo làm tâm động. Học sinh tự tay chia tế bào: chạm nhân để NST nhân đôi, kéo NST vào xích đạo, kéo sợi thoi phân bào từ hai cực móc vào từng khuy, kéo tách rồi thắt tế bào làm đôi. Tế bào con hiện đúng những gì đã móc: đủ, thừa hay thiếu. Sáu việc, mỗi việc đoán trước rồi làm: chia tế bào da sao cho hai tế bào con giống hệt nhau (2n = 4 hoặc 6); làm giao tử và thụ tinh để thấy vì sao số NST phải giảm một nửa; xếp một hàng hay từng cặp trên xích đạo; đếm kiểu giao tử với 2 cặp, 3 cặp và 23 cặp NST (2ⁿ); tự tay trao đổi chéo giữa các chromatid; nhìn ảnh tế bào đoán kì phân bào. Len trơn là NST từ mẹ, len sọc là từ bố. Chế độ chi tiết hiện số NST, chromatid, tâm động, lượng DNA và bộ NST ở từng kì. Hình vẽ minh họa, không theo tỉ lệ; trao đổi chéo ở việc 4 là một chỗ đổi định sẵn trên cặp lớn nhất, còn trong tế bào thật chỗ đổi ngẫu nhiên và có thể nhiều hơn một.",
   "learningGoals": [
-    "Mô tả diễn biến của NST qua các kì của nguyên phân và giảm phân.",
-    "Xác định số NST, trạng thái đơn/kép, số chromatid và số tâm động trong một tế bào ở mỗi kì.",
-    "So sánh nguyên phân (2 tế bào con, 2n NST, giống tế bào mẹ) với giảm phân (4 tế bào con, n NST).",
-    "Giải thích sự đa dạng của giao tử: các cặp NST tương đồng phân li độc lập tạo 2ⁿ loại giao tử, trao đổi chéo tạo thêm các tổ hợp mới."
+    "Thực hiện và mô tả các kì của nguyên phân: nhân đôi một lần, NST kép xếp một hàng, chromatid chị em tách về hai cực, hai tế bào con có bộ NST giống hệt tế bào mẹ.",
+    "Đếm NST theo tâm động, phân biệt NST đơn, NST kép và chromatid.",
+    "Giải thích vì sao giao tử phải mang n NST: giao tử 2n thụ tinh sẽ cho con 4n; giảm phân rồi thụ tinh giữ bộ NST 2n ổn định qua các thế hệ.",
+    "Chỉ ra bước quyết định làm giảm phân khác nguyên phân: các NST tương đồng bắt cặp ở kì đầu I rồi xếp thành từng cặp ở kì giữa I.",
+    "Giải thích sự đa dạng của giao tử: các cặp NST phân li độc lập cho 2ⁿ kiểu, trao đổi chéo tạo thêm tổ hợp mới.",
+    "Nhận ra các kì của nguyên phân, giảm phân I và giảm phân II trong ảnh dựa vào cách xếp, NST đơn hay kép và số lượng."
   ],
   "state": {
-    "type": "Quá trình: \"mitosis\" (nguyên phân) hoặc \"meiosis\" (giảm phân)",
-    "n2": "Bộ NST lưỡng bội 2n của tế bào: 4, 6 hoặc 8",
-    "phase": "Bước hiện tại, tính từ 0: nguyên phân 0 đến 5 (kì trung gian trước/sau nhân đôi, kì đầu, kì giữa, kì sau, kì cuối), giảm phân 0 đến 9 (kì trung gian trước/sau nhân đôi, kì đầu I … kì cuối II)",
-    "orient": "Cách xếp các cặp NST ở kì giữa I: bit thứ i bằng 1 thì NST từ bố của cặp i đi về cực trên; chọn ngẫu nhiên mỗi khi tế bào bước vào kì giữa I",
-    "crossing": "true nếu có trao đổi chéo giữa hai chromatid không chị em của cặp NST lớn nhất ở kì đầu I",
-    "quiz": "true khi ở chế độ câu hỏi (số liệu bị ẩn cho đến khi trả lời đúng)",
-    "guess": "Số NST mỗi tế bào học sinh dự đoán (1 đến 32)",
-    "guessKind": "Trạng thái NST học sinh dự đoán: \"don\" (đơn) hoặc \"kep\" (kép)",
-    "answer": "Kết quả lần kiểm tra gần nhất ở bước hiện tại: \"\" (chưa kiểm tra), \"right\" hoặc \"wrong\""
+    "job": "Việc đang làm: \"mitosis\" (1. chia tế bào da), \"meiosis\" (2. giảm một nửa), \"line\" (3. một hàng hay từng cặp), \"kinds\" (4. đếm kiểu giao tử), \"cross\" (5. trao đổi chéo), \"photo\" (6. ảnh này là kì nào)",
+    "level": "Mức chi tiết: \"overview\" (tổng quan, hợp lớp 9) hoặc \"detail\" (thêm bảng số NST, chromatid, tâm động, DNA, hợp lớp 10)",
+    "yarn": "Bộ màu len: \"berry\", \"plum\" hoặc \"coral\"",
+    "n": "Số cặp NST của tế bào trên bàn: 2 hoặc 3 (2n = 4 hoặc 6)",
+    "own": "Số cặp NST học sinh chọn cho việc 1 đến 3: 2 hoặc 3 (việc 4 tự đặt n theo từng phần)",
+    "task": "Phần của việc, tính từ 1: việc 1 có 2 phần (tế bào thứ hai bị móc sai một sợi), việc 2 có 3 phần (thử giao tử 2n, giảm phân, thụ tinh), việc 4 có 3 phần (2 cặp, 3 cặp, 23 cặp); việc khác luôn 1",
+    "phase": "Kì của tế bào trên bàn: 0 trước nhân đôi, 1 đã nhân đôi, 2 kì đầu, 3 kì giữa, 4 kì sau, 5 kì cuối; riêng giảm phân II: 6 kì đầu II, 7 kì giữa II, 8 kì sau II, 9 kì cuối II",
+    "row": "Các NST đã đứng trên xích đạo, từ trái sang phải: 0 đến 5 là một NST (2p là của mẹ, 2p + 1 là của bố, p là số thứ tự cặp tính từ 0), 100 + p là cả cặp p đã bắt cặp",
+    "joined": "Các cặp tương đồng đã bắt cặp, mỗi cặp một bit",
+    "orient": "Cách các cặp quay trên xích đạo ở kì giữa I: bit p bằng 1 thì NST từ bố của cặp p ở phía trên",
+    "hooks": "Sợi thoi của từng chromatid, 4 số cho mỗi cặp: −1 móc về cực trên, 1 về cực dưới, 0 chưa móc",
+    "failed": "true khi tế bào hiện tại đã có lần chia ra hai tế bào con thừa thiếu",
+    "fused": "true khi hai giao tử của việc 2 đã gặp nhau",
+    "chosen": "Giao tử được chọn để thụ tinh ở việc 2: 0 đến 3",
+    "sex": "Nơi lấy tế bào làm giao tử ở việc 2: \"\" (chưa chọn), \"testis\" (tinh hoàn, cho 4 tinh trùng) hoặc \"ovary\" (buồng trứng, cho 1 trứng và 3 thể cực)",
+    "tried": "Điều đã thử. Việc 3: 1 một hàng, 2 từng cặp, 3 cả hai. Việc 5: 1 đổi giữa chromatid chị em, 2 đổi ra tổ hợp mới, 3 cả hai",
+    "crossOn": "true khi việc 4 có trao đổi chéo ở cặp NST lớn nhất",
+    "bag2": "Các kiểu giao tử đã gom được với 2 cặp NST, mỗi kiểu một bit",
+    "bag3": "Các kiểu giao tử đã gom được với 3 cặp NST, mỗi kiểu một bit",
+    "many": "Số cặp NST ở thanh trượt cuối việc 4: 1 đến 23",
+    "swaps": "Các lần đổi đoạn ở việc 5, theo thứ tự: [chromatid, chromatid, chỗ cắt]; chromatid 0 và 1 của mẹ, 2 và 3 của bố",
+    "photo": "Ảnh đang xem ở việc 6: 0 đến 5",
+    "pins": "Các NST đã ghim để đếm trong ảnh, mỗi NST một bit",
+    "answer": "Câu trả lời gần nhất cho ảnh đang xem: \"\" hoặc \"mitosis3\", \"meiosis3\", \"meiosis7\", \"mitosis4\", \"meiosis4\", \"meiosis8\" (quá trình và kì)",
+    "solved": "Các ảnh đã trả lời đúng, mỗi ảnh một bit",
+    "qSame": "Dự đoán việc 1, số NST của mỗi tế bào con: \"\", \"half\", \"same\" hoặc \"double\"",
+    "qCount": "Trả lời việc 1, số NST sau khi nhân đôi: \"\", \"knots\" (đếm khuy) hoặc \"strands\" (đếm chromatid)",
+    "qBad": "Dự đoán việc 1, một NST có cả hai sợi về cùng một cực: \"\", \"even\", \"one\" hoặc \"two\"",
+    "qFuse": "Dự đoán việc 2, bộ NST của con nếu giao tử vẫn là 2n: \"\", \"2\", \"3\" hoặc \"4\" (số bộ n)",
+    "qWhere": "Trả lời việc 2, lấy tế bào ở đâu để làm giao tử: \"\", \"skin\", \"testis\" hoặc \"ovary\"",
+    "qAgain": "Dự đoán việc 2, NST có nhân đôi trước giảm phân II không: \"\", \"yes\" hoặc \"no\"",
+    "qLine": "Dự đoán việc 3, cách xếp làm số NST giảm một nửa: \"\", \"row\", \"pairs\" hoặc \"both\"",
+    "qTwo": "Dự đoán việc 4, số kiểu giao tử với 2 cặp NST: \"\", \"1\", \"2\" hoặc \"4\"",
+    "qThree": "Dự đoán việc 4, số kiểu giao tử với 3 cặp NST: \"\", \"6\", \"8\" hoặc \"9\"",
+    "qMany": "Trả lời việc 4, số kiểu giao tử với 23 cặp NST: \"\", \"46\", \"529\" hoặc \"8388608\"",
+    "qCross": "Dự đoán việc 5, số giao tử có tổ hợp mới sau một lần trao đổi chéo: \"\", \"0\", \"2\" hoặc \"4\"",
+    "told": "Các câu dự đoán đã được thí nghiệm trả lời, mỗi câu một bit (theo thứ tự qSame … qCross); để không báo lại",
+    "done": "Các việc đã xong, mỗi việc một bit (bit 0 là việc 1)"
   },
   "events": {
-    "phase-step": {
+    "phase-entered": {
       "kind": "action",
-      "description": "Học sinh bấm Bước tiếp hoặc Bước trước",
+      "description": "Học sinh đưa tế bào trên bàn sang một kì mới (chạm nhân, đủ NST trên xích đạo, kéo tách, thắt tế bào…)",
       "data": {
-        "phase": "Bước mới (tính từ 0, như state.phase)",
-        "direction": "1 nếu tiến, −1 nếu lùi"
+        "division": "0 nếu tế bào đang nguyên phân, 1 nếu đang giảm phân",
+        "phase": "Kì mới, như state.phase"
       }
     },
-    "division-complete": {
+    "homologues-paired": {
+      "kind": "action",
+      "description": "Học sinh ghép một NST với NST tương đồng của nó",
+      "data": {
+        "pairs": "Số cặp đã bắt cặp"
+      }
+    },
+    "chromosome-placed": {
+      "kind": "action",
+      "description": "Học sinh đặt một NST hoặc một cặp NST lên xích đạo",
+      "data": {
+        "onEquator": "Số NST hoặc cặp đang đứng trên xích đạo"
+      }
+    },
+    "fibre-hooked": {
+      "kind": "action",
+      "description": "Học sinh móc sợi thoi phân bào vào tâm động",
+      "data": {
+        "pole": "Cực của sợi: −1 cực trên, 1 cực dưới, 0 nếu móc từ cả hai cực cùng lúc",
+        "hooked": "Số chỗ vừa móc",
+        "left": "Số chỗ còn chưa có sợi"
+      }
+    },
+    "pair-flipped": {
+      "kind": "action",
+      "description": "Học sinh lật một cặp NST trên xích đạo hoặc xếp lại ngẫu nhiên",
+      "data": {
+        "pair": "Số thứ tự cặp vừa lật (từ 1); 0 nếu xếp ngẫu nhiên tất cả"
+      }
+    },
+    "swaps-undone": {
+      "kind": "action",
+      "description": "Học sinh tháo các đoạn đã đổi ở việc 5 để làm lại",
+      "data": {}
+    },
+    "chromosome-pinned": {
+      "kind": "action",
+      "description": "Học sinh ghim hoặc bỏ ghim một NST khi đếm trong ảnh",
+      "data": {
+        "pinned": "Số NST đang được ghim"
+      }
+    },
+    "cell-divided": {
       "kind": "result",
-      "description": "Tế bào hoàn tất quá trình phân bào (tới kì cuối hoặc kì cuối II)",
+      "description": "Tế bào vừa chia xong, thấy được các tế bào con",
       "data": {
-        "type": "0 nếu là nguyên phân, 1 nếu là giảm phân",
-        "daughterCells": "Số tế bào con tạo thành",
-        "chromosomesPerCell": "Số NST trong mỗi tế bào con"
+        "division": "0 nguyên phân, 1 giảm phân I, 2 giảm phân II",
+        "cells": "Số tế bào có trên bàn",
+        "first": "Số NST của tế bào con đầu tiên",
+        "last": "Số NST của tế bào con cuối cùng",
+        "fair": "1 nếu các tế bào con đủ và đều, 0 nếu thừa thiếu vì móc sai sợi"
       }
     },
-    "count-predicted": {
-      "kind": "goal",
-      "description": "Ở chế độ câu hỏi, học sinh dự đoán đúng số NST mỗi tế bào và trạng thái đơn/kép ở bước hiện tại",
+    "gametes-met": {
+      "kind": "result",
+      "description": "Hai giao tử gặp nhau ở việc 2",
       "data": {
-        "phase": "Bước hiện tại (tính từ 0)",
-        "chromosomes": "Số NST mỗi tế bào (đáp án đúng)",
-        "kep": "1 nếu NST kép, 0 nếu NST đơn"
+        "gameteSets": "Số bộ n trong mỗi giao tử: 2 ở phép thử giao tử 2n, 1 ở thụ tinh sau giảm phân",
+        "chromosomes": "Số NST của hợp tử"
+      }
+    },
+    "gametes-collected": {
+      "kind": "result",
+      "description": "Một tế bào ở việc 4 cho giao tử vào hộp",
+      "data": {
+        "pairs": "Số cặp NST của tế bào",
+        "fresh": "Số kiểu mới so với trước",
+        "have": "Số kiểu đã có trong hộp"
+      }
+    },
+    "ends-swapped": {
+      "kind": "result",
+      "description": "Hai chromatid ở việc 5 đổi đoạn đầu mút cho nhau",
+      "data": {
+        "first": "Chromatid thứ nhất: 1, 2 của mẹ, 3, 4 của bố",
+        "second": "Chromatid thứ hai",
+        "cut": "Chỗ cắt, tính theo đốt từ trái sang (1 đến 7)",
+        "sisters": "1 nếu hai chromatid là chị em",
+        "newGametes": "Số giao tử mang tổ hợp mới sau khi đổi"
+      }
+    },
+    "photo-answered": {
+      "kind": "result",
+      "description": "Học sinh chọn kì cho một ảnh ở việc 6",
+      "data": {
+        "photo": "Số thứ tự ảnh (1 đến 6)",
+        "correct": "1 nếu đúng, 0 nếu sai",
+        "pinned": "Số NST đã ghim khi trả lời",
+        "chromosomes": "Số NST thật có trong ảnh"
+      }
+    },
+    "prediction-correct": {
+      "kind": "goal",
+      "description": "Thí nghiệm xác nhận một dự đoán của học sinh là đúng; mỗi câu chỉ báo một lần",
+      "data": {
+        "question": "Số thứ tự câu: 1 qSame, 2 qCount, 3 qBad, 4 qFuse, 5 qWhere, 6 qAgain, 7 qLine, 8 qTwo, 9 qThree, 10 qMany, 11 qCross"
+      }
+    },
+    "mission-done": {
+      "kind": "goal",
+      "description": "Học sinh hoàn thành một việc; mỗi việc báo một lần",
+      "data": {
+        "mission": "Số thứ tự việc: 1 chia tế bào da, 2 giảm một nửa, 3 một hàng hay từng cặp, 4 đếm kiểu giao tử, 5 trao đổi chéo, 6 ảnh này là kì nào"
       }
     }
   }

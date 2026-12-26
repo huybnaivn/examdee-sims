@@ -2,53 +2,243 @@
   "slug": "bang-nhan",
   "version": "1.0.0",
   "status": "needs-rework",
-  "title": "Phép nhân bằng mảng",
+  "title": "Bảng nhân ở tiệm bánh",
   "subject": "math",
   "grades": [
     2,
     3
   ],
-  "description": "Xếp các chấm thành mảng gồm một số hàng (1 đến 10), mỗi hàng có số chấm bằng nhau (1 đến 10). Mô phỏng viết phép nhân theo thứ tự trong sách giáo khoa (số chấm một hàng được lấy số hàng lần: 5 × 3 = 15) kèm tổng các số hạng bằng nhau (5 + 5 + 5 = 15), đếm thêm ở cuối mỗi hàng, và hai phép chia ngược lại (15 : 3 = 5, 15 : 5 = 3). Nút xoay mảng đổi hàng thành cột để thấy 5 × 3 = 3 × 5. Chế độ luyện tập hỏi một phép nhân với 12 nút đáp án lớn.",
+  "description": "Tiệm bánh Trung thu của bà ở phố cổ. Em in bánh vào từng hộp cho đủ đơn (2 × 5 là 2 được lấy 5 lần), xoay mâm để thấy đổi chỗ hai thừa số thì tích không đổi, cắt mâm 7 × 8 thành hai phần dễ khi lỡ quên, đoán số hàng bánh mèo giấu dưới khăn, thêm hoặc bớt một hàng để tính nhẩm từ câu đã biết. Mỗi việc đều đoán trước rồi mới xem, xong việc thì một chiếc đèn lồng sáng. Cuối cùng là bức tường 81 ô gạch: gấp lại còn 45 ô, cất bảng 1, 2 và 5 còn 21 ô; luyện câu nào đúng thì ô đó và ô xoay ngang cùng sáng, câu sai sẽ sớm gặp lại. Không tính giờ, không trừ điểm. Có cả mâm tự do từ 0 đến 10.",
   "learningGoals": [
-    "Hiểu phép nhân là phép cộng các số hạng bằng nhau: 5 × 3 nghĩa là 5 được lấy 3 lần, 5 + 5 + 5.",
-    "Đếm thêm theo từng hàng để tìm tích.",
-    "Thấy khi đổi chỗ hai thừa số thì tích không thay đổi (xoay mảng).",
-    "Hiểu phép chia là phép tính ngược của phép nhân: chia đều 15 chấm thành 3 hàng, mỗi hàng 5 chấm.",
-    "Thuộc bảng nhân qua luyện tập."
+    "Hiểu a × b là a được lấy b lần: 2 × 5 = 2 + 2 + 2 + 2 + 2, khác với 5 × 2 = 5 + 5 dù cùng tích.",
+    "Gọi đúng thừa số, tích; đếm thêm theo từng hàng để tìm tích.",
+    "Thấy đổi chỗ hai thừa số thì tích không đổi, nên nhớ một câu là biết hai câu.",
+    "Tự tìm lại một câu đã quên bằng cách cắt mâm thành hai phần dễ hơn rồi cộng: 7 × 8 = 7 × 5 + 7 × 3.",
+    "Tìm thừa số chưa biết và nối với phép chia: 6 × ? = 24, nên 24 : 6 = 4.",
+    "Biết thêm một hàng là thêm đúng một lần số bánh trong hàng: từ 6 × 6 suy ra 6 × 7.",
+    "Hiểu vì sao nhân với 0 được 0 và nhân với 1 được chính số đó.",
+    "Luyện các bảng nhân từ 2 đến 9 theo thứ tự chương trình: 2, 5, rồi 3, 4, 6, 7, 8, 9."
   ],
   "state": {
-    "rows": "Số hàng của mảng (số nguyên từ 1 đến 10); là thừa số thứ hai trong phép nhân",
-    "columns": "Số chấm mỗi hàng (số nguyên từ 1 đến 10); là thừa số thứ nhất trong phép nhân",
-    "mode": "Hoạt động: \"explore\" (xếp mảng chấm) hoặc \"practice\" (luyện tập: tìm tích của mảng đang hiện)"
+    "mode": "Việc đang làm: \"order\" (xếp bánh theo đơn), \"turn\" (xoay mâm), \"cut\" (cắt mâm), \"hide\" (bánh bị giấu), \"more\" (thêm hoặc bớt hàng), \"drill\" (tường gạch và luyện tập), \"free\" (tự do)",
+    "round": "Lượt trong việc đang làm, tính từ 1 (xếp có 4 lượt; xoay, cắt, giấu, thêm có 3 lượt)",
+    "step": "Bước trong lượt: \"guess\" (đang đoán hoặc đang được hỏi), \"act\" (đang làm), \"done\" (đã xong)",
+    "guess": "Điều em đã đoán ở lượt này, dạng chữ; rỗng là chưa đoán",
+    "a": "Số bánh trong một hàng, là thừa số thứ nhất (số nguyên 0–10)",
+    "b": "Số hàng trên mâm, là thừa số thứ hai (số nguyên 0–10)",
+    "checked": "true khi vừa giao bánh hoặc mở khăn mà chưa đúng, để hiện lời giải thích",
+    "cutDir": "Vết cắt: \"none\" (không cắt), \"row\" (cắt giữa hai hàng, tách thừa số thứ hai), \"col\" (cắt giữa hai cột, tách thừa số thứ nhất)",
+    "cutAt": "Vị trí cắt: số hàng hoặc số cột ở phần thứ nhất (1–9)",
+    "one": "true khi đã đếm phần thứ nhất của mâm bị cắt",
+    "two": "true khi đã đếm phần thứ hai của mâm bị cắt",
+    "oldCut": "Vết cắt ở lượt trước, ví dụ \"row5\"; lượt này phải cắt chỗ khác",
+    "tried": "Các số đã chọn mà chưa đúng ở câu này",
+    "helped": "Luyện tập: true khi em đã bấm Xem mâm ở câu này",
+    "q": "Câu luyện tập đang hỏi, ví dụ \"7x8\"",
+    "asked": "Số câu luyện tập đã trả lời xong",
+    "cards": "Mức nhớ của từng câu, khóa là thừa số nhỏ rồi thừa số lớn (\"7x8\"): level 1–5 (1 là vừa sai), due là lúc nên hỏi lại, best là mức cao nhất (0 chưa sáng, 1 sáng, 2 rất chắc)",
+    "table": "Bộ bảng đang luyện: \"g2\" (2 và 5), \"t34\", \"t67\", \"t89\", \"all\" (2 đến 9), \"rule\" (0, 1 và 10)",
+    "wall": "Bức tường gạch: 0 là đủ 81 ô, 1 là đã gấp còn 45 ô, 2 là đã cất ô dễ còn 21 ô, 3 là đang luyện tập",
+    "full": "Các bộ bảng đã trả lời đúng hết, cách nhau bằng dấu phẩy",
+    "lamps": "Sáu đèn lồng của sáu việc, \"1\" là đã sáng, ví dụ \"100000\"",
+    "shape": "Hình bánh: \"hoa\", \"vuong\", \"ca\", \"heo\"",
+    "flavour": "Loại bánh: \"nuong\", \"deo\", \"tra\", \"khoai\"",
+    "counts": "true để hiện số đếm thêm ở cuối mỗi hàng"
   },
   "events": {
-    "array-set": {
-      "kind": "result",
-      "description": "Mảng vừa thay đổi: học sinh đổi số hàng hoặc số chấm mỗi hàng, xoay mảng, hoặc lấy câu luyện tập khác",
-      "data": {
-        "rows": "Số hàng",
-        "columns": "Số chấm mỗi hàng",
-        "product": "Tích = số hàng × số chấm mỗi hàng"
-      }
-    },
-    "correct-answer": {
-      "kind": "goal",
-      "description": "Trong luyện tập, học sinh bấm đúng tích; báo một lần cho mỗi câu",
-      "data": {
-        "rows": "Số hàng",
-        "columns": "Số chấm mỗi hàng",
-        "product": "Tích",
-        "wrongTries": "Số lần bấm sai trước khi đúng ở câu này"
-      }
-    },
-    "wrong-answer": {
+    "job-opened": {
       "kind": "action",
-      "description": "Trong luyện tập, học sinh bấm một đáp án sai (mỗi đáp án sai chỉ bấm được một lần)",
+      "description": "Mở một việc, hoặc sang lượt hay việc tiếp theo",
       "data": {
-        "answer": "Số học sinh đã bấm",
-        "rows": "Số hàng",
-        "columns": "Số chấm mỗi hàng"
+        "job": "Việc số mấy: 1 xếp, 2 xoay, 3 cắt, 4 giấu, 5 thêm, 6 luyện, 7 tự do"
+      }
+    },
+    "guess-made": {
+      "kind": "action",
+      "description": "Em chọn một câu trả lời trước khi được xem",
+      "data": {
+        "job": "Việc số mấy: 1 xếp, 2 xoay, 3 cắt, 4 giấu, 5 thêm, 6 luyện, 7 tự do",
+        "round": "Lượt",
+        "guess": "Điều em đoán (chữ hoặc số)"
+      }
+    },
+    "tray-changed": {
+      "kind": "action",
+      "description": "Đổi số bánh trong một hàng hoặc số hàng của mâm",
+      "data": {
+        "a": "Số bánh trong một hàng, là thừa số thứ nhất (0–10)",
+        "b": "Số hàng, là thừa số thứ hai (0–10)",
+        "product": "Tích a × b: số bánh trên mâm"
+      }
+    },
+    "tray-turned": {
+      "kind": "action",
+      "description": "Xoay ngang mâm bánh: hai thừa số đổi chỗ (số liệu sau khi xoay)",
+      "data": {
+        "a": "Số bánh trong một hàng, là thừa số thứ nhất (0–10)",
+        "b": "Số hàng, là thừa số thứ hai (0–10)",
+        "product": "Tích a × b: số bánh trên mâm"
+      }
+    },
+    "tray-cut": {
+      "kind": "action",
+      "description": "Cắt mâm thành hai phần",
+      "data": {
+        "a": "Số bánh trong một hàng, là thừa số thứ nhất (0–10)",
+        "b": "Số hàng, là thừa số thứ hai (0–10)",
+        "at": "Số hàng hoặc số cột ở phần thứ nhất",
+        "betweenRows": "1 là cắt giữa hai hàng, 0 là cắt giữa hai cột",
+        "part1": "Số bánh ở phần thứ nhất",
+        "part2": "Số bánh ở phần thứ hai"
+      }
+    },
+    "tray-joined": {
+      "kind": "action",
+      "description": "Gộp hai phần của mâm lại",
+      "data": {
+        "a": "Số bánh trong một hàng, là thừa số thứ nhất (0–10)",
+        "b": "Số hàng, là thừa số thứ hai (0–10)",
+        "product": "Tích a × b: số bánh trên mâm"
+      }
+    },
+    "part-counted": {
+      "kind": "action",
+      "description": "Đếm một phần của mâm đã cắt",
+      "data": {
+        "a": "Số bánh trong một hàng của phần đó",
+        "b": "Số hàng của phần đó",
+        "product": "Số bánh của phần đó"
+      }
+    },
+    "tile-chosen": {
+      "kind": "action",
+      "description": "Luyện tập: em tự chọn một ô gạch để làm",
+      "data": {
+        "a": "Thừa số thứ nhất",
+        "b": "Thừa số thứ hai"
+      }
+    },
+    "help-asked": {
+      "kind": "action",
+      "description": "Luyện tập: em bấm Xem mâm",
+      "data": {
+        "a": "Số bánh trong một hàng, là thừa số thứ nhất (0–10)",
+        "b": "Số hàng, là thừa số thứ hai (0–10)",
+        "product": "Tích a × b: số bánh trên mâm"
+      }
+    },
+    "wall-folded": {
+      "kind": "action",
+      "description": "Bức tường gạch được gấp lại, cất ô dễ hoặc trải ra",
+      "data": {
+        "left": "Số ô còn lại: 81, 45 hoặc 21"
+      }
+    },
+    "question-asked": {
+      "kind": "action",
+      "description": "Luyện tập: một câu mới được hỏi",
+      "data": {
+        "a": "Thừa số thứ nhất",
+        "b": "Thừa số thứ hai"
+      }
+    },
+    "order-checked": {
+      "kind": "result",
+      "description": "Giao mâm bánh theo đơn",
+      "data": {
+        "a": "Số bánh trong một hàng, là thừa số thứ nhất (0–10)",
+        "b": "Số hàng, là thừa số thứ hai (0–10)",
+        "wantA": "Số bánh trong một hộp mà khách đặt",
+        "wantB": "Số hộp khách đặt",
+        "right": "1 là đúng đơn, 0 là chưa đúng"
+      }
+    },
+    "cloth-checked": {
+      "kind": "result",
+      "description": "Mở khăn xem đoán đúng chưa",
+      "data": {
+        "a": "Số bánh trong một hàng, là thừa số thứ nhất (0–10)",
+        "b": "Số hàng, là thừa số thứ hai (0–10)",
+        "product": "Tích theo số em đoán",
+        "total": "Số bánh thật có trên mâm",
+        "right": "1 là đúng, 0 là chưa đúng"
+      }
+    },
+    "sum-answered": {
+      "kind": "result",
+      "description": "Trả lời hai phần của mâm gộp lại được bao nhiêu",
+      "data": {
+        "answer": "Số em chọn",
+        "sum": "Tổng đúng, cũng là tích của cả mâm",
+        "right": "1 là đúng, 0 là chưa đúng"
+      }
+    },
+    "fact-answered": {
+      "kind": "result",
+      "description": "Luyện tập: trả lời một câu nhân",
+      "data": {
+        "a": "Thừa số thứ nhất",
+        "b": "Thừa số thứ hai",
+        "answer": "Số em chọn",
+        "right": "1 là đúng, 0 là chưa đúng",
+        "firstTry": "1 là chọn ngay, chưa sai lần nào và chưa xem mâm"
+      }
+    },
+    "round-done": {
+      "kind": "result",
+      "description": "Xong một lượt của một việc",
+      "data": {
+        "job": "Việc số mấy: 1 xếp, 2 xoay, 3 cắt, 4 giấu, 5 thêm, 6 luyện, 7 tự do",
+        "round": "Lượt",
+        "a": "Thừa số thứ nhất của câu được hỏi",
+        "b": "Thừa số thứ hai của câu được hỏi",
+        "product": "Tích",
+        "guessRight": "1 là đoán đúng, 0 là đoán sai, -1 là không đoán số"
+      }
+    },
+    "pair-lit": {
+      "kind": "goal",
+      "description": "Luyện tập: trả lời đúng ngay, ô gạch này và ô xoay ngang của nó sáng lần đầu",
+      "data": {
+        "a": "Số bánh trong một hàng, là thừa số thứ nhất (0–10)",
+        "b": "Số hàng, là thừa số thứ hai (0–10)",
+        "product": "Tích a × b: số bánh trên mâm",
+        "pairs": "Số cặp ô đã sáng"
+      }
+    },
+    "table-full": {
+      "kind": "goal",
+      "description": "Luyện tập: mọi câu của bộ bảng đang chọn đều đã trả lời đúng ngay; báo một lần cho mỗi bộ",
+      "data": {
+        "set": "Bộ bảng: 1 là 2 và 5; 2 là 3 và 4; 3 là 6 và 7; 4 là 8 và 9; 5 là 2 đến 9; 6 là 0, 1 và 10",
+        "facts": "Số câu trong bộ"
+      }
+    },
+    "job-done": {
+      "kind": "goal",
+      "description": "Xong hết các lượt của một việc (việc 6: sáng 10 cặp ô), đèn lồng của việc đó sáng; báo một lần",
+      "data": {
+        "job": "Việc số mấy: 1 xếp, 2 xoay, 3 cắt, 4 giấu, 5 thêm, 6 luyện, 7 tự do"
       }
     }
+  },
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Toán",
+    "grade": 3,
+    "topic": "Số và phép tính",
+    "content": "Phép nhân, phép chia; các bảng nhân, bảng chia",
+    "requirements": [
+      "Lớp 2: nhận biết được ý nghĩa của phép nhân, phép chia; các thành phần của phép nhân (thừa số, tích).",
+      "Lớp 2: vận dụng được bảng nhân 2 và bảng nhân 5 trong thực hành tính.",
+      "Lớp 3: vận dụng được các bảng nhân, bảng chia 2, 3, ..., 9 trong thực hành tính.",
+      "Lớp 3: nhận biết được tính chất giao hoán của phép nhân và mối quan hệ giữa phép nhân với phép chia."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Cách đọc a × b là \"a được lấy b lần\" (số bánh trong một hàng đứng trước) theo cách viết quen thuộc trong sách giáo khoa, cần đối chiếu với bộ sách đang dùng. Lớp 2 chỉ nên dùng việc Xếp (bảng 2 và 5) và bộ luyện 2 và 5. Cắt mâm thành hai phần rồi cộng là tính chất phân phối, ở đây chỉ dùng để tự tìm lại kết quả, không gọi tên."
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành tiệm bánh Trung thu của bà ở phố cổ: khuôn gỗ có số lỗ là thừa số thứ nhất, số lần in là thừa số thứ hai; xếp bánh theo đơn, nắm góc xoay cả mâm, vuốt để cắt mâm ở chỗ em chọn, kéo thanh gỗ đoán số hàng dưới khăn mèo trùm, kéo thêm hoặc bớt một hàng; sáu đèn lồng cho sáu việc, việc nào cũng đoán trước. Bức tường 81 ô gạch gấp lại còn 45, cất ô dễ còn 21, rồi thành chỗ luyện tập: câu sai sớm gặp lại, câu thuộc lâu mới hỏi, chọn sai thì mâm bánh cho thấy số đó ứng với bao nhiêu hàng. Thêm nhân với 0. Bản cũ là các chấm tròn trong ô, hai thanh trượt và 12 nút đáp án: chỉ báo đúng sai, không giải thích, không có cách tìm lại câu đã quên, không có mục đích."
   }
 }

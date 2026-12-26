@@ -2,31 +2,150 @@
   "slug": "dinh-luat-ohm",
   "version": "1.0.0",
   "status": "needs-rework",
-  "title": "Định luật Ôm",
+  "title": "Định luật Ohm",
   "subject": "physics",
   "grades": [
     9,
     11
   ],
-  "description": "Mạch điện gồm nguồn điện, một điện trở, ampe kế và vôn kế. Thay đổi hiệu điện thế và điện trở để xem cường độ dòng điện, công suất và điểm đo trên đồ thị I – U thay đổi thế nào.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Khoa học tự nhiên",
+    "grade": 9,
+    "topic": "Điện",
+    "content": "Điện trở. Định luật Ohm",
+    "requirements": [
+      "Thực hiện thí nghiệm để nêu được điện trở có tác dụng cản trở dòng điện trong mạch.",
+      "Nêu được định luật Ohm: cường độ dòng điện chạy qua một đoạn mạch tỉ lệ thuận với hiệu điện thế giữa hai đầu đoạn mạch và tỉ lệ nghịch với điện trở của nó.",
+      "Liên hệ Vật lí 11: định nghĩa được điện trở, đơn vị đo điện trở; phát biểu được định luật Ohm cho vật dẫn kim loại.",
+      "Liên hệ Vật lí 11: vẽ phác và thảo luận được về đường đặc trưng I – U của vật dẫn kim loại ở nhiệt độ xác định; mô tả được sơ lược ảnh hưởng của nhiệt độ lên điện trở của đèn sợi đốt."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Sim viết \"Ohm\" theo cách gọi trong chương trình mới (sách cũ viết \"Ôm\"). Lớp đường đặc trưng vôn–ampe, đèn sợi đốt và LED thiên về Vật lí 11; ở lớp 9 có thể dừng ở phiếu 1 đến 5."
+  },
+  "description": "Buổi tối ở một tiệm sửa đồ điện nhỏ. Trên thảm hàn là một linh kiện nằm giữa hai kẹp cá sấu, bộ nguồn 0–12 V có núm lớn để xoay tay, một ampe kế kim đặt được ở trước hoặc sau linh kiện, và trang giấy kẻ ô có cây bút tự chấm điểm (U; I) mỗi lần thả núm. Có 6 phiếu việc, làm thứ tự nào cũng được: (1) vặn U gấp đôi thì I thế nào, và R có đổi không; (2) dòng điện có bị điện trở \"ăn\" bớt không: kéo ampe kế từ trước ra sau để kiểm tra; (3) hai điện trở mất nhãn, đường nào dốc hơn, cái nào R lớn hơn; (4) cứu ổ trứng: tính I = U : R để chọn cuộn dây nóng hoặc chọn U cho đúng dòng cần, quá dòng cho phép thì dây đứt nhưng trứng vẫn an toàn và thay cuộn mới được; (5) hộp bí ẩn: tìm R từ nhiều lần đo bằng ampe kế cũ chỉ đọc được tới 0,01 A; (6) đèn sợi đốt: đường cong lại vì sợi đốt nóng lên. Phiếu 1, 2, 5, 6 cho đoán trước; phiếu 1, 3, 5, 6 có câu hỏi phải trả lời từ số đo. Bàn thử tự do có điện trở tự chọn từ 10 Ω đến 2,2 kΩ, đèn, LED; kéo một kẹp sang đầu kia để đảo chiều; bật được đường đặc trưng vôn–ampe đủ bốn góc. Chấm xanh có dấu trừ là electron, trôi từ cực − sang cực +; mũi tên đỏ I là chiều dòng điện quy ước, ngược lại. Tốc độ trôi tỉ lệ với I nhưng phóng đại rất nhiều và chỉ so được khi cùng thang đo. Giả thiết: bỏ qua điện trở của dây nối, kẹp và ampe kế; điện trở và dây nóng có R không đổi; đèn sợi đốt là mô hình đơn giản (12 V – 0,5 A, điện trở vonfam tăng theo nhiệt độ, tỏa nhiệt bằng bức xạ, đo khi đã sáng ổn định); LED là loại 12 V có sẵn điện trở hạn dòng, coi như chỉ dẫn khi U lớn hơn 2 V. Chỉ thí nghiệm với pin hoặc nguồn tới 12 V, không bao giờ với ổ điện.",
   "learningGoals": [
-    "Phát biểu và kiểm chứng định luật Ôm: I = U / R.",
-    "Nhận ra đồ thị I – U của một điện trở là đường thẳng đi qua gốc tọa độ, điện trở càng lớn thì đường thẳng càng thoải.",
-    "Tính công suất điện P = U·I = U²/R.",
-    "Phân biệt chiều dòng điện quy ước với chiều dịch chuyển của electron trong dây dẫn."
+    "Phát biểu và kiểm chứng định luật Ohm bằng số đo: với một điện trở, I tỉ lệ thuận với U, các điểm (U; I) nằm trên đường thẳng qua gốc tọa độ.",
+    "Giải thích được R = U : I là số đo của riêng điện trở, không tăng giảm theo U hay I.",
+    "Đọc đồ thị I theo U: đường càng dốc thì điện trở càng nhỏ.",
+    "Dùng I = U : R để tính trước dòng điện, chọn điện trở hoặc hiệu điện thế cho đúng dòng cần và không vượt mức cho phép.",
+    "Xác định một điện trở chưa biết từ nhiều lần đo, tính trung bình và nêu vì sao đo ở U lớn thì sai số đọc ảnh hưởng ít hơn.",
+    "Nêu được cường độ dòng điện trước và sau điện trở bằng nhau; phân biệt chiều dòng điện quy ước với chiều trôi của electron.",
+    "Nhận ra đèn sợi đốt không theo định luật Ohm: nóng lên thì điện trở tăng, đường đặc trưng vôn–ampe cong đi."
   ],
   "state": {
-    "voltage": "Hiệu điện thế của nguồn, cũng là số chỉ vôn kế (V)",
-    "resistance": "Điện trở R (Ω)"
+    "job": "Phiếu việc đang làm: 1 vặn gấp đôi, 2 dòng điện có hao đi, 3 hai điện trở mất nhãn, 4 cứu ổ trứng, 5 hộp bí ẩn, 6 đèn sợi đốt, 0 bàn thử tự do",
+    "part": "Linh kiện giữa hai kẹp: none (trống), r1 (điện trở 20 Ω), r24 (điện trở 24 Ω), res (điện trở tự chọn), a, b (hai điện trở mất nhãn), wire (dây nóng máy ấp), box (hộp bí ẩn), lamp (đèn sợi đốt), led",
+    "voltage": "Hiệu điện thế của nguồn (V), 0–12, bước 0,5; ở phiếu 4 có đơn cho sẵn U nên không đổi được",
+    "flip": "true khi hai kẹp đã đổi chỗ: U và I qua linh kiện đổi dấu",
+    "side": "Chỗ đặt ampe kế: before (giữa cực + và linh kiện), after (giữa linh kiện và cực −)",
+    "guess": "Dự đoán trước khi đo: phiếu 1 double/same/half (I gấp đôi, không đổi, còn một nửa); phiếu 2 less/same/more (số chỉ ở sau nhỏ hơn, như cũ, lớn hơn); phiếu 5 low/any/high (nên đo ở U nhỏ, U nào cũng vậy, U lớn); phiếu 6 double/less/more (gấp đôi, tăng ít hơn, tăng nhiều hơn); none (chưa đoán)",
+    "answer": "Câu trả lời sau khi đo: phiếu 1 double/same/half (R gấp đôi, không đổi, còn một nửa); phiếu 2 như guess; phiếu 3 a/b/equal (cái có R lớn hơn); phiếu 5 là số ôm đã chọn; phiếu 6 up/same/down (U : I tăng, không đổi, giảm); none (chưa trả lời)",
+    "seen": "true khi đã đo đủ để thấy kết quả của phiếu",
+    "solved": "true khi phiếu đang làm đã xong",
+    "notes": "Các điểm bút đã chấm, mỗi điểm { p, u, r }: p là linh kiện, u là hiệu điện thế giữa hai đầu nó (V, có dấu), r là điện trở (Ω) nếu là res hoặc wire, còn lại 0. Cường độ dòng điện được tính lại từ mô hình",
+    "on": "Phiếu 4: true khi máy ấp đang chạy",
+    "burnt": "Phiếu 4: true khi dây nóng đã đứt vì quá dòng",
+    "last": "Phiếu 4, kết quả lần bật điện gần nhất: none, right (đúng dòng), cold (dòng nhỏ quá), hot (dòng lớn quá), burnt (đứt dây)",
+    "pair": "Phiếu 3: cặp điện trở thứ mấy (1–4), giá trị A và B lần lượt 20 và 60, 48 và 24, 30 và 80, 60 và 40 Ω",
+    "order": "Phiếu 4: đơn thứ mấy (1–4): 12 V cần 0,4 A; dây 40 Ω cần 0,2 A; 9 V cần 0,15 A; dây 15 Ω cần 0,3 A",
+    "box": "Phiếu 5: hộp thứ mấy (1–4), điện trở bên trong lần lượt 47, 68, 82, 56 Ω; học sinh không thấy trước khi trả lời đúng",
+    "wire": "Phiếu 4: điện trở của cuộn dây nóng đang kẹp (Ω)",
+    "ohm": "Bàn thử tự do: giá trị của điện trở tự chọn (Ω)",
+    "curve": "true khi bật lớp đường đặc trưng vôn–ampe (chỉ hiện ở bàn thử tự do hoặc khi phiếu đã xong)",
+    "won": "Danh sách số phiếu đã làm xong"
   },
   "events": {
+    "guessed": {
+      "kind": "action",
+      "description": "Học sinh chọn dự đoán trước khi đo",
+      "data": {
+        "job": "Phiếu số mấy",
+        "choice": "Lựa chọn thứ mấy trong danh sách của phiếu (đếm từ 1)"
+      }
+    },
+    "clipped": {
+      "kind": "action",
+      "description": "Học sinh kẹp một linh kiện vào mạch, hoặc tháo linh kiện ra",
+      "data": {
+        "ohms": "Điện trở ghi trên linh kiện (Ω), 0 nếu không ghi hoặc đang giấu",
+        "in": "1 kẹp vào, 0 tháo ra"
+      }
+    },
+    "reversed": {
+      "kind": "action",
+      "description": "Học sinh đổi chỗ hai kẹp để đảo chiều dòng điện qua linh kiện",
+      "data": {
+        "flipped": "1 đã đảo, 0 như ban đầu"
+      }
+    },
+    "ammeter-moved": {
+      "kind": "action",
+      "description": "Học sinh dời ampe kế sang dây bên kia",
+      "data": {
+        "side": "0 trước linh kiện, 1 sau linh kiện"
+      }
+    },
+    "paper-cleared": {
+      "kind": "action",
+      "description": "Học sinh lấy tờ giấy mới, xóa các điểm đã chấm",
+      "data": {}
+    },
+    "variant-changed": {
+      "kind": "action",
+      "description": "Học sinh đổi sang cặp điện trở, đơn máy ấp hoặc hộp khác",
+      "data": {
+        "job": "Phiếu số mấy (3, 4 hoặc 5)",
+        "variant": "Cặp, đơn hoặc hộp thứ mấy (1–4)"
+      }
+    },
     "measure": {
       "kind": "result",
-      "description": "Học sinh kéo điểm đo trên đồ thị I – U rồi thả",
+      "description": "Bút chấm một điểm đo mới (mỗi điểm báo một lần)",
+      "data": {
+        "voltage": "Hiệu điện thế giữa hai đầu linh kiện (V, có dấu)",
+        "current": "Cường độ dòng điện đọc được (A, có dấu)",
+        "ratio": "Tỉ số U : I (Ω), 0 nếu I = 0"
+      }
+    },
+    "heater-tested": {
+      "kind": "result",
+      "description": "Học sinh bật điện cho máy ấp và lần chạy thử kết thúc",
       "data": {
         "voltage": "Hiệu điện thế (V)",
-        "current": "Cường độ dòng điện (A)"
+        "resistance": "Điện trở dây nóng (Ω)",
+        "current": "Cường độ dòng điện (A)",
+        "needed": "Cường độ dòng điện cần có (A)",
+        "outcome": "0 đúng, 1 nhỏ quá, 2 lớn quá, 3 đứt dây"
+      }
+    },
+    "answered": {
+      "kind": "result",
+      "description": "Học sinh trả lời câu hỏi của phiếu sau khi đo",
+      "data": {
+        "job": "Phiếu số mấy",
+        "choice": "Lựa chọn thứ mấy (đếm từ 1)",
+        "correct": "1 đúng, 0 sai"
+      }
+    },
+    "prediction-correct": {
+      "kind": "goal",
+      "description": "Dự đoán đưa ra trước khi đo là đúng (mỗi phiếu báo một lần)",
+      "data": {
+        "job": "Phiếu số mấy (1, 2, 5 hoặc 6)"
+      }
+    },
+    "job-done": {
+      "kind": "goal",
+      "description": "Học sinh làm xong một phiếu việc (mỗi phiếu, mỗi cặp, đơn hoặc hộp báo một lần)",
+      "data": {
+        "job": "Phiếu số mấy (1–6)",
+        "variant": "Cặp, đơn hoặc hộp thứ mấy, 0 nếu phiếu không có"
       }
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành bàn thợ ở tiệm sửa đồ điện buổi tối: xoay núm nguồn bằng tay, kéo linh kiện vào giữa hai kẹp cá sấu, kéo kẹp sang đầu kia để đảo chiều, dời ampe kế từ trước ra sau linh kiện; electron trôi, kim quay và bút chấm điểm lên giấy kẻ ô cùng lấy số từ một mô hình. Có 6 phiếu việc, mỗi phiếu nhắm vào một hiểu lầm thường gặp (R tăng theo U, đường dốc hơn là R lớn hơn, dòng điện bị điện trở ăn bớt, cái gì cũng theo định luật Ohm), có đoán trước, có sai số đọc, có ổ trứng nở khi tính đúng dòng và dây đứt khi quá dòng. Bản cũ chỉ là sơ đồ mạch với hai thanh trượt và một chấm trên đồ thị: không có việc để làm, không đoán trước, không có bất ngờ, không có linh kiện nào khác ngoài một điện trở lí tưởng. Phần vật lí cũ (I = U/R, P = U·I, tốc độ chấm tỉ lệ với I) đúng và được giữ lại cùng các phép kiểm tra."
   }
 }
