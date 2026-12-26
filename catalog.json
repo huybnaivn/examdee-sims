@@ -494,54 +494,244 @@
     "slug": "bang-nhan",
     "version": "1.0.0",
     "status": "needs-rework",
-    "title": "Phép nhân bằng mảng",
+    "title": "Bảng nhân ở tiệm bánh",
     "subject": "math",
     "grades": [
       2,
       3
     ],
-    "description": "Xếp các chấm thành mảng gồm một số hàng (1 đến 10), mỗi hàng có số chấm bằng nhau (1 đến 10). Mô phỏng viết phép nhân theo thứ tự trong sách giáo khoa (số chấm một hàng được lấy số hàng lần: 5 × 3 = 15) kèm tổng các số hạng bằng nhau (5 + 5 + 5 = 15), đếm thêm ở cuối mỗi hàng, và hai phép chia ngược lại (15 : 3 = 5, 15 : 5 = 3). Nút xoay mảng đổi hàng thành cột để thấy 5 × 3 = 3 × 5. Chế độ luyện tập hỏi một phép nhân với 12 nút đáp án lớn.",
+    "description": "Tiệm bánh Trung thu của bà ở phố cổ. Em in bánh vào từng hộp cho đủ đơn (2 × 5 là 2 được lấy 5 lần), xoay mâm để thấy đổi chỗ hai thừa số thì tích không đổi, cắt mâm 7 × 8 thành hai phần dễ khi lỡ quên, đoán số hàng bánh mèo giấu dưới khăn, thêm hoặc bớt một hàng để tính nhẩm từ câu đã biết. Mỗi việc đều đoán trước rồi mới xem, xong việc thì một chiếc đèn lồng sáng. Cuối cùng là bức tường 81 ô gạch: gấp lại còn 45 ô, cất bảng 1, 2 và 5 còn 21 ô; luyện câu nào đúng thì ô đó và ô xoay ngang cùng sáng, câu sai sẽ sớm gặp lại. Không tính giờ, không trừ điểm. Có cả mâm tự do từ 0 đến 10.",
     "learningGoals": [
-      "Hiểu phép nhân là phép cộng các số hạng bằng nhau: 5 × 3 nghĩa là 5 được lấy 3 lần, 5 + 5 + 5.",
-      "Đếm thêm theo từng hàng để tìm tích.",
-      "Thấy khi đổi chỗ hai thừa số thì tích không thay đổi (xoay mảng).",
-      "Hiểu phép chia là phép tính ngược của phép nhân: chia đều 15 chấm thành 3 hàng, mỗi hàng 5 chấm.",
-      "Thuộc bảng nhân qua luyện tập."
+      "Hiểu a × b là a được lấy b lần: 2 × 5 = 2 + 2 + 2 + 2 + 2, khác với 5 × 2 = 5 + 5 dù cùng tích.",
+      "Gọi đúng thừa số, tích; đếm thêm theo từng hàng để tìm tích.",
+      "Thấy đổi chỗ hai thừa số thì tích không đổi, nên nhớ một câu là biết hai câu.",
+      "Tự tìm lại một câu đã quên bằng cách cắt mâm thành hai phần dễ hơn rồi cộng: 7 × 8 = 7 × 5 + 7 × 3.",
+      "Tìm thừa số chưa biết và nối với phép chia: 6 × ? = 24, nên 24 : 6 = 4.",
+      "Biết thêm một hàng là thêm đúng một lần số bánh trong hàng: từ 6 × 6 suy ra 6 × 7.",
+      "Hiểu vì sao nhân với 0 được 0 và nhân với 1 được chính số đó.",
+      "Luyện các bảng nhân từ 2 đến 9 theo thứ tự chương trình: 2, 5, rồi 3, 4, 6, 7, 8, 9."
     ],
     "state": {
-      "rows": "Số hàng của mảng (số nguyên từ 1 đến 10); là thừa số thứ hai trong phép nhân",
-      "columns": "Số chấm mỗi hàng (số nguyên từ 1 đến 10); là thừa số thứ nhất trong phép nhân",
-      "mode": "Hoạt động: \"explore\" (xếp mảng chấm) hoặc \"practice\" (luyện tập: tìm tích của mảng đang hiện)"
+      "mode": "Việc đang làm: \"order\" (xếp bánh theo đơn), \"turn\" (xoay mâm), \"cut\" (cắt mâm), \"hide\" (bánh bị giấu), \"more\" (thêm hoặc bớt hàng), \"drill\" (tường gạch và luyện tập), \"free\" (tự do)",
+      "round": "Lượt trong việc đang làm, tính từ 1 (xếp có 4 lượt; xoay, cắt, giấu, thêm có 3 lượt)",
+      "step": "Bước trong lượt: \"guess\" (đang đoán hoặc đang được hỏi), \"act\" (đang làm), \"done\" (đã xong)",
+      "guess": "Điều em đã đoán ở lượt này, dạng chữ; rỗng là chưa đoán",
+      "a": "Số bánh trong một hàng, là thừa số thứ nhất (số nguyên 0–10)",
+      "b": "Số hàng trên mâm, là thừa số thứ hai (số nguyên 0–10)",
+      "checked": "true khi vừa giao bánh hoặc mở khăn mà chưa đúng, để hiện lời giải thích",
+      "cutDir": "Vết cắt: \"none\" (không cắt), \"row\" (cắt giữa hai hàng, tách thừa số thứ hai), \"col\" (cắt giữa hai cột, tách thừa số thứ nhất)",
+      "cutAt": "Vị trí cắt: số hàng hoặc số cột ở phần thứ nhất (1–9)",
+      "one": "true khi đã đếm phần thứ nhất của mâm bị cắt",
+      "two": "true khi đã đếm phần thứ hai của mâm bị cắt",
+      "oldCut": "Vết cắt ở lượt trước, ví dụ \"row5\"; lượt này phải cắt chỗ khác",
+      "tried": "Các số đã chọn mà chưa đúng ở câu này",
+      "helped": "Luyện tập: true khi em đã bấm Xem mâm ở câu này",
+      "q": "Câu luyện tập đang hỏi, ví dụ \"7x8\"",
+      "asked": "Số câu luyện tập đã trả lời xong",
+      "cards": "Mức nhớ của từng câu, khóa là thừa số nhỏ rồi thừa số lớn (\"7x8\"): level 1–5 (1 là vừa sai), due là lúc nên hỏi lại, best là mức cao nhất (0 chưa sáng, 1 sáng, 2 rất chắc)",
+      "table": "Bộ bảng đang luyện: \"g2\" (2 và 5), \"t34\", \"t67\", \"t89\", \"all\" (2 đến 9), \"rule\" (0, 1 và 10)",
+      "wall": "Bức tường gạch: 0 là đủ 81 ô, 1 là đã gấp còn 45 ô, 2 là đã cất ô dễ còn 21 ô, 3 là đang luyện tập",
+      "full": "Các bộ bảng đã trả lời đúng hết, cách nhau bằng dấu phẩy",
+      "lamps": "Sáu đèn lồng của sáu việc, \"1\" là đã sáng, ví dụ \"100000\"",
+      "shape": "Hình bánh: \"hoa\", \"vuong\", \"ca\", \"heo\"",
+      "flavour": "Loại bánh: \"nuong\", \"deo\", \"tra\", \"khoai\"",
+      "counts": "true để hiện số đếm thêm ở cuối mỗi hàng"
     },
     "events": {
-      "array-set": {
-        "kind": "result",
-        "description": "Mảng vừa thay đổi: học sinh đổi số hàng hoặc số chấm mỗi hàng, xoay mảng, hoặc lấy câu luyện tập khác",
-        "data": {
-          "rows": "Số hàng",
-          "columns": "Số chấm mỗi hàng",
-          "product": "Tích = số hàng × số chấm mỗi hàng"
-        }
-      },
-      "correct-answer": {
-        "kind": "goal",
-        "description": "Trong luyện tập, học sinh bấm đúng tích; báo một lần cho mỗi câu",
-        "data": {
-          "rows": "Số hàng",
-          "columns": "Số chấm mỗi hàng",
-          "product": "Tích",
-          "wrongTries": "Số lần bấm sai trước khi đúng ở câu này"
-        }
-      },
-      "wrong-answer": {
+      "job-opened": {
         "kind": "action",
-        "description": "Trong luyện tập, học sinh bấm một đáp án sai (mỗi đáp án sai chỉ bấm được một lần)",
+        "description": "Mở một việc, hoặc sang lượt hay việc tiếp theo",
         "data": {
-          "answer": "Số học sinh đã bấm",
-          "rows": "Số hàng",
-          "columns": "Số chấm mỗi hàng"
+          "job": "Việc số mấy: 1 xếp, 2 xoay, 3 cắt, 4 giấu, 5 thêm, 6 luyện, 7 tự do"
+        }
+      },
+      "guess-made": {
+        "kind": "action",
+        "description": "Em chọn một câu trả lời trước khi được xem",
+        "data": {
+          "job": "Việc số mấy: 1 xếp, 2 xoay, 3 cắt, 4 giấu, 5 thêm, 6 luyện, 7 tự do",
+          "round": "Lượt",
+          "guess": "Điều em đoán (chữ hoặc số)"
+        }
+      },
+      "tray-changed": {
+        "kind": "action",
+        "description": "Đổi số bánh trong một hàng hoặc số hàng của mâm",
+        "data": {
+          "a": "Số bánh trong một hàng, là thừa số thứ nhất (0–10)",
+          "b": "Số hàng, là thừa số thứ hai (0–10)",
+          "product": "Tích a × b: số bánh trên mâm"
+        }
+      },
+      "tray-turned": {
+        "kind": "action",
+        "description": "Xoay ngang mâm bánh: hai thừa số đổi chỗ (số liệu sau khi xoay)",
+        "data": {
+          "a": "Số bánh trong một hàng, là thừa số thứ nhất (0–10)",
+          "b": "Số hàng, là thừa số thứ hai (0–10)",
+          "product": "Tích a × b: số bánh trên mâm"
+        }
+      },
+      "tray-cut": {
+        "kind": "action",
+        "description": "Cắt mâm thành hai phần",
+        "data": {
+          "a": "Số bánh trong một hàng, là thừa số thứ nhất (0–10)",
+          "b": "Số hàng, là thừa số thứ hai (0–10)",
+          "at": "Số hàng hoặc số cột ở phần thứ nhất",
+          "betweenRows": "1 là cắt giữa hai hàng, 0 là cắt giữa hai cột",
+          "part1": "Số bánh ở phần thứ nhất",
+          "part2": "Số bánh ở phần thứ hai"
+        }
+      },
+      "tray-joined": {
+        "kind": "action",
+        "description": "Gộp hai phần của mâm lại",
+        "data": {
+          "a": "Số bánh trong một hàng, là thừa số thứ nhất (0–10)",
+          "b": "Số hàng, là thừa số thứ hai (0–10)",
+          "product": "Tích a × b: số bánh trên mâm"
+        }
+      },
+      "part-counted": {
+        "kind": "action",
+        "description": "Đếm một phần của mâm đã cắt",
+        "data": {
+          "a": "Số bánh trong một hàng của phần đó",
+          "b": "Số hàng của phần đó",
+          "product": "Số bánh của phần đó"
+        }
+      },
+      "tile-chosen": {
+        "kind": "action",
+        "description": "Luyện tập: em tự chọn một ô gạch để làm",
+        "data": {
+          "a": "Thừa số thứ nhất",
+          "b": "Thừa số thứ hai"
+        }
+      },
+      "help-asked": {
+        "kind": "action",
+        "description": "Luyện tập: em bấm Xem mâm",
+        "data": {
+          "a": "Số bánh trong một hàng, là thừa số thứ nhất (0–10)",
+          "b": "Số hàng, là thừa số thứ hai (0–10)",
+          "product": "Tích a × b: số bánh trên mâm"
+        }
+      },
+      "wall-folded": {
+        "kind": "action",
+        "description": "Bức tường gạch được gấp lại, cất ô dễ hoặc trải ra",
+        "data": {
+          "left": "Số ô còn lại: 81, 45 hoặc 21"
+        }
+      },
+      "question-asked": {
+        "kind": "action",
+        "description": "Luyện tập: một câu mới được hỏi",
+        "data": {
+          "a": "Thừa số thứ nhất",
+          "b": "Thừa số thứ hai"
+        }
+      },
+      "order-checked": {
+        "kind": "result",
+        "description": "Giao mâm bánh theo đơn",
+        "data": {
+          "a": "Số bánh trong một hàng, là thừa số thứ nhất (0–10)",
+          "b": "Số hàng, là thừa số thứ hai (0–10)",
+          "wantA": "Số bánh trong một hộp mà khách đặt",
+          "wantB": "Số hộp khách đặt",
+          "right": "1 là đúng đơn, 0 là chưa đúng"
+        }
+      },
+      "cloth-checked": {
+        "kind": "result",
+        "description": "Mở khăn xem đoán đúng chưa",
+        "data": {
+          "a": "Số bánh trong một hàng, là thừa số thứ nhất (0–10)",
+          "b": "Số hàng, là thừa số thứ hai (0–10)",
+          "product": "Tích theo số em đoán",
+          "total": "Số bánh thật có trên mâm",
+          "right": "1 là đúng, 0 là chưa đúng"
+        }
+      },
+      "sum-answered": {
+        "kind": "result",
+        "description": "Trả lời hai phần của mâm gộp lại được bao nhiêu",
+        "data": {
+          "answer": "Số em chọn",
+          "sum": "Tổng đúng, cũng là tích của cả mâm",
+          "right": "1 là đúng, 0 là chưa đúng"
+        }
+      },
+      "fact-answered": {
+        "kind": "result",
+        "description": "Luyện tập: trả lời một câu nhân",
+        "data": {
+          "a": "Thừa số thứ nhất",
+          "b": "Thừa số thứ hai",
+          "answer": "Số em chọn",
+          "right": "1 là đúng, 0 là chưa đúng",
+          "firstTry": "1 là chọn ngay, chưa sai lần nào và chưa xem mâm"
+        }
+      },
+      "round-done": {
+        "kind": "result",
+        "description": "Xong một lượt của một việc",
+        "data": {
+          "job": "Việc số mấy: 1 xếp, 2 xoay, 3 cắt, 4 giấu, 5 thêm, 6 luyện, 7 tự do",
+          "round": "Lượt",
+          "a": "Thừa số thứ nhất của câu được hỏi",
+          "b": "Thừa số thứ hai của câu được hỏi",
+          "product": "Tích",
+          "guessRight": "1 là đoán đúng, 0 là đoán sai, -1 là không đoán số"
+        }
+      },
+      "pair-lit": {
+        "kind": "goal",
+        "description": "Luyện tập: trả lời đúng ngay, ô gạch này và ô xoay ngang của nó sáng lần đầu",
+        "data": {
+          "a": "Số bánh trong một hàng, là thừa số thứ nhất (0–10)",
+          "b": "Số hàng, là thừa số thứ hai (0–10)",
+          "product": "Tích a × b: số bánh trên mâm",
+          "pairs": "Số cặp ô đã sáng"
+        }
+      },
+      "table-full": {
+        "kind": "goal",
+        "description": "Luyện tập: mọi câu của bộ bảng đang chọn đều đã trả lời đúng ngay; báo một lần cho mỗi bộ",
+        "data": {
+          "set": "Bộ bảng: 1 là 2 và 5; 2 là 3 và 4; 3 là 6 và 7; 4 là 8 và 9; 5 là 2 đến 9; 6 là 0, 1 và 10",
+          "facts": "Số câu trong bộ"
+        }
+      },
+      "job-done": {
+        "kind": "goal",
+        "description": "Xong hết các lượt của một việc (việc 6: sáng 10 cặp ô), đèn lồng của việc đó sáng; báo một lần",
+        "data": {
+          "job": "Việc số mấy: 1 xếp, 2 xoay, 3 cắt, 4 giấu, 5 thêm, 6 luyện, 7 tự do"
         }
       }
+    },
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Toán",
+      "grade": 3,
+      "topic": "Số và phép tính",
+      "content": "Phép nhân, phép chia; các bảng nhân, bảng chia",
+      "requirements": [
+        "Lớp 2: nhận biết được ý nghĩa của phép nhân, phép chia; các thành phần của phép nhân (thừa số, tích).",
+        "Lớp 2: vận dụng được bảng nhân 2 và bảng nhân 5 trong thực hành tính.",
+        "Lớp 3: vận dụng được các bảng nhân, bảng chia 2, 3, ..., 9 trong thực hành tính.",
+        "Lớp 3: nhận biết được tính chất giao hoán của phép nhân và mối quan hệ giữa phép nhân với phép chia."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Cách đọc a × b là \"a được lấy b lần\" (số bánh trong một hàng đứng trước) theo cách viết quen thuộc trong sách giáo khoa, cần đối chiếu với bộ sách đang dùng. Lớp 2 chỉ nên dùng việc Xếp (bảng 2 và 5) và bộ luyện 2 và 5. Cắt mâm thành hai phần rồi cộng là tính chất phân phối, ở đây chỉ dùng để tự tìm lại kết quả, không gọi tên."
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành tiệm bánh Trung thu của bà ở phố cổ: khuôn gỗ có số lỗ là thừa số thứ nhất, số lần in là thừa số thứ hai; xếp bánh theo đơn, nắm góc xoay cả mâm, vuốt để cắt mâm ở chỗ em chọn, kéo thanh gỗ đoán số hàng dưới khăn mèo trùm, kéo thêm hoặc bớt một hàng; sáu đèn lồng cho sáu việc, việc nào cũng đoán trước. Bức tường 81 ô gạch gấp lại còn 45, cất ô dễ còn 21, rồi thành chỗ luyện tập: câu sai sớm gặp lại, câu thuộc lâu mới hỏi, chọn sai thì mâm bánh cho thấy số đó ứng với bao nhiêu hàng. Thêm nhân với 0. Bản cũ là các chấm tròn trong ô, hai thanh trượt và 12 nút đáp án: chỉ báo đúng sai, không giải thích, không có cách tìm lại câu đã quên, không có mục đích."
     },
     "url": "/bang-nhan/1.0.0/index.html",
     "thumbnailUrl": "/bang-nhan/1.0.0/thumb.png"
@@ -4570,32 +4760,151 @@
     "slug": "dinh-luat-ohm",
     "version": "1.0.0",
     "status": "needs-rework",
-    "title": "Định luật Ôm",
+    "title": "Định luật Ohm",
     "subject": "physics",
     "grades": [
       9,
       11
     ],
-    "description": "Mạch điện gồm nguồn điện, một điện trở, ampe kế và vôn kế. Thay đổi hiệu điện thế và điện trở để xem cường độ dòng điện, công suất và điểm đo trên đồ thị I – U thay đổi thế nào.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Khoa học tự nhiên",
+      "grade": 9,
+      "topic": "Điện",
+      "content": "Điện trở. Định luật Ohm",
+      "requirements": [
+        "Thực hiện thí nghiệm để nêu được điện trở có tác dụng cản trở dòng điện trong mạch.",
+        "Nêu được định luật Ohm: cường độ dòng điện chạy qua một đoạn mạch tỉ lệ thuận với hiệu điện thế giữa hai đầu đoạn mạch và tỉ lệ nghịch với điện trở của nó.",
+        "Liên hệ Vật lí 11: định nghĩa được điện trở, đơn vị đo điện trở; phát biểu được định luật Ohm cho vật dẫn kim loại.",
+        "Liên hệ Vật lí 11: vẽ phác và thảo luận được về đường đặc trưng I – U của vật dẫn kim loại ở nhiệt độ xác định; mô tả được sơ lược ảnh hưởng của nhiệt độ lên điện trở của đèn sợi đốt."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Sim viết \"Ohm\" theo cách gọi trong chương trình mới (sách cũ viết \"Ôm\"). Lớp đường đặc trưng vôn–ampe, đèn sợi đốt và LED thiên về Vật lí 11; ở lớp 9 có thể dừng ở phiếu 1 đến 5."
+    },
+    "description": "Buổi tối ở một tiệm sửa đồ điện nhỏ. Trên thảm hàn là một linh kiện nằm giữa hai kẹp cá sấu, bộ nguồn 0–12 V có núm lớn để xoay tay, một ampe kế kim đặt được ở trước hoặc sau linh kiện, và trang giấy kẻ ô có cây bút tự chấm điểm (U; I) mỗi lần thả núm. Có 6 phiếu việc, làm thứ tự nào cũng được: (1) vặn U gấp đôi thì I thế nào, và R có đổi không; (2) dòng điện có bị điện trở \"ăn\" bớt không: kéo ampe kế từ trước ra sau để kiểm tra; (3) hai điện trở mất nhãn, đường nào dốc hơn, cái nào R lớn hơn; (4) cứu ổ trứng: tính I = U : R để chọn cuộn dây nóng hoặc chọn U cho đúng dòng cần, quá dòng cho phép thì dây đứt nhưng trứng vẫn an toàn và thay cuộn mới được; (5) hộp bí ẩn: tìm R từ nhiều lần đo bằng ampe kế cũ chỉ đọc được tới 0,01 A; (6) đèn sợi đốt: đường cong lại vì sợi đốt nóng lên. Phiếu 1, 2, 5, 6 cho đoán trước; phiếu 1, 3, 5, 6 có câu hỏi phải trả lời từ số đo. Bàn thử tự do có điện trở tự chọn từ 10 Ω đến 2,2 kΩ, đèn, LED; kéo một kẹp sang đầu kia để đảo chiều; bật được đường đặc trưng vôn–ampe đủ bốn góc. Chấm xanh có dấu trừ là electron, trôi từ cực − sang cực +; mũi tên đỏ I là chiều dòng điện quy ước, ngược lại. Tốc độ trôi tỉ lệ với I nhưng phóng đại rất nhiều và chỉ so được khi cùng thang đo. Giả thiết: bỏ qua điện trở của dây nối, kẹp và ampe kế; điện trở và dây nóng có R không đổi; đèn sợi đốt là mô hình đơn giản (12 V – 0,5 A, điện trở vonfam tăng theo nhiệt độ, tỏa nhiệt bằng bức xạ, đo khi đã sáng ổn định); LED là loại 12 V có sẵn điện trở hạn dòng, coi như chỉ dẫn khi U lớn hơn 2 V. Chỉ thí nghiệm với pin hoặc nguồn tới 12 V, không bao giờ với ổ điện.",
     "learningGoals": [
-      "Phát biểu và kiểm chứng định luật Ôm: I = U / R.",
-      "Nhận ra đồ thị I – U của một điện trở là đường thẳng đi qua gốc tọa độ, điện trở càng lớn thì đường thẳng càng thoải.",
-      "Tính công suất điện P = U·I = U²/R.",
-      "Phân biệt chiều dòng điện quy ước với chiều dịch chuyển của electron trong dây dẫn."
+      "Phát biểu và kiểm chứng định luật Ohm bằng số đo: với một điện trở, I tỉ lệ thuận với U, các điểm (U; I) nằm trên đường thẳng qua gốc tọa độ.",
+      "Giải thích được R = U : I là số đo của riêng điện trở, không tăng giảm theo U hay I.",
+      "Đọc đồ thị I theo U: đường càng dốc thì điện trở càng nhỏ.",
+      "Dùng I = U : R để tính trước dòng điện, chọn điện trở hoặc hiệu điện thế cho đúng dòng cần và không vượt mức cho phép.",
+      "Xác định một điện trở chưa biết từ nhiều lần đo, tính trung bình và nêu vì sao đo ở U lớn thì sai số đọc ảnh hưởng ít hơn.",
+      "Nêu được cường độ dòng điện trước và sau điện trở bằng nhau; phân biệt chiều dòng điện quy ước với chiều trôi của electron.",
+      "Nhận ra đèn sợi đốt không theo định luật Ohm: nóng lên thì điện trở tăng, đường đặc trưng vôn–ampe cong đi."
     ],
     "state": {
-      "voltage": "Hiệu điện thế của nguồn, cũng là số chỉ vôn kế (V)",
-      "resistance": "Điện trở R (Ω)"
+      "job": "Phiếu việc đang làm: 1 vặn gấp đôi, 2 dòng điện có hao đi, 3 hai điện trở mất nhãn, 4 cứu ổ trứng, 5 hộp bí ẩn, 6 đèn sợi đốt, 0 bàn thử tự do",
+      "part": "Linh kiện giữa hai kẹp: none (trống), r1 (điện trở 20 Ω), r24 (điện trở 24 Ω), res (điện trở tự chọn), a, b (hai điện trở mất nhãn), wire (dây nóng máy ấp), box (hộp bí ẩn), lamp (đèn sợi đốt), led",
+      "voltage": "Hiệu điện thế của nguồn (V), 0–12, bước 0,5; ở phiếu 4 có đơn cho sẵn U nên không đổi được",
+      "flip": "true khi hai kẹp đã đổi chỗ: U và I qua linh kiện đổi dấu",
+      "side": "Chỗ đặt ampe kế: before (giữa cực + và linh kiện), after (giữa linh kiện và cực −)",
+      "guess": "Dự đoán trước khi đo: phiếu 1 double/same/half (I gấp đôi, không đổi, còn một nửa); phiếu 2 less/same/more (số chỉ ở sau nhỏ hơn, như cũ, lớn hơn); phiếu 5 low/any/high (nên đo ở U nhỏ, U nào cũng vậy, U lớn); phiếu 6 double/less/more (gấp đôi, tăng ít hơn, tăng nhiều hơn); none (chưa đoán)",
+      "answer": "Câu trả lời sau khi đo: phiếu 1 double/same/half (R gấp đôi, không đổi, còn một nửa); phiếu 2 như guess; phiếu 3 a/b/equal (cái có R lớn hơn); phiếu 5 là số ôm đã chọn; phiếu 6 up/same/down (U : I tăng, không đổi, giảm); none (chưa trả lời)",
+      "seen": "true khi đã đo đủ để thấy kết quả của phiếu",
+      "solved": "true khi phiếu đang làm đã xong",
+      "notes": "Các điểm bút đã chấm, mỗi điểm { p, u, r }: p là linh kiện, u là hiệu điện thế giữa hai đầu nó (V, có dấu), r là điện trở (Ω) nếu là res hoặc wire, còn lại 0. Cường độ dòng điện được tính lại từ mô hình",
+      "on": "Phiếu 4: true khi máy ấp đang chạy",
+      "burnt": "Phiếu 4: true khi dây nóng đã đứt vì quá dòng",
+      "last": "Phiếu 4, kết quả lần bật điện gần nhất: none, right (đúng dòng), cold (dòng nhỏ quá), hot (dòng lớn quá), burnt (đứt dây)",
+      "pair": "Phiếu 3: cặp điện trở thứ mấy (1–4), giá trị A và B lần lượt 20 và 60, 48 và 24, 30 và 80, 60 và 40 Ω",
+      "order": "Phiếu 4: đơn thứ mấy (1–4): 12 V cần 0,4 A; dây 40 Ω cần 0,2 A; 9 V cần 0,15 A; dây 15 Ω cần 0,3 A",
+      "box": "Phiếu 5: hộp thứ mấy (1–4), điện trở bên trong lần lượt 47, 68, 82, 56 Ω; học sinh không thấy trước khi trả lời đúng",
+      "wire": "Phiếu 4: điện trở của cuộn dây nóng đang kẹp (Ω)",
+      "ohm": "Bàn thử tự do: giá trị của điện trở tự chọn (Ω)",
+      "curve": "true khi bật lớp đường đặc trưng vôn–ampe (chỉ hiện ở bàn thử tự do hoặc khi phiếu đã xong)",
+      "won": "Danh sách số phiếu đã làm xong"
     },
     "events": {
+      "guessed": {
+        "kind": "action",
+        "description": "Học sinh chọn dự đoán trước khi đo",
+        "data": {
+          "job": "Phiếu số mấy",
+          "choice": "Lựa chọn thứ mấy trong danh sách của phiếu (đếm từ 1)"
+        }
+      },
+      "clipped": {
+        "kind": "action",
+        "description": "Học sinh kẹp một linh kiện vào mạch, hoặc tháo linh kiện ra",
+        "data": {
+          "ohms": "Điện trở ghi trên linh kiện (Ω), 0 nếu không ghi hoặc đang giấu",
+          "in": "1 kẹp vào, 0 tháo ra"
+        }
+      },
+      "reversed": {
+        "kind": "action",
+        "description": "Học sinh đổi chỗ hai kẹp để đảo chiều dòng điện qua linh kiện",
+        "data": {
+          "flipped": "1 đã đảo, 0 như ban đầu"
+        }
+      },
+      "ammeter-moved": {
+        "kind": "action",
+        "description": "Học sinh dời ampe kế sang dây bên kia",
+        "data": {
+          "side": "0 trước linh kiện, 1 sau linh kiện"
+        }
+      },
+      "paper-cleared": {
+        "kind": "action",
+        "description": "Học sinh lấy tờ giấy mới, xóa các điểm đã chấm",
+        "data": {}
+      },
+      "variant-changed": {
+        "kind": "action",
+        "description": "Học sinh đổi sang cặp điện trở, đơn máy ấp hoặc hộp khác",
+        "data": {
+          "job": "Phiếu số mấy (3, 4 hoặc 5)",
+          "variant": "Cặp, đơn hoặc hộp thứ mấy (1–4)"
+        }
+      },
       "measure": {
         "kind": "result",
-        "description": "Học sinh kéo điểm đo trên đồ thị I – U rồi thả",
+        "description": "Bút chấm một điểm đo mới (mỗi điểm báo một lần)",
+        "data": {
+          "voltage": "Hiệu điện thế giữa hai đầu linh kiện (V, có dấu)",
+          "current": "Cường độ dòng điện đọc được (A, có dấu)",
+          "ratio": "Tỉ số U : I (Ω), 0 nếu I = 0"
+        }
+      },
+      "heater-tested": {
+        "kind": "result",
+        "description": "Học sinh bật điện cho máy ấp và lần chạy thử kết thúc",
         "data": {
           "voltage": "Hiệu điện thế (V)",
-          "current": "Cường độ dòng điện (A)"
+          "resistance": "Điện trở dây nóng (Ω)",
+          "current": "Cường độ dòng điện (A)",
+          "needed": "Cường độ dòng điện cần có (A)",
+          "outcome": "0 đúng, 1 nhỏ quá, 2 lớn quá, 3 đứt dây"
+        }
+      },
+      "answered": {
+        "kind": "result",
+        "description": "Học sinh trả lời câu hỏi của phiếu sau khi đo",
+        "data": {
+          "job": "Phiếu số mấy",
+          "choice": "Lựa chọn thứ mấy (đếm từ 1)",
+          "correct": "1 đúng, 0 sai"
+        }
+      },
+      "prediction-correct": {
+        "kind": "goal",
+        "description": "Dự đoán đưa ra trước khi đo là đúng (mỗi phiếu báo một lần)",
+        "data": {
+          "job": "Phiếu số mấy (1, 2, 5 hoặc 6)"
+        }
+      },
+      "job-done": {
+        "kind": "goal",
+        "description": "Học sinh làm xong một phiếu việc (mỗi phiếu, mỗi cặp, đơn hoặc hộp báo một lần)",
+        "data": {
+          "job": "Phiếu số mấy (1–6)",
+          "variant": "Cặp, đơn hoặc hộp thứ mấy, 0 nếu phiếu không có"
         }
       }
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành bàn thợ ở tiệm sửa đồ điện buổi tối: xoay núm nguồn bằng tay, kéo linh kiện vào giữa hai kẹp cá sấu, kéo kẹp sang đầu kia để đảo chiều, dời ampe kế từ trước ra sau linh kiện; electron trôi, kim quay và bút chấm điểm lên giấy kẻ ô cùng lấy số từ một mô hình. Có 6 phiếu việc, mỗi phiếu nhắm vào một hiểu lầm thường gặp (R tăng theo U, đường dốc hơn là R lớn hơn, dòng điện bị điện trở ăn bớt, cái gì cũng theo định luật Ohm), có đoán trước, có sai số đọc, có ổ trứng nở khi tính đúng dòng và dây đứt khi quá dòng. Bản cũ chỉ là sơ đồ mạch với hai thanh trượt và một chấm trên đồ thị: không có việc để làm, không đoán trước, không có bất ngờ, không có linh kiện nào khác ngoài một điện trở lí tưởng. Phần vật lí cũ (I = U/R, P = U·I, tốc độ chấm tỉ lệ với I) đúng và được giữ lại cùng các phép kiểm tra."
     },
     "url": "/dinh-luat-ohm/1.0.0/index.html",
     "thumbnailUrl": "/dinh-luat-ohm/1.0.0/thumb.png"
@@ -10168,49 +10477,187 @@
       9,
       10
     ],
-    "description": "Một tế bào có bộ NST 2n = 4, 6 hoặc 8 (mỗi cặp NST tương đồng một màu, đậm là NST từ mẹ, nhạt là NST từ bố) đi qua từng kì của nguyên phân (6 bước, gồm kì trung gian trước và sau khi NST nhân đôi) hoặc giảm phân (10 bước). Có thể bấm từng bước hoặc cho chạy. Số NST, trạng thái đơn/kép, số chromatid và số tâm động trong mỗi tế bào được đếm trên chính các tế bào vẽ trong hình (NST đơn tính 0 chromatid). Ở kì giữa I, mỗi cặp NST kép tương đồng xếp ngẫu nhiên về một phía; có thể bật trao đổi chéo ở cặp NST lớn nhất. Nguyên phân tạo 2 tế bào con có 2n NST; giảm phân tạo 4 tế bào con có n NST, với 2ⁿ loại giao tử khi không có trao đổi chéo. Chế độ câu hỏi: học sinh nhập số NST mỗi tế bào bằng nút − / + và chọn đơn hay kép.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Khoa học tự nhiên và Sinh học",
+      "grade": 9,
+      "topic": "Lớp 9: Từ gene đến protein, nhiễm sắc thể và di truyền. Lớp 10: Chu kì tế bào và phân bào",
+      "content": "Nguyên phân và giảm phân",
+      "requirements": [
+        "Lớp 9: dựa vào hình vẽ (hoặc sơ đồ, học liệu điện tử) về quá trình nguyên phân và giảm phân, nêu được khái niệm nguyên phân, giảm phân; phân biệt được nguyên phân và giảm phân.",
+        "Lớp 9: nêu được ý nghĩa của nguyên phân, giảm phân trong di truyền và mối quan hệ giữa hai quá trình này trong sinh sản hữu tính.",
+        "Lớp 10: dựa vào cơ chế nhân đôi và phân li của nhiễm sắc thể để giải thích được quá trình nguyên phân là cơ chế sinh sản của tế bào.",
+        "Lớp 10: dựa vào cơ chế nhân đôi, phân li và tổ hợp của nhiễm sắc thể để giải thích được quá trình giảm phân, thụ tinh cùng với nguyên phân là cơ sở của sinh sản hữu tính ở sinh vật.",
+        "Lớp 10: lập được bảng so sánh quá trình nguyên phân và quá trình giảm phân."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách."
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại toàn bộ. Bản cũ chỉ cho bấm từng bước xem hình tế bào đổi kì rồi nhập số NST: học sinh không làm gì với NST, không có tình huống sai để thấy hậu quả. Bản mới để học sinh tự tay chia tế bào làm bằng len và nỉ: kéo NST vào xích đạo, bắt cặp tương đồng, kéo sợi thoi móc vào tâm động, tách và thắt tế bào; móc sai thì tế bào con thừa hoặc thiếu NST và phải sửa. Sáu việc, việc nào cũng đoán trước: chia tế bào da, vì sao giao tử phải giảm một nửa, một hàng hay từng cặp, đếm kiểu giao tử, trao đổi chéo, nhận ra kì qua ảnh. Giữ nguyên bảng số NST, chromatid, tâm động, DNA của bản cũ và các bài kiểm tra bảng đó."
+    },
+    "description": "Bàn may với tế bào bằng nỉ, nhiễm sắc thể (NST) bằng len và khuy áo làm tâm động. Học sinh tự tay chia tế bào: chạm nhân để NST nhân đôi, kéo NST vào xích đạo, kéo sợi thoi phân bào từ hai cực móc vào từng khuy, kéo tách rồi thắt tế bào làm đôi. Tế bào con hiện đúng những gì đã móc: đủ, thừa hay thiếu. Sáu việc, mỗi việc đoán trước rồi làm: chia tế bào da sao cho hai tế bào con giống hệt nhau (2n = 4 hoặc 6); làm giao tử và thụ tinh để thấy vì sao số NST phải giảm một nửa; xếp một hàng hay từng cặp trên xích đạo; đếm kiểu giao tử với 2 cặp, 3 cặp và 23 cặp NST (2ⁿ); tự tay trao đổi chéo giữa các chromatid; nhìn ảnh tế bào đoán kì phân bào. Len trơn là NST từ mẹ, len sọc là từ bố. Chế độ chi tiết hiện số NST, chromatid, tâm động, lượng DNA và bộ NST ở từng kì. Hình vẽ minh họa, không theo tỉ lệ; trao đổi chéo ở việc 4 là một chỗ đổi định sẵn trên cặp lớn nhất, còn trong tế bào thật chỗ đổi ngẫu nhiên và có thể nhiều hơn một.",
     "learningGoals": [
-      "Mô tả diễn biến của NST qua các kì của nguyên phân và giảm phân.",
-      "Xác định số NST, trạng thái đơn/kép, số chromatid và số tâm động trong một tế bào ở mỗi kì.",
-      "So sánh nguyên phân (2 tế bào con, 2n NST, giống tế bào mẹ) với giảm phân (4 tế bào con, n NST).",
-      "Giải thích sự đa dạng của giao tử: các cặp NST tương đồng phân li độc lập tạo 2ⁿ loại giao tử, trao đổi chéo tạo thêm các tổ hợp mới."
+      "Thực hiện và mô tả các kì của nguyên phân: nhân đôi một lần, NST kép xếp một hàng, chromatid chị em tách về hai cực, hai tế bào con có bộ NST giống hệt tế bào mẹ.",
+      "Đếm NST theo tâm động, phân biệt NST đơn, NST kép và chromatid.",
+      "Giải thích vì sao giao tử phải mang n NST: giao tử 2n thụ tinh sẽ cho con 4n; giảm phân rồi thụ tinh giữ bộ NST 2n ổn định qua các thế hệ.",
+      "Chỉ ra bước quyết định làm giảm phân khác nguyên phân: các NST tương đồng bắt cặp ở kì đầu I rồi xếp thành từng cặp ở kì giữa I.",
+      "Giải thích sự đa dạng của giao tử: các cặp NST phân li độc lập cho 2ⁿ kiểu, trao đổi chéo tạo thêm tổ hợp mới.",
+      "Nhận ra các kì của nguyên phân, giảm phân I và giảm phân II trong ảnh dựa vào cách xếp, NST đơn hay kép và số lượng."
     ],
     "state": {
-      "type": "Quá trình: \"mitosis\" (nguyên phân) hoặc \"meiosis\" (giảm phân)",
-      "n2": "Bộ NST lưỡng bội 2n của tế bào: 4, 6 hoặc 8",
-      "phase": "Bước hiện tại, tính từ 0: nguyên phân 0 đến 5 (kì trung gian trước/sau nhân đôi, kì đầu, kì giữa, kì sau, kì cuối), giảm phân 0 đến 9 (kì trung gian trước/sau nhân đôi, kì đầu I … kì cuối II)",
-      "orient": "Cách xếp các cặp NST ở kì giữa I: bit thứ i bằng 1 thì NST từ bố của cặp i đi về cực trên; chọn ngẫu nhiên mỗi khi tế bào bước vào kì giữa I",
-      "crossing": "true nếu có trao đổi chéo giữa hai chromatid không chị em của cặp NST lớn nhất ở kì đầu I",
-      "quiz": "true khi ở chế độ câu hỏi (số liệu bị ẩn cho đến khi trả lời đúng)",
-      "guess": "Số NST mỗi tế bào học sinh dự đoán (1 đến 32)",
-      "guessKind": "Trạng thái NST học sinh dự đoán: \"don\" (đơn) hoặc \"kep\" (kép)",
-      "answer": "Kết quả lần kiểm tra gần nhất ở bước hiện tại: \"\" (chưa kiểm tra), \"right\" hoặc \"wrong\""
+      "job": "Việc đang làm: \"mitosis\" (1. chia tế bào da), \"meiosis\" (2. giảm một nửa), \"line\" (3. một hàng hay từng cặp), \"kinds\" (4. đếm kiểu giao tử), \"cross\" (5. trao đổi chéo), \"photo\" (6. ảnh này là kì nào)",
+      "level": "Mức chi tiết: \"overview\" (tổng quan, hợp lớp 9) hoặc \"detail\" (thêm bảng số NST, chromatid, tâm động, DNA, hợp lớp 10)",
+      "yarn": "Bộ màu len: \"berry\", \"plum\" hoặc \"coral\"",
+      "n": "Số cặp NST của tế bào trên bàn: 2 hoặc 3 (2n = 4 hoặc 6)",
+      "own": "Số cặp NST học sinh chọn cho việc 1 đến 3: 2 hoặc 3 (việc 4 tự đặt n theo từng phần)",
+      "task": "Phần của việc, tính từ 1: việc 1 có 2 phần (tế bào thứ hai bị móc sai một sợi), việc 2 có 3 phần (thử giao tử 2n, giảm phân, thụ tinh), việc 4 có 3 phần (2 cặp, 3 cặp, 23 cặp); việc khác luôn 1",
+      "phase": "Kì của tế bào trên bàn: 0 trước nhân đôi, 1 đã nhân đôi, 2 kì đầu, 3 kì giữa, 4 kì sau, 5 kì cuối; riêng giảm phân II: 6 kì đầu II, 7 kì giữa II, 8 kì sau II, 9 kì cuối II",
+      "row": "Các NST đã đứng trên xích đạo, từ trái sang phải: 0 đến 5 là một NST (2p là của mẹ, 2p + 1 là của bố, p là số thứ tự cặp tính từ 0), 100 + p là cả cặp p đã bắt cặp",
+      "joined": "Các cặp tương đồng đã bắt cặp, mỗi cặp một bit",
+      "orient": "Cách các cặp quay trên xích đạo ở kì giữa I: bit p bằng 1 thì NST từ bố của cặp p ở phía trên",
+      "hooks": "Sợi thoi của từng chromatid, 4 số cho mỗi cặp: −1 móc về cực trên, 1 về cực dưới, 0 chưa móc",
+      "failed": "true khi tế bào hiện tại đã có lần chia ra hai tế bào con thừa thiếu",
+      "fused": "true khi hai giao tử của việc 2 đã gặp nhau",
+      "chosen": "Giao tử được chọn để thụ tinh ở việc 2: 0 đến 3",
+      "sex": "Nơi lấy tế bào làm giao tử ở việc 2: \"\" (chưa chọn), \"testis\" (tinh hoàn, cho 4 tinh trùng) hoặc \"ovary\" (buồng trứng, cho 1 trứng và 3 thể cực)",
+      "tried": "Điều đã thử. Việc 3: 1 một hàng, 2 từng cặp, 3 cả hai. Việc 5: 1 đổi giữa chromatid chị em, 2 đổi ra tổ hợp mới, 3 cả hai",
+      "crossOn": "true khi việc 4 có trao đổi chéo ở cặp NST lớn nhất",
+      "bag2": "Các kiểu giao tử đã gom được với 2 cặp NST, mỗi kiểu một bit",
+      "bag3": "Các kiểu giao tử đã gom được với 3 cặp NST, mỗi kiểu một bit",
+      "many": "Số cặp NST ở thanh trượt cuối việc 4: 1 đến 23",
+      "swaps": "Các lần đổi đoạn ở việc 5, theo thứ tự: [chromatid, chromatid, chỗ cắt]; chromatid 0 và 1 của mẹ, 2 và 3 của bố",
+      "photo": "Ảnh đang xem ở việc 6: 0 đến 5",
+      "pins": "Các NST đã ghim để đếm trong ảnh, mỗi NST một bit",
+      "answer": "Câu trả lời gần nhất cho ảnh đang xem: \"\" hoặc \"mitosis3\", \"meiosis3\", \"meiosis7\", \"mitosis4\", \"meiosis4\", \"meiosis8\" (quá trình và kì)",
+      "solved": "Các ảnh đã trả lời đúng, mỗi ảnh một bit",
+      "qSame": "Dự đoán việc 1, số NST của mỗi tế bào con: \"\", \"half\", \"same\" hoặc \"double\"",
+      "qCount": "Trả lời việc 1, số NST sau khi nhân đôi: \"\", \"knots\" (đếm khuy) hoặc \"strands\" (đếm chromatid)",
+      "qBad": "Dự đoán việc 1, một NST có cả hai sợi về cùng một cực: \"\", \"even\", \"one\" hoặc \"two\"",
+      "qFuse": "Dự đoán việc 2, bộ NST của con nếu giao tử vẫn là 2n: \"\", \"2\", \"3\" hoặc \"4\" (số bộ n)",
+      "qWhere": "Trả lời việc 2, lấy tế bào ở đâu để làm giao tử: \"\", \"skin\", \"testis\" hoặc \"ovary\"",
+      "qAgain": "Dự đoán việc 2, NST có nhân đôi trước giảm phân II không: \"\", \"yes\" hoặc \"no\"",
+      "qLine": "Dự đoán việc 3, cách xếp làm số NST giảm một nửa: \"\", \"row\", \"pairs\" hoặc \"both\"",
+      "qTwo": "Dự đoán việc 4, số kiểu giao tử với 2 cặp NST: \"\", \"1\", \"2\" hoặc \"4\"",
+      "qThree": "Dự đoán việc 4, số kiểu giao tử với 3 cặp NST: \"\", \"6\", \"8\" hoặc \"9\"",
+      "qMany": "Trả lời việc 4, số kiểu giao tử với 23 cặp NST: \"\", \"46\", \"529\" hoặc \"8388608\"",
+      "qCross": "Dự đoán việc 5, số giao tử có tổ hợp mới sau một lần trao đổi chéo: \"\", \"0\", \"2\" hoặc \"4\"",
+      "told": "Các câu dự đoán đã được thí nghiệm trả lời, mỗi câu một bit (theo thứ tự qSame … qCross); để không báo lại",
+      "done": "Các việc đã xong, mỗi việc một bit (bit 0 là việc 1)"
     },
     "events": {
-      "phase-step": {
+      "phase-entered": {
         "kind": "action",
-        "description": "Học sinh bấm Bước tiếp hoặc Bước trước",
+        "description": "Học sinh đưa tế bào trên bàn sang một kì mới (chạm nhân, đủ NST trên xích đạo, kéo tách, thắt tế bào…)",
         "data": {
-          "phase": "Bước mới (tính từ 0, như state.phase)",
-          "direction": "1 nếu tiến, −1 nếu lùi"
+          "division": "0 nếu tế bào đang nguyên phân, 1 nếu đang giảm phân",
+          "phase": "Kì mới, như state.phase"
         }
       },
-      "division-complete": {
+      "homologues-paired": {
+        "kind": "action",
+        "description": "Học sinh ghép một NST với NST tương đồng của nó",
+        "data": {
+          "pairs": "Số cặp đã bắt cặp"
+        }
+      },
+      "chromosome-placed": {
+        "kind": "action",
+        "description": "Học sinh đặt một NST hoặc một cặp NST lên xích đạo",
+        "data": {
+          "onEquator": "Số NST hoặc cặp đang đứng trên xích đạo"
+        }
+      },
+      "fibre-hooked": {
+        "kind": "action",
+        "description": "Học sinh móc sợi thoi phân bào vào tâm động",
+        "data": {
+          "pole": "Cực của sợi: −1 cực trên, 1 cực dưới, 0 nếu móc từ cả hai cực cùng lúc",
+          "hooked": "Số chỗ vừa móc",
+          "left": "Số chỗ còn chưa có sợi"
+        }
+      },
+      "pair-flipped": {
+        "kind": "action",
+        "description": "Học sinh lật một cặp NST trên xích đạo hoặc xếp lại ngẫu nhiên",
+        "data": {
+          "pair": "Số thứ tự cặp vừa lật (từ 1); 0 nếu xếp ngẫu nhiên tất cả"
+        }
+      },
+      "swaps-undone": {
+        "kind": "action",
+        "description": "Học sinh tháo các đoạn đã đổi ở việc 5 để làm lại",
+        "data": {}
+      },
+      "chromosome-pinned": {
+        "kind": "action",
+        "description": "Học sinh ghim hoặc bỏ ghim một NST khi đếm trong ảnh",
+        "data": {
+          "pinned": "Số NST đang được ghim"
+        }
+      },
+      "cell-divided": {
         "kind": "result",
-        "description": "Tế bào hoàn tất quá trình phân bào (tới kì cuối hoặc kì cuối II)",
+        "description": "Tế bào vừa chia xong, thấy được các tế bào con",
         "data": {
-          "type": "0 nếu là nguyên phân, 1 nếu là giảm phân",
-          "daughterCells": "Số tế bào con tạo thành",
-          "chromosomesPerCell": "Số NST trong mỗi tế bào con"
+          "division": "0 nguyên phân, 1 giảm phân I, 2 giảm phân II",
+          "cells": "Số tế bào có trên bàn",
+          "first": "Số NST của tế bào con đầu tiên",
+          "last": "Số NST của tế bào con cuối cùng",
+          "fair": "1 nếu các tế bào con đủ và đều, 0 nếu thừa thiếu vì móc sai sợi"
         }
       },
-      "count-predicted": {
-        "kind": "goal",
-        "description": "Ở chế độ câu hỏi, học sinh dự đoán đúng số NST mỗi tế bào và trạng thái đơn/kép ở bước hiện tại",
+      "gametes-met": {
+        "kind": "result",
+        "description": "Hai giao tử gặp nhau ở việc 2",
         "data": {
-          "phase": "Bước hiện tại (tính từ 0)",
-          "chromosomes": "Số NST mỗi tế bào (đáp án đúng)",
-          "kep": "1 nếu NST kép, 0 nếu NST đơn"
+          "gameteSets": "Số bộ n trong mỗi giao tử: 2 ở phép thử giao tử 2n, 1 ở thụ tinh sau giảm phân",
+          "chromosomes": "Số NST của hợp tử"
+        }
+      },
+      "gametes-collected": {
+        "kind": "result",
+        "description": "Một tế bào ở việc 4 cho giao tử vào hộp",
+        "data": {
+          "pairs": "Số cặp NST của tế bào",
+          "fresh": "Số kiểu mới so với trước",
+          "have": "Số kiểu đã có trong hộp"
+        }
+      },
+      "ends-swapped": {
+        "kind": "result",
+        "description": "Hai chromatid ở việc 5 đổi đoạn đầu mút cho nhau",
+        "data": {
+          "first": "Chromatid thứ nhất: 1, 2 của mẹ, 3, 4 của bố",
+          "second": "Chromatid thứ hai",
+          "cut": "Chỗ cắt, tính theo đốt từ trái sang (1 đến 7)",
+          "sisters": "1 nếu hai chromatid là chị em",
+          "newGametes": "Số giao tử mang tổ hợp mới sau khi đổi"
+        }
+      },
+      "photo-answered": {
+        "kind": "result",
+        "description": "Học sinh chọn kì cho một ảnh ở việc 6",
+        "data": {
+          "photo": "Số thứ tự ảnh (1 đến 6)",
+          "correct": "1 nếu đúng, 0 nếu sai",
+          "pinned": "Số NST đã ghim khi trả lời",
+          "chromosomes": "Số NST thật có trong ảnh"
+        }
+      },
+      "prediction-correct": {
+        "kind": "goal",
+        "description": "Thí nghiệm xác nhận một dự đoán của học sinh là đúng; mỗi câu chỉ báo một lần",
+        "data": {
+          "question": "Số thứ tự câu: 1 qSame, 2 qCount, 3 qBad, 4 qFuse, 5 qWhere, 6 qAgain, 7 qLine, 8 qTwo, 9 qThree, 10 qMany, 11 qCross"
+        }
+      },
+      "mission-done": {
+        "kind": "goal",
+        "description": "Học sinh hoàn thành một việc; mỗi việc báo một lần",
+        "data": {
+          "mission": "Số thứ tự việc: 1 chia tế bào da, 2 giảm một nửa, 3 một hàng hay từng cặp, 4 đếm kiểu giao tử, 5 trao đổi chéo, 6 ảnh này là kì nào"
         }
       }
     },
@@ -13433,31 +13880,170 @@
       8,
       11
     ],
-    "description": "Chọn một dung dịch quen thuộc trong đời sống, thêm nước để pha loãng hoặc thêm dung dịch, rồi quan sát pH trên thang màu 0–14, nồng độ [H₃O⁺], [OH⁻] và môi trường acid, trung tính hay base. Mô hình coi chất tan như acid mạnh hoặc base mạnh ở 25 °C, nên pha loãng 10 lần làm pH thay đổi đúng 1 đơn vị cho đến khi tiến gần 7; acid yếu và dung dịch đệm ngoài thực tế thay đổi ít hơn.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Khoa học tự nhiên",
+      "grade": 8,
+      "topic": "Acid – Base – pH – Oxide – Muối",
+      "content": "Thang pH",
+      "requirements": [
+        "Nêu được thang pH, sử dụng pH để đánh giá độ acid – base của dung dịch.",
+        "Tiến hành được một số thí nghiệm đo pH (bằng giấy chỉ thị) một số loại thực phẩm (đồ uống, hoa quả,...).",
+        "Liên hệ được pH trong dạ dày, trong máu, trong nước mưa, đất.",
+        "Liên hệ Hóa học 11 (Cân bằng hóa học): nêu được khái niệm và ý nghĩa của pH trong thực tiễn; viết được biểu thức tính pH = −lg[H⁺] và biết cách sử dụng các chất chỉ thị như giấy chỉ thị màu, quỳ tím, phenolphthalein để xác định môi trường acid, base, trung tính."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. pH dạ dày và máu chưa có trong mô phỏng. Ở lớp 8 chỉ dùng lời và số chấm H⁺; công thức pH = −lg[H⁺], tích số ion của nước và hằng số Ka thuộc lớp 11, chỉ hiện khi bật phần nâng cao. Có sách viết [H₃O⁺] thay cho [H⁺]."
+    },
+    "description": "Thám tử Bắp Cải Tím giúp cả làng sáu vụ về pH, mỗi vụ đoán trước rồi mới làm. (1) Kệ bếp: xếp 8 lọ vào khay acid, trung tính, base, rồi nhỏ nước bắp cải tím, giấy pH, quỳ tím, phenolphthalein hoặc nhúng máy đo để kiểm tra. (2) Pha loãng 10 lần: mỗi cốc treo ở độ cao bằng pH của nó, HCl đi 1 nấc còn giấm chỉ chừng nửa nấc. (3) Hai kính lúp đếm H⁺ cho thấy cốc pH 3 nhiều H⁺ gấp 100 lần cốc pH 5. (4) Pha loãng mãi: pH bò tới gần 7 nhưng không vượt qua. (5) Ao tôm: rắc vôi đưa pH về 7,5–8,5, quá tay thì mở cống thay nước. (6) Vườn: đo đất rồi trồng chè, cà chua, cẩm tú cầu đúng luống. Mọi pH, màu và tỉ lệ tính từ một mô hình ở 25 °C với Kw = 10⁻¹⁴: cân bằng điện tích có kể H⁺ và OH⁻ của nước; acid mạnh, base mạnh phân li hoàn toàn; acetic acid dùng Ka = 1,75·10⁻⁵; carbonic acid dùng pK₁ = 6,35 và pK₂ = 10,33; pha trộn cộng theo số mol và thể tích; bỏ qua hệ số hoạt độ. pH của đồ trong bếp là giá trị điển hình, mỗi loại mỗi khác. Màu chỉ thị cho khoảng pH ước lượng, máy đo mới cho con số. Ao là mô hình đơn giản hóa: 1 mmol/L carbonate, không trao đổi CO₂ với không khí, không kết tủa CaCO₃; khoảng pH cho tôm và cho cây là số liệu điển hình. Hình vẽ và cỡ hạt không theo tỉ lệ, số chấm H⁺ và OH⁻ thì đúng tỉ lệ. Chất thông cống chỉ có mặt để cảnh báo, không dùng làm thí nghiệm.",
     "learningGoals": [
-      "Dùng thang pH để nhận biết môi trường acid (pH < 7), trung tính (pH = 7) và base (pH > 7).",
-      "Vận dụng pH = −lg[H₃O⁺] và [H₃O⁺]·[OH⁻] = 10⁻¹⁴ ở 25 °C.",
-      "Giải thích vì sao pha loãng acid 10 lần thì pH tăng 1, pha loãng base 10 lần thì pH giảm 1, và pH chỉ tiến về 7 chứ không vượt qua 7."
+      "Dùng chất chỉ thị và máy đo pH để xếp dung dịch vào môi trường acid (pH < 7), trung tính (pH = 7), base (pH > 7), biết màu chỉ cho khoảng ước lượng.",
+      "Giải thích được mỗi nấc trên thang pH là 10 lần H⁺, nên pH 3 và pH 5 hơn kém nhau 100 lần.",
+      "Dự đoán được pH khi pha loãng 10 lần: acid mạnh tăng 1 nấc, giấm (acid yếu) tăng chừng nửa nấc.",
+      "Giải thích vì sao pha loãng mãi pH chỉ tới gần 7: nước tinh khiết có H⁺ và OH⁻ bằng nhau, không phải không có H⁺.",
+      "Vận dụng pH để điều chỉnh nước ao, chọn cây hợp đất và nêu được rằng acid không đồng nghĩa với nguy hiểm, base không đồng nghĩa với an toàn.",
+      "Lớp 11: vận dụng pH = −lg[H⁺] và [H⁺]·[OH⁻] = 10⁻¹⁴ ở 25 °C."
     ],
     "state": {
-      "solution": "Mã dung dịch đang chọn (stomach, lemon, vinegar, soda, orange, coffee, rain, milk, water, blood, sea, baking, soap, ammonia, bleach, drain)",
-      "solutionVolume": "Thể tích dung dịch gốc trong cốc (mL), từ 0 đến 500",
-      "waterVolume": "Thể tích nước đã thêm vào cốc (mL), từ 0 đến 1000"
+      "job": "Vụ đang mở: shelf (kệ bếp), tenfold (pha loãng 10 lần), hundred (pH 3 và 5), endless (pha loãng mãi), pond (ao tôm), garden (vườn)",
+      "advanced": "true khi bật phần lớp 11: hiện pH = −lg[H⁺] và [OH⁻] theo tích số ion của nước",
+      "tool": "Dụng cụ đang cầm, quyết định màu của thang: cabbage (nước bắp cải tím), paper (giấy pH vạn năng), litmus (quỳ tím), phenol (phenolphthalein), meter (máy đo pH)",
+      "jar": "Lọ đang chọn trên bảng điều khiển, 0–7 theo thứ tự trên kệ: nước chanh, giấm ăn, nước mưa, sữa tươi, nước tinh khiết, nước baking soda, nước xà phòng, nước vôi trong",
+      "trays": "Mảng 8 số, khay của từng lọ: 0 còn trên kệ, 1 acid, 2 trung tính, 3 base",
+      "tests": "Mảng 8 số, các dụng cụ đã thử trên từng lọ, cộng lại: 1 nước bắp cải tím, 2 giấy pH, 4 quỳ tím, 8 phenolphthalein, 16 máy đo",
+      "firsts": "Mảng 8 số, khay của từng lọ lúc thử lần đầu, tức là lời đoán của học sinh (0 nếu thử khi lọ còn trên kệ)",
+      "source": "Dung dịch gốc đang pha loãng: hcl (HCl 0,01 mol/L), vinegar (acetic acid 0,5 mol/L), naoh (NaOH 0,01 mol/L)",
+      "dilHcl": "Số lần HCl đã được pha loãng 10 lần (0–6)",
+      "dilVinegar": "Số lần giấm đã được pha loãng 10 lần (0–6)",
+      "dilNaoh": "Số lần NaOH đã được pha loãng 10 lần (0–6)",
+      "lensA": "Cốc đang soi bằng kính A: 0 = cốc gốc, 1–6 = cốc loãng 10 đến 1.000.000 lần, 7 = cốc nước tinh khiết",
+      "lensB": "Cốc đang soi bằng kính B, cùng quy ước",
+      "rain": "Trận mưa làm chua ao: light (nhỏ), medium (vừa), heavy (to)",
+      "pond": "Thể tích ao (m³): 500, 1000 hoặc 1500",
+      "alk": "Điện tích ion mạnh trong nước ao (mmol/L, dương trừ âm), quyết định pH của ao",
+      "lime": "Khối lượng vôi tôi Ca(OH)₂ đã rắc vào ao này (kg)",
+      "crossed": "true khi pH của ao này đã từng vượt qua 7",
+      "garden": "Khu vườn thứ mấy (1–6), mỗi khu có ba luống đất pH khác nhau",
+      "bed": "Luống đang chọn trên bảng điều khiển (0–2)",
+      "beds": "Mảng 3 số, cây ở từng luống: 0 trống, 1 chè, 2 cà chua, 3 cẩm tú cầu",
+      "soilTests": "Mảng 3 số, các dụng cụ đã đo từng luống, cộng lại như ở tests",
+      "bloomed": "true khi cẩm tú cầu đã nở và cho thấy màu hoa trong khu vườn này",
+      "probe": "Số trên thang pH học sinh hỏi gần nhất (0–14)",
+      "guessStrong": "Lời đoán pH của HCl sau khi pha loãng 10 lần: 0 chưa đoán, 1 pH 3, 2 pH 12, 3 pH 7 ngay",
+      "guessWeak": "Lời đoán pH của giấm tăng bao nhiêu: 0 chưa đoán, 1 đúng 1 nấc, 2 chừng nửa nấc, 3 không tăng",
+      "guessHundred": "Lời đoán cốc pH 3 nhiều H⁺ gấp mấy lần cốc pH 5: 0 chưa đoán, 1 là 2 lần, 2 là 20 lần, 3 là 100 lần",
+      "guessEndless": "Lời đoán pha loãng mãi acid có thành base không: 0 chưa đoán, 1 có, 2 không",
+      "guessPond": "Lời đoán pH của ao khi rắc mãi vôi: 0 chưa đoán, 1 dừng ở 7, 2 vượt qua 7, 3 giảm đi",
+      "guessGarden": "Lời đoán màu hoa cẩm tú cầu ở đất chua: 0 chưa đoán, 1 hồng, 2 xanh lam"
     },
     "events": {
-      "ph-measured": {
-        "kind": "result",
-        "description": "pH của dung dịch trong cốc sau khi học sinh đổi xong dung dịch, thể tích dung dịch hoặc lượng nước (không báo khi cốc rỗng)",
+      "guessed": {
+        "kind": "action",
+        "description": "Học sinh trả lời câu đoán trước khi làm",
         "data": {
-          "pH": "pH của dung dịch trong cốc",
-          "hydronium": "Nồng độ [H₃O⁺] (mol/L)",
-          "hydroxide": "Nồng độ [OH⁻] (mol/L)",
-          "medium": "−1 nếu môi trường acid, 0 nếu trung tính, 1 nếu base",
-          "solutionVolume": "Thể tích dung dịch gốc (mL)",
-          "waterVolume": "Thể tích nước đã thêm (mL)",
-          "dilution": "Số lần pha loãng (thể tích sau / thể tích dung dịch gốc); không có khóa này khi không có dung dịch gốc"
+          "question": "Câu hỏi: 1 HCl loãng 10 lần, 2 giấm loãng 10 lần, 3 pH 3 so với pH 5, 4 pha loãng mãi, 5 rắc vôi, 6 màu hoa cẩm tú cầu",
+          "choice": "Lựa chọn thứ mấy (1–3)"
+        }
+      },
+      "jar-moved": {
+        "kind": "action",
+        "description": "Học sinh đặt một lọ vào khay hoặc trả lọ về kệ",
+        "data": {
+          "jar": "Lọ thứ mấy trên kệ: 1 nước chanh, 2 giấm ăn, 3 nước mưa, 4 sữa tươi, 5 nước tinh khiết, 6 nước baking soda, 7 nước xà phòng, 8 nước vôi trong",
+          "tray": "0 về kệ, 1 khay acid, 2 khay trung tính, 3 khay base"
+        }
+      },
+      "lens-moved": {
+        "kind": "action",
+        "description": "Học sinh chuyển một kính lúp sang cốc khác",
+        "data": {
+          "lens": "1 kính A, 2 kính B",
+          "glass": "0 = cốc gốc, 1–6 = cốc loãng 10 đến 1.000.000 lần, 7 = cốc nước tinh khiết",
+          "pHA": "pH của cốc dưới kính A",
+          "pHB": "pH của cốc dưới kính B"
+        }
+      },
+      "water-swapped": {
+        "kind": "action",
+        "description": "Học sinh mở cống, thay một phần ba nước ao bằng nước sông",
+        "data": {
+          "pH": "pH của ao sau khi thay nước"
+        }
+      },
+      "restarted": {
+        "kind": "action",
+        "description": "Học sinh rửa cốc pha lại, lấy ao mới hoặc sang khu vườn mới",
+        "data": {
+          "job": "Vụ đang mở: 1 kệ bếp, 2 pha loãng 10 lần, 3 so pH 3 và pH 5, 4 pha loãng mãi, 5 ao tôm, 6 vườn"
+        }
+      },
+      "jar-tested": {
+        "kind": "result",
+        "description": "Kết quả thử một lọ bằng một dụng cụ",
+        "data": {
+          "jar": "Lọ thứ mấy trên kệ: 1 nước chanh, 2 giấm ăn, 3 nước mưa, 4 sữa tươi, 5 nước tinh khiết, 6 nước baking soda, 7 nước xà phòng, 8 nước vôi trong",
+          "tool": "Dụng cụ: 1 nước bắp cải tím, 2 giấy pH vạn năng, 3 quỳ tím, 4 phenolphthalein, 5 máy đo pH",
+          "low": "Đầu dưới của khoảng pH đọc được",
+          "high": "Đầu trên của khoảng pH đọc được (bằng low khi dùng máy đo)"
+        }
+      },
+      "diluted": {
+        "kind": "result",
+        "description": "pH của cốc vừa pha loãng thêm 10 lần",
+        "data": {
+          "source": "1 HCl, 2 giấm, 3 NaOH",
+          "times": "Đã loãng bao nhiêu lần so với cốc gốc (10 đến 1.000.000)",
+          "pH": "pH của cốc mới",
+          "change": "pH thay đổi so với cốc trước (âm khi pH giảm)"
+        }
+      },
+      "limed": {
+        "kind": "result",
+        "description": "pH của ao sau một lần rắc vôi",
+        "data": {
+          "kg": "Khối lượng vôi vừa rắc (kg)",
+          "total": "Tổng khối lượng vôi đã rắc vào ao này (kg)",
+          "pH": "pH của ao"
+        }
+      },
+      "soil-tested": {
+        "kind": "result",
+        "description": "Kết quả thử nước ngâm đất của một luống",
+        "data": {
+          "bed": "Luống 1–3",
+          "tool": "Dụng cụ: 1 nước bắp cải tím, 2 giấy pH vạn năng, 3 quỳ tím, 4 phenolphthalein, 5 máy đo pH",
+          "low": "Đầu dưới của khoảng pH đọc được",
+          "high": "Đầu trên của khoảng pH đọc được (bằng low khi dùng máy đo)"
+        }
+      },
+      "planted": {
+        "kind": "result",
+        "description": "Cây vừa trồng xuống một luống và kết quả",
+        "data": {
+          "bed": "Luống 1–3",
+          "plant": "1 chè, 2 cà chua, 3 cẩm tú cầu",
+          "pH": "pH của nước ngâm đất luống đó",
+          "suits": "1 nếu cây hợp luống đất (cẩm tú cầu nở hồng đúng ý), 0 nếu không"
+        }
+      },
+      "prediction-correct": {
+        "kind": "goal",
+        "description": "Kết quả cho thấy học sinh đã đoán đúng (mỗi câu báo một lần)",
+        "data": {
+          "question": "Câu hỏi 1–6, như ở sự kiện guessed"
+        }
+      },
+      "mission-done": {
+        "kind": "goal",
+        "description": "Học sinh hoàn thành một vụ (mỗi vụ báo một lần)",
+        "data": {
+          "mission": "1 kệ bếp, 2 pha loãng 10 lần, 3 so pH 3 và pH 5, 4 pha loãng mãi, 5 ao tôm, 6 vườn"
         }
       }
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành sáu vụ của thám tử Bắp Cải Tím trong tranh làng kiểu khắc gỗ: kéo lọ vào khay rồi nhỏ thuốc thử, kéo ống nhỏ giọt để pha loãng, kéo kính lúp đếm H⁺, giữ bao vôi để cứu ao tôm, trồng cây sau khi đo đất; vụ nào cũng đoán trước. Mỗi cốc treo ở độ cao bằng pH của nó nên thấy ngay mỗi nấc là 10 lần và pH không vượt qua 7. Bản cũ chỉ có một cốc với hai thanh trượt, không có mục đích, không đoán trước; còn coi giấm, chanh là acid mạnh nên pha loãng 10 lần luôn đổi đúng 1 đơn vị (sai với acid yếu), nay tính bằng Ka và cân bằng điện tích."
     },
     "url": "/thang-do-ph/1.0.0/index.html",
     "thumbnailUrl": "/thang-do-ph/1.0.0/thumb.png"
@@ -14076,48 +14662,146 @@
     "slug": "ti-so-phan-tram",
     "version": "1.0.0",
     "status": "needs-rework",
-    "title": "Tỉ số phần trăm",
+    "title": "Tỉ số phần trăm ở xưởng lụa",
     "subject": "math",
     "grades": [
       5,
       6
     ],
-    "description": "Lưới 100 ô vuông và sơ đồ đoạn thẳng cho ba dạng toán cơ bản về tỉ số phần trăm: tìm giá trị phần trăm của một số, tìm một số biết giá trị phần trăm của nó, tìm tỉ số phần trăm của hai số. Có thêm dạng tăng, giảm theo phần trăm. Mỗi tỉ số phần trăm được viết kèm phân số tối giản và số thập phân bằng nó.",
+    "description": "Xưởng lụa của bạn Tằm có một chiếc thước dãn chia 100 phần. Kẹp 100% của thước vào chỗ nào thì chỗ đó là “cả”, và mọi số phần trăm được tính trên nó. Học sinh đoán trước rồi kéo thước, chổi nhuộm, cuộn lụa để làm sáu việc: so tay nghề thêu khi số bông khác nhau, xem 20% của hai tấm lụa dài khác nhau, làm ba dạng toán cơ bản, tăng rồi giảm cùng số phần trăm, dùng hai phiếu giảm giá liên tiếp. Phần tự do cho đổi cả tấm lụa hoặc số tiền, màu và hoa văn.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Toán",
+      "grade": 5,
+      "topic": "Tỉ số phần trăm",
+      "content": "Tỉ số phần trăm của hai số, giá trị phần trăm của một số, tìm một số khi biết giá trị phần trăm của số đó, bài toán thực tế về tăng, giảm và giảm giá",
+      "requirements": [
+        "Tính được tỉ số phần trăm của hai số.",
+        "Tính được giá trị phần trăm của một số cho trước.",
+        "Tính được một số khi biết giá trị phần trăm của số đó.",
+        "Giải quyết được một số vấn đề thực tiễn gắn với tỉ số phần trăm."
+      ],
+      "verified": false,
+      "note": "Viết theo trí nhớ, chưa đối chiếu với văn bản chương trình. Theo tôi nhớ, tỉ số phần trăm của hai số và giá trị phần trăm của một số có ở lớp 5; việc “tìm một số khi biết giá trị phần trăm của số đó” (việc 4) có thể thuộc lớp 6, cần kiểm tra. Hai lần thay đổi liên tiếp (việc 5, 6) là phần vận dụng. Bản này không dùng lãi suất."
+    },
     "learningGoals": [
-      "Hiểu 1% là một phần trăm của số được coi là 100%.",
-      "Tìm p% của số a: a × p : 100.",
-      "Tìm một số biết p% của nó bằng b: b × 100 : p.",
-      "Tìm tỉ số phần trăm của hai số b và a: b : a × 100%.",
-      "Viết một tỉ số phần trăm dưới dạng phân số tối giản và số thập phân.",
-      "Nhận ra tăng p% rồi giảm p% không trở về số ban đầu, vì hai lần lấy phần trăm của hai số khác nhau."
+      "Hiểu số phần trăm là “bao nhiêu trên mỗi 100”: đưa hai kết quả về cùng 100 rồi mới so sánh.",
+      "Nói được số phần trăm tính trên số nào; cùng 20% nhưng của hai số khác nhau thì ra hai giá trị khác nhau.",
+      "Tìm tỉ số phần trăm của hai số, viết ≈ và “khoảng” khi phép chia không hết.",
+      "Tìm giá trị phần trăm của một số: a × p : 100.",
+      "Tìm một số khi biết giá trị phần trăm của số đó: b × 100 : p.",
+      "Phân biệt “dãn thêm 20%” (bằng 120%) với “bằng 20%”.",
+      "Giải thích vì sao tăng 20% rồi giảm 20% còn 96%, và giảm 50% rồi giảm tiếp 20% là giảm 60%, không phải 70%."
     ],
     "state": {
-      "type": "Dạng bài: \"part\" (tìm giá trị phần trăm của một số), \"whole\" (tìm một số biết giá trị phần trăm của nó), \"percent\" (tìm tỉ số phần trăm của hai số), \"change\" (tăng, giảm theo phần trăm)",
-      "whole": "Số a được coi là 100% (0 đến 200); không dùng khi type = \"whole\" vì đó là số cần tìm",
-      "percent": "Số phần trăm p (0 đến 100); không dùng khi type = \"percent\" vì đó là số cần tìm",
-      "part": "Giá trị phần trăm b (0 đến 200); chỉ dùng khi type = \"whole\" hoặc \"percent\"",
-      "change": "Kiểu thay đổi khi type = \"change\": \"up\" (tăng), \"down\" (giảm), \"updown\" (tăng rồi giảm cùng số phần trăm)"
+      "job": "Việc đang làm: \"skill\" (Ai khéo hơn?), \"same\" (Hai tấm lụa), \"order\" (Đơn nhuộm), \"roll\" (Cuộn kín), \"wash\" (Dãn rồi co), \"sale\" (Hai phiếu), \"free\" (Tự do)",
+      "round": "Câu số mấy của việc đó (1 đến 30); mỗi số luôn ra cùng một câu hỏi",
+      "guess": "Mã lựa chọn học sinh đã đoán, \"none\" khi chưa đoán; mã không có trong câu hỏi bị bỏ",
+      "solved": "Câu này đã xong chưa (true/false)",
+      "done": "Các việc đã xong, mỗi việc một bit: 1, 2, 4, 8, 16, 32 cho việc 1 đến 6 (0 đến 63)",
+      "left": "Việc 1: số bông trên dải lụa của Nhện",
+      "right": "Việc 1: số bông trên dải lụa của Bướm; việc 2: chiều dài tấm dưới (m)",
+      "tape": "Việc 3, 4, 5: vị trí kẹp 100% của thước dãn (m)",
+      "whole": "Việc 5: chiều dài tấm lụa (m); tự do: cả tấm (5 đến 100, đơn vị m hoặc 10.000 đồng)",
+      "part": "Việc 3: phần đã nhuộm (m); tự do khi giữ số mét: phần nhuộm",
+      "percent": "Tự do khi giữ số phần trăm: tỉ số phần trăm (0 đến 100)",
+      "stage": "Việc 5: 0 là lần thay đổi đầu, 1 là lần sau",
+      "used": "Việc 6: số phiếu đã dán (0 đến 2)",
+      "first": "Việc 6: phiếu dán trước, 0 là phiếu bên trái, 1 là phiếu bên phải",
+      "keep": "Tự do: số đứng yên khi kéo cuộn lụa, \"percent\" (số phần trăm) hoặc \"amount\" (phần nhuộm)",
+      "thing": "Tự do: \"silk\" (mét lụa) hoặc \"money\" (tiền)",
+      "dye": "Màu nhuộm: \"indigo\", \"red\", \"green\", \"purple\"",
+      "motif": "Hoa văn: \"lotus\", \"wave\", \"leaf\", \"dot\""
     },
     "events": {
-      "percent-solved": {
-        "kind": "result",
-        "description": "Học sinh vừa chỉnh xong một bài trong ba dạng cơ bản và xem đại lượng thứ ba (không gửi khi phép tính phải chia cho 0)",
+      "guess-made": {
+        "kind": "action",
+        "description": "Học sinh chọn một câu trả lời đoán trước",
         "data": {
-          "whole": "Số được coi là 100%",
-          "percent": "Tỉ số phần trăm (%)",
-          "part": "Giá trị phần trăm"
+          "job": "Việc số mấy (1 đến 6)",
+          "round": "Câu số mấy của việc đó (1 đến 30)",
+          "choice": "Thứ tự của lựa chọn trên màn hình, đếm từ 1"
         }
       },
-      "percent-change": {
-        "kind": "result",
-        "description": "Học sinh vừa chỉnh xong một bài tăng, giảm theo phần trăm",
+      "tape-moved": {
+        "kind": "action",
+        "description": "Học sinh vừa thả kẹp 100% của thước dãn",
         "data": {
-          "start": "Số ban đầu",
-          "percent": "Số phần trăm tăng, giảm (%)",
-          "final": "Số cuối cùng sau khi tăng, giảm",
-          "direction": "1 là tăng, −1 là giảm, 0 là tăng rồi giảm"
+          "at": "Chỗ kẹp (m)"
+        }
+      },
+      "silk-dyed": {
+        "kind": "action",
+        "description": "Học sinh vừa thả chổi nhuộm",
+        "data": {
+          "part": "Phần đã nhuộm (m; đồng khi phần tự do dùng số tiền)"
+        }
+      },
+      "silk-pulled": {
+        "kind": "action",
+        "description": "Học sinh vừa thả đầu cuộn lụa",
+        "data": {
+          "piece": "1 là tấm trên hoặc tấm duy nhất, 2 là tấm dưới",
+          "length": "Độ dài mới: số bông ở việc 1, mét ở các việc khác, đồng khi phần tự do dùng số tiền"
+        }
+      },
+      "coupon-used": {
+        "kind": "action",
+        "description": "Học sinh vừa dán một phiếu giảm giá",
+        "data": {
+          "percent": "Số phần trăm trên phiếu",
+          "order": "1 là phiếu dán trước, 2 là phiếu dán sau"
+        }
+      },
+      "round-restarted": {
+        "kind": "action",
+        "description": "Học sinh đoán lại câu đang làm từ đầu",
+        "data": {}
+      },
+      "next-round": {
+        "kind": "action",
+        "description": "Học sinh sang câu khác hoặc việc khác bằng nút trong cảnh hoặc bảng điều khiển",
+        "data": {
+          "job": "Việc số mấy (1 đến 6), 7 là phần tự do",
+          "round": "Câu số mấy của việc đó (1 đến 30)"
+        }
+      },
+      "round-solved": {
+        "kind": "result",
+        "description": "Học sinh vừa kéo tới kết quả đúng của một câu",
+        "data": {
+          "job": "Việc số mấy (1 đến 6)",
+          "round": "Câu số mấy của việc đó (1 đến 30)",
+          "guess": "1 nếu lần đoán gần nhất đúng, 0 nếu sai",
+          "answer": "Kết quả: việc 1 là tỉ số phần trăm lớn hơn (%), việc 2 là chiều dài tấm dưới (m), việc 3 là % hoặc m tùy câu (% làm tròn 2 chữ số), việc 4 là cả cuộn (m), việc 5 là chiều dài cuối (m), việc 6 là tổng số phần trăm được giảm"
+        }
+      },
+      "guess-right": {
+        "kind": "goal",
+        "description": "Lần đoán đầu tiên của câu này đúng, và học sinh đã tự kiểm tra xong; mỗi câu gửi một lần trong một lượt mở",
+        "data": {
+          "job": "Việc số mấy (1 đến 6)",
+          "round": "Câu số mấy của việc đó (1 đến 30)"
+        }
+      },
+      "job-done": {
+        "kind": "goal",
+        "description": "Lần đầu xong một câu của việc này",
+        "data": {
+          "job": "Việc số mấy (1 đến 6)"
+        }
+      },
+      "all-jobs-done": {
+        "kind": "goal",
+        "description": "Đã xong cả sáu việc",
+        "data": {
+          "jobs": "Số việc đã xong, luôn là 6"
         }
       }
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành xưởng lụa của bạn Tằm: chiếc thước dãn có kẹp đỏ 100%, kẹp vào đâu thì chỗ đó là “cả”; kéo hai dải thêu tới 100 bông để so tay nghề, kéo thước, chổi nhuộm và cuộn lụa cho ba dạng toán cơ bản, dãn rồi co cùng 20%, dán hai phiếu giảm giá. Mỗi câu đoán trước rồi tự kéo để kiểm tra; lựa chọn sai lấy từ lỗi hay gặp và có lời giải thích riêng; 6 việc, mỗi việc 30 câu, thêm phần tự do, 4 màu nhuộm và 4 hoa văn. Bản cũ chỉ có thanh trượt cạnh lưới 100 ô và sơ đồ đoạn thẳng với kết quả tính sẵn: không có gì để kéo, không có mục đích, không cho thấy số phần trăm tính trên số nào."
     },
     "url": "/ti-so-phan-tram/1.0.0/index.html",
     "thumbnailUrl": "/ti-so-phan-tram/1.0.0/thumb.png"
