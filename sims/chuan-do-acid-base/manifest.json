@@ -7,57 +7,130 @@
   "grades": [
     11
   ],
-  "description": "Chuẩn độ dung dịch acid mạnh HCl (hoặc acid yếu CH₃COOH) trong bình tam giác bằng dung dịch NaOH từ burette. Chọn nồng độ, thể tích acid và nồng độ NaOH, nhỏ từng giọt hoặc từng mL, quan sát đường cong pH theo thể tích NaOH và màu của chất chỉ thị (phenolphthalein, methyl da cam, quỳ tím). Dừng lại đúng điểm tương đương rồi so với tính toán C₁V₁ = C₂V₂. pH được tính chính xác từ cân bằng điện tích ở 25 °C (Kw = 10⁻¹⁴, Kₐ của CH₃COOH = 1,75·10⁻⁵), coi hệ số hoạt độ bằng 1 và thể tích cộng được.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Hóa học",
+    "grade": 11,
+    "topic": "Cân bằng hoá học",
+    "content": "Cân bằng trong dung dịch nước: pH, chất chỉ thị và chuẩn độ acid – base",
+    "requirements": [
+      "Nêu được khái niệm và ý nghĩa của pH; biết cách sử dụng các chất chỉ thị để xác định pH bằng các chất chỉ thị phổ biến như giấy chỉ thị màu, quỳ tím, phenolphthalein.",
+      "Nêu được nguyên tắc xác định nồng độ acid, base mạnh bằng phương pháp chuẩn độ.",
+      "Thực hiện được thí nghiệm chuẩn độ acid – base."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Theo trí nhớ, thí nghiệm trong chương trình là chuẩn độ NaOH bằng HCl; ở đây NaOH nằm trong burette và acid trong bình, cần đối chiếu. Phần CH₃COOH, methyl da cam và pH khác 7 tại điểm tương đương là mở rộng."
+  },
+  "description": "Bàn thí nghiệm chuẩn độ. Học sinh kéo lọ chất chỉ thị tới miệng bình tam giác để nhỏ 3 giọt, xoay cần khóa burette (đóng, nhỏ giọt, thành dòng) hoặc chạm khóa để nhỏ đúng 1 giọt, kéo bình qua lại để lắc. Màu loang ở chỗ giọt NaOH chạm nước rồi tan, càng gần lúc đổi màu càng lâu tan, tới khi một giọt làm cả bình đổi màu; đường cong pH tự vẽ bên cạnh. Mục đích: tìm nồng độ một mẫu acid bí ẩn bằng cách dừng đúng giọt rồi tính C = C(NaOH) × V(NaOH) : V(acid), so với nồng độ thật. pH tính chính xác từ cân bằng điện tích ở 25 °C (Kw = 10⁻¹⁴, Kₐ của CH₃COOH = 1,75·10⁻⁵), hệ số hoạt độ bằng 1, thể tích cộng được, 1 giọt = 0,05 mL. Hình không theo tỉ lệ; tốc độ lan màu chỉ minh họa.",
   "learningGoals": [
-    "Mô tả cách tiến hành chuẩn độ acid – base bằng burette và chất chỉ thị.",
-    "Tính thể tích tại điểm tương đương từ C₁V₁ = C₂V₂ và so sánh với thể tích đo được.",
-    "Đọc đường cong chuẩn độ: bước nhảy pH quanh điểm tương đương; pH tại điểm tương đương bằng 7 với acid mạnh – base mạnh và lớn hơn 7 với acid yếu – base mạnh.",
-    "Chọn chất chỉ thị có khoảng đổi màu nằm trong bước nhảy pH.",
-    "Nhận ra pH = pKₐ tại nửa điểm tương đương khi chuẩn độ acid yếu."
+    "Tiến hành chuẩn độ đúng thao tác: thêm chất chỉ thị, cho chảy nhanh lúc đầu, nhỏ từng giọt và lắc đều khi gần đổi màu, dừng khi màu bền.",
+    "Đọc thể tích trên burette và tính nồng độ acid chưa biết từ C₁V₁ = C₂V₂; giải thích vì sao nhỏ quá tay cho kết quả lớn hơn thật.",
+    "Đọc đường cong chuẩn độ: bước nhảy pH quanh điểm tương đương; pH tại đó bằng 7 với HCl và lớn hơn 7 với CH₃COOH.",
+    "Chọn chất chỉ thị có vùng đổi màu nằm trong bước nhảy pH; giải thích vì sao methyl da cam cho kết quả sai với acid yếu.",
+    "Nhận ra không có chất chỉ thị thì dung dịch không đổi màu dù acid đã hết."
   ],
   "state": {
-    "acid": "Acid trong bình: \"strong\" (HCl) hoặc \"weak\" (CH₃COOH)",
-    "ca": "Nồng độ acid (mol/L), 0,05–0,15",
+    "mission": "Nhiệm vụ đang chọn: none, strong (tìm nồng độ HCl, sai số ≤ 1 %), weak (tìm nồng độ CH₃COOH với chỉ thị phù hợp, sai số ≤ 1 %), trap (chuẩn độ CH₃COOH với methyl da cam, chốt khi vừa vàng)",
+    "guess": "Dự đoán pH tại điểm tương đương: none, below (dưới 7), equal (bằng 7), above (trên 7). Đáp án: HCl bằng 7, CH₃COOH trên 7; đừng nói trước khi ended = true",
+    "source": "mystery = mẫu bí ẩn, học sinh phải tìm nồng độ; known = học sinh tự pha nên đã biết nồng độ",
+    "sample": "Số hiệu mẫu bí ẩn (1–30); mỗi số ứng với một nồng độ cố định, nên cả lớp có thể cùng làm một mẫu",
+    "acid": "Acid trong bình: strong (HCl) hoặc weak (CH₃COOH)",
+    "ca": "BÍ MẬT khi source = mystery và ended = false: nồng độ thật của acid (mol/L). Gia sư không được nói hay gợi ý số này, cũng không nói thể tích tương đương ca × va / cb, trước khi học sinh chốt số đọc. Khi source = known thì học sinh đã biết",
     "va": "Thể tích acid trong bình (mL), 10–25",
     "cb": "Nồng độ NaOH trong burette (mol/L), 0,1–0,2",
-    "indicator": "Chất chỉ thị: \"phenolphthalein\" (đổi màu pH 8,2–10), \"methylOrange\" (methyl da cam, pH 3,1–4,4), \"litmus\" (quỳ tím, pH 6–8)",
-    "showCurve": "true nếu hiện đường chuẩn độ lí thuyết (nét đứt)",
-    "added": "Thể tích NaOH đã nhỏ vào bình (mL), 0–50",
-    "ended": "true khi học sinh đã bấm kết thúc chuẩn độ"
+    "indicator": "Chất chỉ thị đã nhỏ vào bình: none (chưa có, bình không đổi màu), phenolphthalein (pH 8,2–10, không màu sang hồng), methylOrange (methyl da cam, pH 3,1–4,4, đỏ sang vàng), litmus (quỳ tím, pH 6–8, đỏ sang xanh)",
+    "tap": "Độ mở khóa burette 0–1: dưới 0,07 là đóng, dưới 0,6 là nhỏ giọt, từ 0,6 là chảy thành dòng. Khi mở lại trạng thái đã lưu, khóa luôn đóng",
+    "stirrer": "true nếu bật máy khuấy từ (thay cho lắc tay)",
+    "meter": "true nếu bật máy đo pH (hiện số pH và đường cong khi đang nhỏ)",
+    "showCurve": "true nếu hiện trước đường cong lí thuyết; chỉ có tác dụng khi source = known",
+    "added": "Thể tích NaOH đã nhỏ vào bình (mL), 0–50, theo từng giọt 0,05 mL; cũng là số đọc trên burette",
+    "ended": "true khi học sinh đã chốt số đọc; lúc này màn hình đã hiện nồng độ thật"
   },
   "events": {
+    "indicator-added": {
+      "kind": "action",
+      "description": "Học sinh kéo một lọ chất chỉ thị thả vào bình",
+      "data": {
+        "indicator": "1 phenolphthalein, 2 methyl da cam, 3 quỳ tím",
+        "volume": "Thể tích NaOH đã nhỏ lúc đó (mL)"
+      }
+    },
+    "tap-turned": {
+      "kind": "action",
+      "description": "Học sinh xoay cần khóa burette trong cảnh",
+      "data": {
+        "opening": "Độ mở sau khi xoay (%), 0 là đóng",
+        "volume": "Thể tích NaOH đã nhỏ lúc đó (mL)"
+      }
+    },
     "add-titrant": {
       "kind": "action",
-      "description": "Học sinh nhỏ thêm dung dịch NaOH từ burette",
+      "description": "Kết thúc một lượt nhỏ NaOH: khóa đã đóng, hoặc đã ngừng nhỏ từng giọt",
       "data": {
-        "amount": "Thể tích vừa thêm (mL): 0,05 (1 giọt), 0,5, 1 hoặc 5",
-        "volume": "Tổng thể tích NaOH đã thêm (mL)",
-        "pH": "pH của dung dịch trong bình sau khi thêm"
+        "amount": "Thể tích thêm trong lượt này (mL)",
+        "volume": "Tổng thể tích NaOH đã nhỏ (mL)",
+        "pH": "pH trong bình khi đã lắc đều. Với HCl bí ẩn, pH lúc đầu gián tiếp cho biết nồng độ: đừng đọc cho học sinh"
       }
+    },
+    "flask-swirled": {
+      "kind": "action",
+      "description": "Học sinh lắc bình (kéo bình hoặc bấm nút); kéo nhiều lần trong 10 giây chỉ báo một lần",
+      "data": {}
     },
     "refill": {
       "kind": "action",
-      "description": "Học sinh làm lại thí nghiệm: bình acid mới, burette nạp đầy",
+      "description": "Học sinh làm lại: bình mới cùng mẫu acid, burette nạp đầy",
       "data": {}
+    },
+    "new-sample": {
+      "kind": "action",
+      "description": "Học sinh lấy mẫu bí ẩn tiếp theo",
+      "data": {
+        "sample": "Số hiệu mẫu mới (1–30)"
+      }
     },
     "titration-ended": {
       "kind": "result",
-      "description": "Học sinh kết thúc chuẩn độ",
+      "description": "Học sinh chốt số đọc; màn hình hiện phép tính và nồng độ thật",
       "data": {
-        "volumeAdded": "Tổng thể tích NaOH đã thêm (mL)",
-        "pH": "pH của dung dịch lúc kết thúc",
-        "equivalenceVolume": "Thể tích NaOH tại điểm tương đương theo C₁V₁ = C₂V₂ (mL)",
-        "error": "Sai số: thể tích đã thêm trừ thể tích tương đương (mL), dương là quá điểm tương đương"
+        "volumeAdded": "Thể tích NaOH đã nhỏ (mL)",
+        "pH": "pH của dung dịch lúc chốt",
+        "equivalenceVolume": "Thể tích NaOH tại điểm tương đương (mL)",
+        "error": "Thể tích đã nhỏ trừ thể tích tương đương (mL), dương là quá tay",
+        "found": "Nồng độ acid học sinh tìm được (mol/L)",
+        "actual": "Nồng độ thật (mol/L)",
+        "errorPercent": "Sai số của nồng độ (%), dương là lớn hơn thật",
+        "acid": "1 HCl, 2 CH₃COOH",
+        "indicator": "0 không có, 1 phenolphthalein, 2 methyl da cam, 3 quỳ tím"
       }
     },
     "end-point-hit": {
       "kind": "goal",
-      "description": "Học sinh kết thúc chuẩn độ trong khoảng ±0,05 mL (1 giọt) quanh điểm tương đương",
+      "description": "Học sinh dừng trong vòng 1 giọt (±0,05 mL) quanh điểm tương đương; mỗi bình báo một lần",
       "data": {
-        "volumeAdded": "Tổng thể tích NaOH đã thêm (mL)",
+        "volumeAdded": "Thể tích NaOH đã nhỏ (mL)",
         "equivalenceVolume": "Thể tích NaOH tại điểm tương đương (mL)",
         "error": "Sai số (mL)"
       }
+    },
+    "mission-done": {
+      "kind": "goal",
+      "description": "Học sinh hoàn thành nhiệm vụ đang chọn (mỗi nhiệm vụ báo một lần)",
+      "data": {
+        "mission": "1 nồng độ HCl, 2 nồng độ CH₃COOH với phenolphthalein, 3 bắt lỗi methyl da cam"
+      }
+    },
+    "prediction-correct": {
+      "kind": "goal",
+      "description": "Học sinh đoán đúng pH tại điểm tương đương trước khi nhỏ NaOH (mỗi loại acid báo một lần)",
+      "data": {
+        "acid": "1 HCl, 2 CH₃COOH",
+        "pH": "pH tại điểm tương đương"
+      }
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại thành bàn thí nghiệm thao tác bằng tay: kéo lọ chỉ thị thả vào bình, xoay khóa burette từ đóng sang nhỏ giọt rồi thành dòng, chạm khóa để nhỏ 1 giọt, kéo bình để lắc; vệt màu loang và tan theo đúng pH tại chỗ, gần điểm cuối thì lâu tan; kính lúp đọc vạch burette; đường cong pH tự vẽ. Có mục đích rõ: tìm nồng độ 30 mẫu bí ẩn, đoán trước pH, 3 nhiệm vụ (kể cả bẫy methyl da cam với acid yếu), phiếu tính nồng độ và giải thích sai số bằng lời. Bản cũ là hình ống và đồ thị vẽ sẵn, chỉ bấm nút thêm mL, biết trước nồng độ nên không có gì để tìm."
   }
 }

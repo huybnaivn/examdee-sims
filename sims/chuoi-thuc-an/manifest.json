@@ -8,25 +8,71 @@
     8,
     12
   ],
-  "description": "Nối các sinh vật (cỏ, châu chấu, thỏ, chuột, ếch, rắn, cú, vi khuẩn phân giải) bằng mũi tên từ sinh vật bị ăn đến sinh vật ăn nó để tạo chuỗi và lưới thức ăn. Mỗi mũi tên được kiểm tra: mũi tên tạo vòng khép kín bị từ chối trước, sau đó đến mũi tên không đúng với thức ăn của loài. Bậc dinh dưỡng của một loài là độ dài chuỗi dài nhất từ sinh vật sản xuất đến nó (sinh vật sản xuất là bậc 1; vi khuẩn phân giải không tính bậc). Tháp năng lượng: bậc k nhận E₀·eᵏ⁻¹ với E₀ = 10 000 kJ và hiệu suất sinh thái e từ 5 % đến 20 %. Loại bỏ một loài thì các loài chỉ ăn loài đó (trực tiếp hoặc gián tiếp) cũng chết theo.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Khoa học tự nhiên",
+    "grade": 8,
+    "topic": "Sinh vật và môi trường: hệ sinh thái",
+    "content": "Chuỗi thức ăn, lưới thức ăn, tháp sinh thái và trao đổi năng lượng trong hệ sinh thái",
+    "requirements": [
+      "Nêu được khái niệm chuỗi thức ăn, lưới thức ăn, sinh vật sản xuất, sinh vật tiêu thụ, sinh vật phân giải, tháp sinh thái.",
+      "Lấy được ví dụ về chuỗi thức ăn, lưới thức ăn trong quần xã.",
+      "Trình bày được khái quát quá trình trao đổi chất và chuyển hóa năng lượng trong hệ sinh thái.",
+      "Sinh học 12: phân tích được dòng năng lượng qua các bậc dinh dưỡng và tính được hiệu suất sinh thái."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018 (KHTN 8 và Sinh học 12), chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách."
+  },
+  "description": "Một đồng cỏ do học sinh tự dựng. Kéo cỏ, châu chấu, thỏ, chuột, ếch, rắn, cú, vi khuẩn phân giải từ kệ vào đồng cỏ, rồi kéo từ loài bị ăn sang loài ăn nó để nối mũi tên (chiều của dòng năng lượng); nối ngược hay nối sai con mồi thì cảnh giải thích vì sao. Cho mùa trôi qua: loài có thức ăn ở lại, loài hết thức ăn yếu dần rồi biến mất. Kéo một loài (ếch, cỏ…) lên kệ để xem hậu quả lan qua lưới. Loài biến mất được suy ra đúng từ lưới: một loài tiêu thụ mất khi mọi nguồn thức ăn của nó đã mất. Số con tăng hay giảm chỉ minh họa, chỉ đúng chiều. Vi khuẩn phân giải biến xác và chất thải của mọi loài thành chất khoáng cho cỏ; thiếu chúng thì cỏ thưa đi; chúng không xếp vào bậc nào. Một loài có thể giữ nhiều bậc dinh dưỡng, mỗi chuỗi một bậc. Nút Tháp năng lượng xếp chính các loài của một chuỗi học sinh đã nối thành tháp: bậc k nhận E₀·eᵏ⁻¹, giả sử E₀ = 10 000 kJ, hiệu suất sinh thái e từ 5 % đến 20 %, kèm lời giải thích phần còn lại đi đâu.",
   "learningGoals": [
-    "Phân biệt sinh vật sản xuất, sinh vật tiêu thụ và sinh vật phân giải; viết được chuỗi thức ăn bằng mũi tên chỉ chiều của dòng năng lượng.",
-    "Xây dựng lưới thức ăn từ nhiều chuỗi có mắt xích chung và xác định bậc dinh dưỡng của mỗi loài.",
-    "Giải thích năng lượng giảm dần qua các bậc dinh dưỡng (chỉ khoảng 10 % được chuyển lên bậc sau) nên chuỗi thức ăn thường không quá 4–5 mắt xích.",
-    "Dự đoán hậu quả khi một loài bị loại khỏi quần xã, đặc biệt khi mất sinh vật sản xuất."
+    "Phân biệt sinh vật sản xuất, sinh vật tiêu thụ và sinh vật phân giải; nối đúng chuỗi thức ăn bằng mũi tên từ loài bị ăn đến loài ăn nó.",
+    "Dựng lưới thức ăn từ nhiều chuỗi có mắt xích chung và nhận ra một loài có thể ở các bậc dinh dưỡng khác nhau trong các chuỗi khác nhau.",
+    "Dự đoán và giải thích hậu quả khi một loài biến mất: loài chỉ có một nguồn thức ăn dễ mất theo, lưới nhiều mũi tên bền hơn, mất sinh vật sản xuất thì sụp đổ cả lưới.",
+    "Giải thích vì sao năng lượng giảm dần qua các bậc dinh dưỡng (chỉ khoảng 10 % chuyển lên bậc sau, phần còn lại mất qua hô hấp tỏa nhiệt, chất thải, phần không ăn hết) nên chuỗi thức ăn thường ngắn.",
+    "Nêu vai trò của vi khuẩn phân giải: trả chất khoáng từ xác và chất thải về cho cây."
   ],
   "state": {
-    "links": "Các mũi tên, dạng chuỗi \"a>b,c>d\" (a bị b ăn); mã loài: co, chauchau, tho, chuot, ech, ran, cu, vikhuan. Được kiểm tra lại khi đọc: mũi tên sai, trùng hoặc tạo vòng bị bỏ",
-    "removed": "Các loài đã bị loại bỏ, dạng chuỗi mã loài cách nhau bởi dấu phẩy (ví dụ \"co,ran\")",
+    "field": "Các loài có chỗ trong đồng cỏ và vị trí, dạng \"mã:ngang:dọc,…\", ngang (trái sang phải) và dọc (xa đến gần) từ 0 đến 100 %. Mã loài: co, chauchau, tho, chuot, ech, ran, cu, vikhuan. Mã lạ, trùng hoặc số sai bị bỏ; vikhuan luôn nằm trong đất",
+    "links": "Các mũi tên, dạng \"a>b,c>d\" (a bị b ăn). Được kiểm tra lại khi đọc: mũi tên sai thức ăn, trùng, tạo vòng hoặc có loài không ở trong field bị bỏ",
+    "removed": "Các loài học sinh đã lấy ra để thử (vẫn nhớ chỗ và mũi tên), mã loài cách nhau bởi dấu phẩy",
     "efficiency": "Hiệu suất sinh thái e: phần trăm năng lượng của một bậc được chuyển lên bậc sau (5 đến 20 %)",
-    "from": "Mã loài đang chọn làm gốc mũi tên (sinh vật bị ăn)",
-    "to": "Mã loài đang chọn làm đầu mũi tên (sinh vật ăn)",
-    "target": "Mã loài đang chọn để loại bỏ"
+    "pyr": "true khi đang xếp chuỗi thức ăn thành tháp năng lượng",
+    "chain": "Thứ tự (từ 0) của chuỗi thức ăn đang xem, chuỗi dài nhất trước",
+    "mission": "Nhiệm vụ đang theo: survive, resist, domino, tower",
+    "won": "Các nhiệm vụ đã xong, cách nhau bởi dấu phẩy",
+    "guess": "Loài học sinh đoán sẽ biến mất sau mùa: mã loài, nobody (không loài nào), none (chưa đoán)",
+    "done": "true khi mùa đã trôi qua với đồng cỏ hiện tại; mọi thay đổi về loài hoặc mũi tên đưa về đầu mùa",
+    "sp": "Loài đang chọn trong bảng điều khiển để thả vào hoặc lấy ra",
+    "from": "Loài đang chọn làm gốc mũi tên (bị ăn)",
+    "to": "Loài đang chọn làm đầu mũi tên (loài ăn)"
   },
   "events": {
+    "species-placed": {
+      "kind": "action",
+      "description": "Học sinh thả một loài vào đồng cỏ (hoặc trả loài đã lấy ra về chỗ cũ)",
+      "data": {
+        "species": "Mã loài",
+        "count": "Số loài đang có trong đồng cỏ"
+      }
+    },
+    "species-moved": {
+      "kind": "action",
+      "description": "Học sinh kéo một loài sang chỗ khác trong đồng cỏ",
+      "data": {
+        "species": "Mã loài"
+      }
+    },
+    "species-removed": {
+      "kind": "action",
+      "description": "Học sinh lấy một loài ra khỏi đồng cỏ",
+      "data": {
+        "species": "Mã loài",
+        "linked": "1 nếu loài đó đang có mũi tên (thử nghiệm vắng một loài), 0 nếu chỉ cất về kệ"
+      }
+    },
     "link-added": {
       "kind": "action",
-      "description": "Học sinh thêm một mũi tên hợp lệ vào lưới thức ăn",
+      "description": "Học sinh nối một mũi tên đúng",
       "data": {
         "from": "Mã loài bị ăn",
         "to": "Mã loài ăn nó"
@@ -34,49 +80,69 @@
     },
     "link-rejected": {
       "kind": "action",
-      "description": "Học sinh thử thêm một mũi tên không hợp lệ",
+      "description": "Học sinh nối một mũi tên không hợp lệ",
       "data": {
         "from": "Mã loài ở gốc mũi tên",
         "to": "Mã loài ở đầu mũi tên",
-        "reason": "Lí do: cycle (tạo vòng), diet (không phải thức ăn của loài), duplicate (đã có), self (cùng một loài), removed (loài đã bị loại bỏ)"
+        "reason": "backwards (nối ngược chiều: từ loài ăn đến loài bị ăn), diet (không phải thức ăn của loài), cycle (tạo vòng), duplicate (đã có), self (cùng một loài), removed hoặc absent (loài không ở trong đồng cỏ)"
       }
     },
     "link-removed": {
       "kind": "action",
-      "description": "Học sinh xoá một mũi tên",
+      "description": "Học sinh xóa một mũi tên",
       "data": {
         "from": "Mã loài bị ăn",
         "to": "Mã loài ăn nó"
       }
     },
-    "species-removed": {
+    "season-rewound": {
       "kind": "action",
-      "description": "Học sinh loại bỏ một loài khỏi quần xã",
-      "data": {
-        "species": "Mã loài bị loại bỏ",
-        "collapsed": "Số loài khác chết theo vì mất hết nguồn thức ăn"
-      }
-    },
-    "species-restored": {
-      "kind": "action",
-      "description": "Học sinh khôi phục tất cả các loài đã bị loại bỏ",
+      "description": "Học sinh đưa đồng cỏ về đầu mùa sau khi xem kết quả",
       "data": {}
+    },
+    "field-cleared": {
+      "kind": "action",
+      "description": "Học sinh dọn trống đồng cỏ",
+      "data": {}
+    },
+    "season-ended": {
+      "kind": "result",
+      "description": "Mùa đã trôi qua hết",
+      "data": {
+        "species": "Số loài có mặt đầu mùa",
+        "survivors": "Số loài còn sống",
+        "lost": "Số loài biến mất vì hết thức ăn",
+        "up": "Số loài đông lên (minh họa)",
+        "down": "Số loài ít đi (minh họa)",
+        "removed": "Số loài học sinh đã lấy ra trước đó"
+      }
     },
     "pyramid": {
       "kind": "result",
-      "description": "Tháp năng lượng sau mỗi thay đổi của lưới thức ăn hoặc của hiệu suất sinh thái",
+      "description": "Tháp năng lượng của chuỗi đang xem, khi mở tháp, đổi chuỗi hoặc đổi hiệu suất",
       "data": {
-        "levels": "Số bậc dinh dưỡng của lưới hiện tại",
+        "levels": "Số bậc dinh dưỡng của chuỗi",
         "topEnergy": "Năng lượng ở bậc cao nhất (kJ), E₀·eᵏ⁻¹",
         "efficiency": "Hiệu suất sinh thái (%)"
       }
     },
-    "chain-complete": {
+    "prediction-correct": {
       "kind": "goal",
-      "description": "Một mũi tên mới làm chuỗi thức ăn dài nhất (từ sinh vật sản xuất) dài thêm và đạt từ 3 bậc dinh dưỡng trở lên",
+      "description": "Học sinh đoán đúng một loài sẽ biến mất (hoặc không loài nào) trước khi chạy một đồng cỏ chưa từng xem",
       "data": {
-        "levels": "Số bậc dinh dưỡng của chuỗi dài nhất"
+        "lost": "Số loài biến mất"
+      }
+    },
+    "mission-done": {
+      "kind": "goal",
+      "description": "Học sinh hoàn thành một nhiệm vụ (mỗi nhiệm vụ báo một lần)",
+      "data": {
+        "mission": "1 đồng cỏ từ 6 loài có vi khuẩn phân giải đều sống qua mùa, 2 lấy ếch đi mà rắn vẫn sống, 3 lấy ra một loài làm ít nhất 4 loài khác biến mất, 4 xếp tháp từ chuỗi 5 bậc"
       }
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành đồng cỏ tự dựng: kéo 8 sinh vật vẽ tay vào đồng cỏ, kéo từ con bị ăn sang con ăn nó để nối mũi tên, nối ngược thì mũi tên đỏ bật lại và chỉ chiều đúng; cho mùa trôi qua thấy loài thiếu thức ăn yếu dần rồi biến mất, cỏ thưa hay dày, vi khuẩn trả chất khoáng; đoán trước bằng cách chạm vào loài; lấy ếch hoặc cỏ đi để xem hậu quả; tháp năng lượng xếp từ chính chuỗi vừa nối; 4 nhiệm vụ. Bản cũ chỉ là các ô chữ nối mũi tên cạnh một biểu đồ tháp, không có cảnh, không có diễn biến, không có mục tiêu."
   }
 }
