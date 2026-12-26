@@ -7,64 +7,146 @@
   "grades": [
     6
   ],
-  "description": "Chọn một hỗn hợp (cát + nước, muối ăn + nước, dầu ăn + nước, bột sắt + bột lưu huỳnh, rượu + nước) và một phương pháp (lọc, cô cạn, chiết, dùng nam châm, chưng cất), xem quá trình diễn ra, phương pháp có tách được không và mỗi chất nằm lại ở đâu. Phần thử thách yêu cầu chọn đúng trình tự hai phương pháp để tách riêng cát và muối ăn khỏi hỗn hợp cát + muối ăn + nước.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Khoa học tự nhiên",
+    "grade": 6,
+    "topic": "Chất tinh khiết, hỗn hợp, dung dịch",
+    "content": "Tách chất ra khỏi hỗn hợp",
+    "requirements": [
+      "Trình bày được một số cách đơn giản để tách chất ra khỏi hỗn hợp và ứng dụng của các cách tách đó.",
+      "Sử dụng được một số dụng cụ, thiết bị cơ bản để tách chất ra khỏi hỗn hợp bằng cách lọc, cô cạn, chiết.",
+      "Chỉ ra được mối liên hệ giữa tính chất vật lí của một số chất thông thường với phương pháp tách chúng ra khỏi hỗn hợp và ứng dụng của các chất trong thực tiễn."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Yêu cầu chỉ nêu lọc, cô cạn, chiết; dùng nam châm và chưng cất là phần mở rộng, cần giáo viên xác nhận có dạy ở lớp 6 hay không."
+  },
+  "description": "Trại khoa học bên bờ biển. Cô Lam cần lấy lại từng chất trong 5 hỗn hợp: cát + nước, muối + nước, dầu + nước, sắt + lưu huỳnh, rượu + nước, và một thử thách cát + muối + nước chỉ được dùng 2 dụng cụ. Học sinh kéo dụng cụ (giấy lọc, đèn và bát sứ, phễu chiết, nam châm, bộ chưng cất) lên bàn, đoán trước, kéo cốc nghiêng đổ hỗn hợp vào, rồi tự tay làm: nhờ cô châm lửa, vặn khoá phễu và đóng đúng lúc, rà nam châm, tắt bếp khi nhiệt kế tăng nhanh. Chọn sai vẫn làm được và thấy kết quả thật: nước muối chảy thẳng qua giấy lọc, đun nước lẫn dầu thì dầu bắn ra ngoài. Kính lúp cho thấy các hạt, thanh khối lượng cho thấy tổng các phần (kể cả phần bay vào không khí) luôn bằng khối lượng lúc đầu. Đun sắt với lưu huỳnh và đun hở rượu bị cô Lam từ chối vì lí do an toàn. Mực chất lỏng trong các bình tính đúng theo thể tích. Rượu + nước tính theo số liệu cân bằng lỏng – hơi ở 1 atm nên phần thu được chỉ đậm hơn, không bao giờ nguyên chất. Quy ước: thời gian tua nhanh; giấy lọc và bình coi như không giữ lại nước; lượng dầu bắn ra (0,1 g cho mỗi gam nước sôi) và lượng dầu bị kéo theo khi chưng cất (0,06 g) là số minh hoạ; màu và số hạt trong kính lúp không theo tỉ lệ.",
   "learningGoals": [
-    "Trình bày được nguyên tắc của các phương pháp lọc, cô cạn, chiết, dùng nam châm và chưng cất.",
-    "Chọn được phương pháp tách phù hợp dựa trên sự khác nhau về tính chất của các chất trong hỗn hợp (tính tan, nhiệt độ sôi, khối lượng riêng, từ tính).",
-    "Nhận ra khối lượng mỗi chất được bảo toàn khi tách và biết phối hợp các phương pháp theo đúng trình tự."
+    "Nêu được mỗi cách tách (lọc, cô cạn, chiết, dùng nam châm, chưng cất) dựa vào sự khác nhau nào giữa các chất: kích thước hạt, tính tan, nhiệt độ sôi, khối lượng riêng, từ tính.",
+    "Chọn và dùng được dụng cụ phù hợp để lấy lại một chất từ hỗn hợp, giải thích được vì sao cách khác không được.",
+    "Giải thích được vì sao phải lọc trước rồi mới cô cạn khi tách cát và muối khỏi nước.",
+    "Nhận ra tổng khối lượng không đổi khi tách: nước cô cạn bay vào không khí, nước chưng cất thì thu lại được.",
+    "Nêu được chú ý an toàn: lửa và rượu do người lớn làm, không đun sắt với lưu huỳnh khi chỉ muốn tách chúng."
   ],
   "state": {
-    "mode": "Chế độ: explore (một hỗn hợp, một phương pháp) hoặc challenge (thử thách cát + muối ăn + nước)",
-    "mixture": "Hỗn hợp đang chọn: cat-nuoc, muoi-nuoc, dau-nuoc, sat-luuhuynh, ruou-nuoc",
-    "method": "Phương pháp đang chọn: loc, co-can, chiet, nam-cham, chung-cat",
-    "step1": "Thử thách: phương pháp ở bước 1",
-    "step2": "Thử thách: phương pháp ở bước 2, áp dụng cho phần còn là hỗn hợp sau bước 1",
-    "progress": "Tiến độ của quá trình tách: 0–1 cho một phương pháp, 0–2 cho hai bước của thử thách",
-    "started": "Đã bấm Tiến hành cho lựa chọn hiện tại hay chưa"
+    "mix": "Việc đang làm (hỗn hợp): cat-nuoc, muoi-nuoc, dau-nuoc, sat-luuhuynh, ruou-nuoc, cat-muoi-nuoc (thử thách)",
+    "tool": "Dụng cụ trên bàn: none, loc (giấy lọc), co-can (đèn và bát sứ), chiet (phễu chiết), nam-cham, chung-cat",
+    "step1": "Thử thách: dụng cụ đã dùng ở bước 1 khi đang làm bước 2; none = đang ở bước 1",
+    "guess": "Em đoán cách này có làm được việc không: none, yes, no. Khoá lại khi đã bắt đầu đổ",
+    "flame": "Đèn hoặc bếp đang bật (luôn tắt khi mở lại trạng thái đã lưu)",
+    "tap": "Khoá phễu chiết mở bao nhiêu phần trăm, 0–100 (luôn đóng khi mở lại trạng thái đã lưu)",
+    "temp": "Nhiệt độ của chất đang đun (°C)",
+    "settle": "Dầu và nước đã tách lớp tới đâu sau khi đổ: 0 = còn trộn lẫn, 1 = thành hai lớp",
+    "done": "Dụng cụ đã làm xong hết phần việc của nó",
+    "jar": "Khối lượng (g) từng chất còn trong cốc hỗn hợp, ví dụ {\"cat\": 20, \"nuoc\": 100}. Tên chất: nuoc, ethanol, dau, cat, muoi, sat, luuhuynh",
+    "work": "Khối lượng (g) từng chất đang ở trong dụng cụ (giấy lọc, bát, phễu, khay, bình cầu)",
+    "out": "Khối lượng (g) từng chất trong cốc hứng hoặc trên nam châm",
+    "aside": "Thử thách: khối lượng (g) chất đã tách riêng ở bước 1",
+    "spill": "Khối lượng (g) dầu văng ra bàn khi đun nước lẫn dầu",
+    "air": "Khối lượng (g) từng chất đã bay vào không khí",
+    "solved": "Danh sách các việc đã làm xong (theo mix)",
+    "focus": "Kính lúp soi vào đâu: auto, jar (cốc hỗn hợp), work (dụng cụ), out (cốc hứng hoặc nam châm)",
+    "sky": "Khung cảnh: chieu (hoàng hôn), trua (buổi trưa), dem (đêm trăng); chỉ để trang trí",
+    "gCat": "Lượng cát khi pha (10–30 g)",
+    "gMuoi": "Lượng muối khi pha (5–25 g)",
+    "gNuoc": "Lượng nước khi pha (80–120 g)",
+    "gDau": "Lượng dầu khi pha (20–60 g)",
+    "gSat": "Lượng bột sắt (5–20 g)",
+    "gLuuhuynh": "Lượng bột lưu huỳnh (5–20 g)",
+    "gRuou": "Lượng rượu trong 100 g hỗn hợp rượu + nước (35–60 g)"
   },
   "events": {
     "try-method": {
       "kind": "action",
-      "description": "Học sinh tiến hành một phương pháp với một hỗn hợp",
+      "description": "Học sinh bắt đầu đổ hỗn hợp vào dụng cụ (mỗi mẻ, mỗi bước báo một lần)",
       "data": {
-        "mixture": "Hỗn hợp (1 = cát + nước, 2 = muối ăn + nước, 3 = dầu ăn + nước, 4 = bột sắt + bột lưu huỳnh, 5 = rượu + nước)",
-        "method": "Phương pháp (1 = lọc, 2 = cô cạn, 3 = chiết, 4 = dùng nam châm, 5 = chưng cất)"
+        "mixture": "Hỗn hợp (1 = cát + nước, 2 = muối + nước, 3 = dầu + nước, 4 = sắt + lưu huỳnh, 5 = rượu + nước, 6 = thử thách cát + muối + nước)",
+        "method": "Cách làm (1 = lọc, 2 = cô cạn, 3 = chiết, 4 = dùng nam châm, 5 = chưng cất)",
+        "step": "Bước 1 hoặc 2 (chỉ thử thách có bước 2)",
+        "guess": "Dự đoán: 0 không đoán, 1 được, 2 không được"
+      }
+    },
+    "heat": {
+      "kind": "action",
+      "description": "Học sinh nhờ cô Lam bật hoặc tắt lửa, bếp",
+      "data": {
+        "on": "1 nếu lửa đang cháy sau thao tác này, 0 nếu tắt",
+        "refused": "0 không bị từ chối, 1 vì sắt và lưu huỳnh sẽ phản ứng, 2 vì hơi rượu dễ cháy, 3 vì không có chất lỏng nào để bay hơi"
+      }
+    },
+    "poured-back": {
+      "kind": "action",
+      "description": "Học sinh đổ cốc hứng trở lại dụng cụ để làm lại",
+      "data": {
+        "grams": "Khối lượng trong cốc hứng lúc bắt đầu đổ (g)"
+      }
+    },
+    "new-batch": {
+      "kind": "action",
+      "description": "Học sinh làm lại từ đầu với hỗn hợp mới",
+      "data": {
+        "mixture": "Hỗn hợp (1–6, như ở try-method)"
+      }
+    },
+    "tap-closed": {
+      "kind": "result",
+      "description": "Khoá phễu chiết vừa đóng khi đang tách dầu và nước",
+      "data": {
+        "waterLeft": "Nước còn lại trong phễu cùng với dầu (g)",
+        "oilThrough": "Dầu đã chảy sang cốc nước (g)",
+        "clean": "1 nếu mỗi bên lẫn không quá 3 g, 0 nếu đóng sớm hoặc muộn"
       }
     },
     "separation-done": {
       "kind": "result",
-      "description": "Một quá trình tách vừa kết thúc",
+      "description": "Dụng cụ đã làm xong phần việc của nó (hoặc bị từ chối vì an toàn)",
       "data": {
-        "mixture": "Hỗn hợp (1–5, như ở try-method)",
-        "method": "Phương pháp (1–5, như ở try-method)",
-        "success": "1 nếu thu được riêng ít nhất một chất, 0 nếu không tách được",
-        "recommended": "1 nếu đây là phương pháp phù hợp nhất cho hỗn hợp theo sách giáo khoa, 0 nếu không"
-      }
-    },
-    "try-sequence": {
-      "kind": "action",
-      "description": "Học sinh tiến hành một trình tự hai phương pháp trong thử thách",
-      "data": {
-        "step1": "Phương pháp ở bước 1 (1–5, như ở try-method)",
-        "step2": "Phương pháp ở bước 2 (1–5)"
+        "mixture": "Hỗn hợp (1–6, như ở try-method)",
+        "method": "Cách làm (1–5, như ở try-method)",
+        "step": "Bước 1 hoặc 2",
+        "success": "1 nếu đã lấy lại được đúng thứ cô Lam cần, 0 nếu chưa",
+        "toAir": "Khối lượng đã bay vào không khí (g)",
+        "total": "Tổng khối lượng ở mọi nơi (g), bằng khối lượng hỗn hợp lúc đầu"
       }
     },
     "sequence-done": {
       "kind": "result",
-      "description": "Trình tự hai bước của thử thách vừa chạy xong",
+      "description": "Thử thách: vừa dùng xong cả hai dụng cụ",
       "data": {
-        "step1": "Phương pháp ở bước 1 (1–5)",
-        "step2": "Phương pháp ở bước 2 (1–5)",
-        "success": "1 nếu cát và muối ăn đều được tách riêng, 0 nếu chưa"
+        "step1": "Cách làm ở bước 1 (1–5)",
+        "step2": "Cách làm ở bước 2 (1–5)",
+        "success": "1 nếu cát và muối đều được tách riêng, 0 nếu chưa"
+      }
+    },
+    "prediction-correct": {
+      "kind": "goal",
+      "description": "Học sinh đoán đúng trước khi đổ (mỗi cặp hỗn hợp và dụng cụ báo một lần)",
+      "data": {
+        "mixture": "Hỗn hợp (1–5)",
+        "method": "Cách làm (1–5)",
+        "success": "1 nếu cách đó làm được, 0 nếu đoán đúng là không được"
+      }
+    },
+    "job-done": {
+      "kind": "goal",
+      "description": "Học sinh lấy lại được thứ cô Lam cần từ một hỗn hợp hai chất (mỗi hỗn hợp báo một lần)",
+      "data": {
+        "mixture": "Hỗn hợp (1–5)",
+        "method": "Cách đã dùng (1–5)"
       }
     },
     "challenge-solved": {
       "kind": "goal",
-      "description": "Học sinh chọn đúng trình tự tách cát và muối ăn khỏi hỗn hợp cát + muối ăn + nước (lọc rồi cô cạn, hoặc lọc rồi chưng cất)",
+      "description": "Học sinh dùng đúng thứ tự hai dụng cụ để tách riêng cát và muối (lọc rồi cô cạn, hoặc lọc rồi chưng cất); báo một lần",
       "data": {
-        "step1": "Phương pháp ở bước 1 (1–5)",
-        "step2": "Phương pháp ở bước 2 (1–5)"
+        "step1": "Cách làm ở bước 1 (1–5)",
+        "step2": "Cách làm ở bước 2 (1–5)"
       }
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành trại khoa học bên bờ biển: kéo dụng cụ lên bàn, kéo cốc nghiêng đổ hỗn hợp, nhờ cô châm lửa, vặn khoá phễu chiết và đóng đúng lúc, rà nam châm, tắt bếp chưng cất đúng lúc; kính lúp cho thấy các hạt; thanh khối lượng cho thấy không mất gì; đoán trước khi làm; 5 việc và 1 thử thách hai bước; tự pha lượng từng chất. Chọn sai vẫn làm được và cô Lam giải thích vì sao. Bản cũ chỉ có hai ô chọn, một nút Tiến hành và một hoạt hình tự chạy, học sinh không tự tay làm gì. Sửa hai chỗ sai khoa học: bản cũ cho rằng chưng cất rượu + nước thu được rượu nguyên chất, và nhiệt kế chỉ đúng 78,3 °C."
   }
 }
