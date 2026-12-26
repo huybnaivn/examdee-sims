@@ -6842,34 +6842,140 @@
       9,
       11
     ],
-    "description": "Chiếu một tia sáng tới mặt phân cách giữa hai môi trường trong suốt. Thay đổi góc tới và chiết suất của từng môi trường để quan sát tia phản xạ, tia khúc xạ và hiện tượng phản xạ toàn phần.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Khoa học tự nhiên",
+      "grade": 9,
+      "topic": "Ánh sáng",
+      "content": "Sự khúc xạ ánh sáng, chiết suất, phản xạ toàn phần",
+      "requirements": [
+        "Nêu được khi truyền từ môi trường này sang môi trường khác, tia sáng có thể bị khúc xạ (bị lệch khỏi phương truyền ban đầu).",
+        "Thực hiện được thí nghiệm để rút ra và phát biểu được định luật khúc xạ ánh sáng.",
+        "Vận dụng được biểu thức n = sin i / sin r trong một số trường hợp đơn giản.",
+        "Thực hiện thí nghiệm để rút ra được điều kiện xảy ra phản xạ toàn phần và xác định được góc tới hạn.",
+        "Vận dụng kiến thức về sự khúc xạ và phản xạ toàn phần để giải thích một số hiện tượng thường gặp (nhìn vật dưới nước, sợi quang)."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Cần đối chiếu tên gọi: sim viết \"góc giới hạn\" (i_gh), chương trình lớp 9 có thể dùng \"góc tới hạn\". Theo trí nhớ, Vật lí 11 của chương trình 2018 không còn phần khúc xạ (phần này thuộc Vật lí 11 của chương trình cũ), nên lớp 11 trong mục grades cần xem lại."
+    },
+    "description": "Một đêm bên hồ sen, nhìn cắt ngang mặt nước. Học sinh kéo chùm sáng để xoay đèn và làm năm việc. (1) Đoán tia sáng vào nước đi đường nào trong ba đường A, B, C, rồi rọi trúng rương báu dưới đáy: ngắm thẳng vào rương thì trượt vì tia gập lại gần pháp tuyến. (2) Vợt con cá mà bạn Na nhìn thấy ở chỗ nông hơn chỗ thật: vợt cán thẳng ngắm vào ảnh thì trượt, phải ngắm thấp hơn; còn đèn đội đầu đặt ngang mắt ngắm thẳng vào ảnh lại trúng, vì ánh sáng đi xuống gập đúng theo đường ánh sáng từ cá đi lên. (3) Đo góc i và r, tính n = sin i / sin r để gọi tên một chất lỏng bí ẩn. (4) Xoay đèn của chú thợ lặn tới khi không còn tia nào ra khỏi nước (phản xạ toàn phần), rồi dùng mặt nước làm gương rọi vào viên ngọc trong hang. (5) Uốn sợi quang vòng qua tảng đá và chỉnh đèn để ánh sáng phản xạ toàn phần dọc sợi tới hang của rùa con; thử lõi thủy tinh, kim cương, nước đá. Phần tự do là bàn đo khúc xạ: kéo các chất (không khí, nước đá, nước, dầu ăn, thủy tinh, kim cương) vào nửa trên hoặc nửa dưới, đặt đèn ở phía nào cũng được. Mọi góc tính từ pháp tuyến và được vẽ đúng số đo. Phần ánh sáng phản xạ tính theo công thức Fresnel cho ánh sáng không phân cực; tia yếu được vẽ sáng hơn thật để dễ thấy. Vị trí ảnh của cá tính cho hai mắt đặt ngang, đúng với mọi góc nhìn. Sợi quang vẽ to hơn thật rất nhiều, bỏ qua sự hấp thụ và phần phản xạ ở hai đầu sợi. Chiết suất các chất lỏng là giá trị gần đúng ở nhiệt độ phòng. Bỏ qua sự tán sắc.",
     "learningGoals": [
-      "Kiểm chứng định luật khúc xạ ánh sáng n₁·sin i = n₂·sin r.",
-      "Nhận ra góc phản xạ luôn bằng góc tới.",
-      "Giải thích vì sao tia sáng lệch gần hoặc xa pháp tuyến khi đi sang môi trường chiết quang hơn hoặc kém hơn.",
-      "Xác định điều kiện xảy ra phản xạ toàn phần và góc giới hạn sin i_gh = n₂/n₁."
+      "Dự đoán được tia sáng lệch lại gần hay ra xa pháp tuyến khi sang môi trường chiết quang hơn hoặc kém hơn.",
+      "Kiểm chứng định luật khúc xạ n₁·sin i = n₂·sin r bằng số đo của chính mình và tính được chiết suất n = sin i / sin r.",
+      "Giải thích vì sao vật dưới nước trông nông hơn vị trí thật, bằng đường đi của tia sáng từ vật tới mắt.",
+      "Nêu được điều kiện xảy ra phản xạ toàn phần (từ môi trường chiết quang hơn sang kém hơn, góc tới lớn hơn góc giới hạn) và góc giới hạn sin i_gh = n₂/n₁.",
+      "Nhận ra luôn có một phần ánh sáng phản xạ, và phần này tăng lên khi góc tới tiến gần góc giới hạn.",
+      "Giải thích được sợi quang dẫn ánh sáng nhờ phản xạ toàn phần, và khi nào ánh sáng lọt ra ngoài."
     ],
     "state": {
-      "angle": "Góc tới i (độ, tính từ pháp tuyến, 0 đến 89)",
-      "n1": "Chiết suất n₁ của môi trường chứa tia tới (1 đến 2,5)",
-      "n2": "Chiết suất n₂ của môi trường chứa tia khúc xạ (1 đến 2,5)",
-      "medium1": "Chất của môi trường 1: air (không khí), water (nước), glass (thủy tinh), diamond (kim cương) hoặc custom (tùy chỉnh); luôn suy ra từ n1",
-      "medium2": "Chất của môi trường 2, cùng các giá trị như medium1; luôn suy ra từ n2"
+      "mission": "Cảnh đang mở: chest (rọi rương báu), fish (vợt cá), liquid (chất lỏng bí ẩn), diver (thợ lặn, mặt nước làm gương), fibre (sợi quang), none (tự do, bàn đo khúc xạ)",
+      "guess": "Dự đoán ở cảnh chest: straight (A, đi thẳng), toward (B, gập lại gần pháp tuyến; đúng), away (C, gập ra xa pháp tuyến), none (chưa đoán, đèn chưa rọi vào nước)",
+      "aimChest": "Góc tới i của đèn ở cảnh chest (độ, từ pháp tuyến, 0 đến 72)",
+      "chestNo": "Rương thứ mấy (1–4), nằm cách tay cầm đèn khác nhau",
+      "depth": "Độ sâu của hồ ở cảnh chest (1,6 đến 2 m)",
+      "aimFish": "Hướng ngắm của vợt hoặc đèn đội đầu ở cảnh fish (độ, từ pháp tuyến, 15 đến 72)",
+      "fishNo": "Con cá thứ mấy (1–4), ở vị trí khác nhau",
+      "tool": "Dụng cụ của Na: net (vợt cán thẳng, không gập ở mặt nước), lamp (đèn đội đầu, tia sáng gập ở mặt nước)",
+      "struck": "true khi vợt hoặc đèn đã được dùng ở hướng ngắm hiện tại, chỗ cá thật đang lộ ra",
+      "angle": "Góc tới i ở bàn đo (cảnh liquid và none), độ, từ pháp tuyến, 0 đến 89",
+      "n1": "Chiết suất n₁ của môi trường chứa tia tới ở cảnh none (1 đến 2,5)",
+      "n2": "Chiết suất n₂ của môi trường chứa tia khúc xạ ở cảnh none (1 đến 2,5)",
+      "medium1": "Chất của môi trường 1: air, ice (nước đá), water, oil (dầu ăn), glass (thủy tinh), diamond (kim cương) hoặc custom; luôn suy ra từ n1",
+      "medium2": "Chất của môi trường 2, cùng các giá trị như medium1; luôn suy ra từ n2",
+      "below": "true khi đèn của bàn đo nằm dưới mặt phân cách, rọi lên",
+      "liquidNo": "Chất lỏng bí ẩn thứ mấy (1–5): dầu ăn, cồn, tinh dầu quế, nước đường, nước muối; học sinh không thấy tên trước khi trả lời đúng",
+      "liquidAnswer": "Chất học sinh trả lời gần nhất: ethanol (1,36), brine (1,38), syrup (1,42), oil (1,47), cinnamon (1,60), none (chưa trả lời)",
+      "liquidSolved": "true khi học sinh đã gọi đúng tên chất lỏng hiện tại",
+      "measured": "Danh sách tối đa 3 góc tới đã ghi vào sổ (độ); số âm là đo khi đèn nằm trong chất lỏng rọi lên",
+      "aimDive": "Góc tới i của đèn chú thợ lặn, từ dưới nước rọi lên (độ, 0 đến 72)",
+      "guessDive": "Dự đoán ở cảnh diver: always (lúc nào cũng còn tia ló), vanish (tới một góc nào đó hết tia ló; đúng), none (chưa đoán)",
+      "aimFibre": "Góc giữa tia sáng của đèn và trục sợi quang ở đầu sợi (độ, −70 đến 70)",
+      "bendX": "Vị trí ngang của điểm giữa sợi quang (m)",
+      "bendY": "Độ cao của điểm giữa sợi quang so với mặt nước (m, âm là dưới nước)",
+      "core": "Chất làm sợi: glass (1,50), diamond (2,42), ice (1,31, nhỏ hơn nước nên không dẫn được ánh sáng)"
     },
     "events": {
       "aim": {
         "kind": "action",
-        "description": "Học sinh kéo đèn chiếu để đổi góc tới rồi thả; data.angle là góc tới (độ)"
+        "description": "Học sinh kéo đèn (hoặc vợt) để đổi hướng rồi thả tay",
+        "data": {
+          "angle": "Góc vừa đặt (độ): góc tới i; ở cảnh sợi quang là góc lệch khỏi trục sợi",
+          "mission": "Cảnh 1–5 theo thứ tự nhiệm vụ, 0 là tự do"
+        }
+      },
+      "fibre-bent": {
+        "kind": "action",
+        "description": "Học sinh kéo điểm giữa của sợi quang tới chỗ mới",
+        "data": {
+          "x": "Vị trí ngang (m)",
+          "y": "Độ cao so với mặt nước (m)"
+        }
+      },
+      "another": {
+        "kind": "action",
+        "description": "Học sinh đổi sang rương, cá hoặc chất lỏng khác",
+        "data": {
+          "chest": "Rương thứ mấy (1–4)",
+          "fish": "Con cá thứ mấy (1–4)",
+          "liquid": "Chất lỏng thứ mấy (1–5)"
+        }
       },
       "refraction": {
         "kind": "result",
-        "description": "Kết quả khúc xạ sau khi học sinh đổi xong góc tới hoặc môi trường",
+        "description": "Kết quả khúc xạ sau khi học sinh đổi xong góc tới hoặc môi trường (cảnh rương, thợ lặn, bàn đo)",
         "data": {
           "incidence": "Góc tới i (độ)",
           "refraction": "Góc khúc xạ r (độ); không có khóa này khi phản xạ toàn phần",
           "totalReflection": "1 nếu xảy ra phản xạ toàn phần, 0 nếu không",
+          "reflected": "Phần ánh sáng phản xạ (0 đến 1)",
           "n1": "Chiết suất môi trường chứa tia tới",
           "n2": "Chiết suất môi trường chứa tia khúc xạ"
+        }
+      },
+      "strike": {
+        "kind": "result",
+        "description": "Học sinh vung vợt hoặc rọi đèn đội đầu về phía con cá",
+        "data": {
+          "tool": "0 vợt, 1 đèn đội đầu",
+          "hit": "1 trúng, 0 trượt",
+          "off": "Khoảng cách từ đường đi tới con cá thật (m), dương là đi phía trên cá",
+          "depth": "Độ sâu thật của cá (m)",
+          "seenDepth": "Độ sâu của ảnh mà mắt nhìn thấy (m)"
+        }
+      },
+      "measured": {
+        "kind": "result",
+        "description": "Học sinh ghi một cặp góc vào sổ khi đo chất lỏng bí ẩn",
+        "data": {
+          "incidence": "Góc tới i (độ)",
+          "refraction": "Góc khúc xạ r (độ, làm tròn 0,1)",
+          "below": "1 nếu đèn nằm trong chất lỏng, 0 nếu ở ngoài không khí"
+        }
+      },
+      "liquid-named": {
+        "kind": "result",
+        "description": "Học sinh chọn tên cho chất lỏng bí ẩn sau khi đã đo",
+        "data": {
+          "answer": "Chiết suất của chất học sinh chọn",
+          "n": "Chiết suất thật của chất lỏng",
+          "correct": "1 đúng, 0 sai"
+        }
+      },
+      "light-through": {
+        "kind": "result",
+        "description": "Phần ánh sáng đi hết sợi quang sau khi học sinh chỉnh xong đèn, dáng sợi hoặc chất làm sợi",
+        "data": {
+          "through": "Phần ánh sáng trong sợi tới được đầu kia (0 đến 1); 0 khi sợi đang vướng đá",
+          "tilt": "Góc giữa tia của đèn và trục sợi (độ)",
+          "core": "Chiết suất của sợi",
+          "clear": "1 nếu sợi không vướng đá, 0 nếu vướng"
+        }
+      },
+      "prediction-correct": {
+        "kind": "goal",
+        "description": "Học sinh đoán đúng trước khi thấy kết quả (mỗi câu đoán báo một lần)",
+        "data": {
+          "mission": "1 đường đi của tia sáng vào nước, 4 tia ló biến mất ở góc lớn"
         }
       },
       "critical-angle-found": {
@@ -6881,7 +6987,26 @@
           "n1": "Chiết suất n₁",
           "n2": "Chiết suất n₂"
         }
+      },
+      "total-reflection": {
+        "kind": "goal",
+        "description": "Lần đầu học sinh tự xoay đèn tới lúc phản xạ toàn phần (báo một lần)",
+        "data": {
+          "angle": "Góc tới đang đặt (độ)",
+          "critical": "Góc giới hạn (độ)"
+        }
+      },
+      "mission-done": {
+        "kind": "goal",
+        "description": "Học sinh hoàn thành nhiệm vụ đang mở (mỗi nhiệm vụ báo một lần)",
+        "data": {
+          "mission": "1 rọi trúng rương, 2 vợt được cá, 3 gọi đúng tên chất lỏng, 4 rọi vào viên ngọc nhờ phản xạ toàn phần, 5 dẫn từ 90 % ánh sáng trở lên tới rùa con"
+        }
       }
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành một đêm bên hồ sen: kéo chùm sáng để xoay đèn, năm nhiệm vụ có đích rõ ràng (rọi rương báu, vợt con cá nằm sai chỗ, gọi tên chất lỏng bí ẩn bằng số đo, biến mặt nước thành gương để rọi viên ngọc, dẫn ánh sáng theo sợi quang tới rùa con), đoán trước khi thấy, câu giải thích đổi theo việc học sinh vừa làm. Bàn đo cũ được giữ lại ở phần tự do và vẽ lại, thêm nước đá, dầu ăn, kéo thả chất vào từng nửa. Bản cũ chỉ có một tia trên nền xanh với hai ô chọn chiết suất: đúng về vật lí nhưng không có mục đích, không có gì để tìm hay để đoán."
     },
     "url": "/khuc-xa-anh-sang/1.0.0/index.html",
     "thumbnailUrl": "/khuc-xa-anh-sang/1.0.0/thumb.png"
@@ -6896,65 +7021,165 @@
       8,
       10
     ],
-    "description": "Hai thí nghiệm. (1) Hai ngăn dung dịch cách nhau bởi một màng: học sinh chọn màng thấm (cho cả nước và chất tan đi qua) hoặc màng bán thấm (chỉ cho nước đi qua) và số hạt chất tan mỗi bên. Các hạt chất tan chuyển động hỗn loạn; qua màng thấm, chất tan khuếch tán từ nơi nồng độ cao sang nơi nồng độ thấp cho đến khi nồng độ hai bên bằng nhau. Qua màng bán thấm, nước thẩm thấu sang bên có nồng độ chất tan cao hơn, làm mực chất lỏng bên đó dâng lên, đến khi áp suất của cột chất lỏng cao hơn cân bằng với chênh lệch nồng độ. Mô hình minh hoạ: mỗi ngăn ban đầu 10 mL, nồng độ C = số hạt / thể tích; dòng nước từ trái sang phải J = 0,15·[(C phải − C trái) − 0,2·(V phải − V trái)] mL/s. (2) Một tế bào (hồng cầu hoặc tế bào thực vật, nồng độ chất tan bên trong 0,9 %) đặt trong dung dịch có nồng độ tuỳ chọn: môi trường đẳng trương thì tế bào giữ nguyên; nhược trương thì nước đi vào, hồng cầu trương lên và vỡ khi thể tích đạt 1,8 lần ban đầu (nồng độ ngoài từ 0,5 % trở xuống), còn tế bào thực vật trương nước nhưng thành tế bào giữ cho không vỡ; ưu trương thì nước đi ra, hồng cầu teo lại, tế bào thực vật co nguyên sinh. Học sinh dự đoán kết quả trước khi chạy.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Khoa học tự nhiên",
+      "grade": 8,
+      "topic": "Sinh học cơ thể người: máu và môi trường trong cơ thể (liên hệ); Sinh học 10: trao đổi chất qua màng sinh chất",
+      "content": "Khuếch tán, thẩm thấu và sự trao đổi nước của tế bào",
+      "requirements": [
+        "Liên hệ Khoa học tự nhiên 8: nêu được khái niệm môi trường trong của cơ thể và ý nghĩa của việc giữ ổn định các chỉ số của máu, qua ví dụ nồng độ muối quanh hồng cầu.",
+        "Liên hệ Sinh học 10: phân biệt được các hình thức vận chuyển thụ động qua màng sinh chất (khuếch tán, thẩm thấu) và lấy được ví dụ.",
+        "Liên hệ Sinh học 10: giải thích được hiện tượng co và phản co nguyên sinh, tan bào khi tế bào ở trong các dung dịch có nồng độ khác nhau.",
+        "Vận dụng hiểu biết về sự vận chuyển các chất qua màng để giải thích một số hiện tượng thực tiễn (ngâm rau héo, trộn nộm ra nước, dùng nước muối sinh lí)."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc hay sách giáo khoa. Nội dung thẩm thấu, ưu trương, nhược trương, đẳng trương thuộc Sinh học 10 là chính; ở lớp 8 chỉ là phần liên hệ. Sự trao đổi nước ở tế bào cũng có thể được nhắc tới ở Khoa học tự nhiên 7 (trao đổi chất ở thực vật), cần đối chiếu. Không ghi số bài."
+    },
+    "description": "Học sinh chăm sóc các tế bào sống ở ba nơi. (1) Kính hiển vi: trên lam kính có một hồng cầu và một tế bào thực vật nằm chung trong một giọt nước bị đổ muối, cả hai đã mất nửa lượng nước. Kéo ống nhỏ giọt (nước cất, nước muối 0,9 %, bình tự pha 0 đến 3,5 %, nước muối 0,9 % giàu O₂) lên giọt nước để nhỏ; thước đo độ mặn so sánh nước ngoài với bên trong từng tế bào. Kính lúp cho thấy phân tử nước đi qua kênh màng theo cả hai chiều, số hạt vào và ra mỗi giây lấy đúng từ mô hình. Nhỏ quá nhiều nước cất thì hồng cầu vỡ, còn tế bào thực vật chỉ căng lên vì có thành. (2) Bếp: kéo bó rau héo vào chậu nước sạch, nước muối 0,9 % hoặc nước tự pha, xem tế bào lá và cả bó rau đổi theo. (3) Phòng bệnh: treo từng túi dịch cho chảy vào một ống máu mô phỏng (không phải người bệnh) để tìm loại dịch giữ hồng cầu nguyên vẹn, rồi trả lời vì sao không bao giờ được truyền nước cất; sim ghi rõ bác sĩ là người quyết định loại dịch. Quy tắc của mô hình: lượng nước V trong tế bào (1 = lúc khỏe) đổi theo dV/dt = 0,5·(c trong − c ngoài − P), c trong = 0,9/V, P = 8·(V − 1) là sức ép của thành khi V > 1 (hồng cầu không có P); hồng cầu vỡ khi V đạt 1,8, tức nước ngoài dưới khoảng 0,5 %, và không hồi phục; tế bào thực vật co nguyên sinh hồi phục được nếu có nước trở lại, nhưng chết nếu V dưới 0,4 liên tục 30 giây. Nước rời tế bào thì xuất hiện ở bên ngoài, tổng chất tan không đổi; giọt nước chứa tối đa 10 phần nước, phần thừa do giấy thấm hút. Mốc 0,9 % đẳng trương với hồng cầu và mốc vỡ gần 0,5 % là số liệu quen dùng; tốc độ, số hạt, độ cứng của thành và thời gian chịu khô là số minh họa. Diện tích tế bào vẽ theo lượng nước, các hình khác không theo tỉ lệ.",
     "learningGoals": [
-      "Phân biệt khuếch tán (chất tan đi từ nơi nồng độ cao đến nơi nồng độ thấp) với thẩm thấu (nước đi qua màng bán thấm sang nơi có nồng độ chất tan cao hơn).",
-      "Nhận ra khuếch tán qua màng thấm dừng lại khi nồng độ hai bên bằng nhau; các hạt vẫn chuyển động nhưng số hạt qua lại hai chiều như nhau.",
-      "Xác định môi trường đẳng trương, nhược trương, ưu trương so với tế bào và dự đoán chiều di chuyển của nước.",
-      "Giải thích vì sao hồng cầu vỡ trong nước cất còn tế bào thực vật thì không, và hiện tượng co nguyên sinh ở tế bào thực vật trong môi trường ưu trương."
+      "Mô tả được nước luôn đi qua màng theo cả hai chiều; khi cân bằng các phân tử không dừng lại mà số vào bằng số ra.",
+      "Dự đoán được chiều nước đi: từ bên có nồng độ chất tan thấp (nhiều nước tự do, thế nước cao) sang bên có nồng độ chất tan cao.",
+      "Phân biệt thẩm thấu của nước với khuếch tán của chất tan nhỏ như O₂; giải thích vì sao muối không qua được màng lại làm nước di chuyển.",
+      "Dùng đúng các từ ưu trương, đẳng trương, nhược trương để gọi dung dịch bên ngoài khi so với tế bào.",
+      "Giải thích được vì sao trong nước cất hồng cầu vỡ còn tế bào thực vật chỉ căng lên, và nhận ra hiện tượng co nguyên sinh, phản co nguyên sinh.",
+      "Vận dụng để cứu rau héo và giải thích vì sao không bao giờ được truyền nước cất vào máu."
     ],
     "state": {
-      "scene": "Thí nghiệm: membrane (hai dung dịch ngăn bởi một màng) hoặc cell (tế bào trong dung dịch)",
-      "membrane": "Loại màng: semi (bán thấm, chỉ cho nước qua) hoặc permeable (cho cả nước và chất tan qua)",
-      "left0": "Số hạt chất tan bên trái lúc đầu (0 đến 60)",
-      "right0": "Số hạt chất tan bên phải lúc đầu (0 đến 60)",
-      "cell": "Loại tế bào: rbc (hồng cầu) hoặc plant (tế bào thực vật)",
-      "outside": "Nồng độ chất tan của dung dịch bên ngoài tế bào (%, 0 đến 3); bên trong tế bào lúc đầu là 0,9 %",
-      "prediction": "Dự đoán của học sinh về tế bào: same (không đổi), swell (trương nước không vỡ), burst (trương rồi vỡ), shrink (mất nước, co lại); rỗng nếu chưa dự đoán",
-      "seed": "Hạt giống của bộ sinh số ngẫu nhiên (số nguyên 32 bit); mỗi lần bắt đầu lại, thí nghiệm màng chạy từ hạt giống này",
-      "rng": "Trạng thái hiện tại của bộ sinh số ngẫu nhiên (số nguyên 32 bit)",
-      "time": "Thời gian đã trôi qua trong thí nghiệm hiện tại (s)",
-      "nL": "Số hạt chất tan bên trái hiện tại",
-      "nR": "Số hạt chất tan bên phải hiện tại",
-      "vL": "Thể tích dung dịch bên trái (mL); tổng hai bên luôn là 20 mL",
-      "vR": "Thể tích dung dịch bên phải (mL)",
-      "equilibrium": "true khi thí nghiệm màng đã đạt cân bằng",
-      "eqTime": "Thời điểm đạt cân bằng (s), 0 nếu chưa đạt",
-      "volume": "Thể tích tế bào so với ban đầu (với tế bào thực vật là thể tích phần nguyên sinh chất); 1 là ban đầu",
-      "burst": "true nếu hồng cầu đã vỡ",
-      "cellDone": "true khi tế bào đã ổn định hoặc đã vỡ"
+      "place": "Nơi đang làm việc, cũng là nhiệm vụ: lab (1, kính hiển vi), kitchen (2, bếp), ward (3, phòng bệnh)",
+      "liquid": "Ống nhỏ giọt đang chọn trong bảng điều khiển: fresh (nước cất), iso (nước muối 0,9 %), mix (bình tự pha), gas (nước muối 0,9 % giàu O₂)",
+      "mix": "Độ mặn của bình, chậu và túi tự pha (%, 0 đến 3,5)",
+      "lens": "Kính lúp đang soi màng của: rbc (hồng cầu) hoặc plant (tế bào thực vật)",
+      "faces": "true thì vẽ gương mặt cho tế bào",
+      "guessFlow": "Dự đoán khi nhỏ nước cất vào giọt nước bị mặn: in (nước vào tế bào), out (ra khỏi tế bào), stay (đứng yên), none (chưa đoán)",
+      "guessBurst": "Dự đoán tế bào nào vỡ khi nhỏ mãi nước cất: rbc, plant, both, none (chưa đoán)",
+      "water": "Lượng nước của giọt nước trên lam kính (1 = nước trong một tế bào khỏe; tối đa khoảng 10)",
+      "salt": "Lượng muối trong giọt nước (% × phần nước); độ mặn bên ngoài = salt / water",
+      "gas": "Lượng O₂ hòa tan trong giọt nước (đơn vị tùy ý)",
+      "rbc": "Lượng nước trong hồng cầu so với lúc khỏe (1 = khỏe, 1,8 = vỡ)",
+      "rbcBurst": "true nếu hồng cầu trên lam kính đã vỡ",
+      "rbcGas": "Lượng O₂ trong hồng cầu (đơn vị tùy ý)",
+      "plant": "Lượng nước trong tế bào thực vật so với lúc khỏe; dưới 1 là co nguyên sinh, trên 1 là trương nước",
+      "plantDry": "Số giây tế bào thực vật đã ở mức quá khô (dưới 0,4); đủ 30 giây thì chết",
+      "plantDead": "true nếu tế bào thực vật trên lam kính đã chết",
+      "plantGas": "Lượng O₂ trong tế bào thực vật (đơn vị tùy ý)",
+      "basin": "Bó rau đang ở: board (thớt), fresh (chậu nước sạch), iso (chậu 0,9 %), mix (chậu tự pha)",
+      "leaf": "Lượng nước trong mỗi tế bào lá so với lúc khỏe",
+      "leafDry": "Số giây tế bào lá đã ở mức quá khô; đủ 30 giây thì chết",
+      "leafDead": "true nếu tế bào lá đã chết",
+      "bag": "Túi dịch đang treo: none, fresh (nước cất), iso (NaCl 0,9 %), mix (NaCl tự pha)",
+      "bagClock": "Thời gian từ lúc treo túi (s)",
+      "bagDrops": "Số giọt đã chảy vào ống máu mô phỏng (0 đến 20)",
+      "bloodWater": "Lượng nước quanh hồng cầu trong ống máu mô phỏng",
+      "bloodSalt": "Lượng muối quanh hồng cầu trong ống máu mô phỏng (% × phần nước)",
+      "blood": "Lượng nước trong mỗi hồng cầu của ống máu mô phỏng so với lúc khỏe",
+      "bloodBurst": "true nếu hồng cầu trong ống máu mô phỏng đã vỡ",
+      "resFresh": "Kết quả thử túi nước cất: none (chưa thử), ok (hồng cầu giữ nguyên), burst (vỡ), shrink (nhăn lại), swell (phồng lên)",
+      "resIso": "Kết quả thử túi NaCl 0,9 %, cùng quy ước",
+      "resMix": "Kết quả thử túi tự pha, cùng quy ước; xóa khi đổi độ mặn tự pha",
+      "why": "Câu trả lời vì sao không được truyền nước cất: none, burst (nước tràn vào làm hồng cầu vỡ, đúng), shrink (hồng cầu mất nước), food (không có chất dinh dưỡng)",
+      "knowHypo": "true khi học sinh đã thấy tác dụng của môi trường nhược trương, từ đó tên gọi hiện trên thước",
+      "knowIso": "true khi đã thấy tác dụng của môi trường đẳng trương",
+      "knowHyper": "true khi đã thấy tác dụng của môi trường ưu trương"
     },
     "events": {
-      "equilibrium": {
-        "kind": "result",
-        "description": "Thí nghiệm màng vừa đạt cân bằng: nước ngừng di chuyển và, với màng thấm, nồng độ hai bên xấp xỉ bằng nhau",
+      "dripped": {
+        "kind": "action",
+        "description": "Học sinh vừa nhỏ xong một lượt giọt lên lam kính",
         "data": {
-          "time": "Thời gian đến lúc cân bằng (s)",
-          "cLeft": "Nồng độ bên trái lúc cân bằng (hạt/mL)",
-          "cRight": "Nồng độ bên phải lúc cân bằng (hạt/mL)",
-          "vLeft": "Thể tích bên trái (mL)",
-          "vRight": "Thể tích bên phải (mL)"
+          "liquid": "1 nước cất, 2 nước muối 0,9 %, 3 bình tự pha, 4 nước muối giàu O₂",
+          "drops": "Số giọt trong lượt này",
+          "outside": "Độ mặn của giọt nước sau khi nhỏ (%)"
         }
       },
-      "cell-settled": {
-        "kind": "result",
-        "description": "Tế bào vừa ổn định (hoặc hồng cầu vừa vỡ) trong dung dịch đã chọn",
+      "new-sample": {
+        "kind": "action",
+        "description": "Học sinh lấy mẫu mới",
         "data": {
-          "time": "Thời gian đến lúc ổn định (s)",
-          "inside": "Nồng độ chất tan trong tế bào lúc cuối (%)",
-          "outside": "Nồng độ dung dịch bên ngoài (%)",
-          "volume": "Thể tích tế bào so với ban đầu",
-          "burst": "1 nếu hồng cầu vỡ, 0 nếu không"
+          "place": "1 lam kính, 2 bó rau",
+          "salty": "1 nếu là mẫu bị đổ muối, 0 nếu không"
+        }
+      },
+      "vegetable-moved": {
+        "kind": "action",
+        "description": "Học sinh chuyển bó rau sang chỗ khác",
+        "data": {
+          "basin": "0 thớt, 1 nước sạch, 2 nước muối 0,9 %, 3 nước tự pha",
+          "outside": "Độ mặn quanh rau (%), −1 nếu ở trên thớt"
+        }
+      },
+      "bag-hung": {
+        "kind": "action",
+        "description": "Học sinh treo một túi dịch để thử trên ống máu mô phỏng",
+        "data": {
+          "bag": "1 nước cất, 2 NaCl 0,9 %, 3 NaCl tự pha",
+          "concentration": "Nồng độ của túi (%)"
+        }
+      },
+      "cells-settled": {
+        "kind": "result",
+        "description": "Hai tế bào trên lam kính vừa ổn định sau lượt nhỏ gần nhất",
+        "data": {
+          "outside": "Độ mặn bên ngoài (%)",
+          "blood": "Lượng nước trong hồng cầu so với lúc khỏe, 0 nếu đã vỡ",
+          "plant": "Lượng nước trong tế bào thực vật so với lúc khỏe",
+          "burst": "1 nếu hồng cầu đã vỡ",
+          "dead": "1 nếu tế bào thực vật đã chết"
+        }
+      },
+      "oxygen-even": {
+        "kind": "result",
+        "description": "O₂ đã khuếch tán đều giữa trong và ngoài tế bào",
+        "data": {
+          "outside": "Nồng độ O₂ bên ngoài (đơn vị tùy ý)",
+          "blood": "Nồng độ O₂ trong hồng cầu, 0 nếu đã vỡ",
+          "plant": "Nồng độ O₂ trong tế bào thực vật"
+        }
+      },
+      "vegetable-settled": {
+        "kind": "result",
+        "description": "Tế bào lá vừa ổn định trong chậu đã chọn",
+        "data": {
+          "outside": "Độ mặn quanh rau (%)",
+          "volume": "Lượng nước trong tế bào lá so với lúc khỏe",
+          "firmness": "Độ căng cứng từ 0 (mềm) đến 1 (cứng nhất trong nước sạch)"
+        }
+      },
+      "bag-tested": {
+        "kind": "result",
+        "description": "Thử xong một túi dịch trên ống máu mô phỏng",
+        "data": {
+          "concentration": "Nồng độ của túi (%)",
+          "volume": "Lượng nước trong hồng cầu so với lúc khỏe, 0 nếu đã vỡ",
+          "burst": "1 nếu hồng cầu vỡ"
+        }
+      },
+      "answered": {
+        "kind": "result",
+        "description": "Học sinh trả lời vì sao không được truyền nước cất",
+        "data": {
+          "answer": "1 nước tràn vào làm hồng cầu vỡ, 2 hồng cầu mất nước, 3 không có chất dinh dưỡng, 0 bỏ câu trả lời",
+          "correct": "1 đúng, 0 sai"
         }
       },
       "prediction-correct": {
         "kind": "goal",
-        "description": "Dự đoán của học sinh về tế bào trùng với kết quả thí nghiệm",
+        "description": "Học sinh đoán đúng trước khi thử (mỗi câu báo một lần)",
         "data": {
-          "outside": "Nồng độ dung dịch bên ngoài (%)",
-          "plant": "1 nếu là tế bào thực vật, 0 nếu là hồng cầu"
+          "question": "1 nước đi đâu khi nhỏ nước cất, 2 tế bào nào vỡ khi nhỏ mãi nước cất"
+        }
+      },
+      "mission-done": {
+        "kind": "goal",
+        "description": "Học sinh hoàn thành một nhiệm vụ (mỗi nhiệm vụ báo một lần)",
+        "data": {
+          "mission": "1 đưa cả hai tế bào trở lại cỡ khỏe mà không vỡ, 2 làm bó rau héo cứng lại, 3 tìm được túi an toàn và giải thích vì sao không truyền nước cất"
         }
       }
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành ba nơi chăm sóc tế bào dùng chung một mô hình: lam kính với hồng cầu và tế bào thực vật (kéo ống nhỏ giọt, thước độ mặn, kính lúp soi kênh nước với số hạt vào ra đúng theo mô hình), bếp với bó rau héo và ba chậu nước, phòng bệnh với ba túi dịch thử trên ống máu mô phỏng. Có hai câu đoán trước, ba nhiệm vụ, bình tự pha chỉnh được độ mặn, tên gọi ưu trương, nhược trương, đẳng trương chỉ hiện sau khi đã thấy tác dụng; thêm quy tắc co nguyên sinh hồi phục được nếu kịp, bảo toàn nước và muối, O₂ khuếch tán qua màng. Bản cũ là một hộp chữ nhật với chấm cam và một tế bào đứng yên chờ bấm nút Chạy: không kéo được gì, không có mục đích, nước chỉ hiện bằng mũi tên một chiều nên dễ hiểu lầm rằng khi cân bằng thì nước đứng yên. Thí nghiệm hai ngăn có màng và cột nước của bản cũ đã bỏ, thay bằng tế bào thật."
     },
     "url": "/khuech-tan-tham-thau/1.0.0/index.html",
     "thumbnailUrl": "/khuech-tan-tham-thau/1.0.0/thumb.png"
@@ -11148,63 +11373,179 @@
     "grades": [
       6
     ],
-    "description": "Chọn hai số nguyên từ −10 đến 10 và phép cộng hoặc trừ. Phép tính được vẽ thành các mũi tên trên trục số: bắt đầu từ số thứ nhất rồi đi thêm số thứ hai; phép trừ được đổi thành cộng với số đối. Có thể xem thêm các thẻ (+), (−) triệt tiêu nhau theo từng cặp, và luyện tập với các câu hỏi ngẫu nhiên.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Toán",
+      "grade": 6,
+      "topic": "Số nguyên",
+      "content": "Số nguyên âm, thứ tự trong tập hợp các số nguyên; phép cộng và phép trừ số nguyên",
+      "requirements": [
+        "Biểu diễn được số nguyên trên trục số.",
+        "Nhận biết được thứ tự trong tập hợp các số nguyên; so sánh được hai số nguyên cho trước.",
+        "Nhận biết được số đối của một số nguyên.",
+        "Thực hiện được các phép tính cộng, trừ trong tập hợp các số nguyên.",
+        "Nhận biết được ý nghĩa của số nguyên âm trong một số bài toán thực tiễn (độ cao so với mực nước biển)."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Theo trí nhớ, kí hiệu giá trị tuyệt đối |a| được học ở lớp 7 trong chương trình 2018, nên ở đây ý chính là \"khoảng cách tới 0\" (cách mặt nước mấy bậc), kí hiệu |a| chỉ ghi kèm và tắt được; cần đối chiếu."
+    },
+    "description": "Chiếc tàu nhỏ vừa lặn vừa bay được, đứng cạnh cột đo gắn trên vách đá, mặt nước là số 0. Mỗi quả bóng (+1) kéo tàu lên một bậc, mỗi vật nặng (−1) kéo xuống một bậc: tàu luôn ở số bằng số bóng trừ số vật nặng. Kéo đồ từ cầu tàu lên tàu là cộng, kéo đồ ra khỏi tàu là trừ, nên bỏ vật nặng ra, tức là trừ một số âm, thì tàu nổi lên. Khi trên tàu không có vật nặng để bỏ, học sinh mang cặp 0 (1 bóng và 1 vật nặng) vào trước: tàu đứng yên mà lại có thứ để bỏ. Phép tính đang làm được viết với đủ dấu ngoặc, gọi tên kiểu phép tính, nói vì sao tàu dừng ở đó, và vẽ lại trên trục số nằm ngang như trong sách. Mở đầu là một câu đoán: cắm cờ vào số em nghĩ rồi tự tay làm thử. Có 4 nhiệm vụ: rương vàng ở số nhỏ hơn (−7 hay −3), tìm hải âu ở số đối, nổi lên khi cầu tàu đã hết bóng, và đi từ 2 tới 6 bằng hai cách 2 + 4 và 2 − (−4). Cột đo từ −10 đến 10, tàu có 10 móc cho bóng và 10 móc cho vật nặng. Đây là mô hình để đếm, không phải lực nổi thật; hình không theo tỉ lệ.",
     "learningGoals": [
-      "Biểu diễn phép cộng hai số nguyên bằng cách di chuyển trên trục số: cộng số dương đi sang phải, cộng số âm đi sang trái.",
-      "Hiểu quy tắc trừ số nguyên: a − b = a + (−b).",
-      "Giải thích kết quả phép cộng hai số nguyên khác dấu bằng các cặp thẻ (+) và (−) triệt tiêu nhau.",
-      "Tính nhẩm đúng tổng và hiệu của hai số nguyên."
+      "Đọc và so sánh số nguyên trên trục số: càng xuống dưới (càng sang trái) thì số càng nhỏ, ví dụ −7 < −3.",
+      "Cộng hai số nguyên cùng dấu, khác dấu, đối nhau và cộng với 0 bằng cách thêm đồ rồi xem tàu dừng ở đâu.",
+      "Giải thích vì sao trừ một số âm lại làm kết quả lớn lên: a − (−b) = a + b.",
+      "Dùng cặp 0 (một số dương và số đối của nó) để trừ được cả khi chưa có gì để bỏ ra.",
+      "Nhận ra hai số đối nhau cách 0 một khoảng bằng nhau, ở hai phía."
     ],
     "state": {
-      "a": "Số thứ nhất a (số nguyên từ −10 đến 10)",
-      "b": "Số thứ hai b (số nguyên từ −10 đến 10)",
-      "op": "Phép tính: \"add\" (a + b) hoặc \"sub\" (a − b)",
-      "showCounters": "true nếu hiện các thẻ số (+) và (−)",
-      "practice": "true nếu đang ở chế độ luyện tập",
-      "qa": "Số thứ nhất của câu hỏi luyện tập",
-      "qb": "Số thứ hai của câu hỏi luyện tập",
-      "qop": "Phép tính của câu hỏi luyện tập: 1 là cộng, −1 là trừ",
-      "answer": "Câu trả lời học sinh đang chọn (−20 đến 20)",
-      "status": "Trạng thái câu hỏi: \"\" (chưa kiểm tra), \"right\" (đã trả lời đúng), \"wrong\" (lần kiểm tra gần nhất sai)",
-      "solved": "Số câu hỏi luyện tập đã trả lời đúng"
+      "balloons": "Số bóng trên tàu (0–10), mỗi quả là +1",
+      "weights": "Số vật nặng trên tàu (0–10), mỗi vật là −1. Tàu ở số balloons − weights",
+      "act": "Kiểu thao tác của phép tính đang làm: none (chưa làm gì), balloon-on (thêm bóng, + số dương), weight-on (thêm vật nặng, + số âm), balloon-off (bỏ bóng, − số dương), weight-off (bỏ vật nặng, − số âm), zero (thêm cặp 0, + 0)",
+      "n": "Số đồ đã thêm hoặc bỏ trong phép tính đang làm (0–10). Số bắt đầu của phép tính được suy ngược từ vị trí tàu",
+      "home": "Số mà lượt này xuất phát (−10 đến 10)",
+      "spare": "Số cặp 0 có sẵn trên tàu lúc xuất phát",
+      "grab": "Mỗi lần kéo lấy mấy món (1–5)",
+      "mission": "Việc đang làm: quiz (đoán rồi làm thử), deeper (rương vàng ở số nhỏ hơn), opposite (hải âu ở số đối của −5), nobuoy (nổi lên khi hết bóng), twoways (từ 2 tới 6 bằng hai cách), none (chơi tự do)",
+      "qa": "Số thứ nhất của câu hỏi",
+      "qb": "Số thứ hai của câu hỏi",
+      "qop": "Phép tính của câu hỏi: 1 là cộng, −1 là trừ",
+      "answer": "Số mà học sinh cắm cờ đoán (−10 đến 10); chỉ có nghĩa khi status khác \"\" và khác \"seen\"",
+      "status": "Trạng thái câu hỏi: \"\" (chưa đoán), \"set\" (đã cắm cờ, chưa làm xong), \"right\" (đoán đúng), \"wrong\" (đoán sai), \"seen\" (đã làm xong mà không đoán trước)",
+      "solved": "Số câu đã đoán đúng",
+      "wayAdd": "Nhiệm vụ twoways: true khi đã làm 2 + 4",
+      "wayTake": "Nhiệm vụ twoways: true khi đã làm 2 − (−4)",
+      "won": "Danh sách nhiệm vụ đã hoàn thành",
+      "cases": "Danh sách kiểu phép tính đã gặp: same (cộng cùng dấu), mixed (cộng khác dấu), opposite (cộng hai số đối nhau), zero (cộng với 0), takePos (trừ số dương), takeNeg (trừ số âm)",
+      "showDist": "true nếu hiện khoảng cách tới 0 (và số đối khi chơi tự do)",
+      "captain": "Thuyền trưởng: otter (rái cá), cat (mèo), penguin (chim cánh cụt)",
+      "hull": "Màu tàu: yellow, mint, pink",
+      "sky": "Bầu trời: day, sunset, night"
     },
     "events": {
+      "put-on": {
+        "kind": "action",
+        "description": "Học sinh thêm bóng hoặc vật nặng lên tàu (phép cộng)",
+        "data": {
+          "thing": "1 bóng, −1 vật nặng",
+          "count": "Số món vừa thêm",
+          "height": "Số mà tàu sẽ tới"
+        }
+      },
+      "taken-off": {
+        "kind": "action",
+        "description": "Học sinh bỏ bóng hoặc vật nặng ra khỏi tàu (phép trừ)",
+        "data": {
+          "thing": "1 bóng, −1 vật nặng",
+          "count": "Số món vừa bỏ",
+          "height": "Số mà tàu sẽ tới"
+        }
+      },
+      "pair-added": {
+        "kind": "action",
+        "description": "Học sinh mang cặp 0 (1 bóng và 1 vật nặng) lên tàu, tàu đứng yên",
+        "data": {
+          "count": "Số cặp vừa thêm",
+          "height": "Số mà tàu đang ở"
+        }
+      },
+      "pair-removed": {
+        "kind": "action",
+        "description": "Học sinh gỡ cặp 0 ra khỏi tàu, tàu đứng yên",
+        "data": {
+          "count": "Số cặp vừa gỡ",
+          "height": "Số mà tàu đang ở"
+        }
+      },
+      "move-refused": {
+        "kind": "action",
+        "description": "Thao tác không làm được: không có gì để bỏ, hết móc treo, hoặc cầu tàu hết bóng",
+        "data": {
+          "move": "1 thêm bóng, 2 thêm vật nặng, 3 thêm cặp 0, 4 bỏ bóng, 5 bỏ vật nặng, 6 gỡ cặp 0",
+          "height": "Số mà tàu đang ở"
+        }
+      },
+      "start-moved": {
+        "kind": "action",
+        "description": "Khi chơi tự do, học sinh kéo thân tàu để chọn chỗ xuất phát",
+        "data": {
+          "height": "Số xuất phát mới"
+        }
+      },
+      "restarted": {
+        "kind": "action",
+        "description": "Học sinh đưa tàu về chỗ xuất phát của lượt này",
+        "data": {
+          "height": "Số xuất phát"
+        }
+      },
+      "guessed": {
+        "kind": "action",
+        "description": "Học sinh cắm cờ vào số mình đoán, trước khi làm xong",
+        "data": {
+          "answer": "Số đoán"
+        }
+      },
+      "new-question": {
+        "kind": "action",
+        "description": "Học sinh lấy một câu hỏi mới",
+        "data": {
+          "a": "Số thứ nhất",
+          "b": "Số thứ hai",
+          "operation": "1 là phép cộng, −1 là phép trừ"
+        }
+      },
+      "wrong-answer": {
+        "kind": "action",
+        "description": "Học sinh làm xong phép tính được hỏi và tàu không dừng ở chỗ cờ đoán",
+        "data": {
+          "a": "Số thứ nhất của câu hỏi",
+          "b": "Số thứ hai của câu hỏi",
+          "operation": "1 là phép cộng, −1 là phép trừ",
+          "answer": "Số đã đoán"
+        }
+      },
       "calculation": {
         "kind": "result",
-        "description": "Học sinh vừa chọn xong một phép tính mới và xem kết quả trên trục số",
+        "description": "Tàu vừa dừng lại sau một phép tính học sinh tự tay làm (mỗi phép tính báo một lần)",
         "data": {
           "a": "Số thứ nhất",
           "b": "Số thứ hai",
           "operation": "1 là phép cộng, −1 là phép trừ",
-          "result": "Kết quả của phép tính"
+          "result": "Kết quả, cũng là số mà tàu dừng"
+        }
+      },
+      "case-found": {
+        "kind": "goal",
+        "description": "Lần đầu gặp một kiểu phép tính (mỗi kiểu báo một lần)",
+        "data": {
+          "case": "1 cộng cùng dấu, 2 cộng khác dấu, 3 cộng hai số đối nhau, 4 cộng với 0, 5 trừ số dương, 6 trừ số âm",
+          "a": "Số thứ nhất",
+          "b": "Số thứ hai",
+          "result": "Kết quả"
         }
       },
       "answered-correctly": {
         "kind": "goal",
-        "description": "Học sinh trả lời đúng một câu hỏi luyện tập",
+        "description": "Học sinh đoán đúng trước rồi tự tay làm ra đúng kết quả đó (mỗi câu báo một lần)",
         "data": {
           "a": "Số thứ nhất của câu hỏi",
           "b": "Số thứ hai của câu hỏi",
           "operation": "1 là phép cộng, −1 là phép trừ",
           "result": "Kết quả đúng",
-          "solved": "Tổng số câu đã trả lời đúng"
+          "solved": "Tổng số câu đã đoán đúng"
         }
       },
-      "wrong-answer": {
-        "kind": "action",
-        "description": "Học sinh bấm Kiểm tra với câu trả lời sai",
+      "mission-done": {
+        "kind": "goal",
+        "description": "Học sinh hoàn thành một nhiệm vụ (mỗi nhiệm vụ báo một lần)",
         "data": {
-          "a": "Số thứ nhất của câu hỏi",
-          "b": "Số thứ hai của câu hỏi",
-          "operation": "1 là phép cộng, −1 là phép trừ",
-          "answer": "Câu trả lời sai đã chọn"
+          "mission": "1 rương vàng ở số nhỏ hơn, 2 hải âu ở số đối, 3 nổi lên khi hết bóng, 4 hai cách từ 2 tới 6"
         }
-      },
-      "new-question": {
-        "kind": "action",
-        "description": "Học sinh bấm Câu hỏi khác để nhận một câu hỏi luyện tập mới",
-        "data": {}
       }
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành chiếc tàu vừa lặn vừa bay cạnh vách đá, mặt nước là số 0: kéo bóng (+1), vật nặng (−1), cặp 0 lên tàu hoặc ra khỏi tàu; tàu nổi lên hay chìm xuống đúng số bậc; phép tính, tên kiểu phép tính và trục số nằm ngang như trong sách luôn khớp với hình. Cắm cờ đoán trước rồi tự tay làm thử; 4 nhiệm vụ; sưu tầm 6 kiểu phép tính; chọn thuyền trưởng, màu tàu, bầu trời. Bản cũ chỉ có hai thanh trượt và hai mũi tên trên trục số, quy tắc đổi dấu được viết sẵn thành chữ, không có gì để cầm nắm, không có bất ngờ."
     },
     "url": "/so-nguyen/1.0.0/index.html",
     "thumbnailUrl": "/so-nguyen/1.0.0/thumb.png"
@@ -11424,65 +11765,147 @@
     "grades": [
       6
     ],
-    "description": "Chọn một hỗn hợp (cát + nước, muối ăn + nước, dầu ăn + nước, bột sắt + bột lưu huỳnh, rượu + nước) và một phương pháp (lọc, cô cạn, chiết, dùng nam châm, chưng cất), xem quá trình diễn ra, phương pháp có tách được không và mỗi chất nằm lại ở đâu. Phần thử thách yêu cầu chọn đúng trình tự hai phương pháp để tách riêng cát và muối ăn khỏi hỗn hợp cát + muối ăn + nước.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Khoa học tự nhiên",
+      "grade": 6,
+      "topic": "Chất tinh khiết, hỗn hợp, dung dịch",
+      "content": "Tách chất ra khỏi hỗn hợp",
+      "requirements": [
+        "Trình bày được một số cách đơn giản để tách chất ra khỏi hỗn hợp và ứng dụng của các cách tách đó.",
+        "Sử dụng được một số dụng cụ, thiết bị cơ bản để tách chất ra khỏi hỗn hợp bằng cách lọc, cô cạn, chiết.",
+        "Chỉ ra được mối liên hệ giữa tính chất vật lí của một số chất thông thường với phương pháp tách chúng ra khỏi hỗn hợp và ứng dụng của các chất trong thực tiễn."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Yêu cầu chỉ nêu lọc, cô cạn, chiết; dùng nam châm và chưng cất là phần mở rộng, cần giáo viên xác nhận có dạy ở lớp 6 hay không."
+    },
+    "description": "Trại khoa học bên bờ biển. Cô Lam cần lấy lại từng chất trong 5 hỗn hợp: cát + nước, muối + nước, dầu + nước, sắt + lưu huỳnh, rượu + nước, và một thử thách cát + muối + nước chỉ được dùng 2 dụng cụ. Học sinh kéo dụng cụ (giấy lọc, đèn và bát sứ, phễu chiết, nam châm, bộ chưng cất) lên bàn, đoán trước, kéo cốc nghiêng đổ hỗn hợp vào, rồi tự tay làm: nhờ cô châm lửa, vặn khoá phễu và đóng đúng lúc, rà nam châm, tắt bếp khi nhiệt kế tăng nhanh. Chọn sai vẫn làm được và thấy kết quả thật: nước muối chảy thẳng qua giấy lọc, đun nước lẫn dầu thì dầu bắn ra ngoài. Kính lúp cho thấy các hạt, thanh khối lượng cho thấy tổng các phần (kể cả phần bay vào không khí) luôn bằng khối lượng lúc đầu. Đun sắt với lưu huỳnh và đun hở rượu bị cô Lam từ chối vì lí do an toàn. Mực chất lỏng trong các bình tính đúng theo thể tích. Rượu + nước tính theo số liệu cân bằng lỏng – hơi ở 1 atm nên phần thu được chỉ đậm hơn, không bao giờ nguyên chất. Quy ước: thời gian tua nhanh; giấy lọc và bình coi như không giữ lại nước; lượng dầu bắn ra (0,1 g cho mỗi gam nước sôi) và lượng dầu bị kéo theo khi chưng cất (0,06 g) là số minh hoạ; màu và số hạt trong kính lúp không theo tỉ lệ.",
     "learningGoals": [
-      "Trình bày được nguyên tắc của các phương pháp lọc, cô cạn, chiết, dùng nam châm và chưng cất.",
-      "Chọn được phương pháp tách phù hợp dựa trên sự khác nhau về tính chất của các chất trong hỗn hợp (tính tan, nhiệt độ sôi, khối lượng riêng, từ tính).",
-      "Nhận ra khối lượng mỗi chất được bảo toàn khi tách và biết phối hợp các phương pháp theo đúng trình tự."
+      "Nêu được mỗi cách tách (lọc, cô cạn, chiết, dùng nam châm, chưng cất) dựa vào sự khác nhau nào giữa các chất: kích thước hạt, tính tan, nhiệt độ sôi, khối lượng riêng, từ tính.",
+      "Chọn và dùng được dụng cụ phù hợp để lấy lại một chất từ hỗn hợp, giải thích được vì sao cách khác không được.",
+      "Giải thích được vì sao phải lọc trước rồi mới cô cạn khi tách cát và muối khỏi nước.",
+      "Nhận ra tổng khối lượng không đổi khi tách: nước cô cạn bay vào không khí, nước chưng cất thì thu lại được.",
+      "Nêu được chú ý an toàn: lửa và rượu do người lớn làm, không đun sắt với lưu huỳnh khi chỉ muốn tách chúng."
     ],
     "state": {
-      "mode": "Chế độ: explore (một hỗn hợp, một phương pháp) hoặc challenge (thử thách cát + muối ăn + nước)",
-      "mixture": "Hỗn hợp đang chọn: cat-nuoc, muoi-nuoc, dau-nuoc, sat-luuhuynh, ruou-nuoc",
-      "method": "Phương pháp đang chọn: loc, co-can, chiet, nam-cham, chung-cat",
-      "step1": "Thử thách: phương pháp ở bước 1",
-      "step2": "Thử thách: phương pháp ở bước 2, áp dụng cho phần còn là hỗn hợp sau bước 1",
-      "progress": "Tiến độ của quá trình tách: 0–1 cho một phương pháp, 0–2 cho hai bước của thử thách",
-      "started": "Đã bấm Tiến hành cho lựa chọn hiện tại hay chưa"
+      "mix": "Việc đang làm (hỗn hợp): cat-nuoc, muoi-nuoc, dau-nuoc, sat-luuhuynh, ruou-nuoc, cat-muoi-nuoc (thử thách)",
+      "tool": "Dụng cụ trên bàn: none, loc (giấy lọc), co-can (đèn và bát sứ), chiet (phễu chiết), nam-cham, chung-cat",
+      "step1": "Thử thách: dụng cụ đã dùng ở bước 1 khi đang làm bước 2; none = đang ở bước 1",
+      "guess": "Em đoán cách này có làm được việc không: none, yes, no. Khoá lại khi đã bắt đầu đổ",
+      "flame": "Đèn hoặc bếp đang bật (luôn tắt khi mở lại trạng thái đã lưu)",
+      "tap": "Khoá phễu chiết mở bao nhiêu phần trăm, 0–100 (luôn đóng khi mở lại trạng thái đã lưu)",
+      "temp": "Nhiệt độ của chất đang đun (°C)",
+      "settle": "Dầu và nước đã tách lớp tới đâu sau khi đổ: 0 = còn trộn lẫn, 1 = thành hai lớp",
+      "done": "Dụng cụ đã làm xong hết phần việc của nó",
+      "jar": "Khối lượng (g) từng chất còn trong cốc hỗn hợp, ví dụ {\"cat\": 20, \"nuoc\": 100}. Tên chất: nuoc, ethanol, dau, cat, muoi, sat, luuhuynh",
+      "work": "Khối lượng (g) từng chất đang ở trong dụng cụ (giấy lọc, bát, phễu, khay, bình cầu)",
+      "out": "Khối lượng (g) từng chất trong cốc hứng hoặc trên nam châm",
+      "aside": "Thử thách: khối lượng (g) chất đã tách riêng ở bước 1",
+      "spill": "Khối lượng (g) dầu văng ra bàn khi đun nước lẫn dầu",
+      "air": "Khối lượng (g) từng chất đã bay vào không khí",
+      "solved": "Danh sách các việc đã làm xong (theo mix)",
+      "focus": "Kính lúp soi vào đâu: auto, jar (cốc hỗn hợp), work (dụng cụ), out (cốc hứng hoặc nam châm)",
+      "sky": "Khung cảnh: chieu (hoàng hôn), trua (buổi trưa), dem (đêm trăng); chỉ để trang trí",
+      "gCat": "Lượng cát khi pha (10–30 g)",
+      "gMuoi": "Lượng muối khi pha (5–25 g)",
+      "gNuoc": "Lượng nước khi pha (80–120 g)",
+      "gDau": "Lượng dầu khi pha (20–60 g)",
+      "gSat": "Lượng bột sắt (5–20 g)",
+      "gLuuhuynh": "Lượng bột lưu huỳnh (5–20 g)",
+      "gRuou": "Lượng rượu trong 100 g hỗn hợp rượu + nước (35–60 g)"
     },
     "events": {
       "try-method": {
         "kind": "action",
-        "description": "Học sinh tiến hành một phương pháp với một hỗn hợp",
+        "description": "Học sinh bắt đầu đổ hỗn hợp vào dụng cụ (mỗi mẻ, mỗi bước báo một lần)",
         "data": {
-          "mixture": "Hỗn hợp (1 = cát + nước, 2 = muối ăn + nước, 3 = dầu ăn + nước, 4 = bột sắt + bột lưu huỳnh, 5 = rượu + nước)",
-          "method": "Phương pháp (1 = lọc, 2 = cô cạn, 3 = chiết, 4 = dùng nam châm, 5 = chưng cất)"
+          "mixture": "Hỗn hợp (1 = cát + nước, 2 = muối + nước, 3 = dầu + nước, 4 = sắt + lưu huỳnh, 5 = rượu + nước, 6 = thử thách cát + muối + nước)",
+          "method": "Cách làm (1 = lọc, 2 = cô cạn, 3 = chiết, 4 = dùng nam châm, 5 = chưng cất)",
+          "step": "Bước 1 hoặc 2 (chỉ thử thách có bước 2)",
+          "guess": "Dự đoán: 0 không đoán, 1 được, 2 không được"
+        }
+      },
+      "heat": {
+        "kind": "action",
+        "description": "Học sinh nhờ cô Lam bật hoặc tắt lửa, bếp",
+        "data": {
+          "on": "1 nếu lửa đang cháy sau thao tác này, 0 nếu tắt",
+          "refused": "0 không bị từ chối, 1 vì sắt và lưu huỳnh sẽ phản ứng, 2 vì hơi rượu dễ cháy, 3 vì không có chất lỏng nào để bay hơi"
+        }
+      },
+      "poured-back": {
+        "kind": "action",
+        "description": "Học sinh đổ cốc hứng trở lại dụng cụ để làm lại",
+        "data": {
+          "grams": "Khối lượng trong cốc hứng lúc bắt đầu đổ (g)"
+        }
+      },
+      "new-batch": {
+        "kind": "action",
+        "description": "Học sinh làm lại từ đầu với hỗn hợp mới",
+        "data": {
+          "mixture": "Hỗn hợp (1–6, như ở try-method)"
+        }
+      },
+      "tap-closed": {
+        "kind": "result",
+        "description": "Khoá phễu chiết vừa đóng khi đang tách dầu và nước",
+        "data": {
+          "waterLeft": "Nước còn lại trong phễu cùng với dầu (g)",
+          "oilThrough": "Dầu đã chảy sang cốc nước (g)",
+          "clean": "1 nếu mỗi bên lẫn không quá 3 g, 0 nếu đóng sớm hoặc muộn"
         }
       },
       "separation-done": {
         "kind": "result",
-        "description": "Một quá trình tách vừa kết thúc",
+        "description": "Dụng cụ đã làm xong phần việc của nó (hoặc bị từ chối vì an toàn)",
         "data": {
-          "mixture": "Hỗn hợp (1–5, như ở try-method)",
-          "method": "Phương pháp (1–5, như ở try-method)",
-          "success": "1 nếu thu được riêng ít nhất một chất, 0 nếu không tách được",
-          "recommended": "1 nếu đây là phương pháp phù hợp nhất cho hỗn hợp theo sách giáo khoa, 0 nếu không"
-        }
-      },
-      "try-sequence": {
-        "kind": "action",
-        "description": "Học sinh tiến hành một trình tự hai phương pháp trong thử thách",
-        "data": {
-          "step1": "Phương pháp ở bước 1 (1–5, như ở try-method)",
-          "step2": "Phương pháp ở bước 2 (1–5)"
+          "mixture": "Hỗn hợp (1–6, như ở try-method)",
+          "method": "Cách làm (1–5, như ở try-method)",
+          "step": "Bước 1 hoặc 2",
+          "success": "1 nếu đã lấy lại được đúng thứ cô Lam cần, 0 nếu chưa",
+          "toAir": "Khối lượng đã bay vào không khí (g)",
+          "total": "Tổng khối lượng ở mọi nơi (g), bằng khối lượng hỗn hợp lúc đầu"
         }
       },
       "sequence-done": {
         "kind": "result",
-        "description": "Trình tự hai bước của thử thách vừa chạy xong",
+        "description": "Thử thách: vừa dùng xong cả hai dụng cụ",
         "data": {
-          "step1": "Phương pháp ở bước 1 (1–5)",
-          "step2": "Phương pháp ở bước 2 (1–5)",
-          "success": "1 nếu cát và muối ăn đều được tách riêng, 0 nếu chưa"
+          "step1": "Cách làm ở bước 1 (1–5)",
+          "step2": "Cách làm ở bước 2 (1–5)",
+          "success": "1 nếu cát và muối đều được tách riêng, 0 nếu chưa"
+        }
+      },
+      "prediction-correct": {
+        "kind": "goal",
+        "description": "Học sinh đoán đúng trước khi đổ (mỗi cặp hỗn hợp và dụng cụ báo một lần)",
+        "data": {
+          "mixture": "Hỗn hợp (1–5)",
+          "method": "Cách làm (1–5)",
+          "success": "1 nếu cách đó làm được, 0 nếu đoán đúng là không được"
+        }
+      },
+      "job-done": {
+        "kind": "goal",
+        "description": "Học sinh lấy lại được thứ cô Lam cần từ một hỗn hợp hai chất (mỗi hỗn hợp báo một lần)",
+        "data": {
+          "mixture": "Hỗn hợp (1–5)",
+          "method": "Cách đã dùng (1–5)"
         }
       },
       "challenge-solved": {
         "kind": "goal",
-        "description": "Học sinh chọn đúng trình tự tách cát và muối ăn khỏi hỗn hợp cát + muối ăn + nước (lọc rồi cô cạn, hoặc lọc rồi chưng cất)",
+        "description": "Học sinh dùng đúng thứ tự hai dụng cụ để tách riêng cát và muối (lọc rồi cô cạn, hoặc lọc rồi chưng cất); báo một lần",
         "data": {
-          "step1": "Phương pháp ở bước 1 (1–5)",
-          "step2": "Phương pháp ở bước 2 (1–5)"
+          "step1": "Cách làm ở bước 1 (1–5)",
+          "step2": "Cách làm ở bước 2 (1–5)"
         }
       }
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành trại khoa học bên bờ biển: kéo dụng cụ lên bàn, kéo cốc nghiêng đổ hỗn hợp, nhờ cô châm lửa, vặn khoá phễu chiết và đóng đúng lúc, rà nam châm, tắt bếp chưng cất đúng lúc; kính lúp cho thấy các hạt; thanh khối lượng cho thấy không mất gì; đoán trước khi làm; 5 việc và 1 thử thách hai bước; tự pha lượng từng chất. Chọn sai vẫn làm được và cô Lam giải thích vì sao. Bản cũ chỉ có hai ô chọn, một nút Tiến hành và một hoạt hình tự chạy, học sinh không tự tay làm gì. Sửa hai chỗ sai khoa học: bản cũ cho rằng chưng cất rượu + nước thu được rượu nguyên chất, và nhiệt kế chỉ đúng 78,3 °C."
     },
     "url": "/tach-chat/1.0.0/index.html",
     "thumbnailUrl": "/tach-chat/1.0.0/thumb.png"
