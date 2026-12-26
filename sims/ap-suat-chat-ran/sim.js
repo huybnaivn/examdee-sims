@@ -478,8 +478,8 @@ mount({
     }
 
     // a result card under each side
-    const cardW = Math.min(250, view.w / 2 - 14);
-    const cardH = g.small ? 42 : 86;
+    const cardW = Math.min(250, g.xB - g.xA - 10); // always a gap between the two cards
+    const cardH = g.small ? 44 : 86;
     const cardY = Math.min(view.h - cardH - 6, g.ground + g.dentMax + 12);
     const cmp = compare(s);
     for (const slot of ["A", "B"]) {
@@ -504,19 +504,29 @@ mount({
       const hue = 140 - 140 * t; // green → red
       ctx.textAlign = "left";
       if (!g.small) {
-        ctx.fillStyle = "#6b7890"; ctx.font = `13px ${FONT}`;
-        ctx.fillText(`${OBJECTS[r.object]}  ·  F = ${fmtF(r.force)}  ·  S = ${fmtS(r.areaCm2)}`, x + 14, cardY + 19);
+        const info = `${OBJECTS[r.object]}  ·  F = ${fmtF(r.force)}  ·  S = ${fmtS(r.areaCm2)}`;
+        let infoSize = 13;
+        ctx.fillStyle = "#6b7890"; ctx.font = `${infoSize}px ${FONT}`;
+        while (ctx.measureText(info).width > cardW - 28 && infoSize > 10) ctx.font = `${--infoSize}px ${FONT}`;
+        ctx.fillText(info, x + 14, cardY + 21);
       }
       ctx.fillStyle = `hsl(${hue} 70% 36%)`;
       ctx.font = `700 ${g.small ? 16 : 24}px ${FONT}`;
-      const py = g.small ? cardY + 14 : cardY + 46;
+      const py = g.small ? cardY + 18 : cardY + 47;
       ctx.fillText(ready ? `p = ${fmtP(r.pressure)}` : "p = …", x + 14, py);
       if (deeper) {
-        ctx.textAlign = "right"; ctx.font = `600 ${g.small ? 11 : 13}px ${FONT}`; ctx.fillStyle = "#e5484d";
-        ctx.fillText("lún sâu hơn", x + cardW - 14, py);
+        // A tag on the card's top edge: beside the number there is no room for it when p is long (4,05 MPa).
+        const tag = s.ground === "concrete" ? "ép mạnh hơn" : "lún sâu hơn"; // nothing sinks into concrete
+        const tagH = g.small ? 15 : 20;
+        ctx.font = `600 ${g.small ? 10.5 : 12.5}px ${FONT}`;
+        const tagW = ctx.measureText(tag).width + (g.small ? 14 : 20);
+        const tagX = x + cardW - tagW - 12;
+        ctx.fillStyle = "#c9343a"; rr(ctx, tagX, cardY - tagH / 2, tagW, tagH, tagH / 2); ctx.fill();
+        ctx.fillStyle = "#fff"; ctx.textAlign = "center";
+        ctx.fillText(tag, tagX + tagW / 2, cardY + 0.5);
       }
       // pressure bar, logarithmic
-      const bx = x + 14, bw = cardW - 28, by = cardY + cardH - (g.small ? 12 : 16);
+      const bx = x + 14, bw = cardW - 28, by = cardY + cardH - (g.small ? 13 : 16);
       const bar = ctx.createLinearGradient(bx, 0, bx + bw, 0);
       bar.addColorStop(0, "#35b37e"); bar.addColorStop(0.5, "#f5c518"); bar.addColorStop(1, "#e5484d");
       ctx.fillStyle = "#e8edf5"; rr(ctx, bx, by, bw, 7, 3.5); ctx.fill();
@@ -553,6 +563,7 @@ mount({
     const bothDone = cmp && anim(s, "A").done && anim(s, "B").done;
     let line = "Kéo nhân vật trên kệ thả xuống đất";
     let color = "#1f2a44";
+    let line2 = ""; // narrow stage: the concrete remark does not fit on the headline
     if (bothDone) {
       const names = { A: OBJECTS[cmp.a.object], B: OBJECTS[cmp.b.object] };
       if (cmp.deeper === "equal") line = `${names.A} và ${names.B} ép lên mặt đất mạnh như nhau!`;
@@ -560,7 +571,10 @@ mount({
         const hi = cmp.deeper, lo = hi === "A" ? "B" : "A";
         line = `${names[hi]} ép lên mặt đất mạnh gấp ${fmt(cmp.ratio, cmp.ratio < 10 ? 1 : 0)} lần ${names[lo].toLowerCase()}`;
       }
-      if (s.ground === "concrete") line += " (bê tông cứng nên không lún)";
+      if (s.ground === "concrete") {
+        if (g.small) line2 = "Bê tông cứng nên không lún";
+        else line += " (bê tông cứng nên không lún)";
+      }
       color = "#b4232a";
     } else if (cmp || s.slotA !== "none" || s.slotB !== "none") line = cmp ? "…" : "Thả thêm một nhân vật vào bên còn trống để so sánh";
     ctx.textAlign = "center"; ctx.textBaseline = "middle";
@@ -569,9 +583,15 @@ mount({
     while (ctx.measureText(line).width > view.w - 20 && size > 10) ctx.font = `700 ${--size}px ${FONT}`;
     const hy = g.shelfH + g.headline / 2 + 2;
     ctx.lineWidth = 5; ctx.strokeStyle = "rgba(255,255,255,.85)"; ctx.lineJoin = "round";
-    ctx.strokeText(line, view.w / 2, hy);
+    const y1 = line2 ? hy - 6 : hy;
+    ctx.strokeText(line, view.w / 2, y1);
     ctx.fillStyle = color;
-    ctx.fillText(line, view.w / 2, hy);
+    ctx.fillText(line, view.w / 2, y1);
+    if (line2) {
+      ctx.font = `600 11px ${FONT}`;
+      ctx.strokeText(line2, view.w / 2, hy + 9);
+      ctx.fillText(line2, view.w / 2, hy + 9);
+    }
     const sub =
       s._verdict === "right" ? "✓ Em đoán đúng rồi!" :
       s._verdict === "wrong" ? "Chưa đúng. Hãy để ý diện tích tiếp xúc S, không chỉ là nặng hay nhẹ." :
