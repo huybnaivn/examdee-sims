@@ -2,51 +2,160 @@
   "slug": "dinh-ly-talet",
   "version": "1.0.0",
   "status": "needs-rework",
-  "title": "Định lí Ta-lét và tam giác đồng dạng",
+  "title": "Định lí Thalès (Ta-lét) và tam giác đồng dạng",
   "subject": "math",
   "grades": [
     8
   ],
-  "description": "Tam giác ABC có AB = 5 cm, AC = 7 cm, BC = 8 cm. Kéo điểm M trên cạnh AB; điểm N trên AC chạy theo sao cho MN luôn song song với BC, và hình vẽ cho thấy ba tỉ số AM/AB, AN/AC, MN/BC luôn bằng nhau (định lí Ta-lét và hệ quả), cùng AM/MB = AN/NC. Bật định lí đảo để kéo N tự do: MN song song với BC đúng khi AM/AB = AN/AC. Chế độ thứ hai vẽ tam giác A'B'C' đồng dạng với ABC theo tỉ số k: các cạnh tương ứng tỉ lệ k, các góc tương ứng bằng nhau, tỉ số chu vi bằng k và tỉ số diện tích bằng k².",
+  "description": "Đi cùng Thalès sang Ai Cập cổ đại và đo những thứ không chạm tới được. Sáu việc, việc nào cũng đoán trước rồi tự tay kéo để thử: kéo thước dây đo hai cái bóng để tìm chiều cao kim tự tháp, cây chà là, cột đá (chọn số nào thì cây sào cao đúng số đó dựng lên để so với đỉnh); trượt thanh MN song song với BC trên cánh buồm ở ba chỗ để tìm tỉ số luôn bằng nhau; tính tỉ số để biết thanh buồm có song song thật không rồi kiểm tra bằng thanh mẫu; ngắm cho ba điểm thẳng hàng để đo bề rộng sông có cá sấu mà không phải qua sông; chia thanh gỗ thành những phần bằng nhau nhờ các bước chân đều nhau trên một đường chéo tùy ý; vá cánh buồm lớn gấp 2, gấp 3 lần để thấy chu vi gấp k lần còn diện tích gấp k² lần.",
   "learningGoals": [
-    "Phát biểu và kiểm chứng định lí Ta-lét: nếu MN // BC thì AM/AB = AN/AC (và AM/MB = AN/NC).",
-    "Kiểm chứng hệ quả của định lí Ta-lét: MN/BC cũng bằng AM/AB.",
-    "Vận dụng định lí Ta-lét đảo: nếu AM/AB = AN/AC thì MN // BC; tỉ số khác nhau thì không song song.",
-    "Nhận biết hai tam giác đồng dạng: góc tương ứng bằng nhau, cạnh tương ứng tỉ lệ theo tỉ số đồng dạng k.",
-    "Biết tỉ số chu vi bằng k và tỉ số diện tích bằng k² của hai tam giác đồng dạng."
+    "Phát biểu và kiểm chứng định lí Thalès: MN // BC (M trên AB, N trên AC) thì AM/MB = AN/NC; hệ quả: AM/AB = AN/AC = MN/BC.",
+    "Phân biệt AM/MB với AM/AB: tỉ số MN/BC bằng AM/AB, không bằng AM/MB.",
+    "Dùng định lí Thalès đảo để kết luận hai đường thẳng có song song hay không; biết phải lấy các tỉ số tương ứng và M, N phải nằm trên hai cạnh.",
+    "Đo gián tiếp chiều cao và khoảng cách nhờ tam giác đồng dạng: hai cái bóng cùng lúc, hoặc ngắm thẳng hàng.",
+    "Hiểu rằng các cạnh tương ứng gấp nhau cùng một số lần, không phải hơn nhau cùng một số mét.",
+    "Chia một đoạn thẳng thành n phần bằng nhau bằng các đường thẳng song song cách đều.",
+    "Biết hai tam giác đồng dạng theo tỉ số k có chu vi gấp k lần và diện tích gấp k² lần."
   ],
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Toán",
+    "grade": 8,
+    "topic": "Định lí Thalès trong tam giác. Hình đồng dạng",
+    "content": "Định lí Thalès, định lí đảo, hệ quả và đường trung bình của tam giác; tam giác đồng dạng và ứng dụng đo gián tiếp",
+    "requirements": [
+      "Giải thích được định lí Thalès trong tam giác (định lí thuận và đảo).",
+      "Mô tả được định nghĩa và giải thích được tính chất đường trung bình của tam giác.",
+      "Tính được độ dài đoạn thẳng bằng cách sử dụng định lí Thalès.",
+      "Mô tả được định nghĩa hai tam giác đồng dạng và giải thích được các trường hợp đồng dạng của hai tam giác.",
+      "Giải quyết được một số vấn đề thực tiễn gắn với định lí Thalès và tam giác đồng dạng, ví dụ đo khoảng cách giữa hai vị trí mà giữa chúng có vật cản hoặc chỉ đến được một trong hai vị trí, tính chiều cao của vật."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc, chưa gắn số bài của bộ sách nào. Tính chất đường phân giác có trong chương trình lớp 8 nhưng sim này chưa có. Tỉ số chu vi và tỉ số diện tích của hai tam giác đồng dạng (việc 6) giữ lại từ bản cũ; cần kiểm tra xem có nằm trong yêu cầu bắt buộc hay chỉ là phần mở rộng. Chuyện Thalès đo kim tự tháp bằng bóng là giai thoại; các số đo trong sim đều tự đặt."
+  },
   "state": {
-    "mode": "Nội dung: \"talet\" (định lí Ta-lét) hoặc \"similar\" (tam giác đồng dạng)",
-    "t": "Tỉ số AM/AB, vị trí của M trên cạnh AB (0 là M ≡ A, 1 là M ≡ B; bước 0,05)",
-    "converse": "true khi bật định lí đảo: N di chuyển tự do trên AC; false: N luôn ở vị trí để MN // BC (AN/AC = AM/AB)",
-    "u": "Tỉ số AN/AC, vị trí của N trên cạnh AC (chỉ có tác dụng khi converse = true; bước 0,05)",
-    "k": "Tỉ số đồng dạng k của tam giác A'B'C' so với ABC (0,5 đến 2,5)"
+    "job": "Việc đang làm: \"pyramid\" đo chiều cao bằng bóng, \"sail\" thanh song song trên buồm, \"check\" xét song song, \"river\" đo bề rộng sông, \"split\" chia đều thanh gỗ, \"cloth\" buồm lớn gấp k lần",
+    "round": "Bài đang làm trong việc đó, đếm từ 0 (số bài: 4, 3, 4, 3, 3, 3)",
+    "pick": "Lựa chọn của học sinh, đếm từ 0; -1 là chưa chọn",
+    "won": "Mảng 6 số nguyên, mỗi việc một số: các bài đã đúng, mỗi bit một bài",
+    "seen": "Việc 1: các đoạn đã đo (1 bóng cọc, 2 bóng của vật, 4 cạnh đáy tháp). Việc 4: 1 nếu E, C, B đã thẳng hàng",
+    "sun": "Việc 1: độ dài bóng chia cho chiều cao của vật (0,25 đến 2). Chỉ đổi được sau khi giải xong bài",
+    "stick": "Việc 1: chỗ cắm cọc, 0 là đầu hai bóng trùng nhau, 1 là xa nhất",
+    "t": "Việc 2: tỉ số AM/AB (0,1 đến 0,9)",
+    "shape": "Việc 2: kiểu buồm, 0 là AB = 5, AC = 7, BC = 8; 1 là 8, 5, 7; 2 là 6, 6, 7 (m)",
+    "stops": "Việc 2: các giá trị AM/AB mà học sinh đã thả thanh để so hai tỉ số (nhiều nhất 3)",
+    "probe": "Việc 3: vị trí thanh mẫu song song với BC, tính bằng tỉ số từ A (1 là ở BC)",
+    "an": "Việc 3: độ dài AN (m); số âm nghĩa là N nằm phía trên đỉnh A",
+    "de": "Việc 4: khoảng cách DE từ bờ tới chỗ Thalès đứng ngắm (m)",
+    "ac": "Việc 4: khoảng cách AC từ điểm đối diện cây tới cọc (m); chỉ đổi được sau khi giải xong",
+    "n": "Việc 5: số bước chân, cũng là số phần (2 đến 7)",
+    "px": "Việc 5: vị trí dấu chân cuối theo chiều dọc thanh gỗ (thanh gỗ dài 10)",
+    "py": "Việc 5: khoảng cách từ dấu chân cuối tới thanh gỗ (cùng đơn vị với px)",
+    "bar": "Việc 5: vị trí thanh kẻ song song, tính theo số bước (n là ở B, 0 là ở A)",
+    "cut": "Việc 5: số vạch đã khắc trên gỗ",
+    "turned": "Việc 5: true nếu đã đổi hướng đường chéo sau khi khắc đủ vạch",
+    "laid": "Việc 6: các chỗ đã vá hoặc đã viền, mỗi bit một chỗ",
+    "cloth": "Vải buồm: \"indigo\", \"brick\", \"saffron\" hoặc \"linen\""
   },
   "events": {
-    "ratio-measured": {
-      "kind": "result",
-      "description": "Học sinh thả điểm M hoặc N (kéo trên hình hoặc thả thanh trượt); sim báo các tỉ số và MN có song song với BC hay không",
+    "round-started": {
+      "kind": "action",
+      "description": "Học sinh sang bài khác hoặc làm lại bài",
       "data": {
-        "ratio": "Tỉ số AM/AB (0 đến 1)",
-        "ratioN": "Tỉ số AN/AC (0 đến 1)",
-        "parallel": "1 nếu MN // BC, 0 nếu không (kể cả khi M hoặc N trùng một đỉnh)"
+        "job": "Việc (1 đến 6)",
+        "round": "Bài (đếm từ 1)"
       }
     },
-    "parallel-restored": {
-      "kind": "goal",
-      "description": "Ở chế độ định lí đảo, học sinh đưa MN trở lại song song với BC (AN/AC = AM/AB) sau khi đã làm lệch",
+    "guess-made": {
+      "kind": "action",
+      "description": "Học sinh chọn một câu trả lời",
       "data": {
-        "ratio": "Tỉ số chung AM/AB = AN/AC"
+        "job": "Việc (1 đến 6)",
+        "round": "Bài (đếm từ 1)",
+        "choice": "Lựa chọn thứ mấy (đếm từ 1)"
+      }
+    },
+    "piece-laid": {
+      "kind": "action",
+      "description": "Đặt thêm một tấm vải hoặc một sợi dây lên buồm lớn",
+      "data": {
+        "count": "Số tấm hoặc số sợi đã đặt"
+      }
+    },
+    "tape-read": {
+      "kind": "result",
+      "description": "Đo xong một đoạn: bóng, cạnh đáy (việc 1) hoặc DE khi đã ngắm thẳng hàng (việc 4)",
+      "data": {
+        "length": "Độ dài đo được (m)"
+      }
+    },
+    "ratio-measured": {
+      "kind": "result",
+      "description": "Học sinh thả thanh MN trên cánh buồm (việc 2)",
+      "data": {
+        "ratio": "Tỉ số AM/AB",
+        "ratioN": "Tỉ số AN/AC",
+        "parallel": "1 nếu MN // BC"
+      }
+    },
+    "answered": {
+      "kind": "result",
+      "description": "Câu trả lời đã được thử trong hình và có kết quả",
+      "data": {
+        "job": "Việc (1 đến 6)",
+        "round": "Bài (đếm từ 1)",
+        "correct": "1 nếu đúng, 0 nếu sai"
+      }
+    },
+    "plank-split": {
+      "kind": "result",
+      "description": "Đã khắc đủ vạch, thanh gỗ được chia thành các phần (việc 5)",
+      "data": {
+        "parts": "Số phần",
+        "partRatio": "Mỗi phần bằng bao nhiêu lần cả thanh"
       }
     },
     "similar-measured": {
       "kind": "result",
-      "description": "Học sinh thả thanh trượt tỉ số đồng dạng k; sim báo tỉ số chu vi và tỉ số diện tích",
+      "description": "Đã vá kín hoặc viền giáp vòng buồm lớn (việc 6)",
       "data": {
         "k": "Tỉ số đồng dạng",
-        "perimeterRatio": "Tỉ số chu vi A'B'C' / ABC (bằng k)",
-        "areaRatio": "Tỉ số diện tích A'B'C' / ABC (bằng k²)"
+        "perimeterRatio": "Tỉ số chu vi (bằng k)",
+        "areaRatio": "Tỉ số diện tích (bằng k²)"
+      }
+    },
+    "parallel-restored": {
+      "kind": "goal",
+      "description": "Học sinh kéo N về đúng chỗ, làm cho MN // BC (việc 3); mỗi lần làm bài báo một lần",
+      "data": {
+        "ratio": "Tỉ số chung AM/AB = AN/AC"
+      }
+    },
+    "equal-shadow": {
+      "kind": "goal",
+      "description": "Sau khi giải xong, học sinh kéo Mặt Trời tới lúc bóng cọc dài đúng bằng cọc (mẹo của Thalès)",
+      "data": {
+        "height": "Độ dài HB, lúc này bằng chiều cao của vật (m)"
+      }
+    },
+    "solved": {
+      "kind": "goal",
+      "description": "Làm đúng một bài (mỗi bài báo một lần)",
+      "data": {
+        "job": "Việc (1 đến 6)",
+        "round": "Bài (đếm từ 1)"
+      }
+    },
+    "job-done": {
+      "kind": "goal",
+      "description": "Đủ số bài đúng để xong một việc (cần 2, 2, 3, 2, 2, 2 bài)",
+      "data": {
+        "job": "Việc (1 đến 6)"
       }
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại toàn bộ thành chuyến đi Ai Cập của Thalès với sáu việc phải tự tay làm. Mỗi câu đoán được thử ngay trong cảnh: sào dựng lên cạnh tháp, dây căng qua sông, thanh mẫu trượt tới M, vải vá lên buồm. Các đáp án sai lấy từ lỗi hay gặp (quên nửa cạnh đáy tháp, cộng thay vì nhân, nhầm AM/MB với AM/AB, ghép nhầm cặp cạnh, tin vào mắt thay vì tỉ số) và có lời giải thích riêng. Giữ nguyên phần toán và kiểm thử đúng của bản cũ. Bản cũ chỉ có một tam giác với ba phân số in sẵn: không có việc để làm, không đoán trước, không cho thấy định lí dùng để đo cái gì."
   }
 }
