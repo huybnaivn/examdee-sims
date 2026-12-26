@@ -8,39 +8,148 @@
     10,
     11
   ],
-  "description": "Kéo quả nặng rồi thả để quan sát dao động. Thay đổi chiều dài dây, khối lượng, gia tốc trọng trường và lực cản để xem chu kỳ và năng lượng thay đổi thế nào.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Vật lí",
+    "grade": 11,
+    "topic": "Dao động",
+    "content": "Dao động điều hòa: con lắc đơn và chu kì dao động",
+    "requirements": [
+      "Thực hiện thí nghiệm đơn giản tạo ra được dao động và mô tả được một số ví dụ đơn giản về dao động tự do.",
+      "Dùng đồ thị li độ – thời gian có dạng hình sin (tạo ra bằng thí nghiệm hoặc hình vẽ cho trước), nêu được mô tả một số ví dụ đơn giản về dao động điều hòa, định nghĩa được biên độ, chu kì, tần số, tần số góc, độ lệch pha.",
+      "Dùng đồ thị, phân tích và thực hiện phép tính cần thiết để mô tả được sự chuyển hóa động năng và thế năng trong dao động điều hòa.",
+      "Liên hệ Vật lí 10: nêu được sai số hệ thống, sai số ngẫu nhiên và cách hạn chế khi đo các đại lượng vật lí; đo được gia tốc rơi tự do bằng dụng cụ thực hành."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Công thức T = 2π√(l/g) có trong sách Vật lí 11 nhưng cần đối chiếu mức độ yêu cầu. Ở lớp 10, sim phù hợp với phần đo đạc và sai số (việc 4, việc 6) và lực căng dây trong chuyển động tròn (việc 7). Chu kì phụ thuộc biên độ khi góc lớn (việc 2) và phép tính đồng hồ sai giây mỗi ngày (việc 5) là phần mở rộng. Giá trị g của các thiên thể ghi theo hiểu biết chung (Mặt Trăng 1,62; Sao Hỏa 3,71; Sao Kim 8,87; Trái Đất 9,8; Sao Mộc 24,79 m/s²), cần đối chiếu với bảng trong sách đang dùng."
+  },
+  "description": "Xưởng đồng hồ của bác Tắc Kè, có cửa sổ tròn nhìn ra phố cổ. Học sinh kéo quả nặng sang bên, thả tay và xem điều gì quyết định chu kì của con lắc đơn. Bảy việc, việc nào cũng đoán trước: (1) thả cùng lúc hai quả nặng gấp nhau 4 lần: cùng nhịp; (2) kéo quả B ra 20° rồi 60° trở lên: góc nhỏ gần như cùng nhịp, góc lớn trễ thấy rõ; (3) đổi dây cho con lắc B lắc chậm gấp đôi: dây phải dài gấp 4; (4) tự bấm đồng hồ bấm giây 1 dao động và 10 dao động, sim báo khi học sinh đếm nửa dao động thành một hoặc đếm thiếu, thừa; (5) vặn ốc nâng, hạ quả lắc để sửa đồng hồ chạy sai mỗi ngày; (6) đo chu kì ở nơi lạ, tính g = 4π²l/T² kèm sai số rồi nhận ra hành tinh; (7) kéo xa dần tới khi sợi chỉ đứt: dây căng nhất ở chỗ thấp nhất, không phải ở biên. Băng giấy tự ghi dao động của từng con lắc và đánh số mỗi dao động toàn phần. Xưởng tự do cho đổi chiều dài dây, khối lượng, góc thả, nơi đặt con lắc, lực cản không khí. Con lắc chạy theo phương trình đầy đủ θ'' = −(g/l)·sin θ, đúng thời gian thật; T = 2π√(l/g) chỉ là công thức cho góc nhỏ và được so sánh công khai với số đo. Dây và góc vẽ đúng tỉ lệ, quả nặng thì không; l đo từ chỗ treo tới tâm quả nặng. Khi bật lực cản, lực cản tỉ lệ với bình phương tốc độ, tính cho quả cầu đường kính 8 cm trong không khí ở Trái Đất nên chỉ bật được khi xưởng đặt ở Trái Đất; bỏ qua lực đẩy của không khí. Góc thả tối đa 80° vì quá 90° dây sẽ chùng.",
   "learningGoals": [
-    "Nhận ra chu kỳ phụ thuộc chiều dài dây và gia tốc trọng trường, không phụ thuộc khối lượng.",
-    "Kiểm chứng công thức T = 2π√(l/g) với góc lệch nhỏ.",
-    "Mô tả sự chuyển hóa giữa động năng và thế năng, và sự mất mát cơ năng khi có lực cản."
+    "Nêu được chu kì của con lắc đơn không phụ thuộc khối lượng quả nặng, và giải thích được bằng lời.",
+    "Vận dụng được T = 2π√(l/g): muốn chu kì gấp đôi thì dây phải dài gấp 4; nơi g nhỏ thì chu kì dài hơn.",
+    "Nhận ra công thức chỉ đúng với góc nhỏ; góc thả lớn thì chu kì thật dài hơn.",
+    "Đếm đúng dao động toàn phần (có đi có về) và đo chu kì bằng cách bấm giờ nhiều dao động rồi chia để giảm sai số.",
+    "Xác định được gia tốc trọng trường từ chiều dài dây và chu kì, có kèm sai số.",
+    "Chỉ ra được vị trí cân bằng là nơi quả nặng nhanh nhất và dây căng nhất, còn ở biên thì cao nhất và dây căng ít nhất."
   ],
   "state": {
-    "length": "Chiều dài dây (m)",
-    "mass": "Khối lượng quả nặng (kg)",
-    "gravity": "Gia tốc trọng trường (m/s²)",
-    "damping": "Hệ số cản (1/s)",
-    "angle": "Góc lệch hiện tại (rad, dương về bên phải)",
-    "omega": "Tốc độ góc (rad/s)",
-    "time": "Thời gian từ lúc thả (s)",
-    "measuredPeriod": "Chu kỳ đo được (s), 0 nếu chưa đủ một dao động"
+    "job": "Việc đang làm: mass (1, nặng gấp bốn), amp (2, kéo ra xa hơn), length (3, lắc chậm gấp đôi), timing (4, ngón tay bấm giờ), clock (5, đồng hồ chạy sai), planet (6, hành tinh nào), thread (7, sợi chỉ sắp đứt), free (xưởng tự do)",
+    "guess": "Dự đoán của học sinh cho việc đang làm: none, hoặc a, b, c theo thứ tự ba câu trả lời. Câu đúng: việc 1 c, việc 2 c, việc 3 c, việc 4 b, việc 5 a nếu đồng hồ chạy chậm và b nếu chạy nhanh, việc 6 a nếu g nhỏ hơn hẳn Trái Đất, b nếu gần bằng, c nếu lớn hơn hẳn, việc 7 b",
+    "lenA": "Chiều dài dây con lắc A, hoặc của con lắc duy nhất (m), từ chỗ treo tới tâm quả nặng",
+    "lenB": "Chiều dài dây con lắc B (m)",
+    "massA": "Khối lượng quả nặng A (kg): 0,05; 0,1; 0,2; 0,4 hoặc 0,8",
+    "massB": "Khối lượng quả nặng B (kg)",
+    "angleA": "Góc thả của A so với phương thẳng đứng (độ, 5–80)",
+    "angleB": "Góc thả của B (độ); ở việc 1 và 3 hai quả luôn thả cùng góc angleA",
+    "side": "Phía kéo quả nặng: 1 = bên phải, −1 = bên trái",
+    "world": "Nơi đặt xưởng khi tự do: moon, mars, venus, earth, jupiter",
+    "two": "Xưởng tự do: true khi treo hai con lắc để so",
+    "air": "true khi có lực cản của không khí (chỉ ở Trái Đất)",
+    "energy": "true khi hiện thanh động năng, thế năng, cơ năng",
+    "count": "Số dao động toàn phần mỗi lần bấm giờ: 1 hoặc 10",
+    "time1": "Số đo hợp lệ gần nhất khi bấm 1 dao động (s), 0 nếu chưa có",
+    "time10": "Số đo hợp lệ gần nhất khi bấm 10 dao động (s), 0 nếu chưa có",
+    "nut": "Việc 5: quả lắc được nâng lên bao nhiêu (mm, −6 đến 6; số âm là hạ xuống)",
+    "clockNo": "Việc 5: đồng hồ thứ mấy (1–4), lúc mang tới sai lần lượt −120, +90, −45, +200 giây mỗi ngày",
+    "planetNo": "Việc 6: nơi lạ thứ mấy (1–4), lần lượt là Sao Hỏa, Sao Kim, Mặt Trăng, Sao Mộc; học sinh không thấy tên trước khi trả lời đúng",
+    "planetSolved": "Việc 6: true khi đã nhận ra nơi lạ hiện tại",
+    "running": "true khi quả nặng đang lắc; mở lại trạng thái đã lưu thì quả nặng luôn chờ ở góc thả"
   },
   "events": {
     "release": {
       "kind": "action",
-      "description": "Học sinh kéo quả nặng và thả",
+      "description": "Học sinh kéo quả nặng và thả (hoặc bấm Thả ra)",
       "data": {
-        "angle": "Góc thả (rad, dương về bên phải)"
+        "angle": "Góc thả của A (rad, dương về bên phải)",
+        "angleB": "Góc thả của B (rad), 0 nếu chỉ có một con lắc",
+        "length": "Chiều dài dây A (m)",
+        "lengthB": "Chiều dài dây B (m), 0 nếu không có B",
+        "mass": "Khối lượng quả A (kg)",
+        "massB": "Khối lượng quả B (kg), 0 nếu không có B",
+        "gravity": "Gia tốc trọng trường (m/s²)"
+      }
+    },
+    "clock-changed": {
+      "kind": "action",
+      "description": "Học sinh lấy một đồng hồ khác để sửa",
+      "data": {
+        "clock": "Đồng hồ thứ mấy (1–4)"
+      }
+    },
+    "planet-changed": {
+      "kind": "action",
+      "description": "Học sinh cho xưởng bay tới nơi khác",
+      "data": {
+        "planet": "Nơi lạ thứ mấy (1–4)"
       }
     },
     "period-measured": {
       "kind": "result",
-      "description": "Con lắc vừa hoàn thành một dao động và đo được chu kỳ",
+      "description": "Con lắc đã lắc đủ số dao động để so sánh (mỗi lần thả báo một lần)",
       "data": {
-        "period": "Chu kỳ đo được (s)",
-        "theory": "Chu kỳ lý thuyết góc nhỏ 2π√(l/g) (s)",
-        "length": "Chiều dài dây (m)",
-        "gravity": "Gia tốc trọng trường (m/s²)"
+        "period": "Chu kì trung bình đo được của A (s)",
+        "theory": "Chu kì của A theo công thức góc nhỏ 2π√(l/g) (s)",
+        "length": "Chiều dài dây A (m)",
+        "gravity": "Gia tốc trọng trường (m/s²)",
+        "periodB": "Chu kì trung bình của B (s), 0 nếu không có B",
+        "theoryB": "Chu kì của B theo công thức (s), 0 nếu không có B",
+        "lengthB": "Chiều dài dây B (m), 0 nếu không có B"
+      }
+    },
+    "stopwatch": {
+      "kind": "result",
+      "description": "Học sinh vừa bấm dừng đồng hồ bấm giây",
+      "data": {
+        "time": "Thời gian bấm được (s)",
+        "asked": "Số dao động định đo (1 hoặc 10)",
+        "swings": "Số dao động toàn phần thật sự đã qua, làm tròn tới nửa dao động; khác asked nghĩa là đếm sai",
+        "period": "time chia cho asked (s)"
+      }
+    },
+    "clock-tested": {
+      "kind": "result",
+      "description": "Đồng hồ vừa chạy thử một ngày đêm",
+      "data": {
+        "raised": "Quả lắc được nâng (mm, âm là hạ)",
+        "error": "Sai lệch sau 24 giờ (s, dương là nhanh)"
+      }
+    },
+    "planet-answered": {
+      "kind": "result",
+      "description": "Học sinh trả lời nơi lạ là đâu",
+      "data": {
+        "answer": "1 Mặt Trăng, 2 Sao Hỏa, 3 Sao Kim, 4 Trái Đất, 5 Sao Mộc",
+        "measured": "g học sinh đo được (m/s²)",
+        "correct": "1 đúng, 0 sai"
+      }
+    },
+    "thread-broken": {
+      "kind": "result",
+      "description": "Sợi chỉ vừa đứt",
+      "data": {
+        "releaseAngle": "Góc thả (rad)",
+        "angle": "Góc lệch lúc đứt (rad)",
+        "tension": "Lực căng lúc đứt (N)",
+        "speed": "Tốc độ quả nặng lúc đứt (m/s)"
+      }
+    },
+    "prediction-correct": {
+      "kind": "goal",
+      "description": "Kết quả cho thấy học sinh đã đoán đúng (mỗi câu đoán báo một lần)",
+      "data": {
+        "mission": "Việc thứ mấy (1–7)"
+      }
+    },
+    "mission-done": {
+      "kind": "goal",
+      "description": "Học sinh hoàn thành một việc (mỗi việc báo một lần)",
+      "data": {
+        "mission": "1 so hai quả nặng khác khối lượng, 2 so góc nhỏ và góc từ 60°, 3 cho B lắc chậm gấp đôi, 4 đo bằng 1 và 10 dao động, 5 sửa đồng hồ còn sai không quá 10 s mỗi ngày, 6 nhận ra nơi lạ, 7 làm đứt sợi chỉ"
       }
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành xưởng đồng hồ của bác Tắc Kè: kéo quả nặng và thả bằng tay, hai con lắc thả cùng lúc để so, băng giấy tự ghi và đánh số từng dao động toàn phần, thước có con trượt đổi chiều dài dây, bấm giờ bằng chính ngón tay của em (sim nhận ra đếm nửa dao động, đếm thiếu, đếm thừa), vặn ốc trong kính lúp để sửa đồng hồ, cửa sổ mở ra khi nhận đúng hành tinh, kéo cho sợi chỉ đứt để thấy dây căng nhất ở đâu; 7 việc đều đoán trước, có xưởng tự do để tùy chỉnh. Mô hình đo chu kì bằng nội suy và so với giá trị chính xác. Bản cũ chỉ có một con lắc với các thanh trượt, hiện sẵn chu kì lý thuyết ngay từ đầu, không có câu hỏi, không đoán trước, không so sánh, lực cản không phụ thuộc khối lượng."
   }
 }
