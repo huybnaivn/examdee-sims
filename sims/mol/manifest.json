@@ -8,30 +8,216 @@
     8,
     10
   ],
-  "description": "Chọn một chất và nhập một trong bốn đại lượng: khối lượng, lượng chất (mol), số hạt hoặc thể tích khí ở điều kiện chuẩn (chỉ với chất khí). Các đại lượng còn lại được tính theo chuỗi m ⇄ n ⇄ N và n ⇄ V, kèm phép tính từng bước và hình minh họa số hạt theo tỉ lệ thu nhỏ.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Khoa học tự nhiên",
+    "grade": 8,
+    "topic": "Phản ứng hóa học",
+    "content": "Mol và tỉ khối của chất khí",
+    "requirements": [
+      "Nêu được khái niệm về mol (nguyên tử, phân tử).",
+      "Tính được khối lượng mol (M); chuyển đổi được giữa số mol (n) và khối lượng (m).",
+      "Nêu được khái niệm tỉ khối, viết được công thức tính tỉ khối của chất khí; so sánh được chất khí này nặng hay nhẹ hơn chất khí khác dựa vào công thức tính tỉ khối.",
+      "Nêu được khái niệm thể tích mol của chất khí ở áp suất 1 bar và 25 °C; sử dụng được công thức V(L) = 24,79 · n để chuyển đổi giữa số mol và thể tích chất khí ở điều kiện chuẩn: áp suất 1 bar ở 25 °C."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Phần lớp 10 (dùng lại mol khi tính toán, viết số rất lớn bằng lũy thừa của 10) cũng cần giáo viên xác nhận. Số hạt cát và số người là ước tính thô; khối lượng mỗi hạt giống là số trung bình. Việc nhận khí trong bình bằng cách cân là phần vận dụng."
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành Ghe Mol ở chợ nổi buổi sớm, bà chủ ghe là rái cá. Mục đích rõ ràng: đếm bằng cách cân. Bảy việc, việc nào cũng đoán trước rồi tự tay làm: cân 10 hạt sen để giao đúng 1000 hạt; kéo phao đoán số phân tử trong một ngụm nước rồi đổ bớt mười lần liên tiếp; đặt bốn gói 1 mol lên cân; đóng hộp 1 mol cho hai chất cùng khối lượng rồi làm cho số nguyên tử bằng nhau; bơm ba quả bóng 1 mol, cắt dây và thử đổ nước lỏng vào; cân bình cứng để biết khí lạ là gì; soạn đơn cho khách hoặc cân tự do. Đổi được loại hạt, cặp chất, chất khí, bình, lọ và đơn. Bản cũ chỉ có bốn thanh trượt m, n, N, V và một hình chấm: không có việc để làm, không có lý do vì sao cần mol, kết quả hiện sẵn nên không có gì để đoán hay tìm ra."
+  },
+  "description": "Trên Ghe Mol ở chợ nổi, học sinh giúp bà chủ rái cá đếm bằng cách cân, qua bảy việc, mỗi việc đoán trước rồi mới làm. (1) Hạt sen: cân 10 hạt để giao đúng 1000 hạt. (2) Ngụm nước: kéo phao trên dây lũy thừa của 10 để đoán số phân tử trong 18 g nước, rồi giữ lại 1/10 nhiều lần mới xuống ngang số hạt cát của mọi bãi biển. (3) Cùng mol: bốn gói 1 mol cân ra bốn khối lượng khác nhau mà số hạt bằng nhau. (4) Cùng gam: hai chất cùng khối lượng nhưng khác số nguyên tử; đóng hộp 1 mol rồi thêm thanh kim loại cho số nguyên tử bằng nhau. (5) Bóng bay: 1 mol khí nào cũng chiếm 24,79 L ở 25 °C, 1 bar; cắt dây để thấy khí nhẹ hơn không khí bay lên; 1 mol nước lỏng chỉ khoảng 18 mL. (6) Bình lạ: cân bình cứng lúc hút hết khí và lúc có khí để tìm M rồi dán nhãn. (7) Soạn đơn: rót đúng số gam cho đơn tính theo mol, theo số hạt hoặc theo thể tích, hoặc cân tự do.",
   "learningGoals": [
-    "Tính khối lượng mol M từ công thức hóa học (kể cả nhóm nguyên tử trong ngoặc) và khối lượng nguyên tử.",
-    "Chuyển đổi giữa khối lượng, lượng chất và số hạt: m = n·M, N = n·N_A với N_A = 6,022·10²³ mol⁻¹.",
-    "Tính thể tích chất khí ở điều kiện chuẩn (25 °C, 1 bar): V = n·24,79 L, và nhận ra công thức này chỉ dùng cho chất khí."
+    "Giải thích được vì sao cần mol: hạt quá nhiều và quá nhỏ để đếm nên phải đếm bằng cách cân; 1 mol là 6,022·10²³ hạt.",
+    "Nhận ra 1 mol của các chất khác nhau có cùng số hạt nhưng khác khối lượng, và cùng khối lượng không có nghĩa là cùng số hạt.",
+    "Tính khối lượng mol từ công thức hóa học, chuyển đổi được giữa khối lượng, số mol và số hạt: n = m/M, N = n·N_A.",
+    "Dùng V = 24,79·n cho chất khí ở 25 °C, 1 bar và giải thích được vì sao không dùng cho nước lỏng.",
+    "So sánh một khí nặng hay nhẹ hơn không khí bằng tỉ khối d = M/29."
   ],
   "state": {
-    "substance": "Công thức của chất đang chọn: H2O, CO2, NaCl, O2, Fe, C12H22O11, N2, H2, CH4 hoặc Ca(OH)2",
-    "given": "Đại lượng học sinh nhập: \"mass\", \"mol\", \"particles\" hoặc \"volume\"",
-    "mass": "Khối lượng m (g); là đầu vào khi given = mass",
-    "mol": "Lượng chất n (mol); là đầu vào khi given = mol",
-    "particles": "Số hạt N, tính theo đơn vị 10²³ hạt; là đầu vào khi given = particles",
-    "volume": "Thể tích khí ở điều kiện chuẩn V (L); là đầu vào khi given = volume, chỉ hợp lệ với chất khí"
+    "job": "Việc đang làm: seeds, gulp, mole, mass, balloon, flask hoặc shop",
+    "g1": "Câu đoán 1 của việc đang làm (none nếu chưa đoán); giá trị tùy việc",
+    "g2": "Câu đoán 2 (việc mole và balloon); none nếu chưa đoán",
+    "g3": "Câu đoán 3 (việc balloon): none, gas hoặc small",
+    "done": "Các việc đã xong, chuỗi chữ số tăng dần, ví dụ \"135\"",
+    "seed": "Việc 1: loại hạt: sen, gao (gạo) hoặc lac (lạc)",
+    "count": "Việc 1: số hạt trên cân (0–2000)",
+    "pure": "Việc 1: true khi trên cân chỉ có các gáo 10 hạt đã đếm",
+    "sample": "Việc 1: số hạt đã đếm và cân thử",
+    "sent": "Việc 1: số hạt ở lần giao gần nhất, 0 nếu chưa giao",
+    "buoy": "Việc 2: số mũ của 10 mà phao đang chỉ (0–27)",
+    "anchored": "Việc 2: đã thả neo chưa",
+    "tenths": "Việc 2: số lần đã giữ lại 1/10 (0–23)",
+    "opened": "Việc 3: các gói đã cân, chuỗi chữ số 0–3 (Al, Fe, H₂O, đường)",
+    "pair": "Việc 4: cặp chất số mấy (1–3)",
+    "boxedA": "Việc 4: đã đóng hộp đĩa trái chưa",
+    "boxedB": "Việc 4: đã đóng hộp đĩa phải chưa",
+    "bars": "Việc 4: số thanh kim loại thêm vào đĩa trái (0–5)",
+    "checked": "Việc 4: số thanh ở lần chốt gần nhất, −1 nếu chưa chốt",
+    "light": "Việc 5: khí trong quả bóng 1 (H2, He hoặc CH4)",
+    "heavy": "Việc 5: khí trong quả bóng 3 (CO2 hoặc Ar)",
+    "strokes": "Việc 5: số nhát đã bơm (0–4), đủ 4 nhát là 1 mol",
+    "cut": "Việc 5: đã cắt dây chưa",
+    "water": "Việc 5: đã đổ nước lỏng vào bóng chưa",
+    "flask": "Việc 6: bình số mấy (1–5)",
+    "sawEmpty": "Việc 6: đã cân bình hút hết khí chưa",
+    "sawFull": "Việc 6: đã cân bình có khí lạ chưa",
+    "label": "Việc 6: nhãn đang dán: none, H2, CH4, N2, O2 hoặc CO2",
+    "order": "Việc 7: đơn số mấy (1–7), 0 là cân tự do",
+    "jar": "Việc 7: lọ đang rót: Fe, Al, NaCl, C12H22O11 hoặc H2O",
+    "grams": "Việc 7: khối lượng trên cân (g, 0–200)",
+    "given": "Việc 7: khối lượng ở lần giao gần nhất (g), 0 nếu chưa giao"
   },
   "events": {
-    "converted": {
-      "kind": "result",
-      "description": "Học sinh chốt một giá trị (thả thanh trượt hoặc đổi chất) và sim tính xong các đại lượng còn lại. Không gửi khi chuyển đổi bị từ chối (nhập thể tích cho chất không phải chất khí).",
+    "guessed": {
+      "kind": "action",
+      "description": "Học sinh chọn một câu trả lời đoán trước (trong bong bóng lời thoại hoặc trên bảng điều khiển).",
       "data": {
-        "substance": "Số thứ tự của chất trong danh sách (0–9, theo thứ tự trong state.substance)",
-        "mass": "Khối lượng m (g)",
-        "mol": "Lượng chất n (mol)",
-        "particles": "Số hạt N (hạt, số thực, không chia 10²³)",
-        "volume": "Thể tích khí ở điều kiện chuẩn V (L); chỉ có khi chất là chất khí"
+        "job": "Số thứ tự việc (1–7)",
+        "question": "Câu đoán thứ mấy của việc đó (1–3)",
+        "choice": "Số thứ tự lựa chọn, tính từ 1"
+      }
+    },
+    "poured": {
+      "kind": "action",
+      "description": "Đổ thêm, bớt ra hoặc đổ hết hạt hay hóa chất trên cân (gửi một lần khi thả tay).",
+      "data": {
+        "job": "1 = Hạt sen, 7 = Soạn đơn",
+        "mass": "Khối lượng trên cân sau khi đổ (g)"
+      }
+    },
+    "divided": {
+      "kind": "action",
+      "description": "Đổ bớt nước, chỉ giữ lại 1/10.",
+      "data": {
+        "times": "Đã chia mười mấy lần",
+        "particles": "Số phân tử nước còn lại"
+      }
+    },
+    "refilled": {
+      "kind": "action",
+      "description": "Rót đầy lại ngụm nước 18 g.",
+      "data": {}
+    },
+    "bars-changed": {
+      "kind": "action",
+      "description": "Đặt thêm hoặc bớt một thanh kim loại ở đĩa trái.",
+      "data": {
+        "mass": "Khối lượng kim loại đĩa trái (g)"
+      }
+    },
+    "pumped": {
+      "kind": "action",
+      "description": "Bơm một nhát vào cả ba quả bóng.",
+      "data": {
+        "mol": "Lượng khí trong mỗi quả (mol)"
+      }
+    },
+    "strings-cut": {
+      "kind": "action",
+      "description": "Cắt dây ba quả bóng.",
+      "data": {}
+    },
+    "water-poured": {
+      "kind": "action",
+      "description": "Đổ 1 mol nước lỏng vào bóng rỗng.",
+      "data": {
+        "mass": "Khối lượng nước (g)",
+        "volume": "Thể tích nước lỏng (mL)"
+      }
+    },
+    "seeds-sent": {
+      "kind": "result",
+      "description": "Giao hạt cho khách và khách đếm lại.",
+      "data": {
+        "count": "Số hạt đã giao",
+        "error": "Lệch so với 1000 hạt (âm là thiếu)",
+        "correct": "1 nếu lệch không quá 10 hạt, ngược lại 0"
+      }
+    },
+    "anchored": {
+      "kind": "result",
+      "description": "Thả neo phao ở số phân tử em đoán, sau đó số thật hiện ra.",
+      "data": {
+        "guess": "Số mũ em đoán (lũy thừa của 10)",
+        "actual": "Số mũ thật, lg(6,022·10²³) ≈ 23,78"
+      }
+    },
+    "weighed": {
+      "kind": "result",
+      "description": "Đặt một món lên cân và đọc số.",
+      "data": {
+        "job": "3 = Cùng mol, 6 = Bình lạ",
+        "item": "Việc 3: gói số mấy (1 nhôm, 2 sắt, 3 nước, 4 đường). Việc 6: 1 bình hút hết khí, 2 bình có khí",
+        "mass": "Số cân chỉ (g)"
+      }
+    },
+    "boxed": {
+      "kind": "result",
+      "description": "Đóng chất trên một đĩa cân vào các hộp 1 mol và đếm được số mol.",
+      "data": {
+        "side": "1 = đĩa trái, 2 = đĩa phải",
+        "mass": "Khối lượng chất (g)",
+        "mol": "Số mol đếm được"
+      }
+    },
+    "matched": {
+      "kind": "result",
+      "description": "Chốt rằng hai đĩa đã có số nguyên tử bằng nhau.",
+      "data": {
+        "molA": "Số mol đĩa trái",
+        "molB": "Số mol đĩa phải",
+        "correct": "1 nếu bằng nhau, ngược lại 0"
+      }
+    },
+    "balloons-full": {
+      "kind": "result",
+      "description": "Mỗi quả bóng đã đủ 1 mol khí.",
+      "data": {
+        "mol": "1",
+        "volume": "Thể tích mỗi quả ở 25 °C, 1 bar (L)"
+      }
+    },
+    "labelled": {
+      "kind": "result",
+      "description": "Dán nhãn khí lên bình lạ.",
+      "data": {
+        "answer": "Nhãn em dán: 1 H₂, 2 CH₄, 3 N₂, 4 O₂, 5 CO₂",
+        "gas": "Khí thật, cùng cách đánh số",
+        "correct": "1 nếu đúng, ngược lại 0"
+      }
+    },
+    "delivered": {
+      "kind": "result",
+      "description": "Giao hàng cho khách.",
+      "data": {
+        "order": "Đơn số mấy (1–7)",
+        "mass": "Khối lượng đã cân (g)",
+        "mol": "Số mol tương ứng với chất trong lọ",
+        "correct": "1 nếu đúng chất và lệch không quá 2%, ngược lại 0"
+      }
+    },
+    "prediction-correct": {
+      "kind": "goal",
+      "description": "Câu đoán trước được cân, bóng hoặc phép đếm xác nhận là đúng.",
+      "data": {
+        "job": "Số thứ tự việc (1–7)",
+        "question": "Câu đoán thứ mấy"
+      }
+    },
+    "job-done": {
+      "kind": "goal",
+      "description": "Lần đầu hoàn thành một việc từ 1 đến 6.",
+      "data": {
+        "job": "Số thứ tự việc (1–6)"
+      }
+    },
+    "order-filled": {
+      "kind": "goal",
+      "description": "Soạn đúng một đơn hàng trong việc 7.",
+      "data": {
+        "order": "Đơn số mấy (1–7)"
       }
     }
   }
