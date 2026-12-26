@@ -8,30 +8,169 @@
     8,
     11
   ],
-  "description": "Chọn một dung dịch quen thuộc trong đời sống, thêm nước để pha loãng hoặc thêm dung dịch, rồi quan sát pH trên thang màu 0–14, nồng độ [H₃O⁺], [OH⁻] và môi trường acid, trung tính hay base. Mô hình coi chất tan như acid mạnh hoặc base mạnh ở 25 °C, nên pha loãng 10 lần làm pH thay đổi đúng 1 đơn vị cho đến khi tiến gần 7; acid yếu và dung dịch đệm ngoài thực tế thay đổi ít hơn.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Khoa học tự nhiên",
+    "grade": 8,
+    "topic": "Acid – Base – pH – Oxide – Muối",
+    "content": "Thang pH",
+    "requirements": [
+      "Nêu được thang pH, sử dụng pH để đánh giá độ acid – base của dung dịch.",
+      "Tiến hành được một số thí nghiệm đo pH (bằng giấy chỉ thị) một số loại thực phẩm (đồ uống, hoa quả,...).",
+      "Liên hệ được pH trong dạ dày, trong máu, trong nước mưa, đất.",
+      "Liên hệ Hóa học 11 (Cân bằng hóa học): nêu được khái niệm và ý nghĩa của pH trong thực tiễn; viết được biểu thức tính pH = −lg[H⁺] và biết cách sử dụng các chất chỉ thị như giấy chỉ thị màu, quỳ tím, phenolphthalein để xác định môi trường acid, base, trung tính."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. pH dạ dày và máu chưa có trong mô phỏng. Ở lớp 8 chỉ dùng lời và số chấm H⁺; công thức pH = −lg[H⁺], tích số ion của nước và hằng số Ka thuộc lớp 11, chỉ hiện khi bật phần nâng cao. Có sách viết [H₃O⁺] thay cho [H⁺]."
+  },
+  "description": "Thám tử Bắp Cải Tím giúp cả làng sáu vụ về pH, mỗi vụ đoán trước rồi mới làm. (1) Kệ bếp: xếp 8 lọ vào khay acid, trung tính, base, rồi nhỏ nước bắp cải tím, giấy pH, quỳ tím, phenolphthalein hoặc nhúng máy đo để kiểm tra. (2) Pha loãng 10 lần: mỗi cốc treo ở độ cao bằng pH của nó, HCl đi 1 nấc còn giấm chỉ chừng nửa nấc. (3) Hai kính lúp đếm H⁺ cho thấy cốc pH 3 nhiều H⁺ gấp 100 lần cốc pH 5. (4) Pha loãng mãi: pH bò tới gần 7 nhưng không vượt qua. (5) Ao tôm: rắc vôi đưa pH về 7,5–8,5, quá tay thì mở cống thay nước. (6) Vườn: đo đất rồi trồng chè, cà chua, cẩm tú cầu đúng luống. Mọi pH, màu và tỉ lệ tính từ một mô hình ở 25 °C với Kw = 10⁻¹⁴: cân bằng điện tích có kể H⁺ và OH⁻ của nước; acid mạnh, base mạnh phân li hoàn toàn; acetic acid dùng Ka = 1,75·10⁻⁵; carbonic acid dùng pK₁ = 6,35 và pK₂ = 10,33; pha trộn cộng theo số mol và thể tích; bỏ qua hệ số hoạt độ. pH của đồ trong bếp là giá trị điển hình, mỗi loại mỗi khác. Màu chỉ thị cho khoảng pH ước lượng, máy đo mới cho con số. Ao là mô hình đơn giản hóa: 1 mmol/L carbonate, không trao đổi CO₂ với không khí, không kết tủa CaCO₃; khoảng pH cho tôm và cho cây là số liệu điển hình. Hình vẽ và cỡ hạt không theo tỉ lệ, số chấm H⁺ và OH⁻ thì đúng tỉ lệ. Chất thông cống chỉ có mặt để cảnh báo, không dùng làm thí nghiệm.",
   "learningGoals": [
-    "Dùng thang pH để nhận biết môi trường acid (pH < 7), trung tính (pH = 7) và base (pH > 7).",
-    "Vận dụng pH = −lg[H₃O⁺] và [H₃O⁺]·[OH⁻] = 10⁻¹⁴ ở 25 °C.",
-    "Giải thích vì sao pha loãng acid 10 lần thì pH tăng 1, pha loãng base 10 lần thì pH giảm 1, và pH chỉ tiến về 7 chứ không vượt qua 7."
+    "Dùng chất chỉ thị và máy đo pH để xếp dung dịch vào môi trường acid (pH < 7), trung tính (pH = 7), base (pH > 7), biết màu chỉ cho khoảng ước lượng.",
+    "Giải thích được mỗi nấc trên thang pH là 10 lần H⁺, nên pH 3 và pH 5 hơn kém nhau 100 lần.",
+    "Dự đoán được pH khi pha loãng 10 lần: acid mạnh tăng 1 nấc, giấm (acid yếu) tăng chừng nửa nấc.",
+    "Giải thích vì sao pha loãng mãi pH chỉ tới gần 7: nước tinh khiết có H⁺ và OH⁻ bằng nhau, không phải không có H⁺.",
+    "Vận dụng pH để điều chỉnh nước ao, chọn cây hợp đất và nêu được rằng acid không đồng nghĩa với nguy hiểm, base không đồng nghĩa với an toàn.",
+    "Lớp 11: vận dụng pH = −lg[H⁺] và [H⁺]·[OH⁻] = 10⁻¹⁴ ở 25 °C."
   ],
   "state": {
-    "solution": "Mã dung dịch đang chọn (stomach, lemon, vinegar, soda, orange, coffee, rain, milk, water, blood, sea, baking, soap, ammonia, bleach, drain)",
-    "solutionVolume": "Thể tích dung dịch gốc trong cốc (mL), từ 0 đến 500",
-    "waterVolume": "Thể tích nước đã thêm vào cốc (mL), từ 0 đến 1000"
+    "job": "Vụ đang mở: shelf (kệ bếp), tenfold (pha loãng 10 lần), hundred (pH 3 và 5), endless (pha loãng mãi), pond (ao tôm), garden (vườn)",
+    "advanced": "true khi bật phần lớp 11: hiện pH = −lg[H⁺] và [OH⁻] theo tích số ion của nước",
+    "tool": "Dụng cụ đang cầm, quyết định màu của thang: cabbage (nước bắp cải tím), paper (giấy pH vạn năng), litmus (quỳ tím), phenol (phenolphthalein), meter (máy đo pH)",
+    "jar": "Lọ đang chọn trên bảng điều khiển, 0–7 theo thứ tự trên kệ: nước chanh, giấm ăn, nước mưa, sữa tươi, nước tinh khiết, nước baking soda, nước xà phòng, nước vôi trong",
+    "trays": "Mảng 8 số, khay của từng lọ: 0 còn trên kệ, 1 acid, 2 trung tính, 3 base",
+    "tests": "Mảng 8 số, các dụng cụ đã thử trên từng lọ, cộng lại: 1 nước bắp cải tím, 2 giấy pH, 4 quỳ tím, 8 phenolphthalein, 16 máy đo",
+    "firsts": "Mảng 8 số, khay của từng lọ lúc thử lần đầu, tức là lời đoán của học sinh (0 nếu thử khi lọ còn trên kệ)",
+    "source": "Dung dịch gốc đang pha loãng: hcl (HCl 0,01 mol/L), vinegar (acetic acid 0,5 mol/L), naoh (NaOH 0,01 mol/L)",
+    "dilHcl": "Số lần HCl đã được pha loãng 10 lần (0–6)",
+    "dilVinegar": "Số lần giấm đã được pha loãng 10 lần (0–6)",
+    "dilNaoh": "Số lần NaOH đã được pha loãng 10 lần (0–6)",
+    "lensA": "Cốc đang soi bằng kính A: 0 = cốc gốc, 1–6 = cốc loãng 10 đến 1.000.000 lần, 7 = cốc nước tinh khiết",
+    "lensB": "Cốc đang soi bằng kính B, cùng quy ước",
+    "rain": "Trận mưa làm chua ao: light (nhỏ), medium (vừa), heavy (to)",
+    "pond": "Thể tích ao (m³): 500, 1000 hoặc 1500",
+    "alk": "Điện tích ion mạnh trong nước ao (mmol/L, dương trừ âm), quyết định pH của ao",
+    "lime": "Khối lượng vôi tôi Ca(OH)₂ đã rắc vào ao này (kg)",
+    "crossed": "true khi pH của ao này đã từng vượt qua 7",
+    "garden": "Khu vườn thứ mấy (1–6), mỗi khu có ba luống đất pH khác nhau",
+    "bed": "Luống đang chọn trên bảng điều khiển (0–2)",
+    "beds": "Mảng 3 số, cây ở từng luống: 0 trống, 1 chè, 2 cà chua, 3 cẩm tú cầu",
+    "soilTests": "Mảng 3 số, các dụng cụ đã đo từng luống, cộng lại như ở tests",
+    "bloomed": "true khi cẩm tú cầu đã nở và cho thấy màu hoa trong khu vườn này",
+    "probe": "Số trên thang pH học sinh hỏi gần nhất (0–14)",
+    "guessStrong": "Lời đoán pH của HCl sau khi pha loãng 10 lần: 0 chưa đoán, 1 pH 3, 2 pH 12, 3 pH 7 ngay",
+    "guessWeak": "Lời đoán pH của giấm tăng bao nhiêu: 0 chưa đoán, 1 đúng 1 nấc, 2 chừng nửa nấc, 3 không tăng",
+    "guessHundred": "Lời đoán cốc pH 3 nhiều H⁺ gấp mấy lần cốc pH 5: 0 chưa đoán, 1 là 2 lần, 2 là 20 lần, 3 là 100 lần",
+    "guessEndless": "Lời đoán pha loãng mãi acid có thành base không: 0 chưa đoán, 1 có, 2 không",
+    "guessPond": "Lời đoán pH của ao khi rắc mãi vôi: 0 chưa đoán, 1 dừng ở 7, 2 vượt qua 7, 3 giảm đi",
+    "guessGarden": "Lời đoán màu hoa cẩm tú cầu ở đất chua: 0 chưa đoán, 1 hồng, 2 xanh lam"
   },
   "events": {
-    "ph-measured": {
-      "kind": "result",
-      "description": "pH của dung dịch trong cốc sau khi học sinh đổi xong dung dịch, thể tích dung dịch hoặc lượng nước (không báo khi cốc rỗng)",
+    "guessed": {
+      "kind": "action",
+      "description": "Học sinh trả lời câu đoán trước khi làm",
       "data": {
-        "pH": "pH của dung dịch trong cốc",
-        "hydronium": "Nồng độ [H₃O⁺] (mol/L)",
-        "hydroxide": "Nồng độ [OH⁻] (mol/L)",
-        "medium": "−1 nếu môi trường acid, 0 nếu trung tính, 1 nếu base",
-        "solutionVolume": "Thể tích dung dịch gốc (mL)",
-        "waterVolume": "Thể tích nước đã thêm (mL)",
-        "dilution": "Số lần pha loãng (thể tích sau / thể tích dung dịch gốc); không có khóa này khi không có dung dịch gốc"
+        "question": "Câu hỏi: 1 HCl loãng 10 lần, 2 giấm loãng 10 lần, 3 pH 3 so với pH 5, 4 pha loãng mãi, 5 rắc vôi, 6 màu hoa cẩm tú cầu",
+        "choice": "Lựa chọn thứ mấy (1–3)"
+      }
+    },
+    "jar-moved": {
+      "kind": "action",
+      "description": "Học sinh đặt một lọ vào khay hoặc trả lọ về kệ",
+      "data": {
+        "jar": "Lọ thứ mấy trên kệ: 1 nước chanh, 2 giấm ăn, 3 nước mưa, 4 sữa tươi, 5 nước tinh khiết, 6 nước baking soda, 7 nước xà phòng, 8 nước vôi trong",
+        "tray": "0 về kệ, 1 khay acid, 2 khay trung tính, 3 khay base"
+      }
+    },
+    "lens-moved": {
+      "kind": "action",
+      "description": "Học sinh chuyển một kính lúp sang cốc khác",
+      "data": {
+        "lens": "1 kính A, 2 kính B",
+        "glass": "0 = cốc gốc, 1–6 = cốc loãng 10 đến 1.000.000 lần, 7 = cốc nước tinh khiết",
+        "pHA": "pH của cốc dưới kính A",
+        "pHB": "pH của cốc dưới kính B"
+      }
+    },
+    "water-swapped": {
+      "kind": "action",
+      "description": "Học sinh mở cống, thay một phần ba nước ao bằng nước sông",
+      "data": {
+        "pH": "pH của ao sau khi thay nước"
+      }
+    },
+    "restarted": {
+      "kind": "action",
+      "description": "Học sinh rửa cốc pha lại, lấy ao mới hoặc sang khu vườn mới",
+      "data": {
+        "job": "Vụ đang mở: 1 kệ bếp, 2 pha loãng 10 lần, 3 so pH 3 và pH 5, 4 pha loãng mãi, 5 ao tôm, 6 vườn"
+      }
+    },
+    "jar-tested": {
+      "kind": "result",
+      "description": "Kết quả thử một lọ bằng một dụng cụ",
+      "data": {
+        "jar": "Lọ thứ mấy trên kệ: 1 nước chanh, 2 giấm ăn, 3 nước mưa, 4 sữa tươi, 5 nước tinh khiết, 6 nước baking soda, 7 nước xà phòng, 8 nước vôi trong",
+        "tool": "Dụng cụ: 1 nước bắp cải tím, 2 giấy pH vạn năng, 3 quỳ tím, 4 phenolphthalein, 5 máy đo pH",
+        "low": "Đầu dưới của khoảng pH đọc được",
+        "high": "Đầu trên của khoảng pH đọc được (bằng low khi dùng máy đo)"
+      }
+    },
+    "diluted": {
+      "kind": "result",
+      "description": "pH của cốc vừa pha loãng thêm 10 lần",
+      "data": {
+        "source": "1 HCl, 2 giấm, 3 NaOH",
+        "times": "Đã loãng bao nhiêu lần so với cốc gốc (10 đến 1.000.000)",
+        "pH": "pH của cốc mới",
+        "change": "pH thay đổi so với cốc trước (âm khi pH giảm)"
+      }
+    },
+    "limed": {
+      "kind": "result",
+      "description": "pH của ao sau một lần rắc vôi",
+      "data": {
+        "kg": "Khối lượng vôi vừa rắc (kg)",
+        "total": "Tổng khối lượng vôi đã rắc vào ao này (kg)",
+        "pH": "pH của ao"
+      }
+    },
+    "soil-tested": {
+      "kind": "result",
+      "description": "Kết quả thử nước ngâm đất của một luống",
+      "data": {
+        "bed": "Luống 1–3",
+        "tool": "Dụng cụ: 1 nước bắp cải tím, 2 giấy pH vạn năng, 3 quỳ tím, 4 phenolphthalein, 5 máy đo pH",
+        "low": "Đầu dưới của khoảng pH đọc được",
+        "high": "Đầu trên của khoảng pH đọc được (bằng low khi dùng máy đo)"
+      }
+    },
+    "planted": {
+      "kind": "result",
+      "description": "Cây vừa trồng xuống một luống và kết quả",
+      "data": {
+        "bed": "Luống 1–3",
+        "plant": "1 chè, 2 cà chua, 3 cẩm tú cầu",
+        "pH": "pH của nước ngâm đất luống đó",
+        "suits": "1 nếu cây hợp luống đất (cẩm tú cầu nở hồng đúng ý), 0 nếu không"
+      }
+    },
+    "prediction-correct": {
+      "kind": "goal",
+      "description": "Kết quả cho thấy học sinh đã đoán đúng (mỗi câu báo một lần)",
+      "data": {
+        "question": "Câu hỏi 1–6, như ở sự kiện guessed"
+      }
+    },
+    "mission-done": {
+      "kind": "goal",
+      "description": "Học sinh hoàn thành một vụ (mỗi vụ báo một lần)",
+      "data": {
+        "mission": "1 kệ bếp, 2 pha loãng 10 lần, 3 so pH 3 và pH 5, 4 pha loãng mãi, 5 ao tôm, 6 vườn"
       }
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành sáu vụ của thám tử Bắp Cải Tím trong tranh làng kiểu khắc gỗ: kéo lọ vào khay rồi nhỏ thuốc thử, kéo ống nhỏ giọt để pha loãng, kéo kính lúp đếm H⁺, giữ bao vôi để cứu ao tôm, trồng cây sau khi đo đất; vụ nào cũng đoán trước. Mỗi cốc treo ở độ cao bằng pH của nó nên thấy ngay mỗi nấc là 10 lần và pH không vượt qua 7. Bản cũ chỉ có một cốc với hai thanh trượt, không có mục đích, không đoán trước; còn coi giấm, chanh là acid mạnh nên pha loãng 10 lần luôn đổi đúng 1 đơn vị (sai với acid yếu), nay tính bằng Ka và cân bằng điện tích."
   }
 }
