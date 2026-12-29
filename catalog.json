@@ -49,38 +49,172 @@
         "fit": "related"
       }
     ],
-    "description": "Một loa phát ra âm có tần số và biên độ điều chỉnh được, truyền trong không khí, nước hoặc thép. Quan sát các phần tử môi trường dao động dọc theo phương truyền sóng tạo thành các chỗ nén, chỗ dãn, đồ thị áp suất theo vị trí, bước sóng λ = v/f, cường độ âm và mức cường độ âm tính bằng dB. Phân loại hạ âm, âm nghe được và siêu âm. Có thể bấm nút để nghe âm thật qua loa máy tính (không tự phát).",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Khoa học tự nhiên",
+      "grade": 7,
+      "topic": "Âm thanh",
+      "content": "Mô tả sóng âm; độ to và độ cao của âm",
+      "requirements": [
+        "Mô tả được các bước tiến hành thí nghiệm tạo sóng âm (như gảy đàn, gõ vào thanh kim loại, thổi sáo) để chứng tỏ được sóng âm có thể truyền được trong chất rắn, lỏng, khí.",
+        "Giải thích được sự truyền sóng âm trong không khí.",
+        "Từ hình ảnh hoặc đồ thị xác định được biên độ và tần số sóng âm.",
+        "Nêu được đơn vị của tần số là héc (kí hiệu là Hz).",
+        "Nêu được sự liên quan của độ to của âm với biên độ âm.",
+        "Nêu được độ cao của âm có liên hệ với tần số âm."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Giới hạn nghe của người lấy khoảng 20 Hz đến 20 000 Hz theo trí nhớ về sách lớp 7 (bản cũ của mô phỏng dùng 16 Hz). Thang tần số, hạ âm, siêu âm, bước sóng λ = v/f và mức cường độ âm (dB) là phần mở rộng. Tần số của chiêng, trống, sáo, đàn là số liệu minh hoạ; ở lớp 7 coi độ to chỉ phụ thuộc biên độ, chưa xét tai nghe nhạy khác nhau với từng tần số."
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành phường nhạc Chuột chơi cho Mèo già nghe, vẽ theo lối tranh khắc gỗ dân gian, xoay quanh một ý: âm là vật đang dao động và dao động ấy được truyền đi; dao động nhanh hay chậm quyết định tiếng cao hay thấp, dao động rộng hay hẹp quyết định tiếng to hay nhỏ. Có 6 việc với 13 câu, câu nào cũng đoán trước rồi tự tay thử: chạm tay tìm chỗ làm chiêng im, nhét bông vào ống sáo; đánh trống rồi theo dõi một hạt không khí tô đỏ, so đánh nhẹ với đánh mạnh; bấm phím, vặn trục và gảy đàn cho đúng nốt 600 Hz; đánh nhẹ và mạnh, trống cái và trống con; nhìn đồ thị trên dao động kí rồi chép lại đúng tiếng đàn; hút không khí khỏi lọ có chuông, cho tiếng gõ chạy đua qua không khí, nước, thép. Phần mở rộng là thang tần số: ai nghe được. Âm thật chỉ phát khi học sinh bật, có giới hạn độ to và chỉ từ 100 đến 2 000 Hz; tắt âm vẫn làm được mọi việc. Bản cũ chỉ có ba điều khiển và một bảng số (λ, I, dB) nặng hơn lớp 7: không có mục đích, không đoán trước, không có gì để làm trong cảnh, và đồ thị theo vị trí dễ bị hiểu là hình của không khí."
+    },
+    "description": "Phường nhạc Chuột chơi cho Mèo già nghe, và em tìm hiểu âm từ đâu ra, truyền đi thế nào. Đoán trước rồi tự tay thử: chạm vào chiêng xem chỗ nào làm nó im, đánh trống rồi nhìn theo một hạt không khí tô đỏ, gảy đàn cho đúng nốt, đánh trống mạnh và nhẹ, nhìn đồ thị trên dao động kí để chép lại một tiếng đàn, hút không khí khỏi lọ có chuông, cho tiếng gõ chạy đua qua không khí, nước và thép. Phần mở rộng có thang tần số từ hạ âm tới siêu âm: voi, người, chó, mèo, dơi nghe được những âm nào.",
     "learningGoals": [
-      "Nhận biết sóng âm là sóng dọc: các phần tử môi trường dao động quanh vị trí cân bằng theo phương truyền sóng, tạo thành chỗ nén và chỗ dãn.",
-      "Liên hệ độ cao của âm với tần số và độ to của âm với biên độ (cường độ âm).",
-      "Tính bước sóng λ = v/f và thấy tốc độ truyền âm khác nhau trong không khí, nước, thép.",
-      "Tính mức cường độ âm L = 10·lg(I/I₀) dB với I₀ = 10⁻¹² W/m²; cường độ âm tăng gấp đôi thì L tăng khoảng 3 dB, tăng 10 lần thì L tăng 10 dB.",
-      "Phân loại hạ âm (f < 16 Hz), âm nghe được (16 Hz đến 20 000 Hz) và siêu âm (f > 20 000 Hz)."
+      "Nhận ra nguồn âm là vật đang dao động (mặt chiêng, cột không khí trong ống sáo, dây đàn, mặt trống); vật ngừng dao động thì hết tiếng.",
+      "Giải thích được sóng âm truyền trong không khí: các hạt không khí lắc quanh chỗ cũ theo phương truyền, tạo ra chỗ nén và chỗ dãn chạy đi; hạt không khí không bay từ nguồn âm tới tai.",
+      "Tính được tần số từ số dao động đếm được trong 0,01 giây; dao động càng nhanh, tần số càng lớn thì âm càng cao (bổng).",
+      "Nêu được biên độ dao động càng lớn thì âm càng to; đánh mạnh hơn không làm tiếng trống cao hơn và không làm âm truyền nhanh hơn.",
+      "Từ đồ thị dao động âm trên dao động kí, so sánh được hai âm về độ cao (số dao động) và độ to (biên độ); biết đồ thị theo thời gian không phải là hình của không khí.",
+      "Biết âm truyền được trong chất rắn, lỏng, khí (nhanh nhất trong ba ví dụ là thép, rồi nước, rồi không khí) và không truyền được trong chân không.",
+      "Mở rộng: phân biệt hạ âm (dưới khoảng 20 Hz), âm người nghe được, siêu âm (trên khoảng 20 000 Hz); bước sóng λ = v/f."
     ],
     "state": {
-      "logFrequency": "lg của tần số, lg(f/1 Hz), từ 0,5 đến 5; tần số f = 10^logFrequency làm tròn đến 2 chữ số có nghĩa (3,2 Hz đến 100 000 Hz)",
-      "amplitude": "Biên độ dao động A của nguồn, đơn vị tương đối từ 0,1 đến 10; cường độ âm tại chỗ nghe I = 10⁻⁶·A² W/m²",
-      "medium": "Môi trường truyền âm: air (không khí, v = 340 m/s), water (nước, v = 1500 m/s) hoặc steel (thép, v = 6000 m/s)"
+      "job": "Việc đang làm: source (Cái gì đang kêu?), carry (Ai đem tiếng trống đi?), pitch (Cao hay thấp?), loud (To hay nhỏ?), match (Nhìn hình, chép tiếng), path (Âm đi được qua đâu?), free (Thang tần số, mở rộng)",
+      "part": "Câu hỏi thứ mấy trong việc, tính từ 0. Việc match có 3 câu, năm việc còn lại có 2 câu",
+      "guess": "Dự đoán của học sinh cho câu đang mở: a, b, c, hoặc none (chưa đoán; khi đó chưa thử được gì)",
+      "touch": "Việc source: chỗ bàn tay đang chạm. Câu 1: a dây treo, b mặt chiêng, c dùi gõ. Câu 2: a nhét bông vào ống sáo, b nhấc ngón tay, c giữ thân sáo; none là chưa chạm",
+      "bit": "Việc carry, câu 1: hạt không khí tô đỏ cách mặt trống bao xa (m, 0,3 đến 3)",
+      "power": "Việc carry và loud: mức đánh trống, từ 1 (nhẹ nhất) đến 5 (mạnh nhất); bằng biên độ tính theo ô trên dao động kí",
+      "drum": "Việc loud, câu 2: trống đánh gần nhất, big (trống cái, 100 Hz) hoặc small (trống con, 300 Hz)",
+      "fret": "Việc pitch và match: phím đang bấm, 0 đến 5, ứng với phần dây dao động dài 60, 48, 40, 30, 24, 20 cm (200, 250, 300, 400, 500, 600 Hz)",
+      "tight": "Việc pitch, câu 2: true khi dây đã được vặn căng (mọi nốt có tần số gấp 1,5 lần)",
+      "pull": "Việc match: kéo dây mạnh tới mức nào, 1 đến 5; bằng biên độ tính theo ô",
+      "songNo": "Việc match: bài mẫu thứ mấy của câu đang mở (1 đến 3)",
+      "strokes": "Việc path, câu 1: số lần đã kéo bơm (0 đến 6); mỗi lần không khí trong lọ còn một nửa",
+      "logFrequency": "Thang tần số: lg của tần số, lg(f/1 Hz), từ 0,5 đến 5; tần số f = 10^logFrequency làm tròn đến 2 chữ số có nghĩa (3,2 Hz đến 100 000 Hz)",
+      "amplitude": "Thang tần số: biên độ dao động A của nguồn, đơn vị tương đối từ 0,1 đến 10; cường độ âm quy ước I = 10⁻⁶·A² W/m²",
+      "medium": "Thang tần số: môi trường truyền âm, air (không khí, khoảng 340 m/s), water (nước, khoảng 1 500 m/s) hoặc steel (thép, khoảng 6 000 m/s)",
+      "done": "Các câu đã giải xong, cách nhau bằng dấu cách, ví dụ \"source0 source1\""
     },
     "events": {
+      "source-touched": {
+        "kind": "action",
+        "description": "Học sinh đặt bàn tay lên một chỗ của chiêng hoặc sáo, hoặc nhấc tay ra",
+        "data": {
+          "place": "0 nhấc tay ra; câu 1: 1 dây treo, 2 mặt chiêng, 3 dùi gõ; câu 2: 1 bông trong ống, 2 ngón tay, 3 thân sáo",
+          "sounding": "1 nếu vẫn kêu, 0 nếu im"
+        }
+      },
+      "drum-beaten": {
+        "kind": "action",
+        "description": "Học sinh đánh trống ở việc Ai đem tiếng trống đi?",
+        "data": {
+          "power": "Mức đánh (1 đến 5)"
+        }
+      },
+      "beat-arrived": {
+        "kind": "result",
+        "description": "Tiếng trống đã tới tai Mèo (ở câu 1 còn chờ hạt đỏ dừng lại)",
+        "data": {
+          "power": "Mức đánh (1 đến 5)",
+          "distance": "Khoảng cách từ trống tới tai (m)",
+          "time": "Thời gian truyền âm (s)",
+          "bitPlace": "Chỗ của hạt tô đỏ, tính từ mặt trống (m)",
+          "bitDrift": "Hạt đỏ dời khỏi chỗ cũ bao nhiêu sau khi âm đi qua (m), luôn bằng 0"
+        }
+      },
+      "string-plucked": {
+        "kind": "result",
+        "description": "Học sinh gảy đàn ở việc Cao hay thấp? hoặc Nhìn hình, chép tiếng",
+        "data": {
+          "length": "Chiều dài phần dây dao động (cm)",
+          "frequency": "Tần số (Hz)",
+          "amplitude": "Biên độ tính theo ô trên dao động kí (1 đến 5)",
+          "swings": "Số dao động trong 0,01 giây"
+        }
+      },
+      "drum-struck": {
+        "kind": "result",
+        "description": "Học sinh đánh trống ở việc To hay nhỏ?",
+        "data": {
+          "drum": "1 trống con, 2 trống cái",
+          "frequency": "Tần số (Hz)",
+          "amplitude": "Biên độ tính theo ô trên dao động kí (1 đến 5)",
+          "swings": "Số dao động trong 0,01 giây"
+        }
+      },
+      "sample-heard": {
+        "kind": "action",
+        "description": "Học sinh bấm nghe tiếng đàn mẫu (chỉ có khi đã bật âm thanh)",
+        "data": {
+          "frequency": "Tần số của tiếng mẫu (Hz)",
+          "amplitude": "Biên độ của tiếng mẫu (ô)"
+        }
+      },
+      "air-pumped": {
+        "kind": "action",
+        "description": "Học sinh kéo bơm hút không khí khỏi lọ một lần",
+        "data": {
+          "strokes": "Số lần đã kéo bơm",
+          "airLeft": "Phần không khí còn trong lọ (%)"
+        }
+      },
+      "air-let-in": {
+        "kind": "action",
+        "description": "Học sinh mở van cho không khí vào lại lọ",
+        "data": {}
+      },
+      "plate-struck": {
+        "kind": "action",
+        "description": "Học sinh gõ búa vào tấm sắt để cho tiếng gõ chạy đua",
+        "data": {}
+      },
+      "race-run": {
+        "kind": "result",
+        "description": "Tiếng gõ đã tới đích qua cả ba đường dài 3,4 m",
+        "data": {
+          "steel": "Thời gian truyền trong thép (s)",
+          "water": "Thời gian truyền trong nước (s)",
+          "air": "Thời gian truyền trong không khí (s)"
+        }
+      },
       "sound-set": {
         "kind": "result",
-        "description": "Học sinh vừa đặt xong tần số, biên độ hoặc môi trường; đây là đặc trưng của âm lúc đó",
+        "description": "Thang tần số: học sinh vừa đặt xong tần số, biên độ hoặc môi trường; đây là đặc trưng của âm lúc đó",
         "data": {
           "frequency": "Tần số f (Hz)",
           "wavelength": "Bước sóng λ = v/f (m)",
-          "level": "Mức cường độ âm L (dB)",
-          "soundClass": "Loại âm: 0 là hạ âm (f < 16 Hz), 1 là âm nghe được, 2 là siêu âm (f > 20 000 Hz)",
+          "level": "Mức cường độ âm L (dB), theo biên độ quy ước",
+          "soundClass": "Loại âm: 0 là hạ âm (f < 20 Hz), 1 là âm người nghe được, 2 là siêu âm (f > 20 000 Hz)",
           "speed": "Tốc độ truyền âm trong môi trường (m/s)"
         }
       },
       "sound-on": {
         "kind": "action",
-        "description": "Học sinh bấm nút phát âm thật qua loa máy tính (chỉ phát khi là âm nghe được)"
+        "description": "Học sinh bật âm thanh thật qua loa",
+        "data": {}
       },
       "sound-off": {
         "kind": "action",
-        "description": "Học sinh tắt âm thanh"
+        "description": "Học sinh tắt âm thanh",
+        "data": {}
+      },
+      "prediction-correct": {
+        "kind": "goal",
+        "description": "Dự đoán của học sinh cho một câu hỏi được thí nghiệm xác nhận là đúng ngay lần trả lời đầu tiên. Mỗi câu nhiều nhất một lần",
+        "data": {
+          "mission": "Số thứ tự của việc (1 đến 6)",
+          "part": "Câu hỏi thứ mấy trong việc, tính từ 1"
+        }
+      },
+      "mission-done": {
+        "kind": "goal",
+        "description": "Học sinh giải xong mọi câu hỏi của một việc. Mỗi việc một lần",
+        "data": {
+          "mission": "Số thứ tự của việc: 1 Cái gì đang kêu?, 2 Ai đem tiếng trống đi?, 3 Cao hay thấp?, 4 To hay nhỏ?, 5 Nhìn hình, chép tiếng, 6 Âm đi được qua đâu?"
+        }
       }
     },
     "url": "/am-thanh/1.0.0/index.html",
@@ -3591,55 +3725,190 @@
         "fit": "related"
       }
     ],
-    "description": "Một quần thể con mồi có màu lông di truyền với ba biến dị: sáng, trung bình và tối, sống trên nền môi trường do học sinh chọn. Mỗi thế hệ, kẻ săn mồi bắt con mồi; con nào khác màu nền càng nhiều càng dễ bị bắt. Những cá thể sống sót sinh sản tạo thế hệ sau, con thừa hưởng màu của bố mẹ và đôi khi bị đột biến sang màu khác. Điều chỉnh áp lực chọn lọc, tần số đột biến và số cá thể tối đa; quan sát các chấm trên nền và đồ thị tần số các biến dị qua các thế hệ.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Khoa học tự nhiên",
+      "grade": 9,
+      "topic": "Tiến hoá",
+      "content": "Khái niệm tiến hoá, chọn lọc nhân tạo và chọn lọc tự nhiên; quan niệm của Darwin và các nhân tố tiến hoá (Sinh học 12)",
+      "requirements": [
+        "Phát biểu được khái niệm tiến hoá, chọn lọc nhân tạo, chọn lọc tự nhiên.",
+        "Dựa vào hình ảnh hoặc sơ đồ, mô tả được quá trình chọn lọc tự nhiên.",
+        "Trình bày được một số bằng chứng cho thấy con người chọn lọc đưa đến sự đa dạng của vật nuôi, cây trồng từ vài dạng hoang dại ban đầu.",
+        "Phân tích ví dụ để thấy vai trò của chọn lọc tự nhiên đối với sự hình thành đặc điểm thích nghi.",
+        "Sinh học 12: trình bày được quan niệm của Darwin về biến dị cá thể, đấu tranh sinh tồn, chọn lọc và phân li tính trạng; phân biệt vai trò của đột biến, chọn lọc tự nhiên và các yếu tố ngẫu nhiên trong tiến hoá."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018 (KHTN 9 và Sinh học 12), chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Việc 1, 2 dùng cho lớp 9; việc 3, 4, 5 cho cả hai lớp; việc 6 cho lớp 12. Đơn giản hoá: chuột con cùng màu với mẹ, không xét giao phối và gene lặn; cỡ cây cải do nhiều gene nên cây con ở quanh mức trung bình của bố mẹ. Mọi xác suất và số đếm là số minh hoạ. Việc 4 bước 2 theo cách nói quen thuộc trong sách (uống đủ đơn); trong y học, độ dài đợt thuốc còn được nghiên cứu, nên sim chỉ khuyên làm theo đơn bác sĩ."
+    },
+    "description": "Sáu việc tự tay làm trên tranh khắc gỗ dân gian, cùng trả lời một câu hỏi: vì sao sau nhiều lứa, cả một quần thể có thể đổi khác? Việc 1: làm cú săn chuột ba đêm trên đá đen rồi trên cát. Việc 2: lần theo cây gia đình tìm con chuột đã đổi màu, bôi than lên lưng chuột rồi xem chuột con. Việc 3: phủ cát lên hai đàn, một đàn có biến dị, một đàn không; mở ổ đếm đột biến ở hai nơi. Việc 4: in đĩa vi khuẩn sang đĩa có kháng sinh, so uống đủ đơn với ngừng sớm, thử kháng sinh với virus. Việc 5: giữ giống cải dại thành su hào, cải bắp hoặc súp lơ, rồi thả ra bãi hoang cho thỏ ăn. Việc 6: phân biệt may rủi với chọn lọc trên các đảo. Mỗi bước (trừ bước cuối) đều đoán trước rồi mới làm. Việc 1, 2 cho lớp 9; việc 3, 4, 5 cho lớp 9 và 12; việc 6 cho lớp 12. Mọi số liệu là minh hoạ.",
     "learningGoals": [
-      "Giải thích chọn lọc tự nhiên: biến dị di truyền, sinh sản, và sự sống sót khác nhau của các kiểu hình làm thay đổi tần số kiểu hình trong quần thể qua các thế hệ.",
-      "Nhận ra màu ngụy trang (trùng với màu nền) là đặc điểm thích nghi; khi đổi màu nền, chiều hướng chọn lọc cũng đổi theo.",
-      "Thấy rằng không có chọn lọc thì tần số chỉ dao động ngẫu nhiên (biến động di truyền), không thay đổi có hướng.",
-      "Nhận ra vai trò của đột biến: tạo lại biến dị đã mất; không có đột biến thì biến dị đã mất không thể quay lại dù có lợi."
+      "Giải thích chọn lọc tự nhiên: cá thể mang đặc điểm có lợi sống sót và sinh sản nhiều hơn nên tỉ lệ kiểu hình trong quần thể đổi qua các thế hệ, còn từng cá thể thì không đổi.",
+      "Nhận ra đặc điểm thích nghi chỉ có lợi trong một môi trường nhất định: đổi mặt đất thì màu lông có lợi cũng đổi.",
+      "Giải thích vì sao phải có biến dị di truyền thì chọn lọc mới có gì để chọn; đột biến xuất hiện ngẫu nhiên chứ không theo nhu cầu, và đặc điểm có được trong đời không di truyền.",
+      "Giải thích sự lan rộng của vi khuẩn kháng thuốc: kháng sinh không tạo ra vi khuẩn kháng thuốc mà giữ lại những vi khuẩn đã kháng sẵn; kháng sinh không diệt được virus.",
+      "So sánh chọn lọc nhân tạo với chọn lọc tự nhiên và mô tả phân li tính trạng qua các giống cải từ một loài cải dại.",
+      "Lớp 12: phân biệt biến đổi do may rủi (phiêu bạt di truyền) với chọn lọc bằng cách so nhiều quần thể."
     ],
     "state": {
-      "background": "Màu nền môi trường: 0 sáng, 1 trung bình, 2 tối",
-      "selection": "Áp lực chọn lọc từ 0 đến 1; mỗi thế hệ con mồi bị ăn với xác suất 0,2 + 0,6 × selection × (độ lệch màu so với nền: 0; 0,5 hoặc 1)",
-      "mutation": "Xác suất một cá thể con đột biến sang một trong hai màu còn lại (0 đến 0,1)",
-      "cap": "Số cá thể tối đa môi trường nuôi được; thế hệ sau có tối đa gấp đôi số cá thể sống sót và không vượt quá giá trị này",
-      "seed": "Hạt giống của lần chạy hiện tại (số nguyên 32 bit); bấm \"Tạo quần thể mới\" để chuyển sang hạt giống khác",
-      "rng": "Trạng thái hiện tại của bộ sinh số ngẫu nhiên (số nguyên 32 bit); cùng trạng thái và cùng tham số thì các thế hệ sau giống hệt nhau",
-      "generation": "Số thế hệ đã trải qua",
-      "n0": "Số cá thể màu sáng",
-      "n1": "Số cá thể màu trung bình",
-      "n2": "Số cá thể màu tối"
+      "job": "Việc đang làm, 1 đến 6: 1 Em là cú, 2 Ai đã đổi màu?, 3 Khi đất đổi màu, 4 Viên kháng sinh, 5 Vườn cải ba làng, 6 May rủi hay chọn lọc?",
+      "step": "Bước trong việc, đếm từ 0 (việc 4 có ba bước, các việc khác hai bước)",
+      "guess": "Điều học sinh đoán ở bước này: 1, 2, 3 theo thứ tự lựa chọn trên màn hình; 0 là chưa đoán",
+      "judged": "Bước này đã làm xong và đã đối chiếu với điều đoán hay chưa (đúng, sai)",
+      "finished": "Các việc đã đóng dấu son, viết liền theo thứ tự, ví dụ \"124\"",
+      "seed": "Hạt giống số ngẫu nhiên của bước này (số nguyên 32 bit); 0 là chưa rút",
+      "log": "Các thao tác đã làm ở bước này, cách nhau bằng dấu cách; toàn bộ hình ảnh và số đếm được dựng lại từ job, step, seed và log",
+      "pick": "Việc 5 bước 1: số thứ tự (0 đến 7) của tối đa hai cây đang được chọn làm giống",
+      "generation": "Chỉ để đọc: số lứa, số vụ hoặc số ngày của bước này; 0 nếu bước này không đếm",
+      "light": "Chỉ để đọc: số chuột lông sáng đang sống (việc 1, 2 bước 1 và đàn A của việc 3 bước 1); các bước khác là 0",
+      "dark": "Chỉ để đọc: số chuột lông sẫm đang sống (việc 1, 2 bước 1 và đàn A của việc 3 bước 1); các bước khác là 0",
+      "paper": "Màu giấy in tranh: diep trắng ngà, dieu hồng, hoe vàng, cham xanh chàm nhạt",
+      "timer": "Có hiện đồng hồ khi săn ở việc 1 hay không; đồng hồ không ảnh hưởng tới kết quả"
     },
     "events": {
-      "next-generation": {
+      "guessed": {
         "kind": "action",
-        "description": "Học sinh bấm nút sang thế hệ tiếp theo",
-        "data": {}
+        "description": "Học sinh chọn điều mình đoán, trước khi làm thử",
+        "data": {
+          "job": "Số thứ tự việc, 1 đến 6",
+          "step": "Bước trong việc đó, đếm từ 1",
+          "choice": "Lựa chọn 1, 2 hoặc 3"
+        }
       },
-      "new-population": {
-        "kind": "action",
-        "description": "Học sinh tạo quần thể mới (ba màu bằng nhau, hạt giống ngẫu nhiên mới)",
-        "data": {}
-      },
-      "generation-report": {
+      "guess-checked": {
         "kind": "result",
-        "description": "Tần số ba biến dị màu, báo sau mỗi 10 thế hệ",
+        "description": "Bước đã làm xong, điều đoán được đối chiếu với kết quả",
         "data": {
-          "generation": "Số thế hệ",
-          "light": "Tần số màu sáng (0 đến 1)",
-          "medium": "Tần số màu trung bình (0 đến 1)",
-          "dark": "Tần số màu tối (0 đến 1)"
+          "job": "Số thứ tự việc, 1 đến 6",
+          "step": "Bước trong việc đó, đếm từ 1",
+          "choice": "Lựa chọn 1, 2 hoặc 3",
+          "correct": "1 nếu đoán đúng, 0 nếu không"
         }
       },
-      "variant-dominant": {
-        "kind": "goal",
-        "description": "Một biến dị màu vừa vượt quá 90 % quần thể",
+      "night-over": {
+        "kind": "result",
+        "description": "Việc 1: cú đã bắt đủ 6 con trong một đêm",
         "data": {
-          "generation": "Số thế hệ lúc đạt",
-          "variant": "Biến dị: 0 sáng, 1 trung bình, 2 tối",
-          "frequency": "Tần số của biến dị đó (0 đến 1)"
+          "night": "Đêm thứ mấy",
+          "caughtLight": "Số con sáng bị bắt",
+          "caughtDark": "Số con sẫm bị bắt",
+          "leftLight": "Số con sáng sống sót",
+          "leftDark": "Số con sẫm sống sót"
         }
+      },
+      "generation": {
+        "kind": "result",
+        "description": "Việc 1, 2, 3: một lứa chuột mới ra đời",
+        "data": {
+          "generation": "Lứa thứ mấy",
+          "dark": "Số con sẫm",
+          "light": "Số con sáng",
+          "other": "Việc 3: số con của đàn B (đàn toàn sẫm); các việc khác không có"
+        }
+      },
+      "mouse-inspected": {
+        "kind": "action",
+        "description": "Việc 2: học sinh xem một con chuột chưa xem trong cây gia đình",
+        "data": {
+          "generation": "Con đó thuộc lứa mấy",
+          "seen": "Số con đã xem"
+        }
+      },
+      "charcoal-applied": {
+        "kind": "action",
+        "description": "Việc 2: học sinh bôi than lên lưng chuột sáng",
+        "data": {}
+      },
+      "nest-opened": {
+        "kind": "result",
+        "description": "Việc 3: mở thêm 100 chuột con ở một nơi",
+        "data": {
+          "place": "1 trên cát, 2 trên đá đen",
+          "births": "Tổng số chuột con đã mở ở nơi đó",
+          "mutants": "Tổng số con sáng trong đó"
+        }
+      },
+      "plate-printed": {
+        "kind": "action",
+        "description": "Việc 4: học sinh in đĩa gốc sang một đĩa có kháng sinh",
+        "data": {
+          "plate": "Đĩa 1 hoặc 2",
+          "grown": "Số cụm mọc được"
+        }
+      },
+      "colony-tested": {
+        "kind": "result",
+        "description": "Việc 4: nhỏ thuốc thử một cụm trên đĩa gốc",
+        "data": {
+          "colony": "Cụm thứ mấy, 1 đến 20",
+          "resistant": "1 nếu cụm sống, 0 nếu chết"
+        }
+      },
+      "treatment-day": {
+        "kind": "result",
+        "description": "Việc 4: kết quả sau một ngày; khi chọn ngừng hay uống tiếp thì báo kết quả ngày 7",
+        "data": {
+          "day": "Ngày thứ mấy",
+          "drug": "1 có uống thuốc, 0 đã ngừng",
+          "easy": "Số vi khuẩn dễ diệt còn lại",
+          "hardy": "Số vi khuẩn khó diệt còn lại",
+          "virus": "Bước 3: số virus; bước 2 không có"
+        }
+      },
+      "parents-chosen": {
+        "kind": "action",
+        "description": "Việc 5: học sinh giữ hai cây làm giống và gieo hạt của chúng",
+        "data": {
+          "season": "Vụ mới là vụ thứ mấy",
+          "size": "Cỡ trung bình của vụ mới, thang 0 đến 10"
+        }
+      },
+      "wild-season": {
+        "kind": "result",
+        "description": "Việc 5: một vụ mới mọc ngoài bãi hoang",
+        "data": {
+          "season": "Vụ thứ mấy",
+          "size": "Cỡ thân trung bình, thang 0 đến 10"
+        }
+      },
+      "islands-run": {
+        "kind": "result",
+        "description": "Việc 6: năm đảo không có cú chạy thêm 5 lứa",
+        "data": {
+          "generations": "Tổng số lứa đã qua",
+          "islands": "Số đảo",
+          "moreDark": "Số đảo có hơn 5 con sẫm",
+          "moreLight": "Số đảo có dưới 5 con sẫm"
+        }
+      },
+      "islands-added": {
+        "kind": "result",
+        "description": "Việc 6: thả thêm mỗi vùng một đảo và chạy 10 lứa",
+        "data": {
+          "islands": "Số đảo của mỗi vùng",
+          "herd": "Số chuột trên đảo mới, 10 hoặc 100",
+          "upX": "Số đảo vùng X ngả về sẫm",
+          "upY": "Số đảo vùng Y ngả về sẫm",
+          "upZ": "Số đảo vùng Z ngả về sẫm"
+        }
+      },
+      "job-done": {
+        "kind": "goal",
+        "description": "Một việc vừa xong lần đầu và được đóng dấu son",
+        "data": {
+          "job": "Số thứ tự việc, 1 đến 6",
+          "finished": "Số việc đã xong"
+        }
+      },
+      "all-done": {
+        "kind": "goal",
+        "description": "Cả sáu việc đều đã có dấu son",
+        "data": {}
       }
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành sáu bức tranh khắc gỗ kiểu dân gian do chú gà trống dẫn chuyện. Người học tự làm cú bắt chuột trên đá đen rồi trên cát, lần theo cây gia đình để tìm con chuột đã đổi màu, bôi than rồi mở ổ xem chuột con, kéo cát phủ lên hai đàn, in đĩa vi khuẩn sang đĩa có thuốc, so uống đủ đơn với ngừng sớm, giữ giống cải dại thành ba thứ rau, làm thỏ ngoài bãi hoang và tìm vùng đảo có cú. Mỗi bước đoán trước rồi mới làm, từng con vật đều đếm được, kết quả có may rủi thật và được nói thẳng khi lần chạy không rõ; các hiểu lầm thường gặp được đem ra thử. Mọi thao tác làm được bằng nút ở bảng bên. Bản cũ chỉ có các chấm màu trên nền, vài thanh trượt và một đồ thị tần số: không có việc để làm, không đoán trước, không giải thích vì sao cả đàn đổi mà từng con thì không."
     },
     "url": "/chon-loc-tu-nhien/1.0.0/index.html",
     "thumbnailUrl": "/chon-loc-tu-nhien/1.0.0/thumb.png"
@@ -20997,24 +21266,88 @@
         "fit": "related"
       }
     ],
-    "description": "Kéo ba đỉnh A, B, C của tam giác trên lưới ô vuông. Hình vẽ cho biết độ dài ba cạnh, số đo ba góc và tổng của chúng, chu vi, diện tích, tên gọi của tam giác theo cạnh và theo góc. Khi tam giác vuông, ba hình vuông dựng trên ba cạnh minh họa định lí Pythagore. Có thể vẽ thêm ba đường trung tuyến với trọng tâm hoặc ba đường cao với trực tâm.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Toán",
+      "grade": 7,
+      "topic": "Hình học phẳng: tam giác (lớp 7); định lí Pythagore (lớp 8)",
+      "content": "Tổng ba góc của một tam giác, góc ngoài; quan hệ giữa góc và cạnh đối diện; định lí Pythagore và định lí Pythagore đảo",
+      "requirements": [
+        "Lớp 7: giải thích được định lí về tổng các góc trong một tam giác bằng 180°.",
+        "Lớp 7: giải thích được quan hệ giữa góc và cạnh đối diện trong một tam giác (đối diện với góc lớn hơn là cạnh lớn hơn và ngược lại).",
+        "Lớp 7: nhận biết được liên hệ về độ dài của ba cạnh trong một tam giác.",
+        "Lớp 8: giải thích được định lí Pythagore.",
+        "Lớp 8: tính được độ dài cạnh trong tam giác vuông bằng cách sử dụng định lí Pythagore; giải quyết được một số vấn đề thực tiễn gắn với định lí."
+      ],
+      "verified": false,
+      "note": "Nội dung và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc. Mỗi câu trong mô phỏng ghi rõ lớp 7 hay lớp 8. Câu \"Căng dây thành tam giác\" dùng bất đẳng thức tam giác, một bài khác của Toán 7 chưa có trong lessons của mô phỏng này."
+    },
+    "description": "Xưởng may buồm của bác Cua ở bến cảng, sáu việc, mỗi việc ba câu. Câu nào cũng phải đoán hoặc tự đặt số trước, thử xong mới thấy số đo. (1) Xé ba góc của một cánh buồm rồi ghép quanh cọc O: ba góc thành một góc bẹt; thử lại với buồm thật to, thật dẹt; sau đó căng dây song song với BC qua A để thấy lí do, vì xé và đo chỉ là thử, chưa phải chứng minh. (2) Mở miếng vá đúng số độ của góc còn thiếu và của góc ngoài; dựng hai cột để xem một tam giác có thể có hai góc vuông hay không. (3) Mở cần trục rồi xếp cạnh khi chỉ biết góc, xếp góc khi chỉ biết cạnh. (4) Chia sợi dây 12 đoạn: cách nào khép được, cách nào ra góc vuông; 8, 9, 12 trông như vuông nhưng không vuông. (5) Đổ hai bể vuông dựng trên hai cạnh góc vuông vào bể dựng trên cạnh huyền, kéo góc A thành nhọn, tù, rồi dời ba tam giác trong khung để chứng minh. (6) Cắt dây néo cột buồm, dựng thang, đưa ván qua cửa. Ngọn hải đăng là phần tự do: kéo ba đỉnh trên lưới, vẽ thêm ô vuông trên các cạnh, trung tuyến hoặc đường cao. Góc và chiều dài trong hình vẽ đúng số đo. Số có dấu ≈ là đã làm tròn; ba góc làm tròn được chỉnh để tổng in ra đúng 180°. Các bể coi như dày như nhau nên lượng nước tỉ lệ với diện tích; dây không dãn; ván coi như không có bề dày.",
     "learningGoals": [
-      "Kiểm chứng tổng ba góc của một tam giác luôn bằng 180°.",
-      "Phân loại tam giác theo cạnh (đều, cân) và theo góc (vuông, nhọn, tù).",
-      "Tính chu vi và diện tích S = ½ · đáy · chiều cao; nhận ra diện tích không đổi khi đỉnh di chuyển song song với đáy.",
-      "Phát biểu và kiểm chứng định lí Pythagore: trong tam giác vuông, bình phương cạnh huyền bằng tổng bình phương hai cạnh góc vuông.",
-      "Nhận biết ba đường trung tuyến đồng quy tại trọng tâm, ba đường cao đồng quy tại trực tâm (nằm ngoài tam giác khi tam giác tù)."
+      "Phát biểu được: tổng ba góc của một tam giác bằng 180°, dù tam giác to, nhỏ hay dẹt, và giải thích bằng hai góc so le trong khi kẻ qua A đường thẳng song song với BC.",
+      "Tính được góc còn lại khi biết hai góc; tính góc ngoài bằng tổng hai góc trong không kề với nó; giải thích vì sao tam giác không thể có hai góc vuông hoặc hai góc tù.",
+      "So sánh được các cạnh khi biết các góc và ngược lại: đối diện với góc lớn hơn là cạnh dài hơn.",
+      "Nhận ra khi nào ba độ dài tạo thành tam giác: tổng hai cạnh bất kì phải lớn hơn cạnh còn lại.",
+      "Phát biểu và giải thích được định lí Pythagore; nêu được rằng a² + b² = c² chỉ đúng khi góc đối diện cạnh c là góc vuông.",
+      "Dùng định lí Pythagore đảo để kiểm tra một góc có vuông thật hay không bằng phép tính, không dựa vào mắt nhìn.",
+      "Tính được cạnh huyền hoặc một cạnh góc vuông trong tình huống thực tế, không nhầm với cộng hai cạnh."
     ],
     "state": {
-      "ax": "Hoành độ đỉnh A (đơn vị lưới, 0 đến 14)",
-      "ay": "Tung độ đỉnh A (đơn vị lưới, 0 đến 11)",
-      "bx": "Hoành độ đỉnh B (đơn vị lưới, 0 đến 14)",
-      "by": "Tung độ đỉnh B (đơn vị lưới, 0 đến 11)",
-      "cx": "Hoành độ đỉnh C (đơn vị lưới, 0 đến 14)",
-      "cy": "Tung độ đỉnh C (đơn vị lưới, 0 đến 11)",
-      "show": "Hình vẽ thêm: \"none\" (không), \"medians\" (ba đường trung tuyến và trọng tâm G) hoặc \"altitudes\" (ba đường cao và trực tâm H)"
+      "job": "Việc đang làm: tear (xé góc), patch (vá góc), rank (cạnh dài nhất), rope (dây 12 đoạn), pour (đổ bể), stay (dây néo, thang, ván), free (tự do)",
+      "round": "Câu đang làm, 0 đến 2 (tự do chỉ có 0)",
+      "turn": "Bộ số của câu, 0 đến 2; bấm Làm lại thì sang bộ kế tiếp",
+      "pick": "Câu trả lời đã chọn, 0 đến 2 theo thứ tự nút; −1 là chưa đoán",
+      "ax": "Hoành độ đỉnh A (đơn vị lưới, 0 đến 14), dùng ở việc 1 và phần tự do",
+      "ay": "Tung độ đỉnh A (đơn vị lưới, 0 đến 11), dùng ở việc 1 và phần tự do",
+      "bx": "Hoành độ đỉnh B (đơn vị lưới, 0 đến 14), dùng ở việc 1 và phần tự do",
+      "by": "Tung độ đỉnh B (đơn vị lưới, 0 đến 11), dùng ở việc 1 và phần tự do",
+      "cx": "Hoành độ đỉnh C (đơn vị lưới, 0 đến 14), dùng ở việc 1 và phần tự do",
+      "cy": "Tung độ đỉnh C (đơn vị lưới, 0 đến 11), dùng ở việc 1 và phần tự do",
+      "tearing": "Việc 1: true khi đã lấy kéo ra, hình dạng buồm được giữ cố định",
+      "torn": "Việc 1: các góc đã nằm ở cọc O theo thứ tự đặt (0 = A, 1 = B, 2 = C)",
+      "seen": "Những trường hợp đã thử: \"big\" (buồm to), \"flat\" (buồm dẹt) ở việc 1; \"obtuse\" (góc A tù), \"acute\" (góc A nhọn) ở việc 5",
+      "lineUp": "Việc 1, câu 3: true khi dây song song với BC đã đi qua đỉnh A",
+      "slots": "Việc 1, câu 3: góc nằm ở chỗ trống bên trái và bên phải góc A (1 = B, 2 = C, −1 = trống)",
+      "deg": "Việc 2: độ mở của miếng vá (5–175°)",
+      "tried": "Việc 2 và 6: true khi số đang đặt đã được đem thử",
+      "beta": "Việc 2, câu 2: góc B của cột bên trái (40–110°, bước 5)",
+      "gamma": "Việc 2, câu 2: góc C của cột bên phải (40–110°, bước 5)",
+      "boom": "Việc 3, câu 1: góc A của cần trục (20–150°)",
+      "order": "Việc 3: các cạnh hoặc góc đã xếp, từ lớn đến nhỏ (0 = BC hoặc góc A, 1 = AC hoặc góc B, 2 = AB hoặc góc C)",
+      "checked": "Việc 3: true khi thứ tự đang xếp đã được đo",
+      "p": "Việc 4: nút của cọc thứ nhất trên dây 12 đoạn",
+      "q": "Việc 4: nút của cọc thứ hai; ba phần dây là p, q − p, 12 − q",
+      "pulled": "Việc 4: true khi dây đã được căng với cách chia này",
+      "pours": "Việc 5: các bể nhỏ đã đổ (1 = bể trên cạnh AC, 9 phần; 2 = bể trên cạnh AB, 16 phần)",
+      "apex": "Việc 5, câu 2: góc A (60–120°)",
+      "moved": "Việc 5, câu 3: các tam giác đã dời trong khung (1 đến 3)",
+      "len": "Việc 6: chiều dài dây hoặc độ cao của lá cờ học sinh đặt (m)",
+      "tilt": "Việc 6, câu 3: ván nghiêng bao nhiêu độ so với mặt sàn (0–90)",
+      "found": "true khi thí nghiệm của câu đã cho thấy điều cần thấy (hai góc từ 90° trở lên, BC dài nhất, ván lọt cửa)",
+      "show": "Phần tự do, hình vẽ thêm: squares (ô vuông trên ba cạnh), medians (trung tuyến, trọng tâm G), altitudes (đường cao, trực tâm H), none",
+      "won": "Các câu đã giải của sáu việc: mỗi việc một số từ 0 đến 7, mỗi câu một bit",
+      "cloth": "Màu vải buồm",
+      "pattern": "Hoa văn trên vải",
+      "hat": "Mũ của bác Cua"
     },
     "events": {
+      "round-started": {
+        "kind": "action",
+        "description": "Học sinh mở một câu (chọn thuyền, chấm câu, Tiếp theo hoặc Làm lại)",
+        "data": {
+          "job": "Việc thứ mấy: 1 xé góc, 2 vá góc, 3 cạnh dài nhất, 4 dây 12 đoạn, 5 đổ bể, 6 dây néo và thang, 7 tự do",
+          "round": "Câu thứ mấy trong việc đó (1–3)"
+        }
+      },
+      "guess-made": {
+        "kind": "action",
+        "description": "Học sinh chọn một câu trả lời",
+        "data": {
+          "job": "Việc thứ mấy: 1 xé góc, 2 vá góc, 3 cạnh dài nhất, 4 dây 12 đoạn, 5 đổ bể, 6 dây néo và thang, 7 tự do",
+          "round": "Câu thứ mấy trong việc đó (1–3)",
+          "choice": "Nút thứ mấy (1–3)"
+        }
+      },
       "vertex-dropped": {
         "kind": "action",
         "description": "Học sinh kéo một đỉnh rồi thả ra",
@@ -21024,13 +21357,141 @@
           "y": "Tung độ mới của đỉnh (đơn vị lưới)"
         }
       },
+      "corner-torn": {
+        "kind": "action",
+        "description": "Một góc vừa được xé và đặt cạnh cọc O",
+        "data": {
+          "corner": "1 = góc A, 2 = góc B, 3 = góc C",
+          "angle": "Số đo của góc như in trên hình (độ)",
+          "count": "Số góc đã ở cọc O"
+        }
+      },
+      "parallel-drawn": {
+        "kind": "action",
+        "description": "Dây song song với BC đã được kéo lên tới đỉnh A",
+        "data": {}
+      },
+      "angle-laid": {
+        "kind": "action",
+        "description": "Học sinh đặt bản sao góc B hoặc góc C cạnh góc A",
+        "data": {
+          "angle": "2 = góc B, 3 = góc C",
+          "place": "1 = bên trái góc A, 2 = bên phải, 0 = lấy ra",
+          "fits": "1 nếu khít, 0 nếu không"
+        }
+      },
+      "part-turned": {
+        "kind": "action",
+        "description": "Học sinh xoay cột, cần trục, góc A hoặc tấm ván rồi thả ra",
+        "data": {
+          "job": "Việc thứ mấy: 1 xé góc, 2 vá góc, 3 cạnh dài nhất, 4 dây 12 đoạn, 5 đổ bể, 6 dây néo và thang, 7 tự do",
+          "round": "Câu thứ mấy trong việc đó (1–3)",
+          "angle": "Số độ sau khi xoay"
+        }
+      },
+      "place-given": {
+        "kind": "action",
+        "description": "Học sinh cho một cạnh hoặc một góc vào thứ tự",
+        "data": {
+          "job": "Việc thứ mấy: 1 xé góc, 2 vá góc, 3 cạnh dài nhất, 4 dây 12 đoạn, 5 đổ bể, 6 dây néo và thang, 7 tự do",
+          "round": "Câu thứ mấy trong việc đó (1–3)",
+          "item": "1 = BC hoặc góc A, 2 = AC hoặc góc B, 3 = AB hoặc góc C",
+          "place": "Hạng được xếp (1–3), 0 nếu vừa bỏ ra"
+        }
+      },
+      "rope-divided": {
+        "kind": "action",
+        "description": "Học sinh dời cọc trên dây 12 đoạn",
+        "data": {
+          "first": "Số đoạn của phần thứ nhất",
+          "middle": "Số đoạn của phần giữa",
+          "last": "Số đoạn của phần thứ ba"
+        }
+      },
+      "triangle-moved": {
+        "kind": "action",
+        "description": "Học sinh dời một tam giác trong khung vuông",
+        "data": {
+          "triangle": "Tam giác thứ mấy (1–3)",
+          "count": "Số tam giác đã dời"
+        }
+      },
+      "angles-added": {
+        "kind": "result",
+        "description": "Ba góc của một cánh buồm đã ghép xong",
+        "data": {
+          "a": "Góc A in trên hình (độ)",
+          "b": "Góc B (độ)",
+          "c": "Góc C (độ)",
+          "sum": "Tổng ba góc, luôn là 180"
+        }
+      },
+      "number-tried": {
+        "kind": "result",
+        "description": "Học sinh thử số độ của miếng vá, chiều dài dây hoặc độ cao đầu thang",
+        "data": {
+          "job": "Việc thứ mấy: 1 xé góc, 2 vá góc, 3 cạnh dài nhất, 4 dây 12 đoạn, 5 đổ bể, 6 dây néo và thang, 7 tự do",
+          "round": "Câu thứ mấy trong việc đó (1–3)",
+          "value": "Số học sinh đặt (độ hoặc mét)",
+          "difference": "Số học sinh đặt trừ số đúng; 0 là đúng"
+        }
+      },
+      "order-checked": {
+        "kind": "result",
+        "description": "Học sinh đo để kiểm tra thứ tự đã xếp",
+        "data": {
+          "job": "Việc thứ mấy: 1 xé góc, 2 vá góc, 3 cạnh dài nhất, 4 dây 12 đoạn, 5 đổ bể, 6 dây néo và thang, 7 tự do",
+          "round": "Câu thứ mấy trong việc đó (1–3)",
+          "right": "1 nếu đúng cả ba, 0 nếu chưa"
+        }
+      },
+      "rope-pulled": {
+        "kind": "result",
+        "description": "Dây vừa được căng",
+        "data": {
+          "first": "Số đoạn của phần thứ nhất",
+          "middle": "Số đoạn của phần giữa",
+          "last": "Số đoạn của phần thứ ba",
+          "closes": "1 nếu khép thành tam giác, 0 nếu không",
+          "right": "1 nếu có góc vuông, 0 nếu không"
+        }
+      },
+      "water-poured": {
+        "kind": "result",
+        "description": "Vừa đổ một bể nhỏ, hoặc vừa thử một góc A tù hay nhọn",
+        "data": {
+          "water": "Tổng lượng nước đã đổ (phần)",
+          "room": "Sức chứa của bể trên cạnh BC, bằng BC² (phần, làm tròn 0,01)",
+          "angle": "Góc A (độ)"
+        }
+      },
+      "round-solved": {
+        "kind": "goal",
+        "description": "Giải xong một câu lần đầu; không báo lại khi mở trạng thái đã lưu",
+        "data": {
+          "job": "Việc thứ mấy: 1 xé góc, 2 vá góc, 3 cạnh dài nhất, 4 dây 12 đoạn, 5 đổ bể, 6 dây néo và thang, 7 tự do",
+          "round": "Câu thứ mấy trong việc đó (1–3)"
+        }
+      },
+      "job-finished": {
+        "kind": "goal",
+        "description": "Giải xong cả ba câu của một việc",
+        "data": {
+          "job": "Việc thứ mấy: 1 xé góc, 2 vá góc, 3 cạnh dài nhất, 4 dây 12 đoạn, 5 đổ bể, 6 dây néo và thang, 7 tự do",
+          "jobs": "Số việc đã xong (1–6)"
+        }
+      },
       "special-triangle": {
         "kind": "goal",
-        "description": "Tam giác vừa trở thành một tam giác đặc biệt (do kéo đỉnh, bấm nút tọa độ hoặc nút dựng tam giác đều); không phát lại khi loại tam giác chưa đổi",
+        "description": "Ở phần tự do, tam giác vừa trở thành một tam giác đặc biệt; không phát lại khi loại tam giác chưa đổi",
         "data": {
           "type": "Loại tam giác: \"right\" (vuông), \"isosceles\" (cân), \"right-isosceles\" (vuông cân) hoặc \"equilateral\" (đều)"
         }
       }
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại toàn bộ trải nghiệm. Bản cũ chỉ là một tam giác kéo được trên lưới với bảng số bên cạnh: không có câu hỏi, không phải đoán, định lí hiện sẵn, tổng 180° chỉ là một dòng chữ. Bản mới là xưởng may buồm ở bến cảng với sáu việc, mười tám câu: xé và ghép góc, căng dây song song để thấy lí do, vá góc, cần trục, dây 12 đoạn, đổ bể vuông, xếp lại bốn tam giác, cắt dây néo, dựng thang, đưa ván qua cửa. Số đo chỉ hiện sau khi học sinh đã đoán hoặc đã thử. Phần toán đúng của bản cũ được giữ, kể cả trung tuyến, đường cao và tam giác đều, nay nằm ở phần tự do."
     },
     "url": "/tam-giac/1.0.0/index.html",
     "thumbnailUrl": "/tam-giac/1.0.0/thumb.png"
