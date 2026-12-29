@@ -6,7 +6,8 @@
 // Amplitudes are given in squares of the oscilloscope screen (ô), whole numbers 1…5.
 
 const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
-export const num = (n, digits = 2) => n.toLocaleString("vi-VN", { maximumFractionDigits: digits });
+/** Vietnamese textbook style: decimal comma, thousands apart by a narrow gap (20 000 Hz). */
+export const num = (n, digits = 2) => n.toLocaleString("vi-VN", { maximumFractionDigits: digits }).replaceAll(".", "\u00a0");
 const cap = t => t[0].toUpperCase() + t.slice(1);
 
 // ---------- media, frequency, wavelength, level (the open bench; λ and dB are an extension) ----------
@@ -161,7 +162,7 @@ export const JOBS = {
   pitch: {
     n: 3, title: "Cao hay thấp?",
     parts: [
-      { ask: "Bấm phím để đoạn dây dao động ngắn còn một nửa, rồi gảy mạnh như trước. Tiếng đàn sẽ thế nào?", options: ["Cao hơn, vì dây dao động nhanh hơn", "Thấp hơn, vì dây dao động chậm hơn", "Cao như cũ, chỉ nhỏ đi"], right: "a", open: ["fret"], set: {} },
+      { ask: "Bấm phím để đoạn dây dao động ngắn còn một nửa, rồi gảy mạnh như trước. Tiếng đàn sẽ thế nào?", options: ["Cao hơn, dao động nhanh hơn", "Thấp hơn, dao động chậm hơn", "Cao như cũ, chỉ nhỏ đi"], right: "a", open: ["fret"], set: {} },
       { ask: "Nốt của Chuột Cống có 6 dao động trong 0,01 giây. Tần số của nốt ấy là bao nhiêu?", options: ["6 Hz", "60 Hz", "600 Hz"], right: "c", open: ["fret", "tight"], set: {} },
     ],
   },
@@ -243,8 +244,8 @@ const JUDGE = {
   source1(s) {
     if (s.touch === "b") return no("Nhấc ngón tay ra, sáo vẫn kêu, chỉ đổi sang nốt cao hơn. Không khí trong ống vẫn dao động.", s.guess === "b");
     if (s.touch === "c") return no("Giữ chặt thân sáo, sáo vẫn kêu y như cũ. Không khí trong ống vẫn dao động.", s.guess === "c");
-    if (s.touch === "a") return yes("Nhét bông thì không khí trong ống hết dao động được: sáo im, dù Chuột vẫn thổi. Nguồn âm của sáo là cột không khí trong ống.");
-    return no("Kéo bàn tay thử từng chỗ: giữ thân sáo, nhấc ngón tay, nhét bông vào ống.");
+    if (s.touch === "a") return yes("Nhét đầy bông thì không khí trong ống hết dao động được: sáo im, dù Chuột vẫn thổi. Nguồn âm của sáo là cột không khí trong ống.");
+    return no("Kéo bàn tay thử từng chỗ: giữ thân sáo, nhấc ngón tay, nhét bông đầy ống.");
   },
   carry0(s, t) {
     if (!t.beats.length) return no("Kéo dùi ra rồi thả tay để đánh trống. Nhớ nhìn theo hạt đỏ.");
@@ -262,7 +263,7 @@ const JUDGE = {
     const say = cm => `Dây ${cm} cm: ${count(stringHz(cm))} dao động trong 0,01 giây`;
     if (long === short) return no(`${say(long)}. Giờ kéo ngón tay tới phím ${long > 30 ? "cho dây ngắn còn một nửa" : "ngoài cùng cho dây dài 60 cm"} rồi gảy lại.`);
     if (short * 2 > long) return no(`${say(long)}. ${say(short)}: đã nhanh hơn. Thử hẳn dây dài gấp đôi nhau xem sao.`);
-    return yes(`${say(long)}. ${say(short)}. Dây ngắn dao động nhanh hơn nên tiếng cao (bổng) hơn. ${s.guess === "c" ? `Biên độ vẫn ${s.pull} ô nên không nhỏ đi.` : "Số dao động trong 1 giây là tần số, đo bằng héc (Hz)."}`);
+    return yes(`Trong 0,01 giây, dây ${long} cm có ${count(stringHz(long))} dao động, dây ${short} cm có ${count(stringHz(short))}. Dây ngắn dao động nhanh hơn nên tiếng cao (bổng) hơn. ${s.guess === "c" ? `Biên độ vẫn ${s.pull} ô nên không nhỏ đi.` : "Số dao động trong 1 giây là tần số, đo bằng héc (Hz)."}`);
   },
   pitch1(s, t) {
     const r = t.sounds.at(-1);

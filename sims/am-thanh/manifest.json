@@ -21,38 +21,172 @@
       "fit": "related"
     }
   ],
-  "description": "Một loa phát ra âm có tần số và biên độ điều chỉnh được, truyền trong không khí, nước hoặc thép. Quan sát các phần tử môi trường dao động dọc theo phương truyền sóng tạo thành các chỗ nén, chỗ dãn, đồ thị áp suất theo vị trí, bước sóng λ = v/f, cường độ âm và mức cường độ âm tính bằng dB. Phân loại hạ âm, âm nghe được và siêu âm. Có thể bấm nút để nghe âm thật qua loa máy tính (không tự phát).",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Khoa học tự nhiên",
+    "grade": 7,
+    "topic": "Âm thanh",
+    "content": "Mô tả sóng âm; độ to và độ cao của âm",
+    "requirements": [
+      "Mô tả được các bước tiến hành thí nghiệm tạo sóng âm (như gảy đàn, gõ vào thanh kim loại, thổi sáo) để chứng tỏ được sóng âm có thể truyền được trong chất rắn, lỏng, khí.",
+      "Giải thích được sự truyền sóng âm trong không khí.",
+      "Từ hình ảnh hoặc đồ thị xác định được biên độ và tần số sóng âm.",
+      "Nêu được đơn vị của tần số là héc (kí hiệu là Hz).",
+      "Nêu được sự liên quan của độ to của âm với biên độ âm.",
+      "Nêu được độ cao của âm có liên hệ với tần số âm."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Giới hạn nghe của người lấy khoảng 20 Hz đến 20 000 Hz theo trí nhớ về sách lớp 7 (bản cũ của mô phỏng dùng 16 Hz). Thang tần số, hạ âm, siêu âm, bước sóng λ = v/f và mức cường độ âm (dB) là phần mở rộng. Tần số của chiêng, trống, sáo, đàn là số liệu minh hoạ; ở lớp 7 coi độ to chỉ phụ thuộc biên độ, chưa xét tai nghe nhạy khác nhau với từng tần số."
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành phường nhạc Chuột chơi cho Mèo già nghe, vẽ theo lối tranh khắc gỗ dân gian, xoay quanh một ý: âm là vật đang dao động và dao động ấy được truyền đi; dao động nhanh hay chậm quyết định tiếng cao hay thấp, dao động rộng hay hẹp quyết định tiếng to hay nhỏ. Có 6 việc với 13 câu, câu nào cũng đoán trước rồi tự tay thử: chạm tay tìm chỗ làm chiêng im, nhét bông vào ống sáo; đánh trống rồi theo dõi một hạt không khí tô đỏ, so đánh nhẹ với đánh mạnh; bấm phím, vặn trục và gảy đàn cho đúng nốt 600 Hz; đánh nhẹ và mạnh, trống cái và trống con; nhìn đồ thị trên dao động kí rồi chép lại đúng tiếng đàn; hút không khí khỏi lọ có chuông, cho tiếng gõ chạy đua qua không khí, nước, thép. Phần mở rộng là thang tần số: ai nghe được. Âm thật chỉ phát khi học sinh bật, có giới hạn độ to và chỉ từ 100 đến 2 000 Hz; tắt âm vẫn làm được mọi việc. Bản cũ chỉ có ba điều khiển và một bảng số (λ, I, dB) nặng hơn lớp 7: không có mục đích, không đoán trước, không có gì để làm trong cảnh, và đồ thị theo vị trí dễ bị hiểu là hình của không khí."
+  },
+  "description": "Phường nhạc Chuột chơi cho Mèo già nghe, và em tìm hiểu âm từ đâu ra, truyền đi thế nào. Đoán trước rồi tự tay thử: chạm vào chiêng xem chỗ nào làm nó im, đánh trống rồi nhìn theo một hạt không khí tô đỏ, gảy đàn cho đúng nốt, đánh trống mạnh và nhẹ, nhìn đồ thị trên dao động kí để chép lại một tiếng đàn, hút không khí khỏi lọ có chuông, cho tiếng gõ chạy đua qua không khí, nước và thép. Phần mở rộng có thang tần số từ hạ âm tới siêu âm: voi, người, chó, mèo, dơi nghe được những âm nào.",
   "learningGoals": [
-    "Nhận biết sóng âm là sóng dọc: các phần tử môi trường dao động quanh vị trí cân bằng theo phương truyền sóng, tạo thành chỗ nén và chỗ dãn.",
-    "Liên hệ độ cao của âm với tần số và độ to của âm với biên độ (cường độ âm).",
-    "Tính bước sóng λ = v/f và thấy tốc độ truyền âm khác nhau trong không khí, nước, thép.",
-    "Tính mức cường độ âm L = 10·lg(I/I₀) dB với I₀ = 10⁻¹² W/m²; cường độ âm tăng gấp đôi thì L tăng khoảng 3 dB, tăng 10 lần thì L tăng 10 dB.",
-    "Phân loại hạ âm (f < 16 Hz), âm nghe được (16 Hz đến 20 000 Hz) và siêu âm (f > 20 000 Hz)."
+    "Nhận ra nguồn âm là vật đang dao động (mặt chiêng, cột không khí trong ống sáo, dây đàn, mặt trống); vật ngừng dao động thì hết tiếng.",
+    "Giải thích được sóng âm truyền trong không khí: các hạt không khí lắc quanh chỗ cũ theo phương truyền, tạo ra chỗ nén và chỗ dãn chạy đi; hạt không khí không bay từ nguồn âm tới tai.",
+    "Tính được tần số từ số dao động đếm được trong 0,01 giây; dao động càng nhanh, tần số càng lớn thì âm càng cao (bổng).",
+    "Nêu được biên độ dao động càng lớn thì âm càng to; đánh mạnh hơn không làm tiếng trống cao hơn và không làm âm truyền nhanh hơn.",
+    "Từ đồ thị dao động âm trên dao động kí, so sánh được hai âm về độ cao (số dao động) và độ to (biên độ); biết đồ thị theo thời gian không phải là hình của không khí.",
+    "Biết âm truyền được trong chất rắn, lỏng, khí (nhanh nhất trong ba ví dụ là thép, rồi nước, rồi không khí) và không truyền được trong chân không.",
+    "Mở rộng: phân biệt hạ âm (dưới khoảng 20 Hz), âm người nghe được, siêu âm (trên khoảng 20 000 Hz); bước sóng λ = v/f."
   ],
   "state": {
-    "logFrequency": "lg của tần số, lg(f/1 Hz), từ 0,5 đến 5; tần số f = 10^logFrequency làm tròn đến 2 chữ số có nghĩa (3,2 Hz đến 100 000 Hz)",
-    "amplitude": "Biên độ dao động A của nguồn, đơn vị tương đối từ 0,1 đến 10; cường độ âm tại chỗ nghe I = 10⁻⁶·A² W/m²",
-    "medium": "Môi trường truyền âm: air (không khí, v = 340 m/s), water (nước, v = 1500 m/s) hoặc steel (thép, v = 6000 m/s)"
+    "job": "Việc đang làm: source (Cái gì đang kêu?), carry (Ai đem tiếng trống đi?), pitch (Cao hay thấp?), loud (To hay nhỏ?), match (Nhìn hình, chép tiếng), path (Âm đi được qua đâu?), free (Thang tần số, mở rộng)",
+    "part": "Câu hỏi thứ mấy trong việc, tính từ 0. Việc match có 3 câu, năm việc còn lại có 2 câu",
+    "guess": "Dự đoán của học sinh cho câu đang mở: a, b, c, hoặc none (chưa đoán; khi đó chưa thử được gì)",
+    "touch": "Việc source: chỗ bàn tay đang chạm. Câu 1: a dây treo, b mặt chiêng, c dùi gõ. Câu 2: a nhét bông vào ống sáo, b nhấc ngón tay, c giữ thân sáo; none là chưa chạm",
+    "bit": "Việc carry, câu 1: hạt không khí tô đỏ cách mặt trống bao xa (m, 0,3 đến 3)",
+    "power": "Việc carry và loud: mức đánh trống, từ 1 (nhẹ nhất) đến 5 (mạnh nhất); bằng biên độ tính theo ô trên dao động kí",
+    "drum": "Việc loud, câu 2: trống đánh gần nhất, big (trống cái, 100 Hz) hoặc small (trống con, 300 Hz)",
+    "fret": "Việc pitch và match: phím đang bấm, 0 đến 5, ứng với phần dây dao động dài 60, 48, 40, 30, 24, 20 cm (200, 250, 300, 400, 500, 600 Hz)",
+    "tight": "Việc pitch, câu 2: true khi dây đã được vặn căng (mọi nốt có tần số gấp 1,5 lần)",
+    "pull": "Việc match: kéo dây mạnh tới mức nào, 1 đến 5; bằng biên độ tính theo ô",
+    "songNo": "Việc match: bài mẫu thứ mấy của câu đang mở (1 đến 3)",
+    "strokes": "Việc path, câu 1: số lần đã kéo bơm (0 đến 6); mỗi lần không khí trong lọ còn một nửa",
+    "logFrequency": "Thang tần số: lg của tần số, lg(f/1 Hz), từ 0,5 đến 5; tần số f = 10^logFrequency làm tròn đến 2 chữ số có nghĩa (3,2 Hz đến 100 000 Hz)",
+    "amplitude": "Thang tần số: biên độ dao động A của nguồn, đơn vị tương đối từ 0,1 đến 10; cường độ âm quy ước I = 10⁻⁶·A² W/m²",
+    "medium": "Thang tần số: môi trường truyền âm, air (không khí, khoảng 340 m/s), water (nước, khoảng 1 500 m/s) hoặc steel (thép, khoảng 6 000 m/s)",
+    "done": "Các câu đã giải xong, cách nhau bằng dấu cách, ví dụ \"source0 source1\""
   },
   "events": {
+    "source-touched": {
+      "kind": "action",
+      "description": "Học sinh đặt bàn tay lên một chỗ của chiêng hoặc sáo, hoặc nhấc tay ra",
+      "data": {
+        "place": "0 nhấc tay ra; câu 1: 1 dây treo, 2 mặt chiêng, 3 dùi gõ; câu 2: 1 bông trong ống, 2 ngón tay, 3 thân sáo",
+        "sounding": "1 nếu vẫn kêu, 0 nếu im"
+      }
+    },
+    "drum-beaten": {
+      "kind": "action",
+      "description": "Học sinh đánh trống ở việc Ai đem tiếng trống đi?",
+      "data": {
+        "power": "Mức đánh (1 đến 5)"
+      }
+    },
+    "beat-arrived": {
+      "kind": "result",
+      "description": "Tiếng trống đã tới tai Mèo (ở câu 1 còn chờ hạt đỏ dừng lại)",
+      "data": {
+        "power": "Mức đánh (1 đến 5)",
+        "distance": "Khoảng cách từ trống tới tai (m)",
+        "time": "Thời gian truyền âm (s)",
+        "bitPlace": "Chỗ của hạt tô đỏ, tính từ mặt trống (m)",
+        "bitDrift": "Hạt đỏ dời khỏi chỗ cũ bao nhiêu sau khi âm đi qua (m), luôn bằng 0"
+      }
+    },
+    "string-plucked": {
+      "kind": "result",
+      "description": "Học sinh gảy đàn ở việc Cao hay thấp? hoặc Nhìn hình, chép tiếng",
+      "data": {
+        "length": "Chiều dài phần dây dao động (cm)",
+        "frequency": "Tần số (Hz)",
+        "amplitude": "Biên độ tính theo ô trên dao động kí (1 đến 5)",
+        "swings": "Số dao động trong 0,01 giây"
+      }
+    },
+    "drum-struck": {
+      "kind": "result",
+      "description": "Học sinh đánh trống ở việc To hay nhỏ?",
+      "data": {
+        "drum": "1 trống con, 2 trống cái",
+        "frequency": "Tần số (Hz)",
+        "amplitude": "Biên độ tính theo ô trên dao động kí (1 đến 5)",
+        "swings": "Số dao động trong 0,01 giây"
+      }
+    },
+    "sample-heard": {
+      "kind": "action",
+      "description": "Học sinh bấm nghe tiếng đàn mẫu (chỉ có khi đã bật âm thanh)",
+      "data": {
+        "frequency": "Tần số của tiếng mẫu (Hz)",
+        "amplitude": "Biên độ của tiếng mẫu (ô)"
+      }
+    },
+    "air-pumped": {
+      "kind": "action",
+      "description": "Học sinh kéo bơm hút không khí khỏi lọ một lần",
+      "data": {
+        "strokes": "Số lần đã kéo bơm",
+        "airLeft": "Phần không khí còn trong lọ (%)"
+      }
+    },
+    "air-let-in": {
+      "kind": "action",
+      "description": "Học sinh mở van cho không khí vào lại lọ",
+      "data": {}
+    },
+    "plate-struck": {
+      "kind": "action",
+      "description": "Học sinh gõ búa vào tấm sắt để cho tiếng gõ chạy đua",
+      "data": {}
+    },
+    "race-run": {
+      "kind": "result",
+      "description": "Tiếng gõ đã tới đích qua cả ba đường dài 3,4 m",
+      "data": {
+        "steel": "Thời gian truyền trong thép (s)",
+        "water": "Thời gian truyền trong nước (s)",
+        "air": "Thời gian truyền trong không khí (s)"
+      }
+    },
     "sound-set": {
       "kind": "result",
-      "description": "Học sinh vừa đặt xong tần số, biên độ hoặc môi trường; đây là đặc trưng của âm lúc đó",
+      "description": "Thang tần số: học sinh vừa đặt xong tần số, biên độ hoặc môi trường; đây là đặc trưng của âm lúc đó",
       "data": {
         "frequency": "Tần số f (Hz)",
         "wavelength": "Bước sóng λ = v/f (m)",
-        "level": "Mức cường độ âm L (dB)",
-        "soundClass": "Loại âm: 0 là hạ âm (f < 16 Hz), 1 là âm nghe được, 2 là siêu âm (f > 20 000 Hz)",
+        "level": "Mức cường độ âm L (dB), theo biên độ quy ước",
+        "soundClass": "Loại âm: 0 là hạ âm (f < 20 Hz), 1 là âm người nghe được, 2 là siêu âm (f > 20 000 Hz)",
         "speed": "Tốc độ truyền âm trong môi trường (m/s)"
       }
     },
     "sound-on": {
       "kind": "action",
-      "description": "Học sinh bấm nút phát âm thật qua loa máy tính (chỉ phát khi là âm nghe được)"
+      "description": "Học sinh bật âm thanh thật qua loa",
+      "data": {}
     },
     "sound-off": {
       "kind": "action",
-      "description": "Học sinh tắt âm thanh"
+      "description": "Học sinh tắt âm thanh",
+      "data": {}
+    },
+    "prediction-correct": {
+      "kind": "goal",
+      "description": "Dự đoán của học sinh cho một câu hỏi được thí nghiệm xác nhận là đúng ngay lần trả lời đầu tiên. Mỗi câu nhiều nhất một lần",
+      "data": {
+        "mission": "Số thứ tự của việc (1 đến 6)",
+        "part": "Câu hỏi thứ mấy trong việc, tính từ 1"
+      }
+    },
+    "mission-done": {
+      "kind": "goal",
+      "description": "Học sinh giải xong mọi câu hỏi của một việc. Mỗi việc một lần",
+      "data": {
+        "mission": "Số thứ tự của việc: 1 Cái gì đang kêu?, 2 Ai đem tiếng trống đi?, 3 Cao hay thấp?, 4 To hay nhỏ?, 5 Nhìn hình, chép tiếng, 6 Âm đi được qua đâu?"
+      }
     }
   }
 }
