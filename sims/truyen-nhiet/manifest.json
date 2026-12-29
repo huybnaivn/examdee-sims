@@ -7,88 +7,204 @@
   "grades": [
     8
   ],
-  "description": "Ba thí nghiệm về các cách truyền nhiệt. Dẫn nhiệt: bốn thanh đồng, nhôm, sắt, thủy tinh được nung một đầu, đinh gắn bằng sáp lần lượt rơi; học sinh dự đoán thứ tự trước khi chạy. Đối lưu: cốc nước được đun ở đáy (hoặc ở phía trên) với hạt thuốc tím cho thấy dòng nước chuyển động. Bức xạ nhiệt: một vật đen và một vật trắng giống nhau được chiếu sáng, vật đen hấp thụ nhiều hơn và nóng lên nhanh hơn. Mô hình dẫn nhiệt một chiều bỏ qua tỏa nhiệt ra không khí; hình dạng dòng đối lưu được vẽ theo quy ước.",
+  "lessons": [
+    {
+      "ref": "kntt/khtn-8/28",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khoa-hoc-4/12",
+      "fit": "related"
+    }
+  ],
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Khoa học tự nhiên",
+    "grade": 8,
+    "topic": "Nhiệt",
+    "content": "Dẫn nhiệt, đối lưu, bức xạ nhiệt",
+    "requirements": [
+      "Lấy được ví dụ về hiện tượng dẫn nhiệt, đối lưu, bức xạ nhiệt và mô tả sơ lược được sự truyền năng lượng trong mỗi hiện tượng đó.",
+      "Phân tích được một số ví dụ về công dụng của vật dẫn nhiệt tốt, công dụng của vật cách nhiệt tốt.",
+      "Vận dụng kiến thức về sự truyền nhiệt, giải thích được một số hiện tượng đơn giản thường gặp trong thực tế.",
+      "Liên hệ: mô tả sơ lược được sự truyền năng lượng trong hiệu ứng nhà kính (làm riêng ở mô phỏng khác)."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Các con số hệ số dẫn nhiệt, định luật T⁴ và số oát chỉ dùng để tính và so sánh, không phải yêu cầu cần đạt của lớp 8."
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại toàn bộ: sáu việc trong một ngày ở nhà Gấu trên núi, chia 13 phần, phần nào cũng đoán hoặc tự thử trước rồi mới thấy kết quả, thao tác trực tiếp bằng tay trên hình (nhúng thìa, chạm tấm thép và tấm gỗ, dời đèn cồn, dời máy sưởi, hút không khí, quấn chăn, lắp phích). Bản cũ chỉ có ba thí nghiệm bấm chạy rồi xem; thanh dẫn nhiệt tính như dài vô hạn và không mất nhiệt nên sáp trên thủy tinh sớm muộn cũng rơi; dòng đối lưu là hình vẽ sẵn; mất nhiệt do bức xạ tính tuyến tính; thiếu chân không, vật cách nhiệt, cảm giác nóng lạnh và bình giữ nhiệt."
+  },
+  "description": "Một ngày đông ở nhà Gấu trên núi, sáu việc về ba cách truyền nhiệt. 1. Nhúng ba chiếc thìa đồng, thép, gỗ vào súp nóng xem bơ gắn trên cán nào rơi trước, soi kính lúp thấy các hạt rung tại chỗ và electron tự do trong kim loại, rồi chọn chiếc thìa mát tay. 2. Chạm tấm thép và tấm gỗ cùng nhiệt độ, rồi dùng nhiệt kế để thấy thép không hề lạnh hơn. 3. Đun ống nước từ phía trên: nước sôi mà đá ở đáy gần như nguyên; dời đèn và cục đá để tạo dòng đối lưu. 4. Tìm chỗ đặt máy sưởi và máy lạnh. 5. Hút hết không khí mà nắng vẫn làm nóng đĩa đen; so túi nước đen, trắng, bạc bóng lúc phơi nắng và lúc để nguội ban đêm. 6. Quấn chăn cho cục đá, rồi lắp nút, vỏ thứ hai, chân không và lớp bạc thành chiếc phích giữ trà trên 70 °C sau 6 giờ. Nhiệt độ, mũi tên và cột số oát đều do mô hình tính: cán thìa và da tay chia thành ô một chiều với hệ số dẫn nhiệt thật, nước và không khí tính trên lưới hai chiều khá thô, bức xạ theo T⁴. Thời gian được tua nhanh, hệ số tua ghi trên màn hình. Phòng chỉ tính không khí, máy không quạt và bỏ qua bức xạ nên chênh lệch trên dưới lớn hơn phòng thật; hơi nước bay lên, ảnh hưởng của lượng không khí còn lại và nhiệt rò qua cổ phích là số gần đúng; hình vẽ không theo tỉ lệ.",
   "learningGoals": [
-    "Chất rắn dẫn nhiệt tốt, kim loại dẫn nhiệt tốt nhất; so sánh đồng, nhôm, sắt và thủy tinh.",
-    "Giải thích dòng đối lưu: phần chất lỏng nóng hơn nở ra, nhẹ hơn nên đi lên, phần lạnh hơn chìm xuống; đun ở phía trên thì không có đối lưu.",
-    "Vật có bề mặt sẫm màu hấp thụ bức xạ nhiệt nhiều hơn vật có bề mặt trắng, nhẵn.",
-    "Nhiệt độ của vật ngừng tăng khi công suất hấp thụ bằng công suất tỏa ra môi trường."
+    "Mô tả được dẫn nhiệt: các hạt truyền năng lượng cho nhau mà không rời chỗ; kim loại dẫn nhiệt tốt nhờ electron tự do, còn gỗ, thủy tinh, nước, không khí dẫn nhiệt kém.",
+    "Giải thích được vì sao tấm thép và tấm gỗ cùng nhiệt độ mà tay cảm thấy khác nhau.",
+    "Giải thích được dòng đối lưu: phần chất lỏng hoặc chất khí nóng lên thì nhẹ hơn nên đi lên, phần lạnh hơn chìm xuống; từ đó chọn chỗ đun nước, đặt máy sưởi và máy lạnh.",
+    "Nêu được bức xạ nhiệt truyền được qua chân không; mặt đen, sần hấp thụ và phát xạ tốt, mặt bạc bóng phản xạ và phát xạ kém.",
+    "Giải thích được chăn, áo len và phích làm chậm sự truyền nhiệt theo cả hai chiều, nên giữ được cả nóng lẫn lạnh.",
+    "Chỉ ra được mỗi bộ phận của bình giữ nhiệt chặn cách truyền nhiệt nào."
   ],
   "state": {
-    "mode": "Thí nghiệm đang xem: \"conduction\" (dẫn nhiệt), \"convection\" (đối lưu) hoặc \"radiation\" (bức xạ nhiệt)",
-    "speed": "Tốc độ mô phỏng (1, 10 hoặc 100 lần thời gian thực); không áp dụng cho đối lưu",
-    "time": "Thời gian từ lúc bật nguồn nhiệt (s)",
-    "reported": "true nếu kết quả của lần chạy này đã được ghi",
-    "distance": "Khoảng cách từ đầu được nung đến chỗ gắn sáp (cm)",
-    "prediction": "Dự đoán thứ tự sáp rơi: chuỗi chỉ số chất theo thứ tự đã chọn (0 đồng, 1 nhôm, 2 sắt, 3 thủy tinh), ví dụ \"0123\"; rỗng nếu chưa đoán",
-    "heater": "Vị trí đun cốc nước: \"left\" (đáy, bên trái), \"center\" (đáy, giữa) hoặc \"top\" (phía trên)",
-    "deltaT": "Độ chênh nhiệt độ giữa nước ở chỗ đun và nước xung quanh (°C)",
-    "mx": "Hoành độ hạt thuốc tím, tính theo phần chiều rộng cốc (0–1, từ trái sang)",
-    "my": "Tung độ hạt thuốc tím, tính theo phần chiều sâu nước (0–1, từ đáy lên)",
-    "loopAngle": "Góc hạt thuốc tím đã quay quanh tâm vòng đối lưu (rad)",
-    "loopTime": "Thời gian hạt thuốc tím đi hết vòng đầu tiên (s); 0 nếu chưa xong",
-    "irradiance": "Cường độ chiếu sáng lên hai vật (W/m²)",
-    "tBlack": "Nhiệt độ vật đen (°C)",
-    "tWhite": "Nhiệt độ vật trắng (°C)"
+    "job": "Việc đang làm: spoons (ba chiếc thìa), touch (tấm thép và tấm gỗ), tube (đun nước từ phía trên), room (máy sưởi, máy lạnh), sun (nắng và chân không), keep (chăn và phích)",
+    "part": "Phần của việc đang làm: 1 hoặc 2; việc sun có thêm phần 3",
+    "guess": "Câu trả lời đoán của phần này: a, b, c theo thứ tự lựa chọn trên màn hình; none nếu chưa đoán hoặc phần này không có câu hỏi",
+    "done": "Các phần đã xong, cách nhau bằng dấu cách, ví dụ \"1.1 1.2 2.1\" (số việc, dấu chấm, số phần)",
+    "spoonA": "Chất làm thìa bên trái: copper, aluminium, steel, glass, wood; chỉ đổi được sau khi xong phần 1.1",
+    "spoonB": "Chất làm thìa ở giữa, cùng quy ước",
+    "spoonC": "Chất làm thìa bên phải, cùng quy ước",
+    "bead": "Khoảng cách từ mặt súp tới cục bơ (3–10 cm)",
+    "plateA": "Chất làm tấm bên trái, cùng quy ước với thìa; chỉ đổi được sau khi xong phần",
+    "plateB": "Chất làm tấm bên phải, cùng quy ước",
+    "plate": "Nhiệt độ của cả hai tấm (0–60 °C)",
+    "lamp": "Độ cao của ngọn lửa so với đáy ống nước (1–13 cm)",
+    "ice": "Chỗ của cục đá trong ống: bottom (đáy, dưới lưới thép) hoặc top (trên cùng, nổi)",
+    "device": "Độ cao của máy sưởi hoặc máy lạnh so với sàn (0,2–2,4 m)",
+    "air": "Phần không khí còn lại trong chuông bên phải (0–100 %)",
+    "shade": "true khi chiếc ô còn che nắng, false khi đã mở; khi khôi phục luôn trở về true",
+    "wrap": "Cục đá được quấn chăn: 0 chưa quấn, 1 cục bên trái, 2 cục bên phải; khi khôi phục luôn trở về 0",
+    "stopper": "true nếu bình đã có nút bần",
+    "shell": "true nếu bình đã có lớp vỏ thứ hai",
+    "vacuum": "true nếu khe giữa hai lớp vỏ đã được hút chân không (cần có vỏ thứ hai)",
+    "silver": "true nếu hai mặt khe đã được tráng bạc (cần có vỏ thứ hai)",
+    "filling": "Thứ đựng trong bình: tea (trà 90 °C) hoặc ice (300 g đá 0 °C); chỉ đổi được sau khi xong phần 6.2"
   },
   "events": {
-    "predict": {
+    "guessed": {
       "kind": "action",
-      "description": "Học sinh chọn một thanh vào dự đoán thứ tự sáp rơi (bấm trên hình hoặc bấm nút)",
+      "description": "Học sinh chọn câu trả lời đoán trước khi làm",
       "data": {
-        "material": "Chất được chọn: 0 đồng, 1 nhôm, 2 sắt, 3 thủy tinh",
-        "position": "Vị trí trong dự đoán (1 = rơi đầu tiên … 4 = rơi cuối cùng)"
+        "job": "Số thứ tự của việc (1–6)",
+        "part": "Phần của việc (1–3)",
+        "choice": "1, 2, 3 theo thứ tự lựa chọn"
       }
     },
-    "prediction-cleared": {
+    "experiment-started": {
       "kind": "action",
-      "description": "Học sinh xóa dự đoán để chọn lại",
-      "data": {}
+      "description": "Học sinh cho thí nghiệm bắt đầu (nhúng thìa, châm lửa, bật máy, mở ô, quấn chăn hoặc chờ)",
+      "data": {
+        "job": "Số thứ tự của việc (1–6)",
+        "part": "Phần của việc (1–3)"
+      }
     },
-    "restart": {
+    "plate-measured": {
       "kind": "action",
-      "description": "Học sinh làm lại thí nghiệm đang xem từ đầu",
-      "data": {}
+      "description": "Học sinh dùng nhiệt kế đo một tấm",
+      "data": {
+        "plate": "1 tấm bên trái, 2 tấm bên phải",
+        "temperature": "Nhiệt độ đo được (°C)"
+      }
     },
-    "conduction-done": {
+    "air-pumped": {
+      "kind": "action",
+      "description": "Học sinh kéo cần bơm hút bớt không khí trong chuông bên phải",
+      "data": {
+        "air": "Phần không khí còn lại (%)"
+      }
+    },
+    "beads-result": {
       "kind": "result",
-      "description": "Thí nghiệm dẫn nhiệt đã cho biết thứ tự rơi (ba đinh sáp đã rơi)",
+      "description": "Thí nghiệm ba chiếc thìa đã có kết quả",
       "data": {
-        "distance": "Khoảng cách từ đầu nung đến sáp (cm)",
-        "copper": "Thời điểm sáp trên thanh đồng rơi (s)",
-        "aluminium": "Thời điểm sáp trên thanh nhôm rơi (s)",
-        "iron": "Thời điểm sáp trên thanh sắt rơi (s)",
-        "glass": "Thời điểm sáp trên thanh thủy tinh rơi theo mô hình (s)",
-        "predicted": "1 nếu học sinh đã dự đoán đủ bốn thanh trước khi chạy, 0 nếu không",
-        "correct": "1 nếu dự đoán đúng thứ tự, 0 nếu sai hoặc chưa dự đoán"
+        "distance": "Khoảng cách từ mặt súp tới bơ (cm)",
+        "first": "Thời điểm bơ trên thìa bên trái rơi (s); 0 nếu không rơi",
+        "second": "Thìa ở giữa, cùng quy ước",
+        "third": "Thìa bên phải, cùng quy ước"
       }
     },
-    "order-predicted": {
+    "spoon-offered": {
+      "kind": "result",
+      "description": "Gấu vừa cầm chiếc thìa học sinh đưa",
+      "data": {
+        "spoon": "1 nhôm, 2 thép, 3 thủy tinh",
+        "temperature": "Nhiệt độ đầu cán (°C)"
+      }
+    },
+    "plate-touched": {
+      "kind": "result",
+      "description": "Tay Gấu vừa chạm một tấm trong 5 giây",
+      "data": {
+        "plate": "1 tấm bên trái, 2 tấm bên phải",
+        "plateTemperature": "Nhiệt độ của tấm (°C)",
+        "skin": "Nhiệt độ da ở chỗ chạm (°C)",
+        "heat": "Nhiệt lượng từ tay sang tấm (J); âm nếu nhiệt đi từ tấm vào tay"
+      }
+    },
+    "tube-result": {
+      "kind": "result",
+      "description": "Thí nghiệm ống nước dừng: đá tan hết hoặc nước đã sôi",
+      "data": {
+        "flameToIce": "Khoảng cách từ ngọn lửa tới cục đá (cm); không dương nếu lửa ở ngang cục đá",
+        "iceLeft": "Phần đá còn lại (%)",
+        "boiled": "1 nếu nước đã sôi, 0 nếu chưa",
+        "time": "Thời gian đun (s)"
+      }
+    },
+    "room-result": {
+      "kind": "result",
+      "description": "Máy sưởi hoặc máy lạnh đã chạy xong: cả phòng dễ chịu, hoặc hết 10 phút",
+      "data": {
+        "season": "1 mùa đông (máy sưởi), 2 mùa hè (máy lạnh)",
+        "height": "Độ cao đặt máy (m)",
+        "floor": "Nhiệt độ sát sàn (°C)",
+        "seat": "Nhiệt độ chỗ ngồi (°C)",
+        "beam": "Nhiệt độ trên xà (°C)",
+        "comfortable": "1 nếu cả ba chỗ đạt nhiệt độ cần, 0 nếu không",
+        "time": "Thời gian máy chạy (s)"
+      }
+    },
+    "discs-result": {
+      "kind": "result",
+      "description": "Nhiệt độ hai đĩa đen sau 5 phút phơi nắng",
+      "data": {
+        "air": "Phần không khí còn trong chuông bên phải (%)",
+        "withAir": "Nhiệt độ đĩa trong chuông có không khí (°C)",
+        "tested": "Nhiệt độ đĩa trong chuông bên phải (°C)"
+      }
+    },
+    "bags-result": {
+      "kind": "result",
+      "description": "Nhiệt độ ba túi nước sau 1 giờ phơi nắng hoặc sau 2 giờ để nguội ban đêm",
+      "data": {
+        "night": "0 phơi nắng, 1 để nguội ban đêm",
+        "black": "Túi đen sần (°C)",
+        "white": "Túi trắng (°C)",
+        "shiny": "Túi bạc bóng (°C)"
+      }
+    },
+    "ice-result": {
+      "kind": "result",
+      "description": "Một trong hai cục đá đã tan hết",
+      "data": {
+        "time": "Thời gian trong thí nghiệm (s)",
+        "wrappedLeft": "Phần còn lại của cục đá quấn chăn (%)"
+      }
+    },
+    "flask-result": {
+      "kind": "result",
+      "description": "Bình trà hoặc bình đá sau 6 giờ",
+      "data": {
+        "temperature": "Nhiệt độ trong bình (°C)",
+        "iceLeft": "Phần đá còn lại (%); 0 nếu đựng trà",
+        "stopper": "1 nếu có nút",
+        "shell": "1 nếu có vỏ thứ hai",
+        "vacuum": "1 nếu đã hút chân không",
+        "silver": "1 nếu đã tráng bạc"
+      }
+    },
+    "part-solved": {
       "kind": "goal",
-      "description": "Học sinh dự đoán đúng thứ tự sáp rơi: đồng, nhôm, sắt, thủy tinh (được thí nghiệm xác nhận)",
+      "description": "Học sinh làm xong một phần; mỗi phần báo một lần",
       "data": {
-        "distance": "Khoảng cách từ đầu nung đến sáp (cm)"
+        "job": "Số thứ tự của việc (1–6)",
+        "part": "Phần của việc (1–3)",
+        "guessRight": "1 nếu đoán đúng, 0 nếu đoán khác; ở hai phần không có câu hỏi (1.2 và 3.2): 1 nếu làm được ngay lần đầu"
       }
     },
-    "convection-done": {
-      "kind": "result",
-      "description": "Hạt thuốc tím đi hết một vòng đối lưu, hoặc sau 15 s đun ở phía trên mà không có dòng đối lưu",
-      "data": {
-        "deltaT": "Độ chênh nhiệt độ của nước ở chỗ đun (°C)",
-        "speed": "Tốc độ dòng đối lưu theo mô hình (cm/s)",
-        "loopTime": "Thời gian đi hết một vòng (s); 0 nếu không có đối lưu",
-        "circulating": "1 nếu có dòng đối lưu, 0 nếu không"
-      }
-    },
-    "radiation-done": {
-      "kind": "result",
-      "description": "Nhiệt độ hai vật sau 5 phút chiếu sáng",
-      "data": {
-        "irradiance": "Cường độ chiếu sáng (W/m²)",
-        "blackTemperature": "Nhiệt độ vật đen (°C)",
-        "whiteTemperature": "Nhiệt độ vật trắng (°C)",
-        "time": "Thời gian chiếu sáng (s)"
-      }
+    "all-solved": {
+      "kind": "goal",
+      "description": "Học sinh đã làm xong cả 13 phần",
+      "data": {}
     }
   }
 }

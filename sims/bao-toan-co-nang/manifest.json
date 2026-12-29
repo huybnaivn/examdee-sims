@@ -8,6 +8,20 @@
     9,
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-9/3",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/vat-li-10/26",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khtn-9/2",
+      "fit": "related"
+    }
+  ],
   "description": "Thả một quả cầu nhỏ trượt trong máng cong hình parabol y = 0,25·x² (x, y tính bằng mét). Chọn độ cao thả, khối lượng, gia tốc trọng trường và bật hoặc tắt ma sát để theo dõi tốc độ, độ cao, động năng, thế năng, nhiệt năng và năng lượng toàn phần. Mốc thế năng ở đáy máng; quả cầu coi là chất điểm trượt không lăn.",
   "learningGoals": [
     "Mô tả sự chuyển hóa qua lại giữa động năng và thế năng khi vật chuyển động trong trọng trường.",

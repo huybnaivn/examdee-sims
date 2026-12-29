@@ -7,6 +7,12 @@
   "grades": [
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-10/24",
+      "fit": "main"
+    }
+  ],
   "description": "Chọn n đồ vật khác nhau (những quả bóng màu mang chữ cái A, B, C, …) và số k đồ vật cần lấy, rồi chọn có kể thứ tự hay không, có được lặp lại hay không. Hình vẽ liệt kê từng cách chọn (vẽ tối đa số ô vừa khung, cho biết còn bao nhiêu cách chưa vẽ) và viết công thức đếm tương ứng với các số đã thay vào: hoán vị Pₙ = n!, chỉnh hợp, tổ hợp, và phần mở rộng chỉnh hợp lặp nᵏ, tổ hợp lặp. Số cách luôn được tính đúng tuyệt đối, kể cả khi rất lớn.",
   "learningGoals": [
     "Phân biệt hoán vị, chỉnh hợp và tổ hợp theo hai câu hỏi: có kể thứ tự không, có lấy hết n phần tử không.",

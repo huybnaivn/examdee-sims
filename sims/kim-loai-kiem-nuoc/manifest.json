@@ -7,6 +7,20 @@
   "grades": [
     12
   ],
+  "lessons": [
+    {
+      "ref": "kntt/hoa-hoc-12/24",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/hoa-hoc-12/25",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khtn-9/18",
+      "fit": "related"
+    }
+  ],
   "description": "Thả một mẩu lithium, sodium, potassium (hoặc calcium, magnesium) vào cốc nước có phenolphthalein. Quan sát mức độ phản ứng, bọt khí hydrogen, dung dịch chuyển hồng; đọc phương trình hóa học đã cân bằng và tính thể tích H₂ ở điều kiện chuẩn (24,79 L/mol) từ khối lượng kim loại. Xếp thứ tự mức độ phản ứng của Li, Na, K. Mức độ phản ứng là thang định tính, hình và thời gian không theo tỉ lệ.",
   "learningGoals": [
     "Viết được phương trình 2M + 2H₂O → 2MOH + H₂ của kim loại kiềm và M + 2H₂O → M(OH)₂ + H₂ của Ca, Mg.",

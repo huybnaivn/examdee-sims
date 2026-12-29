@@ -1065,7 +1065,7 @@ mount({
     { type: "select", key: "rays", label: "Vẽ đường đi của ánh sáng", options: [{ value: "both", label: "Chùm sáng và ba tia đặc biệt" }, { value: "three", label: "Chỉ ba tia đặc biệt" }, { value: "beam", label: "Chỉ chùm sáng" }, { value: "none", label: "Không vẽ" }] },
     slide("point", "Vẽ tia từ điểm nào trên phim", { visible: s => s.mission !== "ghost", format: v => (Math.abs(v) < 0.05 ? "ngay trục chính" : `${v > 0 ? "phía trên" : "phía dưới"} trục ${fmt(Math.abs(v) * 2, 1)} cm`) }),
     { type: "custom", render: legend, visible: s => s.rays === "both" || s.rays === "three" },
-    { type: "checkbox", key: "signs", label: "Ghi theo quy ước dấu (lớp 11): ảnh ảo d′ < 0, ngược chiều k < 0" },
+    { type: "checkbox", key: "signs", label: "Ghi theo quy ước dấu (nâng cao): ảnh ảo d′ < 0, ngược chiều k < 0" },
   ],
   readouts: [
     { label: "Phim cách kính (d)", value: s => (filmShown(s) ? `${fmt(objectDistance(s), 1)} cm` : "rất xa") },

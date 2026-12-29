@@ -8,6 +8,24 @@
     5,
     6
   ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-5/40",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-5/41",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-6/31",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-5/36",
+      "fit": "related"
+    }
+  ],
   "description": "Xưởng lụa của bạn Tằm có một chiếc thước dãn chia 100 phần. Kẹp 100% của thước vào chỗ nào thì chỗ đó là “cả”, và mọi số phần trăm được tính trên nó. Học sinh đoán trước rồi kéo thước, chổi nhuộm, cuộn lụa để làm sáu việc: so tay nghề thêu khi số bông khác nhau, xem 20% của hai tấm lụa dài khác nhau, làm ba dạng toán cơ bản, tăng rồi giảm cùng số phần trăm, dùng hai phiếu giảm giá liên tiếp. Phần tự do cho đổi cả tấm lụa hoặc số tiền, màu và hoa văn.",
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",

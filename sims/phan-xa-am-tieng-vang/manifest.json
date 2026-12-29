@@ -7,6 +7,12 @@
   "grades": [
     7
   ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-7/14",
+      "fit": "main"
+    }
+  ],
   "description": "Một người hét về phía bức tường ở khoảng cách thay đổi được. Quan sát âm truyền tới tường, phản xạ trở lại và thời gian đi về t = 2d/v; khi t ≥ 1/15 s thì nghe được tiếng vang riêng. Đổi mặt phản xạ (tường bê tông, vách gỗ, rèm xốp) để thấy vật cứng, nhẵn phản xạ âm tốt còn vật mềm, xốp hấp thụ âm. Cảnh thứ hai: tàu biển phát sóng siêu âm, đo thời gian đi và về rồi tính độ sâu đáy biển h = v·t/2.",
   "learningGoals": [
     "Âm gặp vật cản thì bị phản xạ; âm phản xạ trở về sau thời gian t = 2d/v.",

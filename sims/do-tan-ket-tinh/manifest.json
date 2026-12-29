@@ -7,6 +7,12 @@
   "grades": [
     8
   ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-8/4",
+      "fit": "main"
+    }
+  ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
     "subject": "Khoa học tự nhiên",
@@ -19,7 +25,7 @@
       "Tính được độ tan của một chất trong nước theo công thức."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Tính khối lượng kết tinh khi làm nguội, dung dịch quá bão hòa và mầm tinh thể là phần mở rộng, cần giáo viên xác nhận mức độ cho lớp 8."
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Tính khối lượng kết tinh khi làm nguội, dung dịch quá bão hòa và mầm tinh thể là phần mở rộng, cần giáo viên xác nhận mức độ cho lớp 8."
   },
   "description": "Tiệm trồng tinh thể một tối mùa đông. Học sinh kéo thìa muối từ lọ vào cốc nước, kéo tay nắm trên nhiệt kế để đun hoặc làm nguội, khuấy bằng đũa thủy tinh, thêm nước hoặc quạt cho nước bay hơi, rồi xem tinh thể mọc trên ngôi sao giấy, chiếc lá hay sợi chỉ và kéo nó sang tủ kính để bày. Trên ô kính bên cạnh, chấm sáng là cốc của em (số gam đã tan trong 100 g nước), vòng tròn là lượng đã cho vào, khoảng cách giữa hai dấu là phần còn rắn. Đường độ tan lúc đầu bị ẩn, chỉ hiện ra ở những nhiệt độ mà dung dịch của em đã bão hòa. Bốn đơn hàng: tinh thể 40 g, chai dung dịch không rơi hạt nào, ba lọ muối mất nhãn, bể cá ngày nóng (O₂, trục riêng, mg trong 100 g nước). Khối lượng kết tinh = khối lượng đã tan − S(t) × khối lượng nước : 100. Quy ước: số liệu độ tan làm tròn, cách nhau 10 °C và nối thẳng; CuSO₄ tính theo muối khan (có ghi khối lượng CuSO₄·5H₂O thật để so sánh); coi như phần thừa bám hết lên vật treo khi nguội chậm và rơi thành hạt vụn khi ngâm nước đá; O₂ hòa tan từ không khí lấy bằng 0,21 lần độ tan ở 1 atm. Thời gian được tua nhanh và có ghi trên hình; tốc độ tan, tốc độ mọc và nhiệt độ cá ngáp chỉ để minh họa; hình không theo tỉ lệ.",
   "learningGoals": [

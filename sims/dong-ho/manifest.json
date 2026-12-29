@@ -8,6 +8,20 @@
     2,
     3
   ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-2/29",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-2/31",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-3/66",
+      "fit": "main"
+    }
+  ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
     "subject": "Toán",
@@ -21,7 +35,7 @@
       "Lớp 3: giải quyết được một số vấn đề thực tiễn liên quan đến đo thời gian."
     ],
     "verified": false,
-    "note": "Yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Mốc sáng, trưa, chiều, tối, đêm theo bảng 24 giờ quen thuộc trong sách Toán tiểu học, cũng ghi theo trí nhớ. Cách nói giờ kém đặt ở mức lớp 3, cần xem bộ sách đang dùng có dạy sớm hơn không. Trò Bao lâu ở mức 1 chỉ có giờ đúng và nửa giờ, có thể vẫn khó với đầu lớp 2."
+    "note": "Yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Mốc sáng, trưa, chiều, tối, đêm theo bảng 24 giờ quen thuộc trong sách Toán tiểu học, cũng ghi theo trí nhớ. Cách nói giờ kém đặt ở mức lớp 3, cần xem bộ sách đang dùng có dạy sớm hơn không. Trò Bao lâu ở mức 1 chỉ có giờ đúng và nửa giờ, có thể vẫn khó với đầu lớp 2."
   },
   "description": "Một ngày của Na (hoặc Bin) bên chiếc đồng hồ lớn. Kéo Thỏ trên kim dài hoặc Rùa trên kim ngắn: hai kim gắn với nhau như đồng hồ thật, bầu trời chuyển từ bình minh tới đêm, bạn nhỏ ngủ dậy, ăn sáng, vào lớp, ăn trưa, đá bóng, tắm, ăn tối, đọc sách, đi ngủ theo giờ trên đồng hồ. Ba trò chơi: quay kim cho đúng giờ của việc tiếp theo trong ngày; đọc giờ rồi chọn câu đúng (chọn sai thì hiện kim mờ của giờ đó và nói vì sao sai); đoán một việc kéo dài bao lâu rồi quay kim từ lúc bắt đầu tới lúc xong để xem, kể cả qua 12 giờ trưa và 12 giờ đêm. Mỗi trò có ba mức: giờ đúng, 15, 30 phút; từng 5 phút và giờ kém; từng phút và cách gọi 24 giờ. Số giờ luôn màu xanh như kim ngắn, số phút luôn màu đỏ như kim dài. Giờ đổi buổi: 1 giờ sáng, 11 giờ trưa, 13 giờ chiều, 19 giờ tối, 22 giờ đêm. Lịch trong ngày và màu trời chỉ để minh họa.",
   "learningGoals": [

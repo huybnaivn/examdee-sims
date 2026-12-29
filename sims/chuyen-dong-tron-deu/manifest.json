@@ -7,6 +7,16 @@
   "grades": [
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-10/31",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/vat-li-10/32",
+      "fit": "main"
+    }
+  ],
   "description": "Một vật buộc vào dây quay đều trên đường tròn. Chọn bán kính và một trong ba đại lượng chu kì, tần số hoặc tốc độ để xem các đại lượng còn lại thay đổi thế nào; quan sát vectơ vận tốc (tiếp tuyến) và vectơ gia tốc hướng tâm (hướng vào tâm). Đặt khối lượng để tính lực hướng tâm, rồi cắt dây để thấy vật bay đi theo phương tiếp tuyến.",
   "learningGoals": [
     "Liên hệ giữa các đại lượng: v = ω·r, T = 2π/ω, f = 1/T.",

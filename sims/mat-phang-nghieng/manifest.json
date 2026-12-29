@@ -7,6 +7,20 @@
   "grades": [
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-10/13",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/vat-li-10/18",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/vat-li-10/15",
+      "fit": "related"
+    }
+  ],
   "description": "Đặt một vật trên mặt phẳng nghiêng rồi thả. Thay đổi góc nghiêng, khối lượng, hệ số ma sát và gia tốc trọng trường để xem trọng lực được phân tích thành hai thành phần thế nào, khi nào vật đứng yên, khi nào vật trượt, trượt với gia tốc bao nhiêu và tới chân dốc sau bao lâu.",
   "learningGoals": [
     "Phân tích trọng lực thành hai thành phần Px = P·sin α (song song mặt nghiêng) và Py = P·cos α (vuông góc mặt nghiêng); phản lực N = P·cos α.",

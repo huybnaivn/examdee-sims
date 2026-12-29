@@ -8,6 +8,20 @@
     7,
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-7/2",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/hoa-hoc-10/1",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khtn-7/3",
+      "fit": "related"
+    }
+  ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
     "subject": "Khoa học tự nhiên",
@@ -22,7 +36,7 @@
       "Liên hệ Hoá học 10: trình bày được khái niệm về nguyên tố hoá học, số hiệu nguyên tử và kí hiệu nguyên tử; phát biểu được khái niệm đồng vị."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018 (KHTN 7 và Hoá học 10), chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Lớp 7 nên dùng mặt trước của biển tên và các việc 1–4, 6; ion, đồng vị phóng xạ và kí hiệu có A, Z là phần đi trước hoặc thuộc lớp 10. Bán kính nguyên tử là bán kính tính toán, giống sim bảng tuần hoàn."
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018 (KHTN 7 và Hoá học 10), chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Lớp 7 nên dùng mặt trước của biển tên và các việc 1–4, 6; ion, đồng vị phóng xạ và kí hiệu có A, Z là phần đi trước hoặc thuộc lớp 10. Bán kính nguyên tử là bán kính tính toán, giống sim bảng tuần hoàn."
   },
   "description": "Lò rèn sao trên một trạm vũ trụ ban đêm, nơi thợ rèn Đốm (một chú đom đóm đội mũ phi hành) ghép nguyên tử từ ba khay hạt. Học sinh kéo proton, neutron, electron thả vào lò (hoặc chạm vào khay, giữ khay để đổ nhiều hạt), kéo hạt ra ngoài để lấy bớt. Món vừa ghép có biển tên, nằm trên cân và bị tấm tích điện hút hay đẩy. Ý chính tự học sinh tìm ra: đổi số proton là đổi tên, neutron chỉ làm nặng thêm (và làm hạt nhân bền hay không), electron chỉ đổi điện tích. Có 6 việc, mỗi việc thắp một ngôi sao: (1) thêm neutron vào carbon, đoán xem còn là carbon không, rồi ghép tới carbon 14 phóng xạ; (2) lấy 1 electron của sodium rồi chọn dấu cho tấm kim loại để hút ion Na⁺; (3) thêm 1 proton vào carbon thành nitrogen, rồi làm cho nó bền và trung hoà; (4) tìm hạt không làm kim cân nhúc nhích; (5) giao đơn hàng cho khách, có đơn chỉ cho số chỉ của cân, điện tích và số electron; (6) phóng to cùng lúc một nguyên tử và một sân vận động 200 m để thấy hạt nhân chỉ như hạt đậu giữa sân. Ngoài ra có chỗ tự rèn: mỗi nguyên tử bền, không mang điện thắp sáng một ô trong 20 nguyên tố. Biển tên có hai mặt: mặt trước cho lớp 7 (tên, kí hiệu, dư mấy điện tích), mặt sau cho lớp 10 (kí hiệu có A và Z, phép tính A và điện tích, số electron mỗi lớp). Quy ước: các lớp electron điền 2, 8, 8, 2 cho Z ≤ 20; proton và neutron lấy 1 amu, electron 0,00055 amu; hình trong lò không theo tỉ lệ, riêng việc 6 vẽ đúng tỉ lệ (trừ chấm electron) với bán kính nguyên tử tính toán và r = 1,2 fm × ∛A. Hạt nhân được chia thành bền, gần như bền (⁴⁰K, ⁴⁸Ca), phóng xạ, không giữ được nhau, chưa ai từng thấy; chỗ nào không chắc thì chỉ nói là không bền.",
   "learningGoals": [

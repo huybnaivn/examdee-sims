@@ -6,8 +6,17 @@
   "subject": "chemistry",
   "grades": [
     6,
-    7,
-    8
+    7
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-6/16",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khtn-7/5",
+      "fit": "main"
+    }
   ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
@@ -22,7 +31,7 @@
       "Liên hệ Khoa học tự nhiên 8: chỉ ra được sự sắp xếp khác nhau của các nguyên tử trong chất đầu và sản phẩm của phản ứng hoá học."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Chuyến 1 và 2 hợp lớp 6; chuyến 3 và 5 cần kiến thức nguyên tử, nguyên tố của lớp 7; chuyến 4 hợp lớp 7–8. Kí hiệu ion Na⁺, Cl⁻, Ca²⁺, HCO₃⁻ đi trước chương trình lớp 6, giáo viên có thể chỉ gọi là hạt muối, hạt khoáng. Sữa được xếp là nhũ tương, hỗn hợp không đồng nhất, cần đối chiếu cách viết trong sách đang dùng."
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Chuyến 1 và 2 hợp lớp 6; chuyến 3 và 5 cần kiến thức nguyên tử, nguyên tố của lớp 7; chuyến 4 hợp lớp 7–8. Kí hiệu ion Na⁺, Cl⁻, Ca²⁺, HCO₃⁻ đi trước chương trình lớp 6, giáo viên có thể chỉ gọi là hạt muối, hạt khoáng. Sữa được xếp là nhũ tương, hỗn hợp không đồng nhất, cần đối chiếu cách viết trong sách đang dùng."
   },
   "description": "Quầy hải quan ở sân bay, nơi thanh tra Mực (một chú chó) kiểm tra xem mỗi món hàng thật ra LÀ gì. Học sinh kéo đồ vật quen thuộc từ băng chuyền lên bàn soi, đọc lời khai của chủ hàng (nhiều lời khai là hiểu lầm hay gặp, như \"nước thiên nhiên trong vắt thì tinh khiết\", \"có cả H lẫn O nên nước đá là hỗn hợp\") và đoán tin hay không tin. Sau đó đẩy cần kính để phóng từ vật tới hạt, kéo trong kính để dời chỗ soi, chạm vào một hạt để biết tên, thử nhiệt hoặc thử nam châm, rồi kéo món đó vào ngăn. Xếp nhầm thì món đó nằm lại với dấu ? và Mực giải thích bằng chính các hạt trong kính; học sinh kéo sang ngăn khác để sửa. Có 5 chuyến hàng, mỗi chuyến thêm một ý mới: (1) chất tinh khiết hay hỗn hợp; (2) hỗn hợp đồng nhất hay không; (3) đơn chất kim loại, đơn chất phi kim hay hợp chất; (4) vụ án sắt và lưu huỳnh: trộn thì nam châm vẫn hút được sắt, nung xong thành iron(II) sulfide thì không, dù vẫn đúng 192 nguyên tử Fe và 192 nguyên tử S; (5) xưởng pha khí: tự mở vòi N₂, O₂, CO₂ để pha một bình đơn chất, một bình hợp chất và một hỗn hợp chỉ gồm đơn chất. Đường nhiệt độ dùng số liệu ở 1 atm: nước cất sôi ở 100 °C và đứng yên, nước biển (35 g muối trong 1 kg) sôi từ khoảng 100,6 °C và tăng dần, đồng thau 70/30 nóng chảy từ 915 đến 955 °C, không khí hoá lỏng sôi từ khoảng −194 °C và ấm dần. Nước khoáng được nói thật là nhiệt kế này không phân biệt được, phải cô cạn mới thấy cặn. Quy ước: màu và cỡ nguyên tử không theo tỉ lệ; hạt đường và chất béo vẽ gọn; muối, chất khoáng, đường hoà tan vẽ nhiều hơn thật; không khí khô vẽ đúng 78 N₂, 21 O₂, 1 Ar trong 100 hạt; thời gian đun tua nhanh.",
   "learningGoals": [

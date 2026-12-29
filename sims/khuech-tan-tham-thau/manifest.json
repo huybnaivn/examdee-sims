@@ -5,23 +5,28 @@
   "title": "Khuếch tán và thẩm thấu",
   "subject": "biology",
   "grades": [
-    8,
     10
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/sinh-hoc-10/10",
+      "fit": "main"
+    }
   ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
-    "subject": "Khoa học tự nhiên",
-    "grade": 8,
-    "topic": "Sinh học cơ thể người: máu và môi trường trong cơ thể (liên hệ); Sinh học 10: trao đổi chất qua màng sinh chất",
+    "subject": "Sinh học",
+    "grade": 10,
+    "topic": "Sinh học tế bào: trao đổi chất qua màng tế bào",
     "content": "Khuếch tán, thẩm thấu và sự trao đổi nước của tế bào",
     "requirements": [
-      "Liên hệ Khoa học tự nhiên 8: nêu được khái niệm môi trường trong của cơ thể và ý nghĩa của việc giữ ổn định các chỉ số của máu, qua ví dụ nồng độ muối quanh hồng cầu.",
-      "Liên hệ Sinh học 10: phân biệt được các hình thức vận chuyển thụ động qua màng sinh chất (khuếch tán, thẩm thấu) và lấy được ví dụ.",
-      "Liên hệ Sinh học 10: giải thích được hiện tượng co và phản co nguyên sinh, tan bào khi tế bào ở trong các dung dịch có nồng độ khác nhau.",
-      "Vận dụng hiểu biết về sự vận chuyển các chất qua màng để giải thích một số hiện tượng thực tiễn (ngâm rau héo, trộn nộm ra nước, dùng nước muối sinh lí)."
+      "Phân biệt được các hình thức vận chuyển thụ động qua màng sinh chất (khuếch tán, thẩm thấu) và lấy được ví dụ.",
+      "Giải thích được hiện tượng co và phản co nguyên sinh, tan bào khi tế bào ở trong các dung dịch có nồng độ khác nhau.",
+      "Vận dụng hiểu biết về sự vận chuyển các chất qua màng để giải thích một số hiện tượng thực tiễn (ngâm rau héo, trộn nộm ra nước, dùng nước muối sinh lí).",
+      "Liên hệ Khoa học tự nhiên 8: nêu được khái niệm môi trường trong của cơ thể và ý nghĩa của việc giữ ổn định các chỉ số của máu, qua ví dụ nồng độ muối quanh hồng cầu."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc hay sách giáo khoa. Nội dung thẩm thấu, ưu trương, nhược trương, đẳng trương thuộc Sinh học 10 là chính; ở lớp 8 chỉ là phần liên hệ. Sự trao đổi nước ở tế bào cũng có thể được nhắc tới ở Khoa học tự nhiên 7 (trao đổi chất ở thực vật), cần đối chiếu. Không ghi số bài."
+    "note": "Yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Phần hồng cầu và nước muối sinh lí liên hệ với môi trường trong của cơ thể ở Khoa học tự nhiên 8."
   },
   "description": "Học sinh chăm sóc các tế bào sống ở ba nơi. (1) Kính hiển vi: trên lam kính có một hồng cầu và một tế bào thực vật nằm chung trong một giọt nước bị đổ muối, cả hai đã mất nửa lượng nước. Kéo ống nhỏ giọt (nước cất, nước muối 0,9 %, bình tự pha 0 đến 3,5 %, nước muối 0,9 % giàu O₂) lên giọt nước để nhỏ; thước đo độ mặn so sánh nước ngoài với bên trong từng tế bào. Kính lúp cho thấy phân tử nước đi qua kênh màng theo cả hai chiều, số hạt vào và ra mỗi giây lấy đúng từ mô hình. Nhỏ quá nhiều nước cất thì hồng cầu vỡ, còn tế bào thực vật chỉ căng lên vì có thành. (2) Bếp: kéo bó rau héo vào chậu nước sạch, nước muối 0,9 % hoặc nước tự pha, xem tế bào lá và cả bó rau đổi theo. (3) Phòng bệnh: treo từng túi dịch cho chảy vào một ống máu mô phỏng (không phải người bệnh) để tìm loại dịch giữ hồng cầu nguyên vẹn, rồi trả lời vì sao không bao giờ được truyền nước cất; sim ghi rõ bác sĩ là người quyết định loại dịch. Quy tắc của mô hình: lượng nước V trong tế bào (1 = lúc khỏe) đổi theo dV/dt = 0,5·(c trong − c ngoài − P), c trong = 0,9/V, P = 8·(V − 1) là sức ép của thành khi V > 1 (hồng cầu không có P); hồng cầu vỡ khi V đạt 1,8, tức nước ngoài dưới khoảng 0,5 %, và không hồi phục; tế bào thực vật co nguyên sinh hồi phục được nếu có nước trở lại, nhưng chết nếu V dưới 0,4 liên tục 30 giây. Nước rời tế bào thì xuất hiện ở bên ngoài, tổng chất tan không đổi; giọt nước chứa tối đa 10 phần nước, phần thừa do giấy thấm hút. Mốc 0,9 % đẳng trương với hồng cầu và mốc vỡ gần 0,5 % là số liệu quen dùng; tốc độ, số hạt, độ cứng của thành và thời gian chịu khô là số minh họa. Diện tích tế bào vẽ theo lượng nước, các hình khác không theo tỉ lệ.",
   "learningGoals": [

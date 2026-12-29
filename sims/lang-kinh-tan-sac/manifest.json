@@ -5,8 +5,17 @@
   "title": "Lăng kính và sự tán sắc ánh sáng",
   "subject": "physics",
   "grades": [
-    11,
-    12
+    9
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-9/7",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khtn-9/6",
+      "fit": "related"
+    }
   ],
   "description": "Chiếu một tia sáng đơn sắc hoặc một chùm ánh sáng trắng vào mặt bên của lăng kính thủy tinh crao đặt trong không khí. Đổi góc chiết quang A và góc tới i₁ để đo góc lệch D, tìm vị trí độ lệch cực tiểu và quan sát phản xạ toàn phần ở mặt bên thứ hai. Ánh sáng trắng bị tách thành bảy màu theo bảng chiết suất của thủy tinh crao (đỏ 656 nm: 1,5143 … tím 405 nm: 1,5302); độ tán sắc có thể vẽ phóng đại.",
   "learningGoals": [

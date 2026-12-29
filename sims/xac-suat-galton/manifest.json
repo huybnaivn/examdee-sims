@@ -5,8 +5,17 @@
   "title": "Bảng Galton và phân phối nhị thức",
   "subject": "math",
   "grades": [
-    11,
     12
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/chuyen-de-toan-12/2",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-11/28",
+      "fit": "related"
+    }
   ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
@@ -22,7 +31,7 @@
       "Liên hệ Toán 10: tổ hợp và nhị thức Newton (đếm số đường đi tới một ô)."
     ],
     "verified": false,
-    "note": "Viết theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc và sách giáo khoa; chưa gắn số bài. Theo trí nhớ, phân bố nhị thức nằm ở chuyên đề học tập lớp 12, không ở phần bắt buộc; phần bắt buộc lớp 11 chỉ có biến cố độc lập và quy tắc nhân. Chương trình 2018 dùng \"phân bố nhị thức\", tên mô phỏng giữ \"phân phối nhị thức\" như bản cũ: cần thống nhất cách gọi khi duyệt. Kí hiệu tổ hợp viết C với n ở dưới, k ở trên."
+    "note": "Viết theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc và sách giáo khoa; bài trong sách ghi ở lessons. Theo trí nhớ, phân bố nhị thức nằm ở chuyên đề học tập lớp 12, không ở phần bắt buộc; phần bắt buộc lớp 11 chỉ có biến cố độc lập và quy tắc nhân. Chương trình 2018 dùng \"phân bố nhị thức\", tên mô phỏng giữ \"phân phối nhị thức\" như bản cũ: cần thống nhất cách gọi khi duyệt. Kí hiệu tổ hợp viết C với n ở dưới, k ở trên."
   },
   "description": "Quầy bảng đinh ở hội chợ, chú Tễu dẫn trò, bốn tấm vé là bốn trò. Vé 1: chọn một ô, tự tay kéo viên bi thả vào phễu rồi nhìn nó rẽ trái, rẽ phải ở từng chiếc đinh; đủ 5 lượt thì trả lời xem viên sau có \"nhớ\" viên trước không. Vé 2: đoán trước hình của đống bi rồi đổ 100 hoặc 1.000 viên; mỗi hạt trong ô là một viên bi thật, vạch vàng là số viên theo lí thuyết, bảng nhỏ ghi ô lệch nhiều nhất tính bằng số viên và bằng điểm phần trăm khi có 10, 100, 1.000 viên; dốc bi ra đổ mẻ khác thì hình cũ còn lại thành nét đứt. Vé 3: dẫn viên bi luồn qua bảng 2 đến 5 hàng đinh để tìm đủ mọi đường tới một ô, các đường xếp thành cột 1, 4, 6, 4, 1 và hiện thành tam giác Pascal. Vé 4: làm chủ quầy, đặt giải (bằng điểm) cho từng ô, xem vì sao 8 trong 9 ô có giải mà quầy vẫn lãi, rồi chỉnh cho công bằng. Kéo tay nắm hai bên để nghiêng bảng (đổi p từ 0,1 đến 0,9), thêm bớt hàng đinh (3 đến 12). Mô hình: ở mỗi hàng đinh viên bi rẽ phải với xác suất p, độc lập với các hàng khác và các viên khác; số của ô là số lần rẽ phải, nên X có phân phối nhị thức B(n; p). Đường viên bi đi trên màn hình chính là đường quyết định ô của nó. Độ nghiêng của bảng và nhịp rơi chỉ để minh họa.",
   "learningGoals": [

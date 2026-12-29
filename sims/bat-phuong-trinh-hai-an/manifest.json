@@ -7,6 +7,16 @@
   "grades": [
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-10/3",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-10/4",
+      "fit": "main"
+    }
+  ],
   "description": "Nhập một đến ba bất phương trình bậc nhất hai ẩn ax + by ≤ c (hoặc <, ≥, >) và xem miền nghiệm của hệ trên mặt phẳng tọa độ: phần không thuộc miền nghiệm của mỗi bất phương trình bị gạch bỏ, bờ nét đứt không thuộc miền nghiệm. Kéo điểm thử M để kiểm tra từng bất phương trình, xem các đỉnh của miền nghiệm và tìm giá trị lớn nhất, nhỏ nhất của F = px + qy tại các đỉnh.",
   "learningGoals": [
     "Biểu diễn miền nghiệm của bất phương trình bậc nhất hai ẩn: vẽ đường thẳng ax + by = c, thử một điểm không nằm trên đường thẳng rồi gạch bỏ nửa mặt phẳng không chứa nghiệm.",

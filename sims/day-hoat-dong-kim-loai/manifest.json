@@ -7,6 +7,12 @@
   "grades": [
     9
   ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-9/19",
+      "fit": "main"
+    }
+  ],
   "description": "Thả một kim loại (K, Na, Mg, Al, Zn, Fe, Pb, Cu, Ag, Au) vào dung dịch HCl loãng, CuSO₄, AgNO₃, FeSO₄ hoặc nước. Quan sát có phản ứng hay không (khí thoát ra, kim loại bám lên thanh, kết tủa, đổi màu dung dịch), đọc phương trình hóa học đã cân bằng và lí do dựa vào dãy hoạt động hóa học. Chế độ luyện tập yêu cầu dự đoán trước khi thả.",
   "learningGoals": [
     "Nêu được dãy hoạt động hóa học K, Na, Mg, Al, Zn, Fe, Pb, (H), Cu, Ag, Au và ý nghĩa của nó.",

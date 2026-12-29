@@ -7,6 +7,12 @@
   "grades": [
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-10/22",
+      "fit": "main"
+    }
+  ],
   "description": "Vẽ ba đường conic từ định nghĩa hình học của chúng. Elip: hai tiêu điểm và một sợi dây dài không đổi, kéo đầu bút M để thấy MF₁ + MF₂ = 2a. Hypebol: |MF₁ − MF₂| = 2a trên cả hai nhánh. Parabol: MF = d(M, Δ). Đổi a, b (hoặc p) để xem phương trình chính tắc, tiêu điểm, đỉnh, tâm sai và hai đường tiệm cận của hypebol. Thử thách: tìm b (hoặc p) để đường conic đi qua một điểm P cho trước.",
   "learningGoals": [
     "Phát biểu định nghĩa elip, hypebol, parabol bằng khoảng cách tới tiêu điểm và đường chuẩn.",

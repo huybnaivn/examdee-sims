@@ -5,8 +5,17 @@
   "title": "Hình khai triển của hình lập phương",
   "subject": "math",
   "grades": [
-    6,
-    7
+    5
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-5/49",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-7/36",
+      "fit": "related"
+    }
   ],
   "description": "Gấp một hình khai triển thành hình lập phương rồi mở ra, có hoạt hình và xoay được; hai mặt đối diện tô cùng màu. Xem đủ 11 hình khai triển khác nhau của hình lập phương. Ở phần thử thách, học sinh tự xếp sáu ô vuông trên lưới, sim kiểm tra xem có gấp được thành hình lập phương không, chỉ ra các mặt đối diện hoặc lí do không gấp được.",
   "learningGoals": [

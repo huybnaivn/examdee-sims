@@ -5,8 +5,17 @@
   "title": "Thấu kính mỏng",
   "subject": "physics",
   "grades": [
-    9,
-    11
+    9
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-9/8",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khtn-9/10",
+      "fit": "related"
+    }
   ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
@@ -23,7 +32,7 @@
       "Đo được tiêu cự của thấu kính hội tụ bằng dụng cụ thực hành."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Công thức 1/f = 1/d + 1/d′ và quy ước dấu (d′ < 0, k < 0) theo trí nhớ thuộc Vật lí 11 của chương trình cũ; trong chương trình 2018, lớp 11 có thể không còn phần thấu kính nên lớp 11 trong mục grades cần xem lại. Mặc định sim nói theo lớp 9 (ảnh thật hoặc ảo, cùng chiều hoặc ngược chiều, lớn hơn hoặc nhỏ hơn, tỉ số d′ : d); ô \"Ghi theo quy ước dấu\" bật cách ghi có dấu. Riêng việc 5 có nhắc công thức 1/f = 1/d + 1/d′ như một trong ba cách làm. Cần đối chiếu cách viết \"phân kì\" (hay \"phân kỳ\") trong sách đang dùng."
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Công thức 1/f = 1/d + 1/d′ và quy ước dấu (d′ < 0, k < 0) theo trí nhớ thuộc Vật lí 11 của chương trình cũ; trong chương trình 2018, lớp 11 có thể không còn phần thấu kính nên lớp 11 trong mục grades cần xem lại. Mặc định sim nói theo lớp 9 (ảnh thật hoặc ảo, cùng chiều hoặc ngược chiều, lớn hơn hoặc nhỏ hơn, tỉ số d′ : d); ô \"Ghi theo quy ước dấu\" bật cách ghi có dấu. Riêng việc 5 có nhắc công thức 1/f = 1/d + 1/d′ như một trong ba cách làm. Cần đối chiếu cách viết \"phân kì\" (hay \"phân kỳ\") trong sách đang dùng."
   },
   "description": "Một rạp chiếu bóng tí hon chỉ có một thấu kính. Học sinh kéo tấm phim phát sáng, thấu kính và màn dọc một thanh ray dài 100 cm để tìm ảnh rõ nét; khán giả ngồi xem ảnh trên màn lớn và phản ứng theo. Năm việc: (1) thử năm tin đồn ở rạp, mỗi tin đoán trước rồi làm thí nghiệm: che nửa thấu kính (vẫn đủ ảnh, chỉ tối hơn), thay kính to hơn cùng tiêu cự (ảnh cỡ cũ, sáng hơn), cất màn đi (ảnh thật vẫn treo giữa không khí), ảnh có luôn ở F′ không (không: phim lại gần thì ảnh lùi ra xa), thấu kính phân kì có chiếu được lên màn không (không bao giờ); (2) chiếu ảnh to đúng bằng phim (d = d′ = 2f); (3) phóng to gấp đôi và quay phim nửa vòng để ảnh đứng thẳng; (4) phim nằm trong khoảng tiêu cự nên trên màn chỉ có vệt sáng: cất màn, nhìn qua kính, rồi kéo dài các tia về phía sau để tìm chỗ của ảnh ảo; (5) đo tiêu cự một thấu kính bí ẩn bằng cảnh ở rất xa, bằng vị trí ảnh bằng vật, hoặc bằng d và d′. Phần chiếu tự do cho đổi loại thấu kính, tiêu cự, đường kính, tấm che, tấm phim, vật ở rất xa. Mỗi điểm trên màn được tính bằng cách chồng ảnh của từng phần nhỏ trên mặt kính, nên độ nhòe đúng theo hình học: vết nhòe = đường kính phần kính mở × khoảng cách màn tới ảnh : d′. Ảnh gọi là rõ nét khi vết nhòe không quá 0,25 cm; màn được kéo tới cách chỗ rõ nét dưới 0,8 cm thì tự khớp vào. Cỡ ảnh được coi là đúng khi lệch không quá 5 %. Mô hình thấu kính mỏng lí tưởng: bỏ qua quang sai, tán sắc và ánh sáng đi ngoài thấu kính. Chiều cao trên ray vẽ to hơn chiều dài (tỉ lệ ghi ở chân hình); độ sáng của ảnh tính theo diện tích kính mở và khoảng cách rồi nén lại cho dễ nhìn, chỉ để minh họa. Mắt nhìn qua kính đặt ở cuối ray, coi là nhìn rõ từ 12 cm tới vô cực. Luôn nhắc: không nhìn Mặt Trời qua thấu kính, thấu kính hội tụ gom nắng có thể gây cháy.",
   "learningGoals": [

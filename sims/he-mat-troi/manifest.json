@@ -7,6 +7,12 @@
   "grades": [
     6
   ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-6/54",
+      "fit": "main"
+    }
+  ],
   "description": "Tám hành tinh chuyển động quanh Mặt Trời. Tăng giảm tốc độ thời gian, chuyển giữa cách vẽ dễ nhìn và cách vẽ đúng tỉ lệ khoảng cách, chạm vào một hành tinh để xem khoảng cách tới Mặt Trời (AU), chu kì quay quanh Mặt Trời, đường kính so với Trái Đất và loại hành tinh (đất đá hay khí); chạm hai hành tinh để so sánh. Dải dưới cùng so sánh đường kính các hành tinh theo đúng tỉ lệ. Có câu đố xếp các hành tinh theo thứ tự từ gần đến xa Mặt Trời. Quỹ đạo vẽ gần đúng là đường tròn; Mặt Trời và hành tinh vẽ phóng to.",
   "learningGoals": [
     "Kể tên và xếp đúng thứ tự tám hành tinh từ gần đến xa Mặt Trời: Thủy, Kim, Trái Đất, Hỏa, Mộc, Thổ, Thiên Vương, Hải Vương.",

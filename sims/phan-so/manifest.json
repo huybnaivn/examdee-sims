@@ -6,8 +6,21 @@
   "subject": "math",
   "grades": [
     4,
-    5,
     6
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-4/53",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-6/23",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-4/55",
+      "fit": "related"
+    }
   ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
@@ -22,7 +35,7 @@
       "So sánh được hai phân số có cùng mẫu số, hoặc có một mẫu số chia hết cho mẫu số còn lại."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Hỗn số thường học ở lớp 5 (và hỗn số dương ở lớp 6), nên nhiệm vụ \"Hơn một cái bánh\" có thể vượt lớp 4. Vài cặp đơn hàng có hai mẫu số không chia hết cho nhau (1/4 và 1/3, 5/6 và 3/4), hợp với lớp 5 trở lên."
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Hỗn số thường học ở lớp 5 (và hỗn số dương ở lớp 6), nên nhiệm vụ \"Hơn một cái bánh\" có thể vượt lớp 4. Vài cặp đơn hàng có hai mẫu số không chia hết cho nhau (1/4 và 1/3, 5/6 và 3/4), hợp với lớp 5 trở lên."
   },
   "description": "Tiệm bánh có hai khách, Thỏ và Gấu, mỗi bạn đưa một đơn hàng là phân số. Học sinh cắt cái bánh trên thớt thành các phần bằng nhau (mẫu số), kéo từng miếng vào đĩa của khách (tử số), đoán trước ai được nhiều bánh hơn rồi xem hai đĩa và hai cờ trên tia số. Kéo dao vào đĩa để cắt nhỏ mỗi miếng, kéo túi kem để gộp miếng: số miếng đổi mà lượng bánh không đổi, đó là hai phân số bằng nhau và rút gọn phân số. Đơn hơn một cái bánh cần thêm đĩa thứ hai, viết thành hỗn số. Mọi cái bánh đều to bằng nhau; một đĩa chỉ nhận các miếng cùng cỡ.",
   "learningGoals": [

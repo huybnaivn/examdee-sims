@@ -7,6 +7,20 @@
   "grades": [
     12
   ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-12/9",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/vat-li-12/10",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/vat-li-12/11",
+      "fit": "main"
+    }
+  ],
   "description": "Các hạt khí chuyển động hỗn loạn trong xi lanh có pít-tông. Thay đổi số hạt, nhiệt độ, thể tích và chọn quá trình đẳng nhiệt, đẳng tích hoặc đẳng áp; so sánh áp suất tính theo phương trình trạng thái với áp suất đo từ va chạm của các hạt lên thành bình. Đơn vị quy ước (đv): mô hình hai chiều, bình cao 2 đơn vị dài nên thể tích V là diện tích hình chữ nhật chứa khí; mỗi hạt có khối lượng 1; nhiệt độ T tính bằng kelvin; hằng số Boltzmann quy ước k = 0,01; áp suất p = N·k·T/V là lực trên một đơn vị chiều dài thành bình. Vì mô hình hai chiều, động năng trung bình của mỗi hạt là k·T (trong không gian ba chiều là 3/2·k·T). Các hạt không va chạm với nhau và va chạm đàn hồi với thành bình.",
   "learningGoals": [
     "Vận dụng phương trình trạng thái p·V = N·k·T của khí lý tưởng.",

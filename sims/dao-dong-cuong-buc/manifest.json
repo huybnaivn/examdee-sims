@@ -7,6 +7,12 @@
   "grades": [
     11
   ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-11/6",
+      "fit": "main"
+    }
+  ],
   "description": "Con lắc lò xo nằm ngang có lực cản. Thả vật để quan sát dao động tắt dần, bật nguồn bù năng lượng để có dao động duy trì, hoặc tác dụng ngoại lực tuần hoàn F = F₀cos(Ωt) để có dao động cưỡng bức. Đồ thị li độ x(t) cho thấy giai đoạn chuyển tiếp và biên độ ổn định; mỗi lần đổi tần số Ω và chờ ổn định, sim thêm một điểm vào đồ thị biên độ theo tần số (đồ thị cộng hưởng). Vị trí vật trên hình được phóng to, không theo tỉ lệ.",
   "learningGoals": [
     "Nhận ra biên độ dao động tắt dần giảm theo thời gian, theo đường bao A₀·e^(−bt/2m); lực cản càng lớn thì tắt càng nhanh.",

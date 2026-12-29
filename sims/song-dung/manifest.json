@@ -5,8 +5,17 @@
   "title": "Sóng trên dây và sóng dừng",
   "subject": "physics",
   "grades": [
-    11,
-    12
+    11
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-11/13",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/vat-li-11/9",
+      "fit": "related"
+    }
   ],
   "description": "Một sợi dây đàn hồi dài 2 m được nguồn dao động kích thích ở đầu bên trái, đầu bên phải cố định hoặc tự do. Thay đổi tần số, biên độ, lực căng và lực cản để quan sát sóng truyền trên dây, sóng phản xạ và các nút, bụng của sóng dừng khi có cộng hưởng.",
   "learningGoals": [

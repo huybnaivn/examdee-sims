@@ -9,23 +9,143 @@
     9,
     10
   ],
-  "description": "Chọn hàm số y = ax + b hoặc y = ax² + bx + c rồi thay đổi các hệ số. Đồ thị được vẽ trên mặt phẳng tọa độ Oxy cùng với giao điểm với hai trục, các nghiệm, và với parabol là đỉnh, trục đối xứng và biệt thức Δ.",
+  "lessons": [
+    {
+      "ref": "kntt/toan-8/28",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-9/18",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-10/16",
+      "fit": "main"
+    }
+  ],
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Toán",
+    "grade": 8,
+    "topic": "Hàm số và đồ thị",
+    "content": "Lớp 8: đồ thị của hàm số bậc nhất y = ax + b (a ≠ 0). Lớp 9: đồ thị của hàm số y = ax² (a ≠ 0). Lớp 10: đồ thị của hàm số bậc hai y = ax² + bx + c (a ≠ 0)",
+    "requirements": [
+      "Lớp 8: Nhận biết được đồ thị hàm số; thiết lập được bảng giá trị và vẽ được đồ thị của hàm số bậc nhất y = ax + b (a ≠ 0).",
+      "Lớp 8: Nhận biết được khái niệm hệ số góc của đường thẳng y = ax + b (a ≠ 0).",
+      "Lớp 9: Thiết lập được bảng giá trị và vẽ được đồ thị của hàm số y = ax² (a ≠ 0); nhận biết được tính đối xứng và trục đối xứng của đồ thị.",
+      "Lớp 10: Vẽ được parabol là đồ thị của hàm số bậc hai; nhận biết được đỉnh, trục đối xứng của parabol.",
+      "Lớp 10: Nhận biết và giải thích được các tính chất của hàm số bậc hai (khoảng đồng biến, khoảng nghịch biến) thông qua đồ thị."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc. Cần kiểm tra ba điểm: (1) từ \"đồng biến, nghịch biến\" được dùng cả ở việc của lớp 8 (kèm cách nói \"đi lên, đi xuống từ trái sang phải\"), có thể theo chương trình mới thì đến lớp 10 mới học hai từ này; (2) việc 6 (số điểm chung của đường thẳng và parabol y = x²) là phần mở rộng, có thể không nằm trong yêu cầu bắt buộc; (3) dạng y = a(x − h)² + k ở việc 4 dùng để hiểu phép dời hình, sách thường chỉ nhắc khi biến đổi về dạng có đỉnh."
+  },
+  "description": "Đêm trình diễn drone trên vịnh. Mỗi drone giữ một cột x và bay tới độ cao y = f(x), nên cả đội hình chính là đồ thị: tập hợp mọi điểm (x; f(x)). Sáu việc, việc nào cũng đoán trước rồi tự tay làm: (1) kéo từng drone tới đúng độ cao theo bảng giá trị, đoán xem khi lấp đầy mọi cột thì thành hình gì, tìm điểm thuộc đồ thị; (2) kéo điểm B(0; b) và nghiêng đường thẳng y = ax + b để chui qua hai vòng đèn; (3) kéo điểm ở cột x = 1 để parabol y = ax² hẹp lại, rộng ra, úp xuống; (4) đọc công thức rồi treo lồng đèn vào chỗ mình nghĩ là đỉnh, bấm Bay xem đỉnh có rơi vào lồng đèn không (y = (x − 3)² dời sang phải, x = −b/2a); (5) nhìn hình chọn công thức, công thức sai được vẽ nét đứt bên cạnh để thấy vì sao không khớp, và chọn khoảng đồng biến; (6) phần thêm: hạ một đường thẳng cho tới khi tiếp xúc rồi rời khỏi parabol y = x². Mục Tự do: chỉnh a, b, c, kéo đỉnh, treo sao rồi lái đồ thị đi qua. Các đáp án sai lấy từ lỗi hay gặp (nhầm dấu của h, đổi chỗ a và b, đổi chỗ x và y, tưởng a lớn thì rộng hơn, tưởng b đẩy sang ngang, tưởng y = x² − 2 là dời ngang). Đồ thị vẽ đúng theo công thức, hai trục dùng cùng một đơn vị; drone và cảnh vật chỉ để minh họa.",
   "learningGoals": [
-    "Nhận ra ảnh hưởng của từng hệ số a, b, c đến hình dạng và vị trí của đồ thị.",
-    "Xác định giao điểm của đồ thị với trục Ox (nghiệm) và trục Oy.",
-    "Liên hệ dấu của Δ = b² − 4ac với số nghiệm của phương trình bậc hai.",
-    "Tìm tọa độ đỉnh I(−b/2a; −Δ/4a) và trục đối xứng x = −b/2a của parabol."
+    "Hiểu đồ thị của hàm số là tập hợp tất cả các điểm (x; f(x)), và kiểm tra được một điểm có thuộc đồ thị hay không.",
+    "Nêu được tác dụng của a và b trong y = ax + b: b là tung độ gốc, dời đường thẳng lên xuống; a là hệ số góc, làm đường thẳng nghiêng quanh điểm (0; b).",
+    "Nêu được tác dụng của a trong y = ax²: |a| lớn thì hẹp, |a| nhỏ thì rộng, dấu của a quyết định parabol nằm phía trên hay phía dưới trục Ox; đỉnh luôn là O và trục đối xứng là Oy.",
+    "Tìm được đỉnh và trục đối xứng của parabol từ dạng y = a(x − h)² + k và từ dạng y = ax² + bx + c với x = −b/2a.",
+    "Từ hình vẽ đọc được đỉnh, trục đối xứng, giao điểm với hai trục, bề lõm, khoảng đồng biến, nghịch biến và chọn đúng công thức."
   ],
   "state": {
-    "kind": "Dạng hàm số: \"linear\" (y = ax + b) hoặc \"quadratic\" (y = ax² + bx + c)",
-    "a": "Hệ số a (từ −5 đến 5, bước 0,5). Khi a = 0 hàm bậc hai trở thành đường thẳng y = bx + c",
-    "b": "Hệ số b (từ −5 đến 5, bước 0,5)",
-    "c": "Hệ số c (từ −5 đến 5, bước 0,5); chỉ dùng cho hàm bậc hai"
+    "job": "Việc đang làm: points (xếp điểm), rings (y = ax + b), narrow (y = ax²), vertex (tìm đỉnh), read (đọc hình), meet (đường thẳng gặp parabol), free (tự do)",
+    "round": "Bài thứ mấy trong việc đó, đếm từ 0",
+    "vary": "Bộ số thứ mấy của bài tìm đỉnh, đếm từ 0; các bài khác luôn là 0",
+    "pick": "Phương án học sinh chọn ở bài này, đếm từ 0; −1 = chưa chọn",
+    "tries": "Số lần sai ở bài này",
+    "ys": "Mảng độ cao y của các drone học sinh đặt ở việc 1 (null = còn trên xà lan); việc khác là mảng rỗng",
+    "checked": "true khi học sinh đã bấm kiểm tra độ cao các drone",
+    "steered": "true khi học sinh đã tự kéo đồ thị sau lần đoán",
+    "solved": "true khi bài đang mở đã làm đúng",
+    "px": "Hoành độ của lồng đèn (chỗ học sinh nghĩ là đỉnh), số nguyên từ −5 đến 5",
+    "py": "Tung độ của lồng đèn, số nguyên từ −4 đến 4",
+    "flown": "true khi các drone đã bay để so với lồng đèn",
+    "kind": "Dạng hàm số ở mục Tự do: \"linear\" (y = ax + b) hoặc \"quadratic\" (y = ax² + bx + c)",
+    "a": "Hệ số a đang lái, từ −3 đến 3, bước 0,5",
+    "b": "Hệ số b: tung độ gốc của đường thẳng, hoặc hệ số của x trong hàm số bậc hai",
+    "c": "Hệ số c của hàm số bậc hai",
+    "stars": "Số hiệu bộ sao đang treo ở mục Tự do; 0 = không treo",
+    "starsDone": "true khi đồ thị đã đi qua đủ các sao",
+    "won": "Mảng 6 số, mỗi số là các bit đánh dấu những bài đã làm đúng của một việc",
+    "marks": "Mục Tự do: ghi đỉnh, trục đối xứng, giao điểm với hai trục",
+    "mono": "Mục Tự do: tô khoảng đồng biến, nghịch biến",
+    "base": "Mục Tự do: vẽ thêm y = x² bằng nét chấm để so sánh",
+    "light": "Màu đèn của drone: gold, aqua, pink, rainbow",
+    "sky": "Bầu trời: dusk (hoàng hôn), night (đêm), dawn (rạng đông)"
   },
   "events": {
+    "round-opened": {
+      "kind": "action",
+      "description": "Học sinh mở một bài: sang bài tiếp, đổi việc, làm lại hoặc thử lệnh khác",
+      "data": {
+        "mission": "Việc thứ mấy (1–6), 7 = Tự do",
+        "round": "Bài thứ mấy trong việc (từ 1)"
+      }
+    },
+    "plotted": {
+      "kind": "action",
+      "description": "Học sinh đưa một drone tới độ cao mới ở việc 1",
+      "data": {
+        "x": "Cột x của drone",
+        "y": "Độ cao y học sinh đặt"
+      }
+    },
+    "lantern-placed": {
+      "kind": "action",
+      "description": "Học sinh dời lồng đèn tới chỗ nghĩ là đỉnh parabol",
+      "data": {
+        "x": "Hoành độ lồng đèn",
+        "y": "Tung độ lồng đèn"
+      }
+    },
+    "steered": {
+      "kind": "action",
+      "description": "Học sinh kéo đồ thị trong hình rồi thả tay",
+      "data": {
+        "a": "Hệ số a sau khi kéo",
+        "b": "Hệ số b sau khi kéo",
+        "c": "Hệ số c sau khi kéo (0 nếu không dùng)"
+      }
+    },
+    "stars-hung": {
+      "kind": "action",
+      "description": "Học sinh treo một bộ sao mới ở mục Tự do",
+      "data": {
+        "count": "Số ngôi sao (2 với hàm bậc nhất, 3 với hàm bậc hai)"
+      }
+    },
+    "guessed": {
+      "kind": "result",
+      "description": "Học sinh chọn một phương án",
+      "data": {
+        "mission": "Việc thứ mấy (1–6)",
+        "round": "Bài thứ mấy trong việc (từ 1)",
+        "choice": "Phương án thứ mấy (từ 1)",
+        "correct": "1 đúng, 0 sai"
+      }
+    },
+    "points-checked": {
+      "kind": "result",
+      "description": "Học sinh bấm kiểm tra độ cao các drone ở việc 1",
+      "data": {
+        "right": "Số drone đúng độ cao",
+        "total": "Tổng số drone"
+      }
+    },
+    "flown": {
+      "kind": "result",
+      "description": "Các drone bay ra parabol để so đỉnh với lồng đèn ở việc 4",
+      "data": {
+        "vertexX": "Hoành độ đỉnh",
+        "vertexY": "Tung độ đỉnh",
+        "lanternX": "Hoành độ lồng đèn",
+        "lanternY": "Tung độ lồng đèn",
+        "correct": "1 trúng đỉnh, 0 chưa trúng"
+      }
+    },
     "graph-analyzed": {
       "kind": "result",
-      "description": "Nghiệm và đỉnh của đồ thị sau khi học sinh đổi xong dạng hàm số hoặc một hệ số",
+      "description": "Nghiệm và đỉnh của đồ thị ở mục Tự do sau khi học sinh đổi xong dạng hàm số hoặc một hệ số",
       "data": {
         "rootCount": "Số nghiệm phân biệt của y = 0 (0, 1 hoặc 2; nghiệm kép tính là 1)",
         "allReal": "1 nếu mọi x đều là nghiệm (y = 0), 0 nếu không",
@@ -35,6 +155,46 @@
         "vertexY": "Tung độ đỉnh parabol; chỉ có với hàm bậc hai (a ≠ 0)",
         "delta": "Biệt thức Δ = b² − 4ac; chỉ có với hàm bậc hai (a ≠ 0)"
       }
+    },
+    "prediction-correct": {
+      "kind": "goal",
+      "description": "Học sinh đoán đúng ngay lần đầu của bài, trước khi thấy kết quả",
+      "data": {
+        "mission": "Việc thứ mấy (1–6)",
+        "round": "Bài thứ mấy (từ 1)"
+      }
+    },
+    "round-solved": {
+      "kind": "goal",
+      "description": "Học sinh làm đúng một bài lần đầu tiên",
+      "data": {
+        "mission": "Việc thứ mấy (1–6)",
+        "round": "Bài thứ mấy (từ 1)",
+        "misses": "Số lần sai trước khi đúng"
+      }
+    },
+    "mission-done": {
+      "kind": "goal",
+      "description": "Học sinh đủ số bài đúng của một việc (2 bài; riêng việc 5 cần 3 bài), mỗi việc báo một lần",
+      "data": {
+        "mission": "1 xếp điểm, 2 lái đường thẳng, 3 parabol y = ax², 4 tìm đỉnh, 5 đọc hình, 6 đường thẳng gặp parabol"
+      }
+    },
+    "stars-collected": {
+      "kind": "goal",
+      "description": "Học sinh lái đồ thị đi qua đủ các ngôi sao ở mục Tự do, mỗi bộ sao báo một lần",
+      "data": {
+        "count": "Số ngôi sao"
+      }
+    },
+    "show-complete": {
+      "kind": "goal",
+      "description": "Học sinh vừa xong cả sáu việc",
+      "data": {}
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại toàn bộ thành đêm trình diễn drone trên vịnh: mỗi drone là một điểm (x; f(x)) của đồ thị. Sáu việc theo lớp 8, 9, 10, việc nào cũng đoán trước rồi kéo thẳng trên đồ thị (kéo từng điểm, kéo B(0; b), nghiêng đường thẳng, kéo điểm ở x = 1, đặt lồng đèn vào đỉnh); phương án sai lấy từ lỗi hay gặp và được vẽ nét đứt bên cạnh để tự thấy vì sao sai. Thêm mục Tự do có treo sao, màu đèn, bầu trời. Giữ nguyên phần toán và kiểm thử của bản cũ. Bản cũ chỉ có ba thanh trượt và một hình vẽ in sẵn mọi kết quả: không có việc để làm, không đoán trước, không chạm được vào đồ thị."
   }
 }

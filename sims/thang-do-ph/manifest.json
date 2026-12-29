@@ -8,6 +8,16 @@
     8,
     11
   ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-8/9",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/hoa-hoc-11/2",
+      "fit": "main"
+    }
+  ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
     "subject": "Khoa học tự nhiên",
@@ -21,7 +31,7 @@
       "Liên hệ Hóa học 11 (Cân bằng hóa học): nêu được khái niệm và ý nghĩa của pH trong thực tiễn; viết được biểu thức tính pH = −lg[H⁺] và biết cách sử dụng các chất chỉ thị như giấy chỉ thị màu, quỳ tím, phenolphthalein để xác định môi trường acid, base, trung tính."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. pH dạ dày và máu chưa có trong mô phỏng. Ở lớp 8 chỉ dùng lời và số chấm H⁺; công thức pH = −lg[H⁺], tích số ion của nước và hằng số Ka thuộc lớp 11, chỉ hiện khi bật phần nâng cao. Có sách viết [H₃O⁺] thay cho [H⁺]."
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. pH dạ dày và máu chưa có trong mô phỏng. Ở lớp 8 chỉ dùng lời và số chấm H⁺; công thức pH = −lg[H⁺], tích số ion của nước và hằng số Ka thuộc lớp 11, chỉ hiện khi bật phần nâng cao. Có sách viết [H₃O⁺] thay cho [H⁺]."
   },
   "description": "Thám tử Bắp Cải Tím giúp cả làng sáu vụ về pH, mỗi vụ đoán trước rồi mới làm. (1) Kệ bếp: xếp 8 lọ vào khay acid, trung tính, base, rồi nhỏ nước bắp cải tím, giấy pH, quỳ tím, phenolphthalein hoặc nhúng máy đo để kiểm tra. (2) Pha loãng 10 lần: mỗi cốc treo ở độ cao bằng pH của nó, HCl đi 1 nấc còn giấm chỉ chừng nửa nấc. (3) Hai kính lúp đếm H⁺ cho thấy cốc pH 3 nhiều H⁺ gấp 100 lần cốc pH 5. (4) Pha loãng mãi: pH bò tới gần 7 nhưng không vượt qua. (5) Ao tôm: rắc vôi đưa pH về 7,5–8,5, quá tay thì mở cống thay nước. (6) Vườn: đo đất rồi trồng chè, cà chua, cẩm tú cầu đúng luống. Mọi pH, màu và tỉ lệ tính từ một mô hình ở 25 °C với Kw = 10⁻¹⁴: cân bằng điện tích có kể H⁺ và OH⁻ của nước; acid mạnh, base mạnh phân li hoàn toàn; acetic acid dùng Ka = 1,75·10⁻⁵; carbonic acid dùng pK₁ = 6,35 và pK₂ = 10,33; pha trộn cộng theo số mol và thể tích; bỏ qua hệ số hoạt độ. pH của đồ trong bếp là giá trị điển hình, mỗi loại mỗi khác. Màu chỉ thị cho khoảng pH ước lượng, máy đo mới cho con số. Ao là mô hình đơn giản hóa: 1 mmol/L carbonate, không trao đổi CO₂ với không khí, không kết tủa CaCO₃; khoảng pH cho tôm và cho cây là số liệu điển hình. Hình vẽ và cỡ hạt không theo tỉ lệ, số chấm H⁺ và OH⁻ thì đúng tỉ lệ. Chất thông cống chỉ có mặt để cảnh báo, không dùng làm thí nghiệm.",
   "learningGoals": [

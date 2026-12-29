@@ -6,8 +6,21 @@
   "subject": "math",
   "grades": [
     7,
-    8,
-    9
+    8
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-7/12",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-8/35",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-7/31",
+      "fit": "related"
+    }
   ],
   "description": "Kéo ba đỉnh A, B, C của tam giác trên lưới ô vuông. Hình vẽ cho biết độ dài ba cạnh, số đo ba góc và tổng của chúng, chu vi, diện tích, tên gọi của tam giác theo cạnh và theo góc. Khi tam giác vuông, ba hình vuông dựng trên ba cạnh minh họa định lí Pythagore. Có thể vẽ thêm ba đường trung tuyến với trọng tâm hoặc ba đường cao với trực tâm.",
   "learningGoals": [

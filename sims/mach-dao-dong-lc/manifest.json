@@ -7,6 +7,8 @@
   "grades": [
     12
   ],
+  "lessons": [],
+  "lessonsNote": "Mạch dao động LC không còn trong chương trình 2018; không có bài KNTT.",
   "description": "Tụ điện C được tích điện Q₀ rồi nối với cuộn cảm L (có thể thêm một điện trở nhỏ R). Quan sát điện tích trên hai bản tụ, dòng điện trong cuộn cảm, năng lượng điện trường và năng lượng từ trường chuyển hóa qua lại, cùng đồ thị q(t) và i(t). Đo chu kì và so sánh với T = 2π√(LC).",
   "learningGoals": [
     "Mô tả quá trình tụ điện phóng điện qua cuộn cảm và sự dao động của điện tích q và cường độ dòng điện i trong mạch LC.",

@@ -7,6 +7,12 @@
   "grades": [
     8
   ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-8/32",
+      "fit": "main"
+    }
+  ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
     "subject": "Khoa học tự nhiên",
@@ -19,7 +25,7 @@
       "Quan sát hình vẽ (hoặc mô hình) hệ tiêu hóa ở người, kể tên được các cơ quan của hệ tiêu hóa, nêu được chức năng của mỗi cơ quan và sự phối hợp các cơ quan thể hiện chức năng của cả hệ tiêu hóa."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình KHTN 8 (2018), chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Tên từng enzyme ở ruột non (trypsin, peptidase, maltase, lactase) và con số diện tích lông ruột là phần mở rộng so với yêu cầu tối thiểu."
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình KHTN 8 (2018), chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Tên từng enzyme ở ruột non (trypsin, peptidase, maltase, lactase) và con số diện tích lông ruột là phần mở rộng so với yêu cầu tối thiểu."
   },
   "review": {
     "round": 1,

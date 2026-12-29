@@ -7,6 +7,12 @@
   "grades": [
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-10/12",
+      "fit": "main"
+    }
+  ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
     "subject": "Vật lí",
@@ -18,7 +24,7 @@
       "Thực hiện được dự án hay đề tài nghiên cứu tìm điều kiện ném vật trong không khí ở độ cao nào đó để đạt độ cao hoặc tầm xa lớn nhất."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Phần lực cản không khí (tỉ lệ với bình phương tốc độ) là mở rộng, vượt yêu cầu tính toán ở lớp 10. Tục ném còn của người Tày, Thái, Mường cũng tả theo hiểu biết chung, chưa nhờ người am hiểu xem lại hình vẽ."
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Phần lực cản không khí (tỉ lệ với bình phương tốc độ) là mở rộng, vượt yêu cầu tính toán ở lớp 10. Tục ném còn của người Tày, Thái, Mường cũng tả theo hiểu biết chung, chưa nhờ người am hiểu xem lại hình vẽ."
   },
   "description": "Hội ném còn bên sông. Kéo quả còn ra sau, chọn hướng và sức ném rồi thả tay; quả còn bay theo đúng phương trình x = v₀·cosα·t, y = h + v₀·sinα·t − ½·g·t² và để lại dải tua ngũ sắc, có chấm trắng đánh dấu từng khoảng thời gian bằng nhau. Sáu việc, việc nào cũng đoán trước rồi ném: (1) đưa còn lọt vòng trên ngọn cột bằng hai cách, lúc đang bay lên và lúc đang rơi xuống; (2) tìm góc ném xa nhất khi tay ngang mặt bãi rồi khi đứng trên ruộng bậc thang cao 8 m, có đồ thị L theo góc; (3) ném cùng lúc hai quả 30° và 60°, rồi tìm góc thứ hai rơi đúng chỗ của quả 20°; (4) ném giỏ hứng quả rơi từ cành, buông đúng lúc ném; (5) xem bóng trên mặt đất chạy đều và bóng trên vách lên xuống như ném thẳng đứng, rồi kéo quả còn dọc đường bay tới chỗ chậm nhất; (6) so quả 0,3 kg với quả 0,6 kg khi bỏ qua và khi có không khí. Chơi tự do: đổi v₀ (4–20 m/s), góc (0–90°), độ cao tay (0–10 m), dời cột, khối lượng, ném kèm quả thứ hai, lực cản, nơi ném (Trái Đất, Mặt Trăng, Sao Hỏa, Sao Mộc), màu tua. Lấy g = 9,81 m/s². Mặc định bỏ qua lực cản; khi bật, gia tốc cản là −k·|v|·v với k = 0,02 m⁻¹ cho quả 0,3 kg (trị số minh họa), k tỉ lệ nghịch với khối lượng. Còn được coi là chất điểm khi bay; lọt vòng khi tâm quả còn (bán kính 6 cm) qua mặt phẳng vòng và cách tâm vòng (bán kính 50 cm) không quá 44 cm, từ 44 đến 56 cm là chạm vành. Vòng làm rộng cho dễ ném, bỏ qua va chạm với thân cột; người và quả còn vẽ to hơn tỉ lệ.",
   "learningGoals": [

@@ -7,6 +7,12 @@
   "grades": [
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-10/8",
+      "fit": "main"
+    }
+  ],
   "description": "Kéo hai vectơ a và b trên mặt phẳng tọa độ để xem vectơ tổng thay đổi thế nào, theo quy tắc hình bình hành hoặc quy tắc ba điểm.",
   "learningGoals": [
     "Dựng vectơ tổng bằng quy tắc hình bình hành và quy tắc ba điểm.",

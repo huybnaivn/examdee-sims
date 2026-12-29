@@ -5,8 +5,26 @@
   "title": "Công và công suất",
   "subject": "physics",
   "grades": [
-    8,
+    9,
     10
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-9/4",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/vat-li-10/23",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/vat-li-10/24",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/vat-li-10/27",
+      "fit": "related"
+    }
   ],
   "description": "Hai máy (người, tời điện, động cơ 1 mã lực, cần cẩu hoặc động cơ tự chọn công suất) cùng nâng một vật lên cao hoặc cùng kéo một thùng trên sàn với góc α tùy chọn. Quan sát lực, độ dịch chuyển, góc giữa chúng, công A = F·s·cosα của từng lực (kể cả công bằng 0 và công âm), thời gian mỗi máy cần và công suất P = A/t; hiệu suất H cho biết công có ích chỉ là một phần của công toàn phần. Đặt thời hạn và chọn máy 1 sao cho làm xong kịp.",
   "learningGoals": [

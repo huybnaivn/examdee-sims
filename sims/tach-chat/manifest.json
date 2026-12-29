@@ -7,6 +7,16 @@
   "grades": [
     6
   ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-6/17",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khoa-hoc-5/3",
+      "fit": "related"
+    }
+  ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
     "subject": "Khoa học tự nhiên",
@@ -19,7 +29,7 @@
       "Chỉ ra được mối liên hệ giữa tính chất vật lí của một số chất thông thường với phương pháp tách chúng ra khỏi hỗn hợp và ứng dụng của các chất trong thực tiễn."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Yêu cầu chỉ nêu lọc, cô cạn, chiết; dùng nam châm và chưng cất là phần mở rộng, cần giáo viên xác nhận có dạy ở lớp 6 hay không."
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Yêu cầu chỉ nêu lọc, cô cạn, chiết; dùng nam châm và chưng cất là phần mở rộng, cần giáo viên xác nhận có dạy ở lớp 6 hay không."
   },
   "description": "Trại khoa học bên bờ biển. Cô Lam cần lấy lại từng chất trong 5 hỗn hợp: cát + nước, muối + nước, dầu + nước, sắt + lưu huỳnh, rượu + nước, và một thử thách cát + muối + nước chỉ được dùng 2 dụng cụ. Học sinh kéo dụng cụ (giấy lọc, đèn và bát sứ, phễu chiết, nam châm, bộ chưng cất) lên bàn, đoán trước, kéo cốc nghiêng đổ hỗn hợp vào, rồi tự tay làm: nhờ cô châm lửa, vặn khoá phễu và đóng đúng lúc, rà nam châm, tắt bếp khi nhiệt kế tăng nhanh. Chọn sai vẫn làm được và thấy kết quả thật: nước muối chảy thẳng qua giấy lọc, đun nước lẫn dầu thì dầu bắn ra ngoài. Kính lúp cho thấy các hạt, thanh khối lượng cho thấy tổng các phần (kể cả phần bay vào không khí) luôn bằng khối lượng lúc đầu. Đun sắt với lưu huỳnh và đun hở rượu bị cô Lam từ chối vì lí do an toàn. Mực chất lỏng trong các bình tính đúng theo thể tích. Rượu + nước tính theo số liệu cân bằng lỏng – hơi ở 1 atm nên phần thu được chỉ đậm hơn, không bao giờ nguyên chất. Quy ước: thời gian tua nhanh; giấy lọc và bình coi như không giữ lại nước; lượng dầu bắn ra (0,1 g cho mỗi gam nước sôi) và lượng dầu bị kéo theo khi chưng cất (0,06 g) là số minh hoạ; màu và số hạt trong kính lúp không theo tỉ lệ.",
   "learningGoals": [

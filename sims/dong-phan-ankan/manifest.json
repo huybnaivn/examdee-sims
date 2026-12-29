@@ -7,6 +7,16 @@
   "grades": [
     11
   ],
+  "lessons": [
+    {
+      "ref": "kntt/hoa-hoc-11/15",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khtn-9/23",
+      "fit": "related"
+    }
+  ],
   "description": "Vẽ mạch carbon của alkane CₙH₂ₙ₊₂ (n = 1 đến 7) trên một lưới: kéo để nối thêm carbon, chạm để xóa. Sim kiểm tra mạch có liền và hở không, carbon có vượt quá hóa trị IV không, đếm số nguyên tử H trên mỗi carbon, tìm mạch chính dài nhất, đánh số và gọi tên theo IUPAC. Chọn một giá trị n rồi tìm đủ các đồng phân cấu tạo của nó; vẽ lại một đồng phân đã có (dù ở vị trí hay hướng khác) sẽ được nhận ra là trùng. Lưới chỉ là sơ đồ phẳng, góc liên kết thật khoảng 109,5°.",
   "learningGoals": [
     "Viết được các đồng phân cấu tạo mạch carbon của alkane có từ 4 đến 7 nguyên tử C (2, 3, 5 và 9 đồng phân).",

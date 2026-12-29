@@ -7,6 +7,12 @@
   "grades": [
     12
   ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-12/23",
+      "fit": "main"
+    }
+  ],
   "description": "Một mẫu gồm N₀ hạt nhân phóng xạ, mỗi chấm là một hạt nhân phân rã ngẫu nhiên. Chọn chất phóng xạ (chu kì bán rã thật, thời gian được nén để dễ quan sát) hoặc tự chọn chu kì bán rã, rồi so sánh số hạt còn lại đếm được với đường lí thuyết N = N₀·2^(−t/T) và các mốc T, 2T, 3T…",
   "learningGoals": [
     "Nêu được ý nghĩa của chu kì bán rã: sau mỗi khoảng thời gian T, số hạt nhân còn lại giảm đi một nửa.",

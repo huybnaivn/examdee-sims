@@ -7,6 +7,20 @@
   "grades": [
     11
   ],
+  "lessons": [
+    {
+      "ref": "kntt/sinh-hoc-11/22",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khoa-hoc-5/16",
+      "fit": "related"
+    },
+    {
+      "ref": "kntt/khtn-7/36",
+      "fit": "related"
+    }
+  ],
   "description": "Học sinh xếp các giai đoạn trong vòng đời của bướm, châu chấu và người lên một dòng thời gian theo đúng thứ tự, rồi phân loại kiểu phát triển của từng loài: biến thái hoàn toàn, biến thái không hoàn toàn hay không qua biến thái. Phần thứ hai là mô hình ngưỡng đơn giản về hai hormone ecdysone và juvenile điều hòa lột xác ở côn trùng: thay đổi nồng độ để xem sâu lột xác thành sâu lớn hơn, hóa nhộng, hay nhộng hóa bướm.",
   "learningGoals": [
     "Trình bày đúng thứ tự các giai đoạn phát triển của bướm (trứng, sâu bướm, nhộng, bướm), châu chấu (trứng, ấu trùng, trưởng thành) và người.",

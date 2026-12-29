@@ -7,6 +7,12 @@
   "grades": [
     12
   ],
+  "lessons": [
+    {
+      "ref": "kntt/sinh-hoc-12/10",
+      "fit": "main"
+    }
+  ],
   "description": "Tính trạng do allele lặn a nằm trên nhiễm sắc thể X (không có allele tương ứng trên Y) quy định, ví dụ bệnh mù màu đỏ – lục hoặc bệnh máu khó đông ở người. Chọn kiểu gene của mẹ (XᴬXᴬ, XᴬXᵃ, XᵃXᵃ) và của bố (XᴬY, XᵃY) để xem giao tử, bảng Punnett, tỉ lệ kiểu gene và tỉ lệ con bị bệnh riêng ở con gái và con trai; sinh ngẫu nhiên nhiều con để so sánh với lí thuyết. Chế độ phả hệ cho một gia đình ba thế hệ, học sinh suy luận kiểu gene của người được đánh dấu.",
   "learningGoals": [
     "Viết được giao tử và sơ đồ lai của gene lặn nằm trên X, không có allele trên Y.",

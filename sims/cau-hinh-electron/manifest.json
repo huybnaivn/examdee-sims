@@ -7,6 +7,12 @@
   "grades": [
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/hoa-hoc-10/3",
+      "fit": "main"
+    }
+  ],
   "description": "Chọn nguyên tố có Z từ 1 đến 36 để xem electron được điền vào các ô orbital theo thứ tự mức năng lượng, nguyên lí Pauli và quy tắc Hund; đọc cấu hình electron, số electron độc thân, electron hoá trị, khối và vị trí trong bảng tuần hoàn. Ở chế độ luyện tập, học sinh tự đặt mũi tên vào các ô và được kiểm tra theo từng quy tắc.",
   "learningGoals": [
     "Viết được cấu hình electron và biểu diễn theo ô orbital cho 36 nguyên tố đầu, kể cả hai ngoại lệ Cr và Cu.",

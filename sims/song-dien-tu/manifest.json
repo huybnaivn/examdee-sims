@@ -8,6 +8,16 @@
     11,
     12
   ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-11/11",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/vat-li-12/19",
+      "fit": "main"
+    }
+  ],
   "description": "Thang sóng điện từ từ 10³ Hz đến 10²³ Hz trên trục logarit, sóng vô tuyến ở bên trái. Kéo vạch đánh dấu để chọn bước sóng, tần số hoặc năng lượng phôtôn và đọc hai đại lượng còn lại, tên vùng, nguồn phát, ứng dụng, cùng hình sóng vẽ đúng tỉ lệ cạnh một vật quen thuộc.",
   "learningGoals": [
     "Sắp xếp các vùng sóng điện từ theo tần số và bước sóng: sóng vô tuyến, vi sóng, hồng ngoại, ánh sáng nhìn thấy, tử ngoại, tia X, tia gamma.",

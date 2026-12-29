@@ -7,6 +7,16 @@
   "grades": [
     9
   ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-9/19",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-9/20",
+      "fit": "main"
+    }
+  ],
   "description": "Đổi các hệ số a, b, c của phương trình ax² + bx + c = 0 và đọc lời giải viết ra từng bước: tính Δ (hoặc Δ′ khi b chẵn), kết luận số nghiệm, tính x₁, x₂ và xem các nghiệm trên parabol y = ax² + bx + c. Phần Vi-ét thử lại S = x₁ + x₂ = −b/a, P = x₁·x₂ = c/a bằng số và nhẩm nghiệm khi a + b + c = 0 hoặc a − b + c = 0. Phần bài toán ngược: tìm hai số khi biết tổng và tích của chúng. Khi a = 0 sim giải như phương trình bậc nhất.",
   "learningGoals": [
     "Giải phương trình bậc hai bằng công thức nghiệm: Δ = b² − 4ac, phân biệt ba trường hợp Δ > 0, Δ = 0, Δ < 0.",

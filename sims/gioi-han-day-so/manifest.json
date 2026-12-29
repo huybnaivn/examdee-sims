@@ -7,6 +7,12 @@
   "grades": [
     11
   ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-11/15",
+      "fit": "main"
+    }
+  ],
   "description": "Chọn một dãy số (1/n, (−1)ⁿ/n, (n + 1)/n, qⁿ, (1 + 1/n)ⁿ hoặc thương hai đa thức tự chọn) và vẽ các số hạng của nó. Học sinh dự đoán giới hạn L và chọn ε: hình vẽ dải (L − ε; L + ε), tô xanh các số hạng nằm trong dải, đỏ các số hạng ngoài dải, và chỉ ra chỉ số N kể từ đó mọi số hạng đều nằm trong dải (nếu có).",
   "learningGoals": [
     "Hiểu định nghĩa giới hạn của dãy số: với mọi ε > 0, kể từ một chỉ số N nào đó mọi số hạng đều thỏa mãn |uₙ − L| < ε.",

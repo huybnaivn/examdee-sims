@@ -5,8 +5,17 @@
   "title": "Gương phẳng và gương cầu",
   "subject": "physics",
   "grades": [
-    7,
-    11
+    7
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-7/17",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khtn-7/16",
+      "fit": "related"
+    }
   ],
   "description": "Đặt một vật sáng AB trước gương phẳng, gương cầu lõm hoặc gương cầu lồi. Kéo vật để đổi khoảng cách và chiều cao, đổi tiêu cự của gương cầu, quan sát các tia phản xạ dựng nên ảnh A′B′ rồi đọc vị trí, tính chất và số phóng đại của ảnh.",
   "learningGoals": [

@@ -5,8 +5,17 @@
   "title": "Máy biến áp và truyền tải điện năng",
   "subject": "physics",
   "grades": [
-    9,
     12
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-12/18",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/chuyen-de-vat-li-12/3",
+      "fit": "main"
+    }
   ],
   "description": "Phần 1: máy biến áp lí tưởng; thay đổi điện áp sơ cấp, số vòng dây hai cuộn và điện trở tải để xem điện áp thứ cấp, cường độ dòng điện và công suất ở hai cuộn. Phần 2: nhà máy truyền đi công suất cố định 500 kW trên đường dây có điện trở R; thay đổi điện áp truyền tải và điện trở đường dây để thấy công suất hao phí và hiệu suất truyền tải thay đổi thế nào.",
   "learningGoals": [

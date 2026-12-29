@@ -7,6 +7,16 @@
   "grades": [
     12
   ],
+  "lessons": [
+    {
+      "ref": "kntt/chuyen-de-vat-li-12/11",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khtn-7/2",
+      "fit": "related"
+    }
+  ],
   "description": "Sơ đồ mức năng lượng của nguyên tử hiđrô từ n = 1 đến n = 6. Chọn mức đầu và mức cuối (bấm vào mức trên hình hoặc dùng nút − +) để xem electron chuyển mức, phát xạ hoặc hấp thụ một photon. Màn hình cho biết năng lượng photon, bước sóng, dãy quang phổ (Lai-man, Ban-me, Pa-sen) và đặt vạch đó trên dải phổ có tô màu vùng nhìn thấy. Khoảng cách các mức và bán kính quỹ đạo vẽ không theo tỉ lệ.",
   "learningGoals": [
     "Phát biểu tiên đề Bo: nguyên tử chỉ tồn tại ở các trạng thái dừng có năng lượng Eₙ = −13,6/n² eV, electron chuyển động trên quỹ đạo dừng bán kính rₙ = n²r₀.",

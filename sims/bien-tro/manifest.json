@@ -8,6 +8,21 @@
     9,
     11
   ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-9/11",
+      "fit": "related"
+    },
+    {
+      "ref": "kntt/khtn-9/12",
+      "fit": "related"
+    },
+    {
+      "ref": "kntt/vat-li-11/23",
+      "fit": "related"
+    }
+  ],
+  "lessonsNote": "Không có bài KNTT riêng về biến trở hay mạch chia điện áp.",
   "description": "Biến trở con chạy mắc nối tiếp với bóng đèn 6 V – 3 W: kéo con chạy dọc cuộn dây để đổi chiều dài phần dây có dòng điện, quan sát điện trở biến trở, cường độ dòng điện và độ sáng của đèn; tìm vị trí để đèn sáng đúng định mức. Chế độ thứ hai dùng biến trở làm chiết áp chia điện áp: U_ra = U·R₂/(R₁ + R₂) khi không tải; mắc thêm tải thì U_ra giảm.",
   "learningGoals": [
     "Nhận ra điện trở của biến trở tỉ lệ thuận với chiều dài phần cuộn dây có dòng điện chạy qua.",

@@ -7,6 +7,12 @@
   "grades": [
     11
   ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-11/24",
+      "fit": "main"
+    }
+  ],
   "description": "Ghép các nguồn điện giống nhau (suất điện động E, điện trở trong r) nối tiếp, song song hoặc hỗn hợp đối xứng rồi nối với điện trở R. Quan sát suất điện động và điện trở trong của bộ nguồn, cường độ dòng điện, hiệu điện thế mạch ngoài, công suất và hiệu suất; đồ thị P và H theo R cho thấy công suất mạch ngoài lớn nhất khi R = r_b. Khi R = 0 xảy ra đoản mạch.",
   "learningGoals": [
     "Bộ nguồn nối tiếp: E_b = nE, r_b = nr. Bộ nguồn song song (các nguồn giống nhau): E_b = E, r_b = r/m. Bộ hỗn hợp đối xứng m dãy, mỗi dãy n nguồn: E_b = nE, r_b = nr/m.",

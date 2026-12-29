@@ -1,0 +1,3441 @@
+{
+  "name": "Kết nối tri thức với cuộc sống",
+  "publisher": "Nhà xuất bản Giáo dục Việt Nam",
+  "note": "Only lessons that a sim uses. checked: number and title seen in the titles or addresses of pages on two different sites (sources), not compared with the printed book. From school year 2026-2027 this is the national set (Quyết định 3588/QĐ-BGDĐT).",
+  "books": {
+    "toan-2": {
+      "subject": "Toán",
+      "grade": 2
+    },
+    "toan-3": {
+      "subject": "Toán",
+      "grade": 3
+    },
+    "toan-4": {
+      "subject": "Toán",
+      "grade": 4
+    },
+    "toan-5": {
+      "subject": "Toán",
+      "grade": 5
+    },
+    "toan-6": {
+      "subject": "Toán",
+      "grade": 6
+    },
+    "toan-7": {
+      "subject": "Toán",
+      "grade": 7
+    },
+    "toan-8": {
+      "subject": "Toán",
+      "grade": 8
+    },
+    "toan-9": {
+      "subject": "Toán",
+      "grade": 9
+    },
+    "toan-10": {
+      "subject": "Toán",
+      "grade": 10
+    },
+    "toan-11": {
+      "subject": "Toán",
+      "grade": 11
+    },
+    "chuyen-de-toan-11": {
+      "subject": "Toán",
+      "grade": 11,
+      "module": true
+    },
+    "toan-12": {
+      "subject": "Toán",
+      "grade": 12
+    },
+    "chuyen-de-toan-12": {
+      "subject": "Toán",
+      "grade": 12,
+      "module": true
+    },
+    "khoa-hoc-4": {
+      "subject": "Khoa học",
+      "grade": 4
+    },
+    "khoa-hoc-5": {
+      "subject": "Khoa học",
+      "grade": 5
+    },
+    "khtn-6": {
+      "subject": "Khoa học tự nhiên",
+      "grade": 6
+    },
+    "khtn-7": {
+      "subject": "Khoa học tự nhiên",
+      "grade": 7
+    },
+    "khtn-8": {
+      "subject": "Khoa học tự nhiên",
+      "grade": 8
+    },
+    "khtn-9": {
+      "subject": "Khoa học tự nhiên",
+      "grade": 9
+    },
+    "vat-li-10": {
+      "subject": "Vật lí",
+      "grade": 10
+    },
+    "chuyen-de-vat-li-10": {
+      "subject": "Vật lí",
+      "grade": 10,
+      "module": true
+    },
+    "vat-li-11": {
+      "subject": "Vật lí",
+      "grade": 11
+    },
+    "chuyen-de-vat-li-11": {
+      "subject": "Vật lí",
+      "grade": 11,
+      "module": true
+    },
+    "vat-li-12": {
+      "subject": "Vật lí",
+      "grade": 12
+    },
+    "chuyen-de-vat-li-12": {
+      "subject": "Vật lí",
+      "grade": 12,
+      "module": true
+    },
+    "hoa-hoc-10": {
+      "subject": "Hóa học",
+      "grade": 10
+    },
+    "hoa-hoc-11": {
+      "subject": "Hóa học",
+      "grade": 11
+    },
+    "hoa-hoc-12": {
+      "subject": "Hóa học",
+      "grade": 12
+    },
+    "sinh-hoc-10": {
+      "subject": "Sinh học",
+      "grade": 10
+    },
+    "sinh-hoc-11": {
+      "subject": "Sinh học",
+      "grade": 11
+    },
+    "sinh-hoc-12": {
+      "subject": "Sinh học",
+      "grade": 12
+    }
+  },
+  "lessons": {
+    "toan-2/19": {
+      "title": "Phép cộng (có nhớ) số có hai chữ số với số có một chữ số",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/giai-bai-19-phep-cong-co-nho-so-co-hai-chu-so-voi-so-co-mot-chu-so-toan-2-ket-noi-tri-thuc-voi-cuoc-song-a86526.html",
+        "https://www.vietjack.com/vbt-toan-2-kn/bai-19-phep-cong-co-nho-so-co-hai-chu-so-voi-so-co-mot-chu-so.jsp"
+      ]
+    },
+    "toan-2/29": {
+      "title": "Ngày – giờ, giờ – phút",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/giao-an-toan-2/bai-29-ngay-gio-gio-phut-kntt.jsp",
+        "https://loigiaihay.com/giai-bai-29-ngay-gio-gio-phut-tiet-1-trang-106-vo-bai-tap-toan-2-ket-noi-tri-thuc-voi-cuoc-song-a94146.html"
+      ]
+    },
+    "toan-2/31": {
+      "title": "Thực hành và trải nghiệm xem đồng hồ, xem lịch",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-2-ket-noi/bai-31-thuc-hanh-va-trai-nghiem-xem-dong-ho-xem-lich.jsp",
+        "https://loigiaihay.com/giai-bai-31-thuc-hanh-va-trai-nghiem-xem-dong-ho-xem-lich-tiet-1-trang-114-vo-bai-tap-toan-2-ket-noi-tri-thuc-voi-cuoc-song-a94309.html"
+      ]
+    },
+    "toan-2/39": {
+      "title": "Bảng nhân 2",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-2-ket-noi/bai-39-bang-nhan-2.jsp",
+        "https://loigiaihay.com/giai-bai-39-bang-nhan-2-toan-2-ket-noi-tri-thuc-voi-cuoc-song-a86690.html"
+      ]
+    },
+    "toan-2/40": {
+      "title": "Bảng nhân 5",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-2-ket-noi/bai-40-bang-nhan-5.jsp",
+        "https://loigiaihay.com/giai-bai-40-bang-nhan-5-toan-2-ket-noi-tri-thuc-voi-cuoc-song-a86691.html"
+      ]
+    },
+    "toan-2/56": {
+      "title": "Giới thiệu tiền Việt Nam",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/giai-bai-56-gioi-thieu-tien-viet-nam-vo-bai-tap-toan-2-ket-noi-tri-thuc-voi-cuoc-song-a96462.html",
+        "https://www.vietjack.com/toan-2-ket-noi/bai-56-gioi-thieu-tien-viet-nam.jsp"
+      ]
+    },
+    "toan-3/5": {
+      "title": "Bảng nhân 3, bảng chia 3",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/vbt-toan-3-kn/bai-5-bang-nhan-3-bang-chia-3.jsp",
+        "https://loigiaihay.com/Trac-nghiem-toan-3-bai-5-ket-noi-tri-thuc-co-dap-an-a130656.html"
+      ]
+    },
+    "toan-3/6": {
+      "title": "Bảng nhân 4, bảng chia 4",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-3-kn/trac-nghiem-bai-6-bang-nhan-4-bang-chia-4.jsp",
+        "https://loigiaihay.com/Trac-nghiem-toan-3-bai-6-ket-noi-tri-thuc-co-dap-an-a130657.html"
+      ]
+    },
+    "toan-3/9": {
+      "title": "Bảng nhân 6, bảng chia 6",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-3-kn/bai-9-bang-nhan-6-bang-chia-6.jsp",
+        "https://loigiaihay.com/Trac-nghiem-toan-3-bai-9-ket-noi-tri-thuc-co-dap-an-a130663.html"
+      ]
+    },
+    "toan-3/10": {
+      "title": "Bảng nhân 7, bảng chia 7",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-3-kn/bai-10-bang-nhan-7-bang-chia-7.jsp",
+        "https://loigiaihay.com/Trac-nghiem-toan-3-bai-10-ket-noi-tri-thuc-co-dap-an-a130664.html"
+      ]
+    },
+    "toan-3/11": {
+      "title": "Bảng nhân 8, bảng chia 8",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-3-kn/trac-nghiem-bai-11-bang-nhan-8-bang-chia-8.jsp",
+        "https://loigiaihay.com/Trac-nghiem-toan-3-bai-11-ket-noi-tri-thuc-co-dap-an-a130665.html"
+      ]
+    },
+    "toan-3/12": {
+      "title": "Bảng nhân 9, bảng chia 9",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-3-kn/bai-12-bang-nhan-9-bang-chia-9.jsp",
+        "https://loigiaihay.com/Trac-nghiem-toan-3-bai-12-ket-noi-tri-thuc-co-dap-an-a130666.html"
+      ]
+    },
+    "toan-3/25": {
+      "title": "Phép chia hết, phép chia có dư",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-3-kn/bai-25-phep-chia-het-phep-chia-co-du.jsp",
+        "https://loigiaihay.com/giai-bai-25-phep-chia-het-phep-chia-co-du-tiet-1-trang-64-vo-bai-tap-toan-3-ket-noi-tri-thuc-voi-cuoc-song-a114627.html"
+      ]
+    },
+    "toan-3/30": {
+      "title": "Mi-li-mét",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-3-kn/bai-30-mi-li-met.jsp",
+        "https://loigiaihay.com/Trac-nghiem-toan-3-bai-30-ket-noi-tri-thuc-co-dap-an-a130675.html"
+      ]
+    },
+    "toan-3/31": {
+      "title": "Gam",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-3-kn/bai-31-gam.jsp",
+        "https://loigiaihay.com/Trac-nghiem-toan-3-bai-31-ket-noi-tri-thuc-co-dap-an-a130676.html"
+      ]
+    },
+    "toan-3/32": {
+      "title": "Mi-li-lít",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-3-kn/bai-32-mi-li-lit.jsp",
+        "https://loigiaihay.com/Trac-nghiem-toan-3-bai-32-ket-noi-tri-thuc-co-dap-an-a130677.html"
+      ]
+    },
+    "toan-3/50": {
+      "title": "Chu vi hình tam giác, hình tứ giác, hình chữ nhật, hình vuông",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-3-kn/bai-50-chu-vi-hinh-tam-giac-hinh-tu-giac-hinh-chu-nhat-hinh-vuong.jsp",
+        "https://loigiaihay.com/giai-bai-50-chu-vi-hinh-tam-giac-hinh-tu-giac-hinh-chu-nhat-hinh-vuong-tiet-3-trang-21-vo-bai-tap-toan-3-ket-noi-tri-thuc-voi-cuoc-song-a116037.html"
+      ]
+    },
+    "toan-3/51": {
+      "title": "Diện tích của một hình. Xăng-ti-mét vuông",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/toan-3-kn/bai-51-dien-tich-cua-mot-hinh-xang-ti-met-vuong.jsp",
+        "https://loigiaihay.com/Trac-nghiem-toan-3-bai-51-ket-noi-tri-thuc-co-dap-an-a130688.html"
+      ]
+    },
+    "toan-3/52": {
+      "title": "Diện tích hình chữ nhật, diện tích hình vuông",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/giao-an-toan-3/bai-52-dien-tich-hinh-chu-nhat-dien-tich-hinh-vuong-kntt.jsp",
+        "https://loigiaihay.com/giai-bai-52-dien-tich-hinh-chu-nhat-dien-tich-hinh-vuong-tiet-3-trang-29-vo-bai-tap-toan-3-ket-noi-tri-thuc-voi-cuoc-song-a116178.html"
+      ]
+    },
+    "toan-3/54": {
+      "title": "Phép cộng trong phạm vi 10 000",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/toan-3-kn/bai-54-phep-cong-trong-pham-vi-10000.jsp",
+        "https://loigiaihay.com/giai-bai-54-phep-cong-trong-pham-vi-10-000-tiet-2-trang-38-vo-bai-tap-toan-3-ket-noi-tri-thuc-voi-cuoc-song-a116227.html"
+      ]
+    },
+    "toan-3/55": {
+      "title": "Phép trừ trong phạm vi 10 000",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vbt-toan-3-kn/bai-55-phep-tru-trong-pham-vi-10000.jsp",
+        "https://loigiaihay.com/giai-bai-55-phep-tru-trong-pham-vi-10-000-tiet-2-trang-41-vo-bai-tap-toan-3-ket-noi-tri-thuc-voi-cuoc-song-a116247.html"
+      ]
+    },
+    "toan-3/66": {
+      "title": "Xem đồng hồ. Tháng – năm",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-3-kn/bai-66-xem-dong-ho-thang-nam.jsp",
+        "https://loigiaihay.com/giai-bai-66-xem-dong-ho-thang-nam-tiet-1-trang-75-vo-bai-tap-toan-3-ket-noi-tri-thuc-voi-cuoc-song-a116590.html"
+      ]
+    },
+    "toan-3/68": {
+      "title": "Tiền Việt Nam",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/giao-an-toan-3/bai-68-tien-viet-nam-kntt.jsp",
+        "https://loigiaihay.com/giai-bai-68-tien-viet-nam-trang-82-tiet-1-vo-bai-tap-toan-3-ket-noi-tri-thuc-voi-cuoc-song-a116623.html"
+      ]
+    },
+    "toan-4/7": {
+      "title": "Đo góc, đơn vị đo góc",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-4-kn/bai-7-do-goc-don-vi-do-goc.jsp",
+        "https://loigiaihay.com/toan-lop-4-trang-24-bai-7-do-goc-don-vi-do-goc-sgk-ket-noi-tri-thuc-a134880.html"
+      ]
+    },
+    "toan-4/8": {
+      "title": "Góc nhọn, góc tù, góc bẹt",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/toan-lop-4-trang-26-bai-8-goc-nhon-goc-tu-goc-bet-sgk-ket-noi-tri-thuc-a134881.html",
+        "https://luatminhkhue.vn/toan-danh-cho-lop-4-trang-26-27-28-29-bai-8-goc-nhon-goc-tu-goc-bet-ket-noi-tri-thuc.aspx"
+      ]
+    },
+    "toan-4/13": {
+      "title": "Làm tròn số đến hàng trăm nghìn",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-4-kn/bai-13-lam-tron-so-den-hang-tram-nghin.jsp",
+        "https://loigiaihay.com/toan-lop-4-trang-45-bai-13-lam-tron-so-den-hang-tram-nghin-sgk-ket-noi-tri-thuc-a135772.html"
+      ]
+    },
+    "toan-4/17": {
+      "title": "Yến, tạ, tấn",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-4-kn/bai-17-yen-ta-tan.jsp",
+        "https://loigiaihay.com/toan-lop-4-trang-56-bai-17-yen-ta-tan-sgk-ket-noi-tri-thuc-a135847.html"
+      ]
+    },
+    "toan-4/18": {
+      "title": "Đề-xi-mét vuông, mét vuông, mi-li-mét vuông",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://luatminhkhue.vn/toan-trang-60-lop-4-bai-18-de-xi-met-vuong-met-vuong-mi-li-met-vuong-ket-noi-tri-thuc.aspx",
+        "https://loigiaihay.com/toan-lop-4-trang-60-bai-18-de-xi-met-vuong-met-vuong-mi-li-met-vuong-sgk-ket-noi-tri-thuc-a135872.html"
+      ]
+    },
+    "toan-4/19": {
+      "title": "Giây, thế kỉ",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-4-kn/bai-19-giay-the-ki.jsp",
+        "https://loigiaihay.com/toan-lop-4-trang-67-bai-19-giay-the-ki-sgk-ket-noi-tri-thuc-a135893.html"
+      ]
+    },
+    "toan-4/22": {
+      "title": "Phép cộng các số có nhiều chữ số",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-4-kn/bai-22-phep-cong-cac-so-co-nhieu-chu-so.jsp",
+        "https://loigiaihay.com/toan-lop-4-trang-77-bai-22-phep-cong-cac-so-co-nhieu-chu-so-sgk-ket-noi-tri-thuc-a135910.html"
+      ]
+    },
+    "toan-4/53": {
+      "title": "Khái niệm phân số",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-4-kn/bai-53-khai-niem-phan-so.jsp",
+        "https://loigiaihay.com/toan-lop-4-trang-50-bai-53-khai-niem-phan-so-sgk-ket-noi-tri-thuc-a138301.html"
+      ]
+    },
+    "toan-4/55": {
+      "title": "Tính chất cơ bản của phân số",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-4-kn/bai-55-tinh-chat-co-ban-cua-phan-so.jsp",
+        "https://loigiaihay.com/toan-lop-4-trang-57-bai-55-tinh-chat-co-ban-cua-phan-so-sgk-ket-noi-tri-thuc-a138325.html"
+      ]
+    },
+    "toan-4/60": {
+      "title": "Phép cộng phân số",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-4-kn/bai-60-phep-cong-phan-so.jsp",
+        "https://loigiaihay.com/toan-lop-4-trang-74-bai-60-phep-cong-phan-so-sgk-ket-noi-tri-thuc-a139087.html"
+      ]
+    },
+    "toan-4/61": {
+      "title": "Phép trừ phân số",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/vbt-toan-4-kn/bai-61-phep-tru-phan-so.jsp",
+        "https://loigiaihay.com/toan-lop-4-trang-80-bai-61-phep-tru-phan-so-sgk-ket-noi-tri-thuc-a139105.html"
+      ]
+    },
+    "toan-4/63": {
+      "title": "Phép nhân phân số",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-4-kn/bai-63-phep-nhan-phan-so.jsp",
+        "https://loigiaihay.com/toan-lop-4-trang-87-bai-63-phep-nhan-phan-so-sgk-ket-noi-tri-thuc-a139375.html"
+      ]
+    },
+    "toan-4/64": {
+      "title": "Phép chia phân số",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/toan-lop-4-trang-91-bai-64-phep-chia-phan-so-sgk-ket-noi-tri-thuc-a139392.html",
+        "https://www.vietjack.com/toan-4-kn/bai-64-phep-chia-phan-so.jsp"
+      ]
+    },
+    "toan-5/6": {
+      "title": "Cộng, trừ hai phân số khác mẫu số",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/giai-bai-6-cong-tru-hai-phan-so-khac-mau-so-tiet-1-trang-20-21-vo-bai-tap-toan-5-ket-noi-tri-thuc-a172795.html",
+        "https://vietjack.com/toan-5-kn/bai-6-cong-tru-hai-phan-so-khac-mau-so.jsp"
+      ]
+    },
+    "toan-5/10": {
+      "title": "Khái niệm số thập phân",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vbt-toan-5-kn/bai-10-khai-niem-so-thap-phan.jsp",
+        "https://loigiaihay.com/giai-toan-lop-5-bai-10-khai-niem-so-thap-phan-ket-noi-tri-thuc-a156298.html"
+      ]
+    },
+    "toan-5/12": {
+      "title": "Viết số đo đại lượng dưới dạng số thập phân",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vndoc.com/giai-vo-bai-tap-toan-5-bai-12-luyen-tap-chung-146999",
+        "https://tech12h.com/bai-hoc/giai-toan-5-ket-noi-bai-12-viet-so-do-dai-luong-duoi-dang-so-thap-phan"
+      ]
+    },
+    "toan-5/13": {
+      "title": "Làm tròn số thập phân",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/giai-toan-lop-5-bai-13-lam-tron-so-thap-phan-ket-noi-tri-thuc-a156339.html",
+        "https://vietjack.com/bai-tap-cuoi-tuan-lop-5/bai-13-lam-tron-bthn-toan-lop-5-kntt.jsp"
+      ]
+    },
+    "toan-5/15": {
+      "title": "Ki-lô-mét vuông. Héc-ta",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/giai-toan-lop-5-bai-15-ki-lo-met-vuong-hec-ta-ket-noi-tri-thuc-a156360.html",
+        "https://www.vietjack.com/giao-an-toan-5/bai-15-ki-lo-met-vuong-hec-ta-kntt.jsp"
+      ]
+    },
+    "toan-5/25": {
+      "title": "Hình tam giác. Diện tích hình tam giác",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/toan-5-kn/bai-25-hinh-tam-giac-dien-tich-hinh-tam-giac.jsp",
+        "https://loigiaihay.com/giai-toan-lop-5-bai-25-hinh-tam-giac-dien-tich-hinh-tam-giac-ket-noi-tri-thuc-a156645.html"
+      ]
+    },
+    "toan-5/26": {
+      "title": "Hình thang. Diện tích hình thang",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vbt-toan-5-kn/bai-26-hinh-thang-dien-tich-hinh-thang.jsp",
+        "https://loigiaihay.com/giai-toan-lop-5-bai-26-hinh-thang-dien-tich-hinh-thang-ket-noi-tri-thuc-a156709.html"
+      ]
+    },
+    "toan-5/27": {
+      "title": "Đường tròn. Chu vi và diện tích hình tròn",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-27-duong-tron-chu-vi-va-dien-tich-hinh-tron-tiet-1-trang-97-vo-bai-tap-toan-5-ket-noi-tri-thuc-a175098.html",
+        "https://www.vietjack.com/vbt-toan-5-kn/bai-27-duong-tron-chu-vi-va-dien-tich-hinh-tron.jsp"
+      ]
+    },
+    "toan-5/36": {
+      "title": "Tỉ số. Tỉ số phần trăm",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/giai-toan-5-bai-36-ti-so-ti-so-phan-tram-ket-noi-tri-thuc-voi-cuoc-song-a161989.html",
+        "https://vietjack.com/toan-5-kn/bai-36-ti-so-ti-so-phan-tram.jsp"
+      ]
+    },
+    "toan-5/37": {
+      "title": "Tỉ lệ bản đồ và ứng dụng",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/giai-toan-5-bai-37-ti-le-ban-do-va-ung-dungket-noi-tri-thuc-voi-cuoc-song-a162001.html",
+        "https://vietjack.com/toan-5-kn/bai-37-ti-le-ban-do-va-ung-dung.jsp"
+      ]
+    },
+    "toan-5/40": {
+      "title": "Tìm tỉ số phần trăm của hai số",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/giai-toan-5-bai-40-tim-ti-so-phan-tram-cua-hai-so-ket-noi-tri-thuc-voi-cuoc-song-a162309.html",
+        "https://vietjack.com/toan-5-kn/bai-40-tim-ti-so-phan-tram-cua-hai-so.jsp"
+      ]
+    },
+    "toan-5/41": {
+      "title": "Tìm giá trị phần trăm của một số",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/giai-toan-5-bai-41-tim-gia-tri-phan-tram-cua-mot-so-ket-noi-tri-thuc-voi-cuoc-song-a162368.html",
+        "https://vietjack.com/toan-5-kn/bai-41-tim-gia-tri-phan-tram-cua-mot-so.jsp"
+      ]
+    },
+    "toan-5/49": {
+      "title": "Hình khai triển của hình lập phương, hình hộp chữ nhật và hình trụ",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/giai-toan-5-bai-49-hinh-khai-trien-cua-hinh-lap-phuong-hinh-hop-chu-nhat-va-hinh-tru-ket-noi-tri-thuc-voi-cuoc-song-a162503.html",
+        "https://vietjack.com/toan-5-kn/bai-49-hinh-khai-trien-cua-hinh-lap-phuong-hinh-hop-chu-nhat-va.jsp"
+      ]
+    },
+    "toan-5/52": {
+      "title": "Thể tích của hình hộp chữ nhật",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-5-kn/bai-52-the-tich-cua-hinh-hop-chu-nhat.jsp",
+        "https://loigiaihay.com/giai-toan-5-bai-52-the-tich-cua-hinh-hop-chu-nhat-ket-noi-tri-thuc-voi-cuoc-song-a162551.html"
+      ]
+    },
+    "toan-6/1": {
+      "title": "Tập hợp",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-6-ket-noi/bai-1-tap-hop-ddkntt.jsp",
+        "https://loigiaihay.com/bai-1-tap-hop-e22310.html"
+      ]
+    },
+    "toan-6/5": {
+      "title": "Phép nhân và phép chia số tự nhiên",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-6-ket-noi/bai-5-phep-nhan-va-phep-chia-so-tu-nhien.jsp",
+        "https://loigiaihay.com/bai-5-phep-nhan-va-phep-chia-so-tu-nhien-ket-noi-tri-thuc-voi-cuoc-song-e22695.html"
+      ]
+    },
+    "toan-6/10": {
+      "title": "Số nguyên tố",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-6-ket-noi/bai-10-so-nguyen-to-ddkntt.jsp",
+        "https://loigiaihay.com/bai-10-so-nguyen-to-e22320.html"
+      ]
+    },
+    "toan-6/11": {
+      "title": "Ước chung. Ước chung lớn nhất",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-6-ket-noi/bai-11-uoc-chung-uoc-chung-lon-nhat-ddkntt.jsp",
+        "https://loigiaihay.com/bai-11-uoc-chung-uoc-chung-lon-nhat-e22321.html"
+      ]
+    },
+    "toan-6/12": {
+      "title": "Bội chung. Bội chung nhỏ nhất",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-6-ket-noi/bai-12-boi-chung-boi-chung-nho-nhat-ddkntt.jsp",
+        "https://loigiaihay.com/bai-12-boi-chung-boi-chung-nho-nhat-e22322.html"
+      ]
+    },
+    "toan-6/13": {
+      "title": "Tập hợp các số nguyên",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-6-ket-noi/bai-13-tap-hop-cac-so-nguyen-ddkntt.jsp",
+        "https://loigiaihay.com/bai-13-tap-hop-cac-so-nguyen-e22324.html"
+      ]
+    },
+    "toan-6/14": {
+      "title": "Phép cộng và phép trừ số nguyên",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-6-ket-noi/bai-14-phep-cong-va-phep-tru-so-nguyen-ddkntt.jsp",
+        "https://loigiaihay.com/bai-14-phep-cong-va-phep-tru-so-nguyen-e22325.html"
+      ]
+    },
+    "toan-6/18": {
+      "title": "Hình tam giác đều. Hình vuông. Hình lục giác đều",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-6-ket-noi/bai-18-hinh-tam-giac-deu-hinh-vuong-hinh-luc-giac-deu.jsp",
+        "https://loigiaihay.com/bai-18-hinh-tam-giac-deu-hinh-vuong-hinh-luc-giac-deu-e22330.html"
+      ]
+    },
+    "toan-6/19": {
+      "title": "Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-19-hinh-chu-nhat-hinh-thoi-hinh-binh-hanh-hinh-thang-can-e22331.html",
+        "https://vietjack.com/toan-6-ket-noi/bai-19-hinh-chu-nhat-hinh-thoi-hinh-binh-hanh-hinh-thang-can-ddkntt.jsp"
+      ]
+    },
+    "toan-6/20": {
+      "title": "Chu vi và diện tích của một số tứ giác đã học",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-20-chu-vi-va-dien-tich-cua-mot-so-tu-giac-da-hoc-e22332.html",
+        "https://www.vietjack.com/toan-6-ket-noi/bai-20-chu-vi-va-dien-tich-cua-mot-so-tu-giac-da-hoc-ddkntt.jsp"
+      ]
+    },
+    "toan-6/21": {
+      "title": "Hình có trục đối xứng",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/toan-6-ket-noi/bai-21-hinh-co-truc-doi-xung-ddkntt.jsp",
+        "https://loigiaihay.com/bai-21-hinh-co-truc-doi-xung-e22334.html"
+      ]
+    },
+    "toan-6/23": {
+      "title": "Mở rộng phân số. Phân số bằng nhau",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-23-mo-rong-phan-so-phan-so-bang-nhau-e22337.html",
+        "https://vietjack.com/toan-6-ket-noi/bai-23-mo-rong-phan-so-phan-so-bang-nhau-ddkntt.jsp"
+      ]
+    },
+    "toan-6/25": {
+      "title": "Phép cộng và phép trừ phân số",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/toan-6-ket-noi/bai-25-phep-cong-va-phep-tru-phan-so-ddkntt.jsp",
+        "https://loigiaihay.com/bai-25-phep-cong-va-phep-tru-phan-so-e22339.html"
+      ]
+    },
+    "toan-6/26": {
+      "title": "Phép nhân và phép chia phân số",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-6-ket-noi/bai-26-phep-nhan-va-phep-chia-phan-so-ddkntt.jsp",
+        "https://loigiaihay.com/bai-26-phep-nhan-va-phep-chia-phan-so-e22340.html"
+      ]
+    },
+    "toan-6/30": {
+      "title": "Làm tròn và ước lượng",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-30-lam-tron-va-uoc-luong-e22345.html",
+        "https://vietjack.com/toan-6-ket-noi/bai-30-lam-tron-va-uoc-luong-ddkntt.jsp"
+      ]
+    },
+    "toan-6/31": {
+      "title": "Một số bài toán về tỉ số và tỉ số phần trăm",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-6-ket-noi/bai-31-mot-so-bai-toan-ve-ti-so-va-ti-so-phan-tram.jsp",
+        "https://loigiaihay.com/bai-31-mot-so-bai-toan-ve-ti-so-va-ti-so-phan-tram-ket-noi-tri-thuc-voi-cuoc-song-e23496.html"
+      ]
+    },
+    "toan-6/32": {
+      "title": "Điểm và đường thẳng",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-6-ket-noi/bai-32-diem-va-duong-thang-ddkntt.jsp",
+        "https://loigiaihay.com/bai-32-diem-va-duong-thang-e22348.html"
+      ]
+    },
+    "toan-6/33": {
+      "title": "Điểm nằm giữa hai điểm. Tia",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-6-ket-noi/bai-33-diem-nam-giua-hai-diem-tia-ddkntt.jsp",
+        "https://loigiaihay.com/bai-33-diem-nam-giua-hai-diem-tia-ket-noi-tri-thuc-voi-cuoc-song-e23518.html"
+      ]
+    },
+    "toan-6/34": {
+      "title": "Đoạn thẳng. Độ dài đoạn thẳng",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-34-doan-thang-do-dai-doan-thang-e22350.html",
+        "https://vietjack.com/toan-6-ket-noi/bai-34-doan-thang-do-dai-doan-thang-ddkntt.jsp"
+      ]
+    },
+    "toan-6/37": {
+      "title": "Số đo góc",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/toan-6-ket-noi/bai-37-so-do-goc-ddkntt.jsp",
+        "https://loigiaihay.com/bai-37-so-do-goc-ket-noi-tri-thuc-voi-cuoc-song-e23569.html"
+      ]
+    },
+    "toan-6/39": {
+      "title": "Bảng thống kê và biểu đồ tranh",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-6-ket-noi/trac-nghiem-toan-6-bai-39.jsp",
+        "https://hoatieu.vn/powerpoint-toan-6-bai-39-ket-noi-tri-thuc-231897"
+      ]
+    },
+    "toan-6/40": {
+      "title": "Biểu đồ cột",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-6-ket-noi/bai-40-bieu-do-cot-ddkntt.jsp",
+        "https://loigiaihay.com/bai-40-bieu-do-cot-e22357.html"
+      ]
+    },
+    "toan-7/1": {
+      "title": "Tập hợp các số hữu tỉ",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://kenhgiaovien.com/tai-lieu/giao-toan-7-ket-noi-bai-1-tap-hop-cac-so-huu-ti",
+        "https://haylamdo.com/toan-7-kn/ly-thuyet-bai-1-tap-hop-cac-so-huu-ti.jsp"
+      ]
+    },
+    "toan-7/5": {
+      "title": "Làm quen với số thập phân vô hạn tuần hoàn",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/toan-7-kn/ly-thuyet-bai-5-lam-quen-voi-so-thap-phan-vo-han-tuan-hoan.jsp",
+        "https://loigiaihay.com/bai-5-lam-quen-voi-so-thap-phan-vo-han-tuan-hoan-trang-26-toan-7-ket-noi-tri-thuc-e24979.html"
+      ]
+    },
+    "toan-7/6": {
+      "title": "Số vô tỉ. Căn bậc hai số học",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-7-kn/ly-thuyet-bai-6-so-vo-ti-can-bac-hai-so-hoc.jsp",
+        "https://loigiaihay.com/bai-6-so-vo-ti-can-bac-hai-so-hoc-trang-29-toan-7-ket-noi-tri-thuc-e24980.html"
+      ]
+    },
+    "toan-7/8": {
+      "title": "Góc ở vị trí đặc biệt. Tia phân giác của một góc",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-8-goc-o-vi-tri-dac-biet-tia-phan-giac-cua-mot-goc-ket-noi-tri-thuc-voi-cuoc-song-e26734.html",
+        "https://vietjack.com/toan-7-kn/ly-thuyet-bai-8-goc-o-vi-tri-dac-biet-tia-phan-giac-cua-mot-goc.jsp"
+      ]
+    },
+    "toan-7/9": {
+      "title": "Hai đường thẳng song song và dấu hiệu nhận biết",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://kenhgiaovien.com/tai-lieu/dap-toan-7-ket-noi-tri-thuc-bai-9-hai-duong-thang-song-song-va-dau-hieu-nhan-biet",
+        "https://tailieumoi.vn/bai-viet/1602/giai-sgk-toan-7-bai-9-ket-noi-tri-thuc-hai-duong-thang-song-song-va-dau-hieu-nhan-biet"
+      ]
+    },
+    "toan-7/10": {
+      "title": "Tiên đề Euclid. Tính chất của hai đường thẳng song song",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://kenhgiaovien.com/tai-lieu/dap-toan-7-ket-noi-tri-thuc-bai-10-tien-de-euclid-tinh-chat-cua-hai-duong-thang-song-song",
+        "https://tailieumoi.vn/bai-viet/11021/sach-bai-tap-toan-7-bai-10-ket-noi-tri-thuc-tien-de-euclid-tinh-chat-cua-hai-duong-thang-song-song"
+      ]
+    },
+    "toan-7/12": {
+      "title": "Tổng các góc trong một tam giác",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-12-tong-cac-goc-trong-mot-tam-giac-trang-60-sgk-toan-7-ket-noi-tri-thuc-e25402.html",
+        "https://vietjack.com/toan-7-kn/ly-thuyet-bai-12-tong-cac-goc-trong-mot-tam-giac.jsp"
+      ]
+    },
+    "toan-7/18": {
+      "title": "Biểu đồ hình quạt tròn",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-7-kn/ly-thuyet-bai-18-bieu-do-hinh-quat-tron.jsp",
+        "https://loigiaihay.com/bai-18-bieu-do-hinh-quat-tron-ket-noi-tri-thuc-voi-cuoc-song-e26771.html"
+      ]
+    },
+    "toan-7/19": {
+      "title": "Biểu đồ đoạn thẳng",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-7-kn/ly-thuyet-bai-19-bieu-do-doan-thang.jsp",
+        "https://loigiaihay.com/bai-19-bieu-do-doan-thang-trang-100-sgk-toan-7-ket-noi-tri-thuc-e25413.html"
+      ]
+    },
+    "toan-7/22": {
+      "title": "Đại lượng tỉ lệ thuận",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/giao-an-toan-7/bai-22-dai-luong-ti-le-thuan-kntt.jsp",
+        "https://loigiaihay.com/bai-22-dai-luong-ti-le-thuan-trang-11-sgk-toan-7-ket-noi-tri-thuc-e26499.html"
+      ]
+    },
+    "toan-7/23": {
+      "title": "Đại lượng tỉ lệ nghịch",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://kenhgiaovien.com/tai-lieu/dap-toan-7-ket-noi-tri-thuc-bai-23-dai-luong-ti-le-nghich",
+        "https://hoatieu.vn/powerpoint-toan-7-bai-23-ket-noi-tri-thuc-232438"
+      ]
+    },
+    "toan-7/31": {
+      "title": "Quan hệ giữa góc và cạnh đối diện trong một tam giác",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-7-kn/ly-thuyet-bai-31-quan-he-giua-goc-va-canh-doi-dien-trong-mot-tam-giac.jsp",
+        "https://loigiaihay.com/bai-31-quan-he-giua-goc-va-canh-doi-dien-trong-mot-tam-giac-trang-59-sgk-toan-7-ket-noi-tri-thuc-e26643.html"
+      ]
+    },
+    "toan-7/36": {
+      "title": "Hình hộp chữ nhật và hình lập phương",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-36-hinh-hop-chu-nhat-va-hinh-lap-phuong-trang-85-sgk-toan-7-ket-noi-tri-thuc-e26882.html",
+        "https://www.vietjack.com/toan-7-kn/ly-thuyet-bai-36-hinh-hop-chu-nhat-va-hinh-lap-phuong.jsp"
+      ]
+    },
+    "toan-7/37": {
+      "title": "Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://kenhgiaovien.com/tai-lieu/dap-toan-7-ket-noi-tri-thuc-bai-37-hinh-lang-tru-dung-tam-giac-va-hinh-lang-tru-dung-tu",
+        "https://tailieumoi.vn/bai-viet/54712/giai-sgk-toan-7-bai-37-ket-noi-tri-thuc-hinh-lang-tru-dung-tam-giac-va-hinh-lang-tru-dung-tu-giac"
+      ]
+    },
+    "toan-8/6": {
+      "title": "Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-8-kn/ly-thuyet-bai-6-hieu-hai-binh-phuong-binh-phuong-cua-mot-tong-hay-mot-hieu.jsp",
+        "https://loigiaihay.com/bai-6-hieu-hai-binh-phuong-binh-phuong-cua-mot-tong-hay-mot-hieu-toan-8-ket-noi-tri-thuc-e31064.html"
+      ]
+    },
+    "toan-8/7": {
+      "title": "Lập phương của một tổng. Lập phương của một hiệu",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-8-kn/ly-thuyet-bai-7-lap-phuong-cua-mot-tong-lap-phuong-cua-mot-hieu.jsp",
+        "https://loigiaihay.com/bai-7-lap-phuong-cua-mot-tong-lap-phuong-cua-mot-hieu-toan-8-ket-noi-tri-thuc-e31065.html"
+      ]
+    },
+    "toan-8/15": {
+      "title": "Định lí Thalès trong tam giác",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-15-dinh-li-thales-trong-tam-giac-sbt-toan-8-kntt-e33008.html",
+        "https://vietjack.com/toan-8-kn/ly-thuyet-bai-15-dinh-li-thales-trong-tam-giac.jsp"
+      ]
+    },
+    "toan-8/19": {
+      "title": "Biểu diễn dữ liệu bằng bảng, biểu đồ",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-8-kn/bai-19-bieu-dien-du-lieu-bang-bang-bieu-do.jsp",
+        "https://loigiaihay.com/bai-19-bieu-dien-du-lieu-bang-bang-bieu-do-toan-8-ket-noi-tri-thuc-e31497.html"
+      ]
+    },
+    "toan-8/25": {
+      "title": "Phương trình bậc nhất một ẩn",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-25-phuong-trinh-bac-nhat-mot-an-sbt-toan-8-kntt-e33029.html",
+        "https://khoahoc.vietjack.com/thi-online/giai-sgk-toan-8-kntt-bai-25-phuong-trinh-bac-nhat-mot-an-co-dap-an/128228"
+      ]
+    },
+    "toan-8/27": {
+      "title": "Khái niệm hàm số và đồ thị của hàm số",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-27-khai-niem-ham-so-va-do-thi-cua-ham-so-sbt-toan-8-kntt-e33032.html",
+        "https://vietjack.com/toan-8-kn/ly-thuyet-bai-27-khai-niem-ham-so-va-do-thi-cua-ham-so.jsp"
+      ]
+    },
+    "toan-8/28": {
+      "title": "Hàm số bậc nhất và đồ thị của hàm số bậc nhất",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-28-ham-so-bac-nhat-va-do-thi-cua-ham-so-bac-nhat-toan-8-ket-noi-tri-thuc-e31818.html",
+        "https://vietjack.com/toan-8-kn/ly-thuyet-bai-28-ham-so-bac-nhat-va-do-thi-cua-ham-so-bac-nhat.jsp"
+      ]
+    },
+    "toan-8/29": {
+      "title": "Hệ số góc của đường thẳng",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-8-kn/bai-29-he-so-goc-cua-duong-thang.jsp",
+        "https://loigiaihay.com/bai-29-he-so-goc-cua-duong-thang-sbt-toan-8-kntt-e33034.html"
+      ]
+    },
+    "toan-8/33": {
+      "title": "Hai tam giác đồng dạng",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-8-kn/ly-thuyet-bai-33-hai-tam-giac-dong-dang.jsp",
+        "https://loigiaihay.com/bai-33-hai-tam-giac-dong-dang-sbt-toan-8-kntt-e33165.html"
+      ]
+    },
+    "toan-8/34": {
+      "title": "Ba trường hợp đồng dạng của hai tam giác",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-8-kn/ly-thuyet-bai-34-ba-truong-hop-dong-dang-cua-hai-tam-giac.jsp",
+        "https://loigiaihay.com/bai-34-ba-truong-hop-dong-dang-cua-hai-tam-giac-sbt-toan-8-kntt-e33166.html"
+      ]
+    },
+    "toan-8/35": {
+      "title": "Định lí Pythagore và ứng dụng",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-8-kn/ly-thuyet-bai-35-dinh-li-pythagore-va-ung-dung.jsp",
+        "https://loigiaihay.com/bai-35-dinh-li-pythagore-va-ung-dung-sbt-toan-8-kntt-e33167.html"
+      ]
+    },
+    "toan-8/39": {
+      "title": "Hình chóp tứ giác đều",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://tailieumoi.vn/bai-viet/138131/sach-bai-tap-toan-8-bai-39-ket-noi-tri-thuc-hinh-chop-tu-giac-deu",
+        "https://tech12h.com/bai-hoc/giai-sbt-toan-8-tap-2-ket-noi-bai-39-hinh-chop-tu-giac-deu.html"
+      ]
+    },
+    "toan-9/1": {
+      "title": "Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-1-khai-niem-phuong-trinh-va-he-hai-phuong-trinh-bac-nhat-hai-an-toan-9-ket-noi-tri-thuc-e34937.html",
+        "https://hoatieu.vn/powerpoint-toan-9-bai-1-kntt-240024"
+      ]
+    },
+    "toan-9/2": {
+      "title": "Giải hệ hai phương trình bậc nhất hai ẩn",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-2-giai-he-hai-phuong-trinh-bac-nhat-hai-an-sbt-toan-9-kntt-e37362.html",
+        "https://www.vietjack.com/toan-9-kn/ly-thuyet-bai-2-giai-he-hai-phuong-trinh-bac-nhat-hai-an.jsp"
+      ]
+    },
+    "toan-9/7": {
+      "title": "Căn bậc hai và căn thức bậc hai",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-7-can-bac-hai-va-can-thuc-bac-hai-toan-9-ket-noi-tri-thuc-e34947.html",
+        "https://www.vietjack.com/giao-an-toan-9/bai-7-can-bac-hai-va-can-thuc-bac-hai-kntt.jsp"
+      ]
+    },
+    "toan-9/11": {
+      "title": "Tỉ số lượng giác của góc nhọn",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-11-ti-so-luong-giac-cua-goc-nhon-toan-9-ket-noi-tri-thuc-e34954.html",
+        "https://vietjack.com/toan-9-kn/ly-thuyet-bai-11-ti-so-luong-giac-cua-goc-nhon.jsp"
+      ]
+    },
+    "toan-9/15": {
+      "title": "Độ dài của cung tròn. Diện tích hình quạt tròn và hình vành khuyên",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-15-do-dai-cua-cung-tron-dien-tich-hinh-quat-tron-va-hinh-vanh-khuyen-toan-9-ket-noi-tri-thuc-e34960.html",
+        "https://vietjack.com/toan-9-kn/ly-thuyet-bai-15-do-dai-cua-cung-tron-dien-tich-hinh-quat-tron.jsp"
+      ]
+    },
+    "toan-9/18": {
+      "title": "Hàm số y = ax² (a ≠ 0)",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-18-ham-so-y-ax2-a-khac-0-toan-9-ket-noi-tri-thuc-e34968.html",
+        "https://vietjack.com/toan-9-kn/bai-18-ham-so-y-bang-ax-mu-hai.jsp"
+      ]
+    },
+    "toan-9/19": {
+      "title": "Phương trình bậc hai một ẩn",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-19-phuong-trinh-bac-hai-mot-an-toan-9-ket-noi-tri-thuc-e34969.html",
+        "https://www.vietjack.com/toan-9-kn/ly-thuyet-bai-19-phuong-trinh-bac-hai-mot-an.jsp"
+      ]
+    },
+    "toan-9/20": {
+      "title": "Định lí Viète và ứng dụng",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-20-dinh-li-viete-va-ung-dung-toan-9-ket-noi-tri-thuc-e34971.html",
+        "https://www.vietjack.com/toan-9-kn/ly-thuyet-bai-20-dinh-li-viete-va-ung-dung.jsp"
+      ]
+    },
+    "toan-9/27": {
+      "title": "Góc nội tiếp",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-27-goc-noi-tiep-toan-9-ket-noi-tri-thuc-e34984.html",
+        "https://www.vietjack.com/toan-9-kn/ly-thuyet-bai-27-goc-noi-tiep.jsp"
+      ]
+    },
+    "toan-9/28": {
+      "title": "Đường tròn ngoại tiếp và đường tròn nội tiếp của một tam giác",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-28-duong-tron-ngoai-tiep-va-duong-tron-noi-tiep-cua-mot-tam-giac-toan-9-ket-noi-tri-thuc-e34985.html",
+        "https://vietjack.com/toan-9-kn/bai-28-duong-tron-ngoai-tiep-va-duong-tron-noi-tiep-cua-mot-tam-giac.jsp"
+      ]
+    },
+    "toan-9/31": {
+      "title": "Hình trụ và hình nón",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-31-hinh-tru-va-hinh-non-toan-9-ket-noi-tri-thuc-e34991.html",
+        "https://vietjack.com/toan-9-kn/bai-31-hinh-tru-va-hinh-tron.jsp"
+      ]
+    },
+    "toan-9/32": {
+      "title": "Hình cầu",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://tech12h.com/bai-hoc/giai-toan-9-ket-noi-bai-32-hinh-cau",
+        "https://kenhgiaovien.com/tai-lieu/giao-toan-9-ket-noi-bai-32-hinh-cau"
+      ]
+    },
+    "toan-10/2": {
+      "title": "Tập hợp và các phép toán trên tập hợp",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-2-tap-hop-va-cac-phep-toan-tren-tap-hop-sbt-toan-10-kntt-e26777.html",
+        "https://www.vietjack.com/toan-10-kn/ly-thuyet-bai-2-tap-hop-va-cac-phep-toan-tren-tap-hop.jsp"
+      ]
+    },
+    "toan-10/3": {
+      "title": "Bất phương trình bậc nhất hai ẩn",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://hoatieu.vn/trac-nghiem-toan-10-ket-noi-tri-thuc-bai-3-244245",
+        "https://vietjack.com/giao-an/bai-3-bat-phuong-trinh-bac-nhat-hai-an-kntt.jsp"
+      ]
+    },
+    "toan-10/4": {
+      "title": "Hệ bất phương trình bậc nhất hai ẩn",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-4-he-bat-phuong-trinh-bac-nhat-hai-an-toan-10-ket-noi-tri-thuc-e24961.html",
+        "https://vietjack.com/giao-an/bai-4-he-bat-phuong-trinh-bac-nhat-hai-an-kntt.jsp"
+      ]
+    },
+    "toan-10/5": {
+      "title": "Giá trị lượng giác của một góc từ 0° đến 180°",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/giao-an/bai-5-gia-tri-luong-giac-cua-mot-goc-tu-0-den-180-kntt.jsp",
+        "https://loigiaihay.com/bai-5-gia-tri-luong-giac-cua-mot-goc-tu-0-den-180-do-sbt-toan-10-kntt-e27314.html"
+      ]
+    },
+    "toan-10/6": {
+      "title": "Hệ thức lượng trong tam giác",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-6-he-thuc-luong-trong-tam-giac-toan-10-ket-noi-tri-thuc-e24966.html",
+        "https://www.vietjack.com/toan-10-kn/bai-6-he-thuc-luong-trong-tam-giac.jsp"
+      ]
+    },
+    "toan-10/8": {
+      "title": "Tổng và hiệu của hai vectơ",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-10-kn/bai-8-tong-va-hieu-cua-hai-vecto.jsp",
+        "https://hoatieu.vn/tai-lieu/trac-nghiem-toan-10-ket-noi-tri-thuc-bai-8-244251"
+      ]
+    },
+    "toan-10/11": {
+      "title": "Tích vô hướng của hai vectơ",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-10-kn/bai-11-tich-vo-huong-cua-hai-vecto.jsp",
+        "https://hoatieu.vn/trac-nghiem-toan-10-ket-noi-tri-thuc-bai-11-244264"
+      ]
+    },
+    "toan-10/13": {
+      "title": "Các số đặc trưng đo xu thế trung tâm",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-10-kn/bai-13-cac-so-dac-trung-do-xu-the-trung-tam.jsp",
+        "https://loigiaihay.com/bai-13-cac-so-dac-trung-do-xu-the-trung-tam-toan-10-ket-noi-tri-thuc-e24975.html"
+      ]
+    },
+    "toan-10/14": {
+      "title": "Các số đặc trưng đo độ phân tán",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-14-cac-so-dac-trung-do-do-phan-tan-toan-10-ket-noi-tri-thuc-e24976.html",
+        "https://vietjack.com/toan-10-kn/ly-thuyet-bai-14-cac-so-dac-trung-do-do-phan-tan.jsp"
+      ]
+    },
+    "toan-10/16": {
+      "title": "Hàm số bậc hai",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-16-ham-so-bac-hai-toan-10-ket-noi-tri-thuc-e26650.html",
+        "https://www.vietjack.com/toan-10-kn/ly-thuyet-bai-16-ham-so-bac-hai.jsp"
+      ]
+    },
+    "toan-10/17": {
+      "title": "Dấu của tam thức bậc hai",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/toan-10-kn/bai-17-dau-cua-tam-thuc-bac-hai.jsp",
+        "https://hoatieu.vn/de-ren-cuoi-bai-hoc-toan-10-kntt-bai-17-245765"
+      ]
+    },
+    "toan-10/19": {
+      "title": "Phương trình đường thẳng",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/giao-an/bai-19-phuong-trinh-duong-thang-kntt.jsp",
+        "https://hoatieu.vn/trac-nghiem-toan-10-ket-noi-tri-thuc-bai-19-244419"
+      ]
+    },
+    "toan-10/20": {
+      "title": "Vị trí tương đối giữa hai đường thẳng. Góc và khoảng cách",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-10-kn/bai-20-vi-tri-tuong-doi-giua-hai-duong-thang-goc-va-khoang-cach.jsp",
+        "https://loigiaihay.com/bai-20-vi-tri-tuong-doi-giua-hai-duong-thang-goc-va-khoang-cach-toan-10-ket-noi-tri-thuc-e27718.html"
+      ]
+    },
+    "toan-10/21": {
+      "title": "Đường tròn trong mặt phẳng tọa độ",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/giao-an/bai-21-duong-tron-trong-mat-phang-toa-do-kntt.jsp",
+        "https://loigiaihay.com/bai-21-duong-tron-trong-mat-phang-toa-do-toan-10-ket-noi-tri-thuc-e27720.html"
+      ]
+    },
+    "toan-10/22": {
+      "title": "Ba đường conic",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/toan-10-kn/bai-22-ba-duong-conic.jsp",
+        "https://loigiaihay.com/bai-22-ba-duong-cong-conic-sbt-toan-10-kntt-e28037.html"
+      ]
+    },
+    "toan-10/24": {
+      "title": "Hoán vị, chỉnh hợp và tổ hợp",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/giao-an/bai-24-hoan-vi-chinh-hop-va-to-hop-kntt.jsp",
+        "https://loigiaihay.com/bai-24-hoan-vi-chinh-hop-to-hop-sbt-toan-10-kntt-e28045.html"
+      ]
+    },
+    "toan-10/25": {
+      "title": "Nhị thức Newton",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/giao-an/bai-25-nhi-thuc-newton-kntt.jsp",
+        "https://hoatieu.vn/trac-nghiem-toan-10-ket-noi-tri-thuc-bai-25-244458"
+      ]
+    },
+    "toan-10/26": {
+      "title": "Biến cố và định nghĩa cổ điển của xác suất",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-10-kn/bai-26-bien-co-va-dinh-nghia-co-dien-cua-xac-suat.jsp",
+        "https://loigiaihay.com/bai-26-bien-co-va-dinh-nghia-co-dien-cua-xac-suat-sbt-toan-10-kntt-e28251.html"
+      ]
+    },
+    "toan-10/27": {
+      "title": "Thực hành tính xác suất theo định nghĩa cổ điển",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-10-kn/bai-27-thuc-hanh-tinh-xac-suat-theo-dinh-nghia-co-dien.jsp",
+        "https://loigiaihay.com/bai-27-thuc-hanh-tinh-xac-suat-theo-dinh-nghia-co-dien-toan-10-ket-noi-tri-thuc-e27863.html"
+      ]
+    },
+    "toan-11/1": {
+      "title": "Giá trị lượng giác của góc lượng giác",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-1-gia-tri-luong-giac-cua-goc-luong-giac-toan-11-ket-noi-tri-thuc-e30741.html",
+        "https://vietjack.com/toan-11-kn/ly-thuyet-bai-1-gia-tri-luong-giac-cua-goc-luong-giac.jsp"
+      ]
+    },
+    "toan-11/3": {
+      "title": "Hàm số lượng giác",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-3-ham-so-luong-giac-sbt-toan-11-kntt-e32837.html",
+        "https://vietjack.com/toan-11-kn/ly-thuyet-bai-3-ham-so-luong-giac.jsp"
+      ]
+    },
+    "toan-11/4": {
+      "title": "Phương trình lượng giác cơ bản",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-4-phuong-trinh-luong-giac-co-ban-toan-11-ket-noi-tri-thuc-e30803.html",
+        "https://vietjack.com/toan-11-kn/bai-4-phuong-trinh-luong-giac-co-ban.jsp"
+      ]
+    },
+    "toan-11/6": {
+      "title": "Cấp số cộng",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-6-cap-so-cong-toan-11-ket-noi-tri-thuc-e31492.html",
+        "https://vietjack.com/giao-an-toan-11/bai-6-cap-so-cong-kntt.jsp"
+      ]
+    },
+    "toan-11/7": {
+      "title": "Cấp số nhân",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-7-cap-so-nhan-sbt-toan-11-kntt-e32844.html",
+        "https://www.vietjack.com/giao-an-toan-11/bai-7-cap-so-nhan-kntt.jsp"
+      ]
+    },
+    "toan-11/8": {
+      "title": "Mẫu số liệu ghép nhóm",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-8-mau-so-lieu-ghep-nhom-toan-11-ket-noi-tri-thuc-e31519.html",
+        "https://www.vietjack.com/toan-11-kn/ly-thuyet-bai-8-mau-so-lieu-ghep-nhom.jsp"
+      ]
+    },
+    "toan-11/9": {
+      "title": "Các số đặc trưng đo xu thế trung tâm",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-9-cac-so-dac-trung-do-xu-the-trung-tam-toan-11-ket-noi-tri-thuc-e31520.html",
+        "https://vietjack.com/giao-an-toan-11/ppt-bai-9-cac-so-dac-trung-do-xu-the-trung-tam-kntt.jsp"
+      ]
+    },
+    "toan-11/15": {
+      "title": "Giới hạn của dãy số",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-15-gioi-han-cua-day-so-toan-11-ket-noi-tri-thuc-e31542.html",
+        "https://vietjack.com/toan-11-kn/ly-thuyet-bai-15-gioi-han-cua-day-so.jsp"
+      ]
+    },
+    "toan-11/20": {
+      "title": "Hàm số mũ và hàm số lôgarit",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-20-ham-so-mu-va-ham-so-logarit-toan-11-ket-noi-tri-thuc-e31937.html",
+        "https://vietjack.com/toan-11-kn/bai-20-ham-so-mu-va-ham-so-logarit.jsp"
+      ]
+    },
+    "toan-11/23": {
+      "title": "Đường thẳng vuông góc với mặt phẳng",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-23-duong-thang-vuong-goc-voi-mat-phang-toan-11-ket-noi-tri-thuc-e31960.html",
+        "https://vietjack.com/toan-11-kn/trac-nghiem-bai-23-duong-thang-vuong-goc-voi-mat-phang.jsp"
+      ]
+    },
+    "toan-11/24": {
+      "title": "Phép chiếu vuông góc. Góc giữa đường thẳng và mặt phẳng",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-24-phep-chieu-vuong-goc-goc-giua-duong-thang-va-mat-phang-toan-11-ket-noi-tri-thuc-e31961.html",
+        "https://vietjack.com/toan-11-kn/ly-thuyet-bai-24-phep-chieu-vuong-goc.jsp"
+      ]
+    },
+    "toan-11/25": {
+      "title": "Hai mặt phẳng vuông góc",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-25-hai-mat-phang-vuong-goc-toan-11-ket-noi-tri-thuc-e31962.html",
+        "https://www.vietjack.com/giao-an-toan-11/bai-25-hai-mat-phang-vuong-goc-kntt.jsp"
+      ]
+    },
+    "toan-11/28": {
+      "title": "Biến cố hợp, biến cố giao, biến cố độc lập",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/toan-11-kn/ly-thuyet-bai-28-bien-co-hop-bien-co-giao.jsp",
+        "https://loigiaihay.com/bai-28-bien-co-hop-bien-co-giao-bien-co-doc-lap-toan-11-ket-noi-tri-thuc-e31967.html"
+      ]
+    },
+    "toan-11/31": {
+      "title": "Định nghĩa và ý nghĩa của đạo hàm",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-31-dinh-nghia-va-y-nghia-cua-dao-ham-toan-11-ket-noi-tri-thuc-e31972.html",
+        "https://vietjack.com/toan-11-kn/ly-thuyet-bai-31-dinh-nghia-va-y-nghia-cua-dao-ham.jsp"
+      ]
+    },
+    "chuyen-de-toan-11/2": {
+      "title": "Phép tịnh tiến",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://tech12h.com/bai-hoc/giai-chuyen-de-toan-11-ket-noi-bai-2-phep-tinh-tien.html",
+        "https://tailieumoi.vn/bai-viet/94485/giai-chuyen-de-toan-11-ket-noi-tri-thuc-bai-2-phep-tinh-tien"
+      ]
+    },
+    "chuyen-de-toan-11/3": {
+      "title": "Phép đối xứng trục",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/chuyen-de-toan-11/bai-3-phep-doi-xung-truc-kntt.jsp",
+        "https://loigiaihay.com/bai-3-phep-doi-xung-truc-chuyen-de-hoc-tap-toan-11-ket-noi-tri-thuc-e32758.html"
+      ]
+    },
+    "chuyen-de-toan-11/4": {
+      "title": "Phép quay và phép đối xứng tâm",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/chuyen-de-toan-11/bai-4-phep-quay-va-phep-doi-xung-tam-kntt.jsp",
+        "https://loigiaihay.com/bai-4-phep-quay-va-phep-doi-xung-tam-chuyen-de-hoc-tap-toan-11-ket-noi-tri-thuc-e32759.html"
+      ]
+    },
+    "toan-12/1": {
+      "title": "Tính đơn điệu và cực trị của hàm số",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-12-kn/ly-thuyet-bai-1-tinh-don-dieu-va-cuc-tri-cua-ham-so.jsp",
+        "https://loigiaihay.com/bai-1-tinh-don-dieu-va-cuc-tri-cua-ham-so-toan-12-ket-noi-tri-thuc-e35539.html"
+      ]
+    },
+    "toan-12/4": {
+      "title": "Khảo sát sự biến thiên và vẽ đồ thị của hàm số",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-4-khao-sat-su-bien-thien-va-ve-do-thi-cua-ham-so-toan-12-ket-noi-tri-thuc-e35546.html",
+        "https://vietjack.com/giao-an-toan-12/bai-4-khao-sat-su-bien-thien-va-ve-do-thi-cua-ham-so-kntt.jsp"
+      ]
+    },
+    "toan-12/6": {
+      "title": "Vectơ trong không gian",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-6-vecto-trong-khong-gian-toan-12-ket-noi-tri-thuc-e35587.html",
+        "https://vietjack.com/toan-12-kn/ly-thuyet-bai-6-vecto-trong-khong-gian.jsp"
+      ]
+    },
+    "toan-12/7": {
+      "title": "Hệ trục tọa độ trong không gian",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-7-he-truc-toa-do-trong-khong-gian-toan-12-ket-noi-tri-thuc-e35589.html",
+        "https://vietjack.com/toan-12-kn/ly-thuyet-bai-7-he-truc-toa-do-trong-khong-gian.jsp"
+      ]
+    },
+    "toan-12/8": {
+      "title": "Biểu thức toạ độ của các phép toán vectơ",
+      "volume": 1,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/toan-12-kn/ly-thuyet-bai-8-bieu-thuc-toa-do-cua-cac-phep-toan-vecto.jsp",
+        "https://loigiaihay.com/bai-8-bieu-thuc-toa-do-cua-cac-phep-toan-vecto-toan-12-ket-noi-tri-thuc-e35590.html"
+      ]
+    },
+    "toan-12/12": {
+      "title": "Tích phân",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-12-tich-phan-toan-12-ket-noi-tri-thuc-e35919.html",
+        "https://vietjack.com/toan-12-kn/ly-thuyet-bai-12-tich-phan.jsp"
+      ]
+    },
+    "toan-12/13": {
+      "title": "Ứng dụng hình học của tích phân",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-13-ung-dung-hinh-hoc-cua-tich-phan-toan-12-ket-noi-tri-thuc-e35921.html",
+        "https://www.vietjack.com/toan-12-kn/trac-nghiem-bai-13-ung-dung-hinh-hoc-cua-tich-phan.jsp"
+      ]
+    },
+    "toan-12/18": {
+      "title": "Xác suất có điều kiện",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-18-xac-suat-co-dieu-kien-sbt-toan-12-ket-noi-tri-thuc-e37990.html",
+        "https://vietjack.com/toan-12-kn/ly-thuyet-bai-18-xac-suat-co-dieu-kien.jsp"
+      ]
+    },
+    "toan-12/19": {
+      "title": "Công thức xác suất toàn phần và công thức Bayes",
+      "volume": 2,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-19-cong-thuc-xac-suat-toan-phan-va-cong-thuc-bayes-toan-12-ket-noi-tri-thuc-e35970.html",
+        "https://khoahoc.vietjack.com/thi-online/giai-sbt-toan-12-tap-2-kntt-bai-19-cong-thuc-xac-suat-toan-phan-va-cong-thuc-bayes-co-dap-an"
+      ]
+    },
+    "chuyen-de-toan-12/2": {
+      "title": "Biến ngẫu nhiên có phân bố nhị thức và áp dụng",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://hoatieu.vn/powerpoint-chuyen-de-toan-12-bai-2-kntt-246003",
+        "https://khoahoc.vietjack.com/thi-online/giai-chuyen-de-toan-12-kntt-bai-2-bien-ngau-nhien-co-phan-bo-nhi-thuc-va-ap-dung-co-dap-an"
+      ]
+    },
+    "khoa-hoc-4/2": {
+      "title": "Sự chuyển thể của nước và vòng tuần hoàn của nước trong tự nhiên",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-2-su-chuyen-the-cua-nuoc-va-vong-tuan-hoan-cua-nuoc-trong-tu-nhien-trang-7-vbt-khoa-hoc-4-ket-noi-tri-thuc-a181412.html",
+        "https://vndoc.com/giai-vbt-khoa-hoc-4-ket-noi-tri-thuc-bai-2-350830"
+      ]
+    },
+    "khoa-hoc-4/12": {
+      "title": "Nhiệt độ và sự truyền nhiệt",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-12-nhiet-do-va-su-truyen-nhiet-trang-34-vbt-khoa-hoc-4-ket-noi-tri-thuc-a181422.html",
+        "https://vndoc.com/giai-vbt-khoa-hoc-4-ket-noi-tri-thuc-bai-12-357265"
+      ]
+    },
+    "khoa-hoc-4/29": {
+      "title": "Chuỗi thức ăn trong tự nhiên",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-4-kn/bai-29-chuoi-thuc-an-trong-tu-nhien.jsp",
+        "https://vndoc.com/khoa-hoc-4-ket-noi-tri-thuc-bai-29-341575"
+      ]
+    },
+    "khoa-hoc-5/3": {
+      "title": "Hỗn hợp và dung dịch",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-5-kn/bai-3-hon-hop-va-dung-dich.jsp",
+        "https://tech12h.com/bai-hoc/trac-nghiem-khoa-hoc-5-ket-noi-bai-3-hon-hop-va-dung-dich"
+      ]
+    },
+    "khoa-hoc-5/8": {
+      "title": "Sử dụng năng lượng điện",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/giai-bai-8-su-dung-nang-luong-dien-vbt-khoa-hoc-5-tap-1-ket-noi-tri-thuc-voi-cuoc-song-a175897.html",
+        "https://www.vietjack.com/vbt-khoa-hoc-5-kn/bai-8-su-dung-nang-luong-dien.jsp"
+      ]
+    },
+    "khoa-hoc-5/9": {
+      "title": "Mạch điện đơn giản. Vật dẫn điện và vật cách điện",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/khoa-hoc-5-kn/bai-9-mach-dien-don-gian-vat-dan-dien-va-vat-cach-dien.jsp",
+        "https://vndoc.com/khoa-hoc-lop-5-ket-noi-tri-thuc-bai-9-mach-dien-don-gian-vat-dan-dien-va-vat-cach-dien-322516"
+      ]
+    },
+    "khoa-hoc-5/11": {
+      "title": "Sử dụng năng lượng mặt trời, năng lượng gió, năng lượng nước chảy",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/khoa-hoc-5-kn/bai-11-su-dung-nang-luong-mat-troi-nang-luong-gio-nang-luong-nuoc.jsp",
+        "https://tech12h.com/bai-hoc/trac-nghiem-khoa-hoc-5-ket-noi-bai-11-su-dung-nang-luong-mat-troi-nang-luong-gio-nang-luong"
+      ]
+    },
+    "khoa-hoc-5/16": {
+      "title": "Vòng đời và sự phát triển của động vật",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-5-kn/bai-16-vong-doi-va-su-phat-trien-cua-dong-vat.jsp",
+        "https://vndoc.com/khoa-hoc-lop-5-ket-noi-tri-thuc-bai-16-vong-doi-va-su-phat-trien-cua-dong-vat-324363"
+      ]
+    },
+    "khtn-6/8": {
+      "title": "Đo nhiệt độ",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/trac-nghiem-khtn-6-bai-8-ket-noi-tri-thuc-co-dap-an-a128768.html",
+        "https://vietjack.com/vth-khoa-hoc-tu-nhien-6-kn/bai-8-do-nhiet-do.jsp"
+      ]
+    },
+    "khtn-6/10": {
+      "title": "Các thể của chất và sự chuyển thể",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-10-cac-the-cua-chat-va-su-chuyen-the-ket-noi-tri-thuc-voi-cuoc-song-e22730.html",
+        "https://haylamdo.com/khoa-hoc-tu-nhien-6-kn/ly-thuyet-bai-10-cac-the-cua-chat-va-su-chuyen-the.jsp"
+      ]
+    },
+    "khtn-6/16": {
+      "title": "Hỗn hợp các chất",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-6-kn/bai-16-hon-hop-cac-chat.jsp",
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-6-bai-16-ket-noi-tri-thuc-252292"
+      ]
+    },
+    "khtn-6/17": {
+      "title": "Tách chất khỏi hỗn hợp",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-6-bai-17-ket-noi-tri-thuc-252293",
+        "https://loigiaihay.com/trac-nghiem-khtn-6-bai-17-ket-noi-tri-thuc-co-dap-an-a128782.html"
+      ]
+    },
+    "khtn-6/18": {
+      "title": "Tế bào – Đơn vị cơ bản của sự sống",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-6-kn/bai-18-te-bao-don-vi-co-ban-cua-su-song.jsp",
+        "https://tech12h.com/bai-hoc/kntt-trac-nghiem-khoa-hoc-tu-nhien-6-bai-18-te-bao-don-vi-co-ban-cua-su-song.html"
+      ]
+    },
+    "khtn-6/19": {
+      "title": "Cấu tạo và chức năng các thành phần của tế bào",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-6-kn/bai-19-cau-tao-va-chuc-nang-cac-thanh-phan-cua-te-bao.jsp",
+        "https://loigiaihay.com/trac-nghiem-khtn-6-bai-19-ket-noi-tri-thuc-co-dap-an-a128784.html"
+      ]
+    },
+    "khtn-6/26": {
+      "title": "Khoá lưỡng phân",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/trac-nghiem-khtn-6-bai-26-ket-noi-tri-thuc-co-dap-an-a128789.html",
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-6-bai-26-ket-noi-tri-thuc-252396"
+      ]
+    },
+    "khtn-6/42": {
+      "title": "Biến dạng của lò xo",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/trac-nghiem-khtn-6-bai-42-ket-noi-tri-thuc-co-dap-an-a128802.html",
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-6-bai-42-ket-noi-tri-thuc-252488"
+      ]
+    },
+    "khtn-6/43": {
+      "title": "Trọng lượng, lực hấp dẫn",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/khoa-hoc-tu-nhien-6-kn/ly-thuyet-bai-43-trong-luong-luc-hap-dan.jsp",
+        "https://loigiaihay.com/bai-43-trong-luong-luc-hap-dan-e21802.html"
+      ]
+    },
+    "khtn-6/44": {
+      "title": "Lực ma sát",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://haylamdo.com/khoa-hoc-tu-nhien-6-kn/trac-nghiem-bai-44-luc-ma-sat.jsp",
+        "https://loigiaihay.com/bai-44-luc-ma-sat-e21803.html"
+      ]
+    },
+    "khtn-6/50": {
+      "title": "Năng lượng tái tạo",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/khoa-hoc-tu-nhien-6-kn/ly-thuyet-bai-50-nang-luong-tai-tao.jsp",
+        "https://haylamdo.com/giao-an-khoa-hoc-tu-nhien-6/bai-50-nang-luong-tai-tao-kntt.jsp"
+      ]
+    },
+    "khtn-6/52": {
+      "title": "Chuyển động nhìn thấy của Mặt Trời. Thiên thể",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-6-kn/bai-52-chuyen-dong-nhin-thay-cua-mat-troi-thien-the.jsp",
+        "https://loigiaihay.com/trac-nghiem-khtn-6-bai-52-ket-noi-tri-thuc-co-dap-an-a128812.html"
+      ]
+    },
+    "khtn-6/53": {
+      "title": "Mặt Trăng",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-6-kn/bai-53-mat-trang.jsp",
+        "https://loigiaihay.com/trac-nghiem-khtn-6-bai-53-ket-noi-tri-thuc-co-dap-an-a128813.html"
+      ]
+    },
+    "khtn-6/54": {
+      "title": "Hệ Mặt Trời",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-6-kn/bai-54-he-mat-troi.jsp",
+        "https://loigiaihay.com/giai-bai-54-he-mat-troi-khtn-6-ket-noi-tri-thuc-voi-cuoc-song-e21813.html"
+      ]
+    },
+    "khtn-7/2": {
+      "title": "Nguyên tử",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vndoc.com/ly-thuyet-khoa-hoc-tu-nhien-7-bai-2-kntt-300830",
+        "https://vietjack.com/khoa-hoc-tu-nhien-7-kn/trac-nghiem-bai-2-nguyen-tu.jsp"
+      ]
+    },
+    "khtn-7/3": {
+      "title": "Nguyên tố hoá học",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-7-kn/trac-nghiem-bai-3-nguyen-to-hoa-hoc.jsp",
+        "https://vndoc.com/khoa-hoc-tu-nhien-7-bai-3-nguyen-to-hoa-hoc-kntt-267675"
+      ]
+    },
+    "khtn-7/4": {
+      "title": "Sơ lược về bảng tuần hoàn các nguyên tố hoá học",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/ly-thuyet-bai-4-so-luoc-ve-bang-tuan-hoan-cac-nguyen-to-hoa-hoc-khtn-7-ket-noi-tri-thuc-a115042.html",
+        "https://www.vietjack.com/khoa-hoc-tu-nhien-7-kn/bai-4-so-luoc-ve-bang-tuan-hoan-cac-nguyen-to-hoa-hoc.jsp"
+      ]
+    },
+    "khtn-7/5": {
+      "title": "Phân tử – Đơn chất – Hợp chất",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vndoc.com/ly-thuyet-khoa-hoc-tu-nhien-7-bai-5-kntt-300839",
+        "https://loigiaihay.com/ly-thuyet-bai-5-phan-tu-don-chat-hop-chat-khtn-7-ket-noi-tri-thuc-a115143.html"
+      ]
+    },
+    "khtn-7/6": {
+      "title": "Giới thiệu về liên kết hoá học",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-7-kn/ly-thuyet-bai-6-gioi-thieu-ve-lien-ket-hoa-hoc.jsp",
+        "https://vndoc.com/ly-thuyet-khoa-hoc-tu-nhien-7-bai-6-kntt-300841"
+      ]
+    },
+    "khtn-7/8": {
+      "title": "Tốc độ chuyển động",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/khoa-hoc-tu-nhien-7-kn/trac-nghiem-bai-8-toc-do-chuyen-dong.jsp",
+        "https://tech12h.com/bai-hoc/de-hieu-giai-khoa-hoc-tu-nhien-7-ket-noi-bai-8-toc-do-chuyen-dong"
+      ]
+    },
+    "khtn-7/10": {
+      "title": "Đồ thị quãng đường – thời gian",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-7-kn/trac-nghiem-bai-10-do-thi-quang-duong-thoi-gian.jsp",
+        "https://vndoc.com/sbt-khoa-hoc-tu-nhien-7-ket-noi-tri-thuc-bai-10-301635"
+      ]
+    },
+    "khtn-7/12": {
+      "title": "Sóng âm",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vndoc.com/trac-nghiem-khoa-hoc-tu-nhien-7-bai-12-song-am-kntt-271799",
+        "https://haylamdo.com/khoa-hoc-tu-nhien-7-kn/ly-thuyet-bai-12-song-am.jsp"
+      ]
+    },
+    "khtn-7/13": {
+      "title": "Độ to và độ cao của âm",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/khoa-hoc-tu-nhien-7-kn/ly-thuyet-bai-13-do-to-va-do-cao-cua-am.jsp",
+        "https://vndoc.com/khoa-hoc-tu-nhien-7-bai-13-do-to-va-do-cao-cua-am-kntt-271447"
+      ]
+    },
+    "khtn-7/14": {
+      "title": "Phản xạ âm, chống ô nhiễm tiếng ồn",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/giai-khoa-hoc-tu-nhien-7-bai-14-trang-68-69-70-71-ket-noi-tri-thuc-a106857.html",
+        "https://www.vietjack.com/khoa-hoc-tu-nhien-7-kn/ly-thuyet-bai-14-phan-xa-am-chong-o-nhiem-tieng-on.jsp"
+      ]
+    },
+    "khtn-7/15": {
+      "title": "Năng lượng ánh sáng. Tia sáng, vùng tối",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/khoa-hoc-tu-nhien-7-kn/bai-15-nang-luong-anh-sang-tia-sang-vung-toi.jsp",
+        "https://loigiaihay.com/giai-khoa-hoc-tu-nhien-7-bai-15-trang-72-73-74-75-76-77-ket-noi-tri-thuc-a106877.html"
+      ]
+    },
+    "khtn-7/16": {
+      "title": "Sự phản xạ ánh sáng",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/khoa-hoc-tu-nhien-7-kn/trac-nghiem-bai-16-su-phan-xa-anh-sang.jsp",
+        "https://loigiaihay.com/giai-khoa-hoc-tu-nhien-7-bai-16-trang-78-79-80-81-ket-noi-tri-thuc-a106892.html"
+      ]
+    },
+    "khtn-7/17": {
+      "title": "Ảnh của vật qua gương phẳng",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/khoa-hoc-tu-nhien-7-kn/ly-thuyet-bai-17-anh-huong-cua-vat-qua-guong-phang.jsp",
+        "https://vndoc.com/ly-thuyet-khoa-hoc-tu-nhien-7-bai-17-kntt-300911"
+      ]
+    },
+    "khtn-7/18": {
+      "title": "Nam châm",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/giai-khoa-hoc-tu-nhien-7-bai-18-trang-86-87-88-89-ket-noi-tri-thuc-voi-cuoc-song-a107380.html",
+        "https://haylamdo.com/vth-khoa-hoc-tu-nhien-7-kn/bai-18-nam-cham.jsp"
+      ]
+    },
+    "khtn-7/19": {
+      "title": "Từ trường",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vndoc.com/trac-nghiem-khoa-hoc-tu-nhien-7-bai-19-tu-truong-291024",
+        "https://www.vietjack.com/khoa-hoc-tu-nhien-7-kn/ly-thuyet-bai-19-tu-truong.jsp"
+      ]
+    },
+    "khtn-7/20": {
+      "title": "Chế tạo nam châm điện đơn giản",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vndoc.com/ly-thuyet-khoa-hoc-tu-nhien-7-bai-20-kntt-300923",
+        "https://tech12h.com/bai-hoc/trac-nghiem-khtn-7-ket-noi-bai-20-che-tao-nam-cham-dien-don-gian.html"
+      ]
+    },
+    "khtn-7/22": {
+      "title": "Quang hợp ở thực vật",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/khoa-hoc-tu-nhien-7-kn/trac-nghiem-bai-22-quang-hop-o-thuc-vat.jsp",
+        "https://loigiaihay.com/bai-22-quang-hop-o-thuc-vat-trang-101-102-103-khoa-hoc-tu-nhien-7-ket-noi-tri-thuc-a106717.html"
+      ]
+    },
+    "khtn-7/23": {
+      "title": "Một số yếu tố ảnh hưởng đến quang hợp",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/khoa-hoc-tu-nhien-7-kn/bai-23-mot-so-yeu-to-anh-huong-den-quang-hop.jsp",
+        "https://loigiaihay.com/bai-23-cac-yeu-to-anh-huong-den-quang-hop-trang-11-12-13-14-vo-thuc-thanh-khoa-hoc-tu-nhien-7-a122769.html"
+      ]
+    },
+    "khtn-7/24": {
+      "title": "Thực hành: Chứng minh quang hợp ở cây xanh",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/khoa-hoc-tu-nhien-7-kn/bai-24-thuc-hanh-chung-minh-quang-hop-o-cay-xanh.jsp",
+        "https://vndoc.com/ly-thuyet-khoa-hoc-tu-nhien-7-bai-24-kntt-300937"
+      ]
+    },
+    "khtn-7/25": {
+      "title": "Hô hấp tế bào",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-7-kn/trac-nghiem-bai-25-ho-hap-te-bao.jsp",
+        "https://tailieumoi.vn/bai-viet/10538/giai-sgk-khoa-hoc-tu-nhien-7-bai-25-ket-noi-tri-thuc-ho-hap-te-bao"
+      ]
+    },
+    "khtn-7/30": {
+      "title": "Trao đổi nước và chất dinh dưỡng ở thực vật",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vndoc.com/ly-thuyet-khoa-hoc-tu-nhien-7-bai-30-kntt-300949",
+        "https://loigiaihay.com/giai-sbt-khoa-hoc-tu-nhien-7-bai-30-trao-doi-nuoc-va-chat-dinh-duong-o-thuc-vat-trang-68-69-70-khoa-hoc-tu-nhien-7-ket-noi-tri-thuc-voi-cuoc-song-a115284.html"
+      ]
+    },
+    "khtn-7/33": {
+      "title": "Cảm ứng ở sinh vật và tập tính ở động vật",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/khoa-hoc-tu-nhien-7-kn/bai-33-cam-ung-o-sinh-vat-va-tap-tinh-o-dong-vat.jsp",
+        "https://tech12h.com/slide-bai-giang/slide-bai-giang-khtn-7-ket-noi-bai-33-cam-ung-o-sinh-vat-va-tap-tinh-o-dong-vat"
+      ]
+    },
+    "khtn-7/36": {
+      "title": "Khái quát về sinh trưởng và phát triển ở sinh vật",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/khoa-hoc-tu-nhien-7-kn/bai-36-khai-quat-ve-sinh-truong-va-phat-trien-o-sinh-vat.jsp",
+        "https://vndoc.com/ly-thuyet-khoa-hoc-tu-nhien-7-bai-36-kntt-300996"
+      ]
+    },
+    "khtn-8/3": {
+      "title": "Mol và tỉ khối chất khí",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/giao-an-khoa-hoc-tu-nhien-8/bai-3-mol-va-ti-khoi-chat-khi-kntt.jsp",
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-8-bai-3-ket-noi-tri-thuc-232388"
+      ]
+    },
+    "khtn-8/4": {
+      "title": "Dung dịch và nồng độ",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-8-kn/ly-thuyet-bai-4-dung-dich-va-nong-do.jsp",
+        "https://vndoc.com/ly-thuyet-khoa-hoc-tu-nhien-8-ket-noi-tri-thuc-bai-4-318917"
+      ]
+    },
+    "khtn-8/5": {
+      "title": "Định luật bảo toàn khối lượng và phương trình hoá học",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-8-kn/bai-5-dinh-luat-bao-toan-khoi-luong-va-phuong-trinh-hoa-hoc.jsp",
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-8-bai-5-ket-noi-tri-thuc-232392"
+      ]
+    },
+    "khtn-8/6": {
+      "title": "Tính theo phương trình hoá học",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-8-bai-6-ket-noi-tri-thuc-232556",
+        "https://hoclieuxanh.com/download-file/148bbbe8-c740-4015-91dc-73c30ae725b7/7-bai-6-kntt-tinh-theo-phuong-trinh-hoa-hoc-.pdf"
+      ]
+    },
+    "khtn-8/7": {
+      "title": "Tốc độ phản ứng và chất xúc tác",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-8-bai-7-ket-noi-tri-thuc-232558",
+        "https://tech12h.com/bai-hoc/ly-thuyet-trong-tam-khoa-hoc-tu-nhien-8-ket-noi-bai-7-toc-do-phan-ung-va-chat-xuc-tac.html"
+      ]
+    },
+    "khtn-8/8": {
+      "title": "Acid",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-8-bai-8-ket-noi-tri-thuc-232560",
+        "https://vndoc.com/ly-thuyet-khoa-hoc-tu-nhien-8-ket-noi-tri-thuc-bai-8-319624"
+      ]
+    },
+    "khtn-8/9": {
+      "title": "Base. Thang pH",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://tech12h.com/bai-hoc/ly-thuyet-trong-tam-khoa-hoc-tu-nhien-8-ket-noi-bai-9-base-thang-ph.html",
+        "https://vndoc.com/ly-thuyet-khoa-hoc-tu-nhien-8-ket-noi-tri-thuc-bai-9-319626"
+      ]
+    },
+    "khtn-8/10": {
+      "title": "Oxide",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-8-bai-10-ket-noi-tri-thuc-232565",
+        "https://hoclieuxanh.com/download-file/9d4e0689-6db9-40d1-91e2-2ccb2bd92acb/11.%20B%C3%A0i%2010.%20Oxide..docx"
+      ]
+    },
+    "khtn-8/11": {
+      "title": "Muối",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-8-bai-11-ket-noi-tri-thuc-232566",
+        "https://vietjack.com/sbt-khoa-hoc-tu-nhien-8-kn/bai-11-muoi.jsp"
+      ]
+    },
+    "khtn-8/13": {
+      "title": "Khối lượng riêng",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-8-bai-13-ket-noi-tri-thuc-232570",
+        "https://mytour.vn/vi/blog/bai-viet/khoi-luong-rieng-bai-13-trong-ket-noi-tri-thuc.html"
+      ]
+    },
+    "khtn-8/15": {
+      "title": "Áp suất trên một bề mặt",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-8-bai-15-ket-noi-tri-thuc-232574",
+        "https://mytour.vn/vi/blog/bai-viet/khtn-8-bai-15-ap-suat-tren-mot-be-mat-giai-khtn-8-ket-noi-kien-thuc-trang-59-63.html"
+      ]
+    },
+    "khtn-8/16": {
+      "title": "Áp suất chất lỏng. Áp suất khí quyển",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-8-bai-16-ket-noi-tri-thuc-233737",
+        "https://loigiaihay.com/giai-sbt-khoa-hoc-tu-nhien-8-bai-16-ap-suat-chat-long-ap-suat-khi-quyen-trang-45-46-47-48-ket-noi-tri-thuc-a150319.html"
+      ]
+    },
+    "khtn-8/17": {
+      "title": "Lực đẩy Archimedes",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-8-bai-17-ket-noi-tri-thuc-233738",
+        "https://loigiaihay.com/giai-sbt-khoa-hoc-tu-nhien-8-bai-17-luc-day-archimedes-trang-48-49-50-ket-noi-tri-thuc-a150434.html"
+      ]
+    },
+    "khtn-8/18": {
+      "title": "Tác dụng làm quay của lực. Moment lực",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-8-bai-18-ket-noi-tri-thuc-233739",
+        "https://vndoc.com/ly-thuyet-khoa-hoc-tu-nhien-8-ket-noi-tri-thuc-bai-18-319649"
+      ]
+    },
+    "khtn-8/19": {
+      "title": "Đòn bẩy và ứng dụng",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-8-bai-19-ket-noi-tri-thuc-233740",
+        "https://vndoc.com/ly-thuyet-khoa-hoc-tu-nhien-8-ket-noi-tri-thuc-bai-19-319651"
+      ]
+    },
+    "khtn-8/20": {
+      "title": "Hiện tượng nhiễm điện do cọ xát",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-8-bai-20-ket-noi-tri-thuc-233741",
+        "https://vndoc.com/ly-thuyet-khoa-hoc-tu-nhien-8-ket-noi-tri-thuc-bai-20-319652"
+      ]
+    },
+    "khtn-8/22": {
+      "title": "Mạch điện đơn giản",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-8-bai-22-ket-noi-tri-thuc-233743",
+        "https://tech12h.com/bai-hoc/cau-hoi-tu-luan-khoa-hoc-tu-nhien-8-ket-noi-bai-22-mach-dien-don-gian.html"
+      ]
+    },
+    "khtn-8/24": {
+      "title": "Cường độ dòng điện và hiệu điện thế",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-8-bai-24-ket-noi-tri-thuc-233745",
+        "https://loigiaihay.com/giai-sbt-khoa-hoc-tu-nhien-8-bai-24-cuong-do-dong-dien-va-hieu-dien-the-trang-64-65-66-ket-noi-tri-thuc-a150602.html"
+      ]
+    },
+    "khtn-8/25": {
+      "title": "Thực hành đo cường độ dòng điện và hiệu điện thế",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-8-kn/bai-25-thuc-hanh-do-cuong-do-dong-dien-va-hieu-dien-the.jsp",
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-8-bai-25-ket-noi-tri-thuc-233746"
+      ]
+    },
+    "khtn-8/27": {
+      "title": "Thực hành đo năng lượng nhiệt bằng joulemeter",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://tech12h.com/bai-hoc/giai-khtn-8-ket-noi-bai-27-thuc-hanh-do-nang-luong-nhiet-bang-joulemeter.html",
+        "https://vndoc.com/giai-vth-khoa-hoc-tu-nhien-8-ket-noi-tri-thuc-bai-27-320084"
+      ]
+    },
+    "khtn-8/28": {
+      "title": "Sự truyền nhiệt",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-8-bai-28-ket-noi-tri-thuc-233749",
+        "https://mytour.vn/vi/blog/bai-viet/bai-28-su-truyen-nhiet-trong-khtn-8-giai-khtn-8-lien-ket-tri-thuc-trang-112-117.html"
+      ]
+    },
+    "khtn-8/29": {
+      "title": "Sự nở vì nhiệt",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-8-bai-29-ket-noi-tri-thuc-233750",
+        "https://tech12h.com/bai-hoc/ly-thuyet-trong-tam-khoa-hoc-tu-nhien-8-ket-noi-bai-29-su-no-vi-nhiet.html"
+      ]
+    },
+    "khtn-8/32": {
+      "title": "Dinh dưỡng và tiêu hoá ở người",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://tech12h.com/bai-hoc/ly-thuyet-trong-tam-khoa-hoc-tu-nhien-8-ket-noi-bai-32-dinh-duong-va-tieu-hoa-o-nguoi.html",
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-8-bai-32-ket-noi-tri-thuc-233753"
+      ]
+    },
+    "khtn-8/33": {
+      "title": "Máu và hệ tuần hoàn của cơ thể người",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-8-bai-33-ket-noi-tri-thuc-233754",
+        "https://vietjack.com/khoa-hoc-tu-nhien-8-kn/bai-33-mau-va-he-tuan-hoan-cua-co-the-nguoi.jsp"
+      ]
+    },
+    "khtn-8/36": {
+      "title": "Điều hoà môi trường trong của cơ thể người",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/giao-an-khoa-hoc-tu-nhien-8/ppt-bai-36-dieu-hoa-moi-truong-trong-cua-co-the-nguoi-kntt.jsp",
+        "https://tech12h.com/bai-hoc/ly-thuyet-trong-tam-khoa-hoc-tu-nhien-8-ket-noi-bai-36-dieu-hoa-moi-truong-trong-co-nguoi"
+      ]
+    },
+    "khtn-8/37": {
+      "title": "Hệ thần kinh và các giác quan ở người",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-8-kn/ly-thuyet-bai-37-he-than-kinh-va-cac-giac-quan.jsp",
+        "https://vndoc.com/ly-thuyet-khoa-hoc-tu-nhien-8-ket-noi-tri-thuc-bai-37-319726"
+      ]
+    },
+    "khtn-8/38": {
+      "title": "Hệ nội tiết ở người",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-8-kn/ly-thuyet-bai-38-he-noi-tiet-o-nguoi.jsp",
+        "https://tech12h.com/slide-bai-giang/slide-bai-giang-khtn-8-ket-noi-bai-38-he-noi-tiet-o-nguoi"
+      ]
+    },
+    "khtn-8/42": {
+      "title": "Quần thể sinh vật",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-8-kn/ly-thuyet-bai-42-quan-the-sinh-vat.jsp",
+        "https://tech12h.com/bai-hoc/ly-thuyet-trong-tam-khoa-hoc-tu-nhien-8-ket-noi-bai-42-quan-sinh-vat.html"
+      ]
+    },
+    "khtn-8/43": {
+      "title": "Quần xã sinh vật",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-8-kn/ly-thuyet-bai-43-quan-xa-sinh-vat.jsp",
+        "https://vndoc.com/khoa-hoc-tu-nhien-8-ket-noi-tri-thuc-bai-43-315247"
+      ]
+    },
+    "khtn-8/44": {
+      "title": "Hệ sinh thái",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/giao-an-khoa-hoc-tu-nhien-8/bai-44-he-sinh-thai-kntt.jsp",
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-8-bai-44-ket-noi-tri-thuc-232132"
+      ]
+    },
+    "khtn-9/2": {
+      "title": "Động năng. Thế năng",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-9-kn/ly-thuyet-bai-2-dong-nang-the-nang.jsp",
+        "https://loigiaihay.com/giai-sbt-khoa-hoc-tu-nhien-9-bai-2-dong-nang-the-nang-trang-8-9-ket-noi-tri-thuc-a170468.html"
+      ]
+    },
+    "khtn-9/3": {
+      "title": "Cơ năng",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://khoahoc.vietjack.com/thi-online/giai-sbt-khtn-9-kntt-bai-3-co-nang",
+        "https://tech12h.com/bai-hoc/giai-khoa-hoc-tu-nhien-9-ket-noi-bai-3-co-nang"
+      ]
+    },
+    "khtn-9/4": {
+      "title": "Công và công suất",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-9-kn/ly-thuyet-bai-4-cong-va-cong-suat.jsp",
+        "https://tailieumoi.vn/bai-viet/159321/giai-sgk-khoa-hoc-tu-nhien-9-bai-4-ket-noi-tri-thuc-cong-va-cong-suat"
+      ]
+    },
+    "khtn-9/5": {
+      "title": "Khúc xạ ánh sáng",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-9-kn/ly-thuyet-bai-5-khuc-xa-anh-sang.jsp",
+        "https://loigiaihay.com/ly-thuyet-bai-5-khtn-9-kntt-a164061.html"
+      ]
+    },
+    "khtn-9/6": {
+      "title": "Phản xạ toàn phần",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/ly-thuyet-bai-6-khtn-9-kntt-a164067.html",
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-9-bai-6-phan-xa-toan-phan-kntt-239433"
+      ]
+    },
+    "khtn-9/7": {
+      "title": "Lăng kính",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-9-kn/ly-thuyet-bai-7-lang-kinh.jsp",
+        "https://haylamdo.com/sbt-khoa-hoc-tu-nhien-9-kn/bai-7-lang-kinh.jsp"
+      ]
+    },
+    "khtn-9/8": {
+      "title": "Thấu kính",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-9-kn/bai-8-thau-kinh.jsp",
+        "https://loigiaihay.com/ly-thuyet-bai-8-khtn-9-kntt-a164330.html"
+      ]
+    },
+    "khtn-9/10": {
+      "title": "Kính lúp. Bài tập thấu kính",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/ly-thuyet-bai-10-khtn-9-kntt-a164332.html",
+        "https://tech12h.com/bai-hoc/trac-nghiem-khtn-9-ket-noi-bai-10-kinh-lup-trac-nghiem-khtn-9-ket-noi-bai-tap-thau-kinh"
+      ]
+    },
+    "khtn-9/11": {
+      "title": "Điện trở. Định luật Ohm",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-9-kn/ly-thuyet-bai-11-dien-tro-dinh-luat-ohm.jsp",
+        "https://loigiaihay.com/ly-thuyet-bai-11-khtn-9-kntt-a164334.html"
+      ]
+    },
+    "khtn-9/12": {
+      "title": "Đoạn mạch nối tiếp, song song",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-9-kn/ly-thuyet-bai-12-doan-mach-noi-tiep-song-song.jsp",
+        "https://haylamdo.com/khoa-hoc-tu-nhien-9-kn/bai-12-doan-mach-noi-tiep-song-song.jsp"
+      ]
+    },
+    "khtn-9/13": {
+      "title": "Năng lượng của dòng điện và công suất điện",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-9-kn/ly-thuyet-bai-13-nang-luong-cua-dong-dien-va-cong-suat-dien.jsp",
+        "https://loigiaihay.com/giai-sbt-khoa-hoc-tu-nhien-9-bai-13-nang-luong-cua-dong-dien-va-cong-suat-dien-trang-34-35-36-ket-noi-tri-thuc-a171072.html"
+      ]
+    },
+    "khtn-9/14": {
+      "title": "Cảm ứng điện từ. Nguyên tắc tạo ra dòng điện xoay chiều",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-9-kn/trac-nghiem-bai-14-cam-ung-dien-tu-nguyen-tac-tao-ra-dong-dien.jsp",
+        "https://vndoc.com/khoa-hoc-tu-nhien-9-ket-noi-tri-thuc-bai-14-321275"
+      ]
+    },
+    "khtn-9/17": {
+      "title": "Một số dạng năng lượng tái tạo",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/ly-thuyet-bai-17-khtn-9-kntt-a164359.html",
+        "https://tech12h.com/bai-hoc/trac-nghiem-khtn-9-ket-noi-bai-17-mot-so-dang-nang-luong-tai-tao"
+      ]
+    },
+    "khtn-9/18": {
+      "title": "Tính chất chung của kim loại",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-9-kn/ly-thuyet-bai-18-tinh-chat-chung-cua-kim-loai.jsp",
+        "https://vndoc.com/khoa-hoc-tu-nhien-9-ket-noi-tri-thuc-bai-18-321290"
+      ]
+    },
+    "khtn-9/19": {
+      "title": "Dãy hoạt động hoá học",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-9-kn/ly-thuyet-bai-19-day-hoat-dong-hoa-hoc.jsp",
+        "https://vndoc.com/khoa-hoc-tu-nhien-9-ket-noi-tri-thuc-bai-19-321294"
+      ]
+    },
+    "khtn-9/23": {
+      "title": "Alkane",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-9-kn/ly-thuyet-bai-23-alkane.jsp",
+        "https://vndoc.com/khoa-hoc-tu-nhien-9-ket-noi-tri-thuc-bai-23-321312"
+      ]
+    },
+    "khtn-9/25": {
+      "title": "Nguồn nhiên liệu",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vndoc.com/khoa-hoc-tu-nhien-9-ket-noi-tri-thuc-bai-25-321333",
+        "https://tech12h.com/bai-hoc/ly-thuyet-trong-tam-khoa-hoc-tu-nhien-9-ket-noi-bai-25-nguon-nhien-lieu"
+      ]
+    },
+    "khtn-9/32": {
+      "title": "Polymer",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vndoc.com/khoa-hoc-tu-nhien-9-ket-noi-tri-thuc-bai-32-321367",
+        "https://loigiaihay.com/giai-sbt-khoa-hoc-tu-nhien-9-bai-32-polymer-trang-88-89-90-ket-noi-tri-thuc-a176627.html"
+      ]
+    },
+    "khtn-9/35": {
+      "title": "Khai thác nhiên liệu hoá thạch. Nguồn carbon. Chu trình carbon và sự ấm lên toàn cầu",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-9-kn/ly-thuyet-bai-35-khai-thac-nhien-lieu-hoa-thach-nguon-carbon.jsp",
+        "https://vndoc.com/khoa-hoc-tu-nhien-9-ket-noi-tri-thuc-bai-35-321394"
+      ]
+    },
+    "khtn-9/37": {
+      "title": "Các quy luật di truyền của Mendel",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-9-kn/ly-thuyet-bai-37-cac-quy-luat-di-truyen-cua-mendel.jsp",
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-9-bai-37-kntt-239677"
+      ]
+    },
+    "khtn-9/39": {
+      "title": "Tái bản DNA và phiên mã tạo RNA",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-9-kn/ly-thuyet-bai-39-tai-ban-dna-va-phien-ma-tao-rna.jsp",
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-9-bai-39-kntt-239878"
+      ]
+    },
+    "khtn-9/40": {
+      "title": "Dịch mã và mối quan hệ từ gene đến tính trạng",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-9-kn/bai-40-dich-ma-va-moi-quan-he-tu-gene-den-tinh-trang.jsp",
+        "https://loigiaihay.com/ly-thuyet-bai-40-khtn-9-kntt-a176929.html"
+      ]
+    },
+    "khtn-9/43": {
+      "title": "Nguyên phân và giảm phân",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vndoc.com/khoa-hoc-tu-nhien-9-ket-noi-tri-thuc-bai-43-321416",
+        "https://tech12h.com/bai-hoc/ly-thuyet-trong-tam-khoa-hoc-tu-nhien-9-ket-noi-bai-43-nguyen-phan-va-giam-phan"
+      ]
+    },
+    "khtn-9/46": {
+      "title": "Đột biến nhiễm sắc thể",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-9-kn/ly-thuyet-bai-46-dot-bien-nhiem-sac-the.jsp",
+        "https://hoatieu.vn/powerpoint-khoa-hoc-tu-nhien-9-bai-46-dot-bien-nhiem-sac-the-228261"
+      ]
+    },
+    "khtn-9/49": {
+      "title": "Khái niệm tiến hoá và các hình thức chọn lọc",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/khoa-hoc-tu-nhien-9-kn/ly-thuyet-bai-49-khai-niem-tien-hoa-va-cac-hinh.jsp",
+        "https://vndoc.com/khoa-hoc-tu-nhien-9-ket-noi-tri-thuc-bai-49-321580"
+      ]
+    },
+    "vat-li-10/5": {
+      "title": "Tốc độ và vận tốc",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/vat-li-10-kn/ly-thuyet-bai-5-toc-do-va-van-toc.jsp",
+        "https://loigiaihay.com/bai-5-toc-do-va-van-toc-trang-26-27-28-29-vat-li-10-ket-noi-tri-thuc-a106242.html"
+      ]
+    },
+    "vat-li-10/7": {
+      "title": "Đồ thị độ dịch chuyển – thời gian",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/vat-li-10-kn/ly-thuyet-bai-7-do-thi-do-dich-chuyen-thoi-gian.jsp",
+        "https://loigiaihay.com/bai-7-do-thi-do-dich-chuyen-thoi-gian-trang-34-35-36-vat-li-10-ket-noi-tri-thuc-a106273.html"
+      ]
+    },
+    "vat-li-10/9": {
+      "title": "Chuyển động thẳng biến đổi đều",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/vat-li-10-kn/bai-9-chuyen-dong-thang-bien-doi-deu.jsp",
+        "https://loigiaihay.com/bai-9-chuyen-dong-thang-bien-doi-deu-trang-40-41-42-43-vat-li-10-ket-noi-tri-thuc-a106301.html"
+      ]
+    },
+    "vat-li-10/10": {
+      "title": "Sự rơi tự do",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-10-su-roi-tu-do-trang-44-45-46-vat-li-10-ket-noi-tri-thuc-a106306.html",
+        "https://haylamdo.com/vat-li-10-kn/trac-nghiem-bai-10-su-roi-tu-do.jsp"
+      ]
+    },
+    "vat-li-10/12": {
+      "title": "Chuyển động ném",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/vat-li-10-kn/ly-thuyet-bai-12-chuyen-dong-nem.jsp",
+        "https://loigiaihay.com/bai-12-chuyen-dong-nem-trang-49-50-51-52-53-54-vat-li-10-ket-noi-tri-thuc-a106326.html"
+      ]
+    },
+    "vat-li-10/13": {
+      "title": "Tổng hợp và phân tích lực. Cân bằng lực",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/vat-li-10-kn/bai-13-tong-hop-va-phan-tich-luc-can-bang-luc.jsp",
+        "https://loigiaihay.com/bai-13-tong-hop-va-phan-tich-luc-can-bang-luc-trang-56-57-58-59-vat-li-10-ket-noi-tri-thuc-a106341.html"
+      ]
+    },
+    "vat-li-10/15": {
+      "title": "Định luật 2 Newton",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vat-li-10-kn/ly-thuyet-bai-15-dinh-luat-2-newton.jsp",
+        "https://loigiaihay.com/bai-15-dinh-luat-2-newton-trang-63-64-65-66-vat-li-10-ket-noi-tri-thuc-a106362.html"
+      ]
+    },
+    "vat-li-10/17": {
+      "title": "Trọng lực và lực căng",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/vat-li-10-kn/ly-thuyet-bai-17-trong-luc-va-luc-cang.jsp",
+        "https://vndoc.com/giai-ly-10-bai-17-trong-luc-va-luc-cang-kntt-286725"
+      ]
+    },
+    "vat-li-10/18": {
+      "title": "Lực ma sát",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/bai-18-luc-ma-sat-trang-72-73-74-75-76-vat-li-10-ket-noi-tri-thuc-a106390.html",
+        "https://tech12h.com/bai-hoc/trac-nghiem-vat-li-10-ket-noi-bai-18-luc-ma-sat.html"
+      ]
+    },
+    "vat-li-10/19": {
+      "title": "Lực cản và lực nâng",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vat-li-10-kn/trac-nghiem-bai-19-luc-can-va-luc-nang.jsp",
+        "https://tech12h.com/bai-hoc/trac-nghiem-vat-li-10-ket-noi-bai-19-luc-can-va-luc-nang.html"
+      ]
+    },
+    "vat-li-10/21": {
+      "title": "Moment lực. Cân bằng của vật rắn",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/vat-li-10-kn/bai-21-moment-luc-can-bang-cua-vat-ran.jsp",
+        "https://loigiaihay.com/giai-vat-li-10-bai-21-trang-83-84-85-ket-noi-tri-thuc-a107497.html"
+      ]
+    },
+    "vat-li-10/23": {
+      "title": "Năng lượng. Công cơ học",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/sbt-vat-li-10-kn/bai-23-nang-luong-cong-co-hoc.jsp",
+        "https://loigiaihay.com/giai-sbt-vat-ly-10-bai-23-nang-luong-cong-co-hoc-trang-43-44-45-ket-noi-tri-thuc-voi-cuoc-song-a156306.html"
+      ]
+    },
+    "vat-li-10/24": {
+      "title": "Công suất",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/giao-an-vat-li-10/ppt-bai-24-cong-suat-kntt.jsp",
+        "https://loigiaihay.com/giai-sbt-vat-ly-10-bai-24-cong-suat-trang-45-46-ket-noi-tri-thuc-voi-cuoc-song-a156308.html"
+      ]
+    },
+    "vat-li-10/26": {
+      "title": "Cơ năng và định luật bảo toàn cơ năng",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/vat-li-10-kn/bai-26-co-nang-va-dinh-luat-bao-toan-co-nang.jsp",
+        "https://loigiaihay.com/giai-sbt-vat-ly-10-bai-26-co-nang-va-dinh-luat-bao-toan-co-nang-trang-48-49-50-ket-noi-tri-thuc-voi-cuoc-song-a156311.html"
+      ]
+    },
+    "vat-li-10/27": {
+      "title": "Hiệu suất",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vndoc.com/ly-thuyet-vat-ly-10-bai-27-kntt-294556",
+        "https://vietjack.com/vat-li-10-kn/ly-thuyet-bai-27-hieu-suat.jsp"
+      ]
+    },
+    "vat-li-10/29": {
+      "title": "Định luật bảo toàn động lượng",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/vat-li-10-kn/ly-thuyet-bai-29-dinh-luat-bao-toan-dong-luong.jsp",
+        "https://loigiaihay.com/giai-sbt-vat-ly-10-bai-29-dinh-luat-bao-toan-dong-luong-trang-55-56-ket-noi-tri-thuc-voi-cuoc-song-a156367.html"
+      ]
+    },
+    "vat-li-10/31": {
+      "title": "Động học của chuyển động tròn đều",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/vat-li-10-kn/bai-31-dong-hoc-cua-chuyen-dong-tron-deu.jsp",
+        "https://loigiaihay.com/giai-sbt-vat-ly-10-bai-31-dong-hoc-cua-chuyen-dong-tron-deu-trang-59-60-ket-noi-tri-thuc-voi-cuoc-song-a156766.html"
+      ]
+    },
+    "vat-li-10/32": {
+      "title": "Lực hướng tâm và gia tốc hướng tâm",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/vat-li-10-kn/ly-thuyet-bai-32-luc-huong-tam-va-gia-toc-huong-tam.jsp",
+        "https://loigiaihay.com/giai-vat-li-10-bai-32-trang-123-124-125-126-ket-noi-tri-thuc-a107602.html"
+      ]
+    },
+    "vat-li-10/33": {
+      "title": "Biến dạng của vật rắn",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/vat-li-10-kn/ly-thuyet-bai-33-bien-dang-cua-vat-ran.jsp",
+        "https://tech12h.com/bai-hoc/ly-thuyet-trong-tam-vat-ly-10-ket-noi-bai-33-bien-dang-cua-vat-ran"
+      ]
+    },
+    "vat-li-10/34": {
+      "title": "Khối lượng riêng. Áp suất chất lỏng",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/vat-li-10-kn/bai-34-khoi-luong-rieng-ap-suat-chat-long.jsp",
+        "https://vndoc.com/ly-thuyet-vat-ly-10-bai-34-kntt-294661"
+      ]
+    },
+    "chuyen-de-vat-li-10/5": {
+      "title": "Đặc điểm chuyển động nhìn thấy của một số thiên thể trên nền trời sao",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/giao-an-vat-li-10/chuyen-de-bai-5-dac-diem-chuyen-dong-nhin-thay-cua-mot-so-kntt.jsp",
+        "https://loigiaihay.com/giai-bai-5-dac-diem-chuyen-dong-nhin-thay-cua-mot-so-thien-the-tren-nen-troi-sao-chuyen-de-hoc-tap-li-10-ket-noi-tri-thuc-a136223.html"
+      ]
+    },
+    "chuyen-de-vat-li-10/6": {
+      "title": "Nhật thực, nguyệt thực, thủy triều",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/giai-bai-6-nhat-thuc-nguyet-thuc-thuy-trieu-chuyen-de-hoc-tap-li-10-ket-noi-tri-thuc-a136283.html",
+        "https://tailieumoi.vn/bai-viet/14905/chuyen-de-vat-li-10-bai-6-nhat-thuc-nguyet-thuc-thuy-trieu-ket-noi-tri-thuc"
+      ]
+    },
+    "vat-li-11/1": {
+      "title": "Dao động điều hoà",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vat-li-11-kn/trac-nghiem-bai-1-dao-dong-dieu-hoa.jsp",
+        "https://haylamdo.com/vat-li-11-kn/ly-thuyet-bai-1-dao-dong-dieu-hoa.jsp"
+      ]
+    },
+    "vat-li-11/2": {
+      "title": "Mô tả dao động điều hoà",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vat-li-11-kn/bai-2-mo-ta-dao-dong-dieu-hoa.jsp",
+        "https://hoatieu.vn/powerpoint-vat-li-11-kntt-bai-2-mo-ta-dao-dong-dieu-hoa-235418"
+      ]
+    },
+    "vat-li-11/3": {
+      "title": "Vận tốc, gia tốc trong dao động điều hoà",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vat-li-11-kn/bai-3-van-toc-gia-toc-trong-dao-dong-dieu-hoa.jsp",
+        "https://hoatieu.vn/powerpoint-vat-li-11-kntt-bai-3-van-toc-gia-toc-trong-dao-dong-dieu-hoa-235420"
+      ]
+    },
+    "vat-li-11/5": {
+      "title": "Động năng. Thế năng. Sự chuyển hoá năng lượng trong dao động điều hoà",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vat-li-11-kn/bai-5-dong-nang-the-nang-su-chuyen-hoa-nang-luong.jsp",
+        "https://tailieumoi.vn/bai-viet/78248/giai-sgk-vat-li-11-bai-5-ket-noi-tri-thuc-dong-nang-the-nang-su-chuyen-hoa-nang-luong-trong-dao-dong-dieu-hoa"
+      ]
+    },
+    "vat-li-11/6": {
+      "title": "Dao động tắt dần. Dao động cưỡng bức. Hiện tượng cộng hưởng",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vat-li-11-kn/bai-6-dao-dong-tat-dan-dao-dong-cuong.jsp",
+        "https://vndoc.com/trac-nghiem-vat-li-11-ket-noi-tri-thuc-bai-6-300122"
+      ]
+    },
+    "vat-li-11/8": {
+      "title": "Mô tả sóng",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vat-li-11-kn/ly-thuyet-bai-8-mo-ta-song.jsp",
+        "https://haylamdo.com/vat-li-11-kn/trac-nghiem-bai-8-mo-ta-song.jsp"
+      ]
+    },
+    "vat-li-11/9": {
+      "title": "Sóng ngang. Sóng dọc. Sự truyền năng lượng của sóng cơ",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vat-li-11-kn/bai-9-song-ngang-song-doc-su-truyen-nang-luong-cua-song-co.jsp",
+        "https://loigiaihay.com/giai-sbt-vat-ly-11-bai-9-song-ngang-song-doc-su-truyen-nang-luong-cua-song-co-trang-19-20-ket-noi-tri-thuc-voi-cuoc-song-a148130.html"
+      ]
+    },
+    "vat-li-11/11": {
+      "title": "Sóng điện từ",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vat-li-11-kn/ly-thuyet-bai-11-song-dien-tu.jsp",
+        "https://tech12h.com/bai-hoc/giai-vat-li-11-ket-noi-bai-11-song-dien-tu.html"
+      ]
+    },
+    "vat-li-11/12": {
+      "title": "Giao thoa sóng",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vat-li-11-kn/trac-nghiem-bai-12-giao-thoa-song.jsp",
+        "https://tech12h.com/bai-hoc/trac-nghiem-vat-ly-11-ket-noi-tri-thuc-bai-12-giao-thoa-song.html"
+      ]
+    },
+    "vat-li-11/13": {
+      "title": "Sóng dừng",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vat-li-11-kn/ly-thuyet-bai-13-song-dung.jsp",
+        "https://haylamdo.com/vat-li-11-kn/ly-thuyet-bai-13-song-dung.jsp"
+      ]
+    },
+    "vat-li-11/16": {
+      "title": "Lực tương tác giữa hai điện tích",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vat-li-11-kn/bai-16-luc-tuong-tac-giua-hai-dien-tich.jsp",
+        "https://loigiaihay.com/giai-sbt-vat-ly-11-bai-16-luc-tuong-tac-giua-cac-dien-tich-trang-30-31-ket-noi-tri-thuc-voi-cuoc-song-a150063.html"
+      ]
+    },
+    "vat-li-11/17": {
+      "title": "Khái niệm điện trường",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vat-li-11-kn/ly-thuyet-bai-17-khai-niem-dien-truong.jsp",
+        "https://loigiaihay.com/giai-sbt-vat-ly-11-bai-17-khai-niem-dien-truong-trang-31-32-33-34-ket-noi-tri-thuc-voi-cuoc-song-a150065.html"
+      ]
+    },
+    "vat-li-11/18": {
+      "title": "Điện trường đều",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/vat-li-11-kn/trac-nghiem-bai-18-dien-truong-deu.jsp",
+        "https://tech12h.com/bai-hoc/giai-vat-li-11-ket-noi-bai-18-dien-truong-deu.html"
+      ]
+    },
+    "vat-li-11/20": {
+      "title": "Điện thế",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/giao-an-vat-li-11/bai-20-dien-the-kntt.jsp",
+        "https://hoatieu.vn/powerpoint-vat-li-11-kntt-bai-20-dien-the-235513"
+      ]
+    },
+    "vat-li-11/21": {
+      "title": "Tụ điện",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vat-li-11-kn/bai-21-tu-dien.jsp",
+        "https://loigiaihay.com/giai-sbt-vat-ly-11-bai-21-tu-dien-trang-42-43-44-45-46-ket-noi-tri-thuc-voi-cuoc-song-a150215.html"
+      ]
+    },
+    "vat-li-11/23": {
+      "title": "Điện trở. Định luật Ohm",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://hoatieu.vn/powerpoint-vat-li-11-kntt-bai-23-dien-tro-dinh-luat-ohm-235517",
+        "https://loigiaihay.com/giai-sbt-vat-ly-11-bai-23-dien-tro-dinh-luat-ohm-trang-53-54-55-56-57-ket-noi-tri-thuc-voi-cuoc-song-a150219.html"
+      ]
+    },
+    "vat-li-11/24": {
+      "title": "Nguồn điện",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/vat-li-11-kn/trac-nghiem-bai-24-nguon-dien.jsp",
+        "https://loigiaihay.com/giai-sbt-vat-ly-11-bai-24-nguon-dien-trang-58-59-60-61-ket-noi-tri-thuc-voi-cuoc-song-a150312.html"
+      ]
+    },
+    "vat-li-11/25": {
+      "title": "Năng lượng và công suất điện",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vat-li-11-kn/ly-thuyet-bai-25-nang-luong-va-cong-suat-dien.jsp",
+        "https://loigiaihay.com/giai-sbt-vat-ly-11-ket-noi-tri-thuc-voi-cuoc-song-a150314.html"
+      ]
+    },
+    "chuyen-de-vat-li-11/1": {
+      "title": "Trường hấp dẫn",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/giai-bai-1-truong-hap-dan-chuyen-de-hoc-tap-li-11-ket-noi-tri-thuc-a144991.html",
+        "https://tailieumoi.vn/bai-viet/109513/giai-chuyen-de-vat-li-11-ket-noi-tri-thuc-bai-1-truong-hap-dan"
+      ]
+    },
+    "vat-li-12/1": {
+      "title": "Cấu trúc của chất. Sự chuyển thể",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vat-li-12-kn/ly-thuyet-bai-1-cau-truc-cua-chat-su-chuyen-the.jsp",
+        "https://loigiaihay.com/giai-sbt-vat-li-12-bai-1-cau-truc-cua-vat-chat-su-chuyen-the-trang-4-5-6-ket-noi-tri-thuc-a171343.html"
+      ]
+    },
+    "vat-li-12/2": {
+      "title": "Nội năng. Định luật I của nhiệt động lực học",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vat-li-12-kn/ly-thuyet-bai-2-noi-nang-dinh-luat-i-cua-nhiet-dong-luc-hoc.jsp",
+        "https://tech12h.com/bai-hoc/dap-vat-li-12-ket-noi-bai-2-noi-nang-dinh-luat-i-cua-nhiet-dong-luc-hoc"
+      ]
+    },
+    "vat-li-12/3": {
+      "title": "Nhiệt độ. Thang nhiệt độ – nhiệt kế",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/giai-sbt-vat-li-12-bai-3-nhiet-do-thang-nhiet-do-nhiet-ke-trang-10-11-12-ket-noi-tri-thuc-a171349.html",
+        "https://tech12h.com/bai-hoc/dap-vat-li-12-ket-noi-bai-3-nhiet-do-thang-nhiet-do-nhiet-ke"
+      ]
+    },
+    "vat-li-12/4": {
+      "title": "Nhiệt dung riêng",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/giai-sbt-vat-li-12-bai-4-nhiet-dung-rieng-trang-12-131-4-ket-noi-tri-thuc-a171352.html",
+        "https://tech12h.com/bai-hoc/dap-vat-li-12-ket-noi-bai-4-nhiet-dung-rieng"
+      ]
+    },
+    "vat-li-12/9": {
+      "title": "Định luật Boyle",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/giai-sbt-vat-li-12-bai-9-dinh-luat-boyle-trang-26-27-28-ket-noi-tri-thuc-a171362.html",
+        "https://tech12h.com/bai-hoc/dap-vat-li-12-ket-noi-bai-9-dinh-luat-boyle"
+      ]
+    },
+    "vat-li-12/10": {
+      "title": "Định luật Charles",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/giai-sbt-vat-li-12-bai-10-dinh-luat-charles-trang-30-31-32-ket-noi-tri-thuc-a171364.html",
+        "https://vndoc.com/vat-ly-12-ket-noi-tri-thuc-bai-10-323502"
+      ]
+    },
+    "vat-li-12/11": {
+      "title": "Phương trình trạng thái của khí lí tưởng",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vat-li-12-kn/bai-11-phuong-trinh-trang-thai-cua-khi-li-tuong.jsp",
+        "https://loigiaihay.com/giai-sbt-vat-li-12-bai-11-phuong-trinh-trang-thai-cua-khi-li-tuong-trang-32-33-34-ket-noi-tri-thuc-a171366.html"
+      ]
+    },
+    "vat-li-12/14": {
+      "title": "Từ trường",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vat-li-12-kn/trac-nghiem-bai-14-tu-truong.jsp",
+        "https://tech12h.com/bai-hoc/dap-vat-li-12-ket-noi-bai-14-tu-truong"
+      ]
+    },
+    "vat-li-12/15": {
+      "title": "Lực từ tác dụng lên dây dẫn mang dòng điện. Cảm ứng từ",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vat-li-12-kn/bai-15-luc-tu-tac-dung-len-day-dan-mang-dong-dien-cam-ung-tu.jsp",
+        "https://loigiaihay.com/giai-sbt-vat-li-12-bai-15-luc-tu-tac-dung-len-day-dan-mang-dong-dien-cam-ung-tu-trang-45-46-47-ket-noi-tri-thuc-a176661.html"
+      ]
+    },
+    "vat-li-12/16": {
+      "title": "Từ thông. Hiện tượng cảm ứng điện từ",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vat-li-12-kn/ly-thuyet-bai-16-tu-thong-hien-tuong-cam-ung-dien-tu.jsp",
+        "https://loigiaihay.com/giai-vat-li-12-bai-16-trang-66-67-68-ket-noi-tri-thuc-a160084.html"
+      ]
+    },
+    "vat-li-12/17": {
+      "title": "Máy phát điện xoay chiều",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vat-li-12-kn/bai-17-may-phat-dien-xoay-chieu.jsp",
+        "https://loigiaihay.com/giai-vat-li-12-bai-17-trang-72-73-74-ket-noi-tri-thuc-a160094.html"
+      ]
+    },
+    "vat-li-12/18": {
+      "title": "Ứng dụng hiện tượng cảm ứng điện từ",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/giai-vat-li-12-bai-18-trang-78-79-80-ket-noi-tri-thuc-a161519.html",
+        "https://vndoc.com/vat-ly-12-ket-noi-tri-thuc-bai-18-323573"
+      ]
+    },
+    "vat-li-12/19": {
+      "title": "Điện từ trường. Mô hình sóng điện từ",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vat-li-12-kn/ly-thuyet-bai-19-dien-tu-truong-mo-hinh-song-dein-tu.jsp",
+        "https://tech12h.com/bai-hoc/de-hieu-giai-vat-li-12-ket-noi-tri-thuc-bai-19-dien-tu-truong-mo-hinh-song-dien-tu"
+      ]
+    },
+    "vat-li-12/22": {
+      "title": "Phản ứng hạt nhân và năng lượng liên kết",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vat-li-12-kn/ly-thuyet-bai-22-phan-ung-hat-nhan-va-nang-luong-lien-ket.jsp",
+        "https://loigiaihay.com/giai-bai-22-phan-ung-hat-nhan-va-nang-luong-lien-ket-trang-73-74-75-sbt-vat-li-12-ket-noi-tri-thuc-a176665.html"
+      ]
+    },
+    "vat-li-12/23": {
+      "title": "Hiện tượng phóng xạ",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vat-li-12-kn/trac-nghiem-bai-23-hien-tuong-phong-xa.jsp",
+        "https://loigiaihay.com/giai-bai-23-hien-tuong-phong-xa-trang-78-79-80-sbt-vat-li-12-ket-noi-tri-thuc-a176666.html"
+      ]
+    },
+    "vat-li-12/24": {
+      "title": "Công nghiệp hạt nhân",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/vat-li-12-kn/trac-nghiem-bai-24-cong-nghiep-hat-nhan.jsp",
+        "https://tech12h.com/bai-hoc/de-hieu-giai-vat-li-12-ket-noi-tri-thuc-bai-24-cong-nghiep-hat-nhan"
+      ]
+    },
+    "chuyen-de-vat-li-12/2": {
+      "title": "Đoạn mạch điện xoay chiều RLC mắc nối tiếp",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/giai-bai-2-doan-mach-dien-xoay-chieu-rlc-mac-noi-tiep-chuyen-de-hoc-tap-li-12-ket-noi-tri-thuc-a167975.html",
+        "https://vndoc.com/giai-chuyen-de-vat-li-12-ket-noi-tri-thuc-bai-2-362530"
+      ]
+    },
+    "chuyen-de-vat-li-12/3": {
+      "title": "Máy biến áp",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/giai-bai-3-may-bien-ap-chuyen-de-hoc-tap-li-12-ket-noi-tri-thuc-a167976.html",
+        "https://tailieumoi.vn/bai-viet/174561/chuyen-de-vat-li-12-ket-noi-tri-thuc-bai-3-may-bien-ap"
+      ]
+    },
+    "chuyen-de-vat-li-12/4": {
+      "title": "Chỉnh lưu dòng điện xoay chiều",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/giai-bai-4-chinh-luu-dong-dien-xoay-chieu-chuyen-de-hoc-tap-li-12-ket-noi-tri-thuc-a167977.html",
+        "https://vndoc.com/giai-chuyen-de-vat-li-12-ket-noi-tri-thuc-bai-4-362534"
+      ]
+    },
+    "chuyen-de-vat-li-12/9": {
+      "title": "Hiệu ứng quang điện và năng lượng của photon",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/giai-bai-9-hieu-ung-quang-dien-va-nang-luong-cua-photon-chuyen-de-hoc-tap-li-12-ket-noi-tri-thuc-a170921.html",
+        "https://vndoc.com/giai-chuyen-de-vat-li-12-ket-noi-tri-thuc-bai-9-362553"
+      ]
+    },
+    "chuyen-de-vat-li-12/11": {
+      "title": "Quang phổ vạch của nguyên tử",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/giai-bai-11-quang-pho-vach-cua-nguyen-tu-chuyen-de-hoc-tap-li-12-ket-noi-tri-thuc-a171631.html",
+        "https://vndoc.com/giai-chuyen-de-vat-li-12-ket-noi-tri-thuc-bai-11-362562"
+      ]
+    },
+    "hoa-hoc-10/1": {
+      "title": "Thành phần của nguyên tử",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://tech12h.com/bai-hoc/ly-thuyet-trong-tam-hoa-hoc-10-ket-noi-bai-1-thanh-phan-cua-nguyen-tu",
+        "https://vndoc.com/ly-thuyet-hoa-hoc-10-bai-1-kntt-293949"
+      ]
+    },
+    "hoa-hoc-10/2": {
+      "title": "Nguyên tố hoá học",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vndoc.com/ly-thuyet-hoa-hoc-10-bai-2-kntt-293951",
+        "https://tech12h.com/bai-hoc/dap-hoa-hoc-10-ket-noi-bai-2-nguyen-hoa-hoc"
+      ]
+    },
+    "hoa-hoc-10/3": {
+      "title": "Cấu trúc lớp vỏ electron nguyên tử",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vndoc.com/ly-thuyet-hoa-hoc-10-bai-3-kntt-293954",
+        "https://tech12h.com/bai-hoc/ly-thuyet-trong-tam-hoa-hoc-10-ket-noi-bai-3-cau-truc-lop-vo-electron-nguyen-tu"
+      ]
+    },
+    "hoa-hoc-10/5": {
+      "title": "Cấu tạo của bảng tuần hoàn các nguyên tố hoá học",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/hoa-hoc-10-kn/ly-thuyet-bai-5-cau-tao-cua-bang-tuan-hoan-cac-nguyen-to-hoa-hoc.jsp",
+        "https://vndoc.com/ly-thuyet-hoa-hoc-10-bai-5-kntt-293956"
+      ]
+    },
+    "hoa-hoc-10/6": {
+      "title": "Xu hướng biến đổi một số tính chất của nguyên tử các nguyên tố trong một chu kì và trong một nhóm",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://tech12h.com/bai-hoc/ly-thuyet-trong-tam-hoa-hoc-10-ket-noi-bai-6-xu-huong-bien-doi-mot-so-tinh-chat-cua-nguyen",
+        "https://loigiaihay.com/giai-sbt-hoa-10-bai-6-xu-huong-bien-doi-mot-so-tinh-chat-cua-nguyen-tu-cac-nguyen-to-trong-mot-chu-ki-va-trong-mot-nhom-trang-15-16-17-ket-noi-tri-thuc-a115945.html"
+      ]
+    },
+    "hoa-hoc-10/11": {
+      "title": "Liên kết ion",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/giai-sbt-hoa-10-bai-11-lien-ket-ion-trang-30-31-sbt-hoa-10-ket-noi-tri-thuc-voi-cuoc-song-a117313.html",
+        "https://www.vietjack.com/hoa-hoc-10-kn/bai-11-lien-ket-ion.jsp"
+      ]
+    },
+    "hoa-hoc-10/12": {
+      "title": "Liên kết cộng hoá trị",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/giai-sbt-hoa-10-bai-12-lien-ket-cong-hoa-tri-trang-32-33-sbt-hoa-10-ket-noi-tri-thuc-voi-cuoc-song-a117316.html",
+        "https://www.vietjack.com/hoa-hoc-10-kn/bai-12-lien-ket-cong-hoa-tri.jsp"
+      ]
+    },
+    "hoa-hoc-10/15": {
+      "title": "Phản ứng oxi hoá – khử",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/hoa-hoc-10-kn/bai-15-phan-ung-oxi-hoa-khu.jsp",
+        "https://loigiaihay.com/giai-sbt-hoa-10-bai-15-phan-ung-oxi-hoa-khu-trang-39-40-41-ket-noi-tri-thuc-voi-cuoc-song-a119094.html"
+      ]
+    },
+    "hoa-hoc-10/17": {
+      "title": "Biến thiên enthalpy trong các phản ứng hoá học",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/hoa-hoc-10-kn/bai-17-bien-thien-enthalpy-trong-cac-phan-ung-hoa-hoc.jsp",
+        "https://loigiaihay.com/giai-sbt-hoa-10-bai-17-bien-thien-enthalpy-trong-phan-ung-hoa-hoc-trang-45-46-47-ket-noi-tri-thuc-voi-cuoc-song-a119126.html"
+      ]
+    },
+    "hoa-hoc-10/19": {
+      "title": "Tốc độ phản ứng",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/hoa-hoc-10-kn/bai-19-toc-do-phan-ung.jsp",
+        "https://loigiaihay.com/giai-hoa-10-bai-19-trang-92-93-94-95-96-97-98-99-100-ket-noi-tri-thuc-a107739.html"
+      ]
+    },
+    "hoa-hoc-10/21": {
+      "title": "Nhóm halogen",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/hoa-hoc-10-kn/bai-21-nhom-halogen.jsp",
+        "https://loigiaihay.com/giai-sbt-hoa-10-bai-21-nhom-halogen-trang-65-66-67-ket-noi-tri-thuc-voi-cuoc-song-a119284.html"
+      ]
+    },
+    "hoa-hoc-11/1": {
+      "title": "Khái niệm về cân bằng hoá học",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/hoa-hoc-11-kn/ly-thuyet-bai-1-khai-niem-ve-can-bang-hoa-hoc.jsp",
+        "https://loigiaihay.com/giai-sbt-hoa-11-bai-1-khai-niem-ve-can-bang-hoa-hoc-trang-5-6-7-8-9-ket-noi-tri-thuc-a149732.html"
+      ]
+    },
+    "hoa-hoc-11/2": {
+      "title": "Cân bằng trong dung dịch nước",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/hoa-hoc-11-kn/bai-2-can-bang-trong-dung-dich-nuoc.jsp",
+        "https://loigiaihay.com/giai-sbt-hoa-11-bai-2-can-bang-trong-dung-dich-nuoc-trang-9-10-11-12-ket-noi-tri-thuc-a149910.html"
+      ]
+    },
+    "hoa-hoc-11/15": {
+      "title": "Alkane",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/hoa-hoc-11-kn/ly-thuyet-bai-15-alkane.jsp",
+        "https://loigiaihay.com/giai-sbt-hoa-11-bai-15-alkane-trang-54-55-56-57-ket-noi-tri-thuc-a151911.html"
+      ]
+    },
+    "hoa-hoc-12/12": {
+      "title": "Đại cương về polymer",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/hoa-hoc-12-kn/ly-thuyet-bai-12-dai-cuong-ve-polymer.jsp",
+        "https://loigiaihay.com/bai-12-hoa-12-ket-noi-tri-thuc-giai-bai-12-hoa-12-kntt-a157727.html"
+      ]
+    },
+    "hoa-hoc-12/15": {
+      "title": "Thế điện cực và nguồn điện hoá học",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/hoa-hoc-12-kn/ly-thuyet-bai-15-the-dien-cuc-va-nguon-dien-hoa-hoc.jsp",
+        "https://vndoc.com/giai-hoa-12-ket-noi-tri-thuc-bai-15-322280"
+      ]
+    },
+    "hoa-hoc-12/16": {
+      "title": "Điện phân",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/hoa-hoc-12-kn/ly-thuyet-bai-16-dien-phan.jsp",
+        "https://tech12h.com/bai-hoc/giai-hoa-hoc-12-ket-noi-bai-16-dien-phan"
+      ]
+    },
+    "hoa-hoc-12/22": {
+      "title": "Sự ăn mòn kim loại",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/hoa-hoc-12-kn/ly-thuyet-bai-22-su-an-mon-kim-loai.jsp",
+        "https://loigiaihay.com/bai-22-hoa-12-ket-noi-tri-thuc-giai-bai-22-hoa-12-kntt-a162678.html"
+      ]
+    },
+    "hoa-hoc-12/24": {
+      "title": "Nguyên tố nhóm IA",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/hoa-hoc-12-kn/ly-thuyet-bai-24-nguyen-to-nhom-ia.jsp",
+        "https://tech12h.com/bai-hoc/trac-nghiem-hoa-hoc-12-ket-noi-bai-24-nguyen-nhom-ia"
+      ]
+    },
+    "hoa-hoc-12/25": {
+      "title": "Nguyên tố nhóm IIA",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/hoa-hoc-12-kn/ly-thuyet-bai-25-nguyen-to-nhom-iia.jsp",
+        "https://vndoc.com/giai-hoa-12-ket-noi-tri-thuc-bai-25-331804"
+      ]
+    },
+    "sinh-hoc-10/7": {
+      "title": "Tế bào nhân sơ",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/sinh-10-kn/ly-thuyet-bai-7-te-bao-nhan-so.jsp",
+        "https://loigiaihay.com/trac-nghiem-sinh-10-bai-7-ket-noi-tri-thuc-co-dap-an-a126381.html"
+      ]
+    },
+    "sinh-hoc-10/8": {
+      "title": "Tế bào nhân thực",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://tech12h.com/bai-hoc/trac-nghiem-sinh-hoc-10-ket-noi-bai-8-te-bao-nhan-thuc.html",
+        "https://vndoc.com/giai-sinh-10-bai-8-te-bao-nhan-thuc-kntt-268306"
+      ]
+    },
+    "sinh-hoc-10/10": {
+      "title": "Trao đổi chất qua màng tế bào",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/sinh-10-kn/bai-10-trao-doi-chat-qua-mang-te-bao.jsp",
+        "https://tech12h.com/bai-hoc/ly-thuyet-trong-tam-sinh-hoc-10-ket-noi-bai-10-trao-doi-chat-qua-mang-te-bao.html"
+      ]
+    },
+    "sinh-hoc-10/13": {
+      "title": "Khái quát về chuyển hoá vật chất và năng lượng",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/giao-an-sinh-hoc-10/bai-13-khai-quat-ve-chuyen-hoa-vat-chat-va-nang-luong-kntt.jsp",
+        "https://vndoc.com/ly-thuyet-sinh-hoc-10-bai-13-kntt-290141"
+      ]
+    },
+    "sinh-hoc-10/14": {
+      "title": "Phân giải và tổng hợp các chất trong tế bào",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/sinh-10-kn/ly-thuyet-bai-14-phan-giai-va-tong-hop-cac-chat-trong-te-bao.jsp",
+        "https://tech12h.com/bai-hoc/ly-thuyet-trong-tam-sinh-hoc-10-ket-noi-bai-14-phan-giai-va-tong-hop-cac-chat-trong-te-bao"
+      ]
+    },
+    "sinh-hoc-10/15": {
+      "title": "Thực hành: Thí nghiệm phân tích ảnh hưởng của một số yếu tố đến hoạt tính của enzyme và kiểm tra hoạt tính của enzyme amylase",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://tailieumoi.vn/bai-viet/56865/20-cau-trac-nghiem-sinh-hoc-10-bai-15-ket-noi-tri-thuc-2024-co-dap-an-thuc-hanh-thi-nghiem-phan-tich-anh-huong-cua-mot-so-yeu-to-den-hoat-tinh-cua-enzyme-va-kiem-tra-hoat-tinh-cua-enzyme-amylase",
+        "https://tech12h.com/bai-hoc/soan-giao-sinh-hoc-10-ket-noi-tri-thuc-bai-15-thuc-hanh-thi-nghiem-phan-tich-anh-huong-cua"
+      ]
+    },
+    "sinh-hoc-10/16": {
+      "title": "Chu kì tế bào và nguyên phân",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/sinh-10-kn/bai-16-chu-ki-te-bao-va-nguyen-phan.jsp",
+        "https://vndoc.com/ly-thuyet-sinh-hoc-10-bai-16-kntt-290150"
+      ]
+    },
+    "sinh-hoc-10/17": {
+      "title": "Giảm phân",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/sinh-10-kn/bai-17-giam-phan.jsp",
+        "https://loigiaihay.com/trac-nghiem-sinh-10-bai-17-ket-noi-tri-thuc-co-dap-an-a132096.html"
+      ]
+    },
+    "sinh-hoc-11/2": {
+      "title": "Trao đổi nước và khoáng ở thực vật",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/sinh-11-kn/bai-2-trao-doi-nuoc-va-khoang-o-thuc-vat.jsp",
+        "https://tech12h.com/bai-hoc/ly-thuyet-trong-tam-sinh-hoc-11-ket-noi-bai-2-trao-doi-nuoc-va-khoang-o-thuc-vat"
+      ]
+    },
+    "sinh-hoc-11/4": {
+      "title": "Quang hợp ở thực vật",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://tech12h.com/bai-hoc/ly-thuyet-trong-tam-sinh-hoc-11-ket-noi-bai-4-quang-hop-o-thuc-vat",
+        "https://vndoc.com/sinh-hoc-11-ket-noi-tri-thuc-bai-4-298455"
+      ]
+    },
+    "sinh-hoc-11/10": {
+      "title": "Tuần hoàn ở động vật",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/sinh-11-kn/trac-nghiem-bai-10-tuan-hoan-o-dong-vat.jsp",
+        "https://tech12h.com/bai-hoc/trac-nghiem-sinh-hoc-11-ket-noi-bai-10-tuan-hoan-o-dong-vat.html"
+      ]
+    },
+    "sinh-hoc-11/12": {
+      "title": "Miễn dịch ở người và động vật",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/sinh-11-kn/ly-thuyet-bai-12-mien-dich-o-nguoi-va-dong-vat.jsp",
+        "https://vndoc.com/sinh-hoc-11-ket-noi-tri-thuc-bai-12-298479"
+      ]
+    },
+    "sinh-hoc-11/13": {
+      "title": "Bài tiết và cân bằng nội môi",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/sinh-11-kn/trac-nghiem-bai-13-bai-tiet-va-can-bang-noi-moi.jsp",
+        "https://vndoc.com/ly-thuyet-sinh-hoc-11-ket-noi-tri-thuc-bai-13-322657"
+      ]
+    },
+    "sinh-hoc-11/15": {
+      "title": "Cảm ứng ở thực vật",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/sinh-11-kn/trac-nghiem-bai-15-cam-ung-o-thuc-vat.jsp",
+        "https://tech12h.com/bai-hoc/soan-giao-sinh-hoc-11-ket-noi-tri-thuc-bai-15-cam-ung-o-thuc-vat.html"
+      ]
+    },
+    "sinh-hoc-11/17": {
+      "title": "Cảm ứng ở động vật",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/sinh-11-kn/trac-nghiem-bai-17-cam-ung-o-dong-vat.jsp",
+        "https://tech12h.com/bai-hoc/ly-thuyet-trong-tam-sinh-hoc-11-ket-noi-bai-17-cam-ung-o-dong-vat"
+      ]
+    },
+    "sinh-hoc-11/22": {
+      "title": "Sinh trưởng và phát triển ở động vật",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://www.vietjack.com/sinh-11-kn/trac-nghiem-bai-22-sinh-truong-va-phat-trien-o-dong-vat.jsp",
+        "https://tech12h.com/bai-hoc/ly-thuyet-trong-tam-sinh-hoc-11-ket-noi-bai-22-sinh-truong-va-phat-trien-o-dong-vat"
+      ]
+    },
+    "sinh-hoc-12/1": {
+      "title": "DNA và cơ chế tái bản DNA",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/sinh-hoc-12-kn/ly-thuyet-bai-1-dna-va-co-che-tai-ban-dna.jsp",
+        "https://loigiaihay.com/giai-sinh-12-bai-1-trang-5-6-7-ket-noi-tri-thuc-a156816.html"
+      ]
+    },
+    "sinh-hoc-12/2": {
+      "title": "Gene, quá trình truyền đạt thông tin di truyền và hệ gene",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://loigiaihay.com/giai-sinh-12-bai-2-trang-9-10-11-ket-noi-tri-thuc-a156839.html",
+        "https://tech12h.com/bai-hoc/dap-sinh-hoc-12-ket-noi-bai-2-gene-qua-trinh-truyen-dat-thong-tin-di-truyen-va-he-gene"
+      ]
+    },
+    "sinh-hoc-12/4": {
+      "title": "Đột biến gene",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/sinh-hoc-12-kn/ly-thuyet-bai-4-dot-bien-gene.jsp",
+        "https://loigiaihay.com/giai-sinh-12-bai-4-trang-23-24-25-ket-noi-tri-thuc-a156892.html"
+      ]
+    },
+    "sinh-hoc-12/8": {
+      "title": "Học thuyết di truyền Mendel",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/sinh-hoc-12-kn/ly-thuyet-bai-8-hoc-thuyet-di-truyen-cua-mendel.jsp",
+        "https://loigiaihay.com/giai-sinh-12-bai-8-trang-40-41-42-ket-noi-tri-thuc-a157134.html"
+      ]
+    },
+    "sinh-hoc-12/10": {
+      "title": "Di truyền giới tính và di truyền liên kết với giới tính",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/sinh-hoc-12-kn/ly-thuyet-bai-10-di-truyen-gioi-tinh-va-di-truyen-lien-ket.jsp",
+        "https://tech12h.com/bai-hoc/trac-nghiem-sinh-hoc-12-ket-noi-bai-10-di-truyen-gioi-tinh-va-di-truyen-lien-het-boi-gioi"
+      ]
+    },
+    "sinh-hoc-12/12": {
+      "title": "Đột biến nhiễm sắc thể",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/sinh-hoc-12-kn/ly-thuyet-bai-12-dot-bien-nhiem-sac-the.jsp",
+        "https://loigiaihay.com/giai-sinh-12-bai-12-trang-60-61-62-ket-noi-tri-thuc-a157463.html"
+      ]
+    },
+    "sinh-hoc-12/18": {
+      "title": "Di truyền quần thể",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/sinh-hoc-12-kn/ly-thuyet-bai-18-di-truyen-quan-the.jsp",
+        "https://tech12h.com/bai-hoc/dap-sinh-hoc-12-ket-noi-bai-18-di-truyen-quan"
+      ]
+    },
+    "sinh-hoc-12/20": {
+      "title": "Quan niệm của Darwin về chọn lọc tự nhiên và hình thành loài",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/sinh-hoc-12-kn/trac-nghiem-bai-20-quan-niem-cua-darwin-ve-chon-loc-tu-nhien.jsp",
+        "https://tech12h.com/bai-hoc/dap-sinh-hoc-12-ket-noi-bai-20-quan-niem-cua-darwin-ve-chon-loc-tu-nhien-va-hinh-thanh-loai"
+      ]
+    },
+    "sinh-hoc-12/21": {
+      "title": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/sinh-hoc-12-kn/ly-thuyet-bai-21-hoc-thuyet-tien-hoa-tong-hop-hien-dai.jsp",
+        "https://loigiaihay.com/giai-sinh-12-bai-21-trang-106-107-108-ket-noi-tri-thuc-a158218.html"
+      ]
+    },
+    "sinh-hoc-12/24": {
+      "title": "Sinh thái học quần thể",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/sinh-hoc-12-kn/ly-thuyet-bai-24-sinh-thai-hoc-quan-the.jsp",
+        "https://tech12h.com/bai-hoc/trac-nghiem-sinh-hoc-12-ket-noi-bai-24-sinh-thai-hoc-quan"
+      ]
+    },
+    "sinh-hoc-12/26": {
+      "title": "Quần xã sinh vật",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://tech12h.com/bai-hoc/dap-sinh-hoc-12-ket-noi-bai-26-quan-xa-sinh-vat",
+        "https://vndoc.com/sinh-hoc-12-ket-noi-tri-thuc-bai-26-326201"
+      ]
+    },
+    "sinh-hoc-12/28": {
+      "title": "Hệ sinh thái",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/sinh-hoc-12-kn/ly-thuyet-bai-28-he-sinh-thai.jsp",
+        "https://vndoc.com/sinh-hoc-12-ket-noi-tri-thuc-bai-28-326207"
+      ]
+    },
+    "sinh-hoc-12/31": {
+      "title": "Sinh quyển, khu sinh học và chu trình sinh – địa – hoá",
+      "volume": null,
+      "checked": true,
+      "sources": [
+        "https://vietjack.com/sinh-hoc-12-kn/trac-nghiem-bai-31-sinh-quyen-khu-sinh-hoc-va-chu-trinh-sinh.jsp",
+        "https://tech12h.com/bai-hoc/trac-nghiem-sinh-hoc-12-ket-noi-bai-31-sinh-quyen-khu-sinh-hoc-va-chu-trinh-sinh-dia-hoa"
+      ]
+    }
+  }
+}

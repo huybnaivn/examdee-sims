@@ -4,7 +4,15 @@
   "status": "needs-rework",
   "title": "Các pha của Mặt Trăng",
   "subject": "physics",
-  "grades": [6],
+  "grades": [
+    6
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-6/53",
+      "fit": "main"
+    }
+  ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
     "subject": "Khoa học tự nhiên",
@@ -17,7 +25,7 @@
       "Mở rộng: bóng của Trái Đất gây ra nguyệt thực, không gây ra các pha của Mặt Trăng."
     ],
     "verified": false,
-    "note": "Chủ đề, nội dung và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Tên các pha (không trăng, lưỡi liềm, bán nguyệt, trăng khuyết, trăng tròn, đầu tháng và cuối tháng) cũng ghi theo trí nhớ về sách Khoa học tự nhiên 6; các bộ sách có thể gọi pha đầu tiên là trăng non, trăng mới, trăng mồng 1 hoặc không trăng. Nguyệt thực là phần mở rộng, có thể không nằm trong yêu cầu của lớp 6."
+    "note": "Chủ đề, nội dung và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Tên các pha (không trăng, lưỡi liềm, bán nguyệt, trăng khuyết, trăng tròn, đầu tháng và cuối tháng) cũng ghi theo trí nhớ về sách Khoa học tự nhiên 6; các bộ sách có thể gọi pha đầu tiên là trăng non, trăng mới, trăng mồng 1 hoặc không trăng. Nguyệt thực là phần mở rộng, có thể không nằm trong yêu cầu của lớp 6."
   },
   "description": "Học sinh vừa ở ngoài vũ trụ vừa ở trong sân nhà mình. Bên trái là hình nhìn từ phía trên cực Bắc: Mặt Trời, Trái Đất có ngôi nhà nhỏ, và Mặt Trăng mà học sinh kéo đi quanh quỹ đạo. Bên phải là bầu trời trên sân nhà (Bắc bán cầu, nhìn về hướng nam): trăng đổi hình ngay theo tay kéo, đứng ở phía tây lúc chập tối, trên cao lúc nửa đêm hay phía đông lúc gần sáng. Trước khi đưa Mặt Trăng tới chỗ có dấu ?, học sinh đoán hình trăng sẽ thấy. Tấm thẻ cho thấy Mặt Trăng luôn được chiếu sáng một nửa, chỉ phần sáng quay về phía ta thay đổi: k = (1 − cos θ)/2, với θ = 0 lúc không trăng. Tờ lịch trăng ghi lại tám hình đã gặp. Bốn nhiệm vụ: trăng tròn cho đêm Trung thu, đêm tối cho thuyền câu mực, tìm đêm chụp một tấm ảnh, và tìm một đêm bóng Trái Đất che được Mặt Trăng. Hai hiểu lầm được đem ra thử: bật bóng Trái Đất để thấy trăng bán nguyệt nằm ngoài bóng, và tắt thử Mặt Trời để thấy trăng không tự phát sáng. Kích thước và khoảng cách không theo tỉ lệ; đường chân trời, bóng Trái Đất dọc quỹ đạo và thời gian nguyệt thực được phóng to để dễ nhìn; giờ mọc, lặn là gần đúng (coi Mặt Trời mọc 6 giờ, lặn 18 giờ); trăng vẽ thẳng đứng, trong khi trăng thật nhìn từ Việt Nam thường nằm nghiêng. Vị trí mười hai kỳ trăng tròn so với bóng là của một năm minh họa, không phải lịch thật.",
   "learningGoals": [

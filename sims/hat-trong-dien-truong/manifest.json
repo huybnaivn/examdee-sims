@@ -7,6 +7,12 @@
   "grades": [
     11
   ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-11/18",
+      "fit": "main"
+    }
+  ],
   "description": "Bắn một electron hoặc proton vào giữa hai bản kim loại phẳng song song (bản trên tích điện dương), với vận tốc ban đầu vuông góc với đường sức. Thay đổi hiệu điện thế, khoảng cách hai bản và tốc độ để xem quỹ đạo parabol, độ lệch và góc lệch khi ra khỏi bản, hoặc hạt chạm vào bản. Chế độ thứ hai thả hạt không vận tốc đầu để nó tăng tốc từ bản này sang bản kia. Hai bản dài L = 10 cm, đặt trong chân không, bỏ qua trọng lực.",
   "learningGoals": [
     "Tính cường độ điện trường đều giữa hai bản phẳng: E = U/d.",

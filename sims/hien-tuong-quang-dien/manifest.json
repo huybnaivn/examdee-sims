@@ -7,6 +7,12 @@
   "grades": [
     12
   ],
+  "lessons": [
+    {
+      "ref": "kntt/chuyen-de-vat-li-12/9",
+      "fit": "main"
+    }
+  ],
   "description": "Chiếu ánh sáng có bước sóng và cường độ thay đổi được vào catôt kim loại (Na, K, Cs, Zn, Cu) của một tế bào quang điện và đặt hiệu điện thế U_AK giữa anôt và catôt. Quan sát electron có bật ra hay không, động năng ban đầu cực đại, đường đặc trưng vôn–ampe với dòng bão hoà và hiệu điện thế hãm, và tìm giới hạn quang điện λ₀ của kim loại.",
   "learningGoals": [
     "Phát biểu định luật về giới hạn quang điện: electron chỉ bật ra khi hf > A, tức λ < λ₀ = hc/A, dù cường độ sáng mạnh đến đâu.",

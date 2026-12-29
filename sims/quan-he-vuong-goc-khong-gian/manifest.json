@@ -7,6 +7,20 @@
   "grades": [
     11
   ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-11/23",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-11/24",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-11/25",
+      "fit": "main"
+    }
+  ],
   "description": "Xoay hình lập phương ABCD.A'B'C'D' hoặc hình chóp tứ giác đều S.ABCD, chọn một đường thẳng (hoặc mặt phẳng) và một mặt phẳng để xem chúng song song, vuông góc hay tạo với nhau một góc. Hình vẽ dựng hình chiếu của đường thẳng trên mặt phẳng, hoặc hai đường thẳng cùng vuông góc với giao tuyến, và cho biết số đo góc. Có danh sách ví dụ quen thuộc trong sách giáo khoa và chế độ đố tìm cặp vuông góc.",
   "learningGoals": [
     "Xác định góc giữa đường thẳng và mặt phẳng là góc giữa đường thẳng đó và hình chiếu vuông góc của nó trên mặt phẳng.",

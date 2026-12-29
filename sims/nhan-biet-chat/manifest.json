@@ -5,9 +5,23 @@
   "title": "Nhận biết dung dịch bằng thuốc thử",
   "subject": "chemistry",
   "grades": [
-    8,
-    9
+    8
   ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-8/8",
+      "fit": "related"
+    },
+    {
+      "ref": "kntt/khtn-8/9",
+      "fit": "related"
+    },
+    {
+      "ref": "kntt/khtn-8/11",
+      "fit": "related"
+    }
+  ],
+  "lessonsNote": "Không có bài KNTT riêng về nhận biết dung dịch; chỉ gắn mức liên quan.",
   "description": "Các lọ dung dịch mất nhãn chứa HCl, NaOH, NaCl, Na₂SO₄, Na₂CO₃ hoặc AgNO₃. Học sinh trích mẫu thử, nhỏ thuốc thử (quỳ tím, phenolphthalein, BaCl₂, AgNO₃, HCl) vào từng lọ, quan sát đổi màu, kết tủa (kèm màu) hoặc sủi bọt khí, rồi dán nhãn cho từng lọ. Mô phỏng đếm số lần thử và so với số lần ít nhất luôn đủ để nhận biết.\n\nBảng hiện tượng (hàng: dung dịch; cột: quỳ tím | phenolphthalein | BaCl₂ | AgNO₃ | HCl):\nHCl: đỏ | không màu | – | kết tủa trắng AgCl | –\nNaOH: xanh | hồng | – | kết tủa nâu đen Ag₂O | – (phản ứng trung hòa, không quan sát được)\nNaCl: tím | không màu | – | kết tủa trắng AgCl | –\nNa₂SO₄: tím | không màu | kết tủa trắng BaSO₄ | – (Ag₂SO₄ ít tan) | –\nNa₂CO₃: xanh | hồng | kết tủa trắng BaCO₃ | kết tủa vàng nhạt Ag₂CO₃ | sủi bọt khí CO₂\nAgNO₃: tím | không màu | kết tủa trắng AgCl | – | kết tủa trắng AgCl",
   "learningGoals": [
     "Dùng chất chỉ thị (quỳ tím, phenolphthalein) để phân biệt dung dịch acid, base và muối trung tính.",

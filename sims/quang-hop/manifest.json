@@ -8,6 +8,24 @@
     7,
     11
   ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-7/22",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khtn-7/23",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/sinh-hoc-11/4",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khtn-7/24",
+      "fit": "related"
+    }
+  ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
     "subject": "Khoa học tự nhiên",
@@ -21,7 +39,7 @@
       "Liên hệ Sinh học 11: vận dụng hiểu biết về quang hợp để giải thích một số biện pháp nâng cao năng suất cây trồng."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Khái niệm nhân tố giới hạn, phổ ánh sáng và nhiệt độ tối ưu thiên về Sinh học 11; ở lớp 7 nên dùng để so sánh nhiều bọt hay ít bọt."
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Khái niệm nhân tố giới hạn, phổ ánh sáng và nhiệt độ tối ưu thiên về Sinh học 11; ở lớp 7 nên dùng để so sánh nhiều bọt hay ít bọt."
   },
   "description": "Thí nghiệm rong đuôi chó làm bằng tay, trong một góc phòng tối chỉ có một chiếc đèn. Kéo đèn dọc thước (20 đến 60 cm), thả NaHCO₃, nước ấm, đá lạnh hoặc nước đun sôi để nguội vào cốc, thay bóng LED trắng, đỏ, xanh tím, xanh lục; bọt khí giàu O₂ thoát ra từ đầu cành bị cắt. Đoán số bọt khí sẽ nhiều hơn, vẫn thế hay ít hơn, rồi bấm đồng hồ: ống nghiệm úp lên cành, đếm bọt trong 1 phút (chạy nhanh gấp 5, 10 hoặc 20 lần), con số được ghi thành một điểm trong sổ. Câu đố mở đầu: đưa đèn lại gần thêm mà số bọt vẫn là 16, vậy thứ gì đang kìm cây lại? Mô hình theo quy luật nhân tố giới hạn: mỗi yếu tố đặt một mức trần và tốc độ bằng mức trần thấp nhất. Trần do ánh sáng = 0,6 × cường độ (%) × hiệu quả của màu (đỏ 1,00; xanh tím 0,90; trắng 0,80; xanh lục 0,25); trần do CO₂ = 80 × nồng độ NaHCO₃ (%); trần do nhiệt độ = 70 × g(T), g = 1 ở 30 °C, giảm chậm khi lạnh hơn và giảm nhanh khi nóng hơn. Cường độ ánh sáng tỉ lệ nghịch với bình phương khoảng cách (đèn nhỏ, phòng tối), lấy 100 % ở 20 cm. Bốn bóng LED có cùng cường độ: không dùng tấm lọc màu, vì tấm lọc chỉ bớt ánh sáng đi. Số bọt là số nguyên nên bằng tốc độ làm tròn, không thêm sai số ngẫu nhiên nào khác. Tới 40 °C cây còn hồi lại khi nước nguội; từ 45 °C cành rong hỏng hẳn và phải thay cành mới. Các hằng số chỉ có tính minh hoạ; bỏ qua phần O₂ cây tự dùng để hô hấp; hình vẽ không theo tỉ lệ.",
   "learningGoals": [

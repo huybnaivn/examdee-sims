@@ -5,9 +5,15 @@
   "title": "Các định luật Kê-ple",
   "subject": "physics",
   "grades": [
-    10,
     11
   ],
+  "lessons": [
+    {
+      "ref": "kntt/chuyen-de-vat-li-11/1",
+      "fit": "related"
+    }
+  ],
+  "lessonsNote": "Định luật Kê-ple không có bài trong sách Vật lí KNTT đã tra; chỉ mở kèm chuyên đề Trường hấp dẫn.",
   "description": "Một hành tinh chuyển động quanh Mặt Trời trên quỹ đạo elip có bán trục lớn a và tâm sai e tùy chọn (hoặc chọn một hành tinh thật). Tô hai diện tích mà đoạn nối Mặt Trời – hành tinh quét được trong cùng một khoảng thời gian Δt, một quanh điểm cận nhật và một quanh điểm viễn nhật, để thấy chúng bằng nhau; so sánh tốc độ ở cận nhật và viễn nhật; thêm nhiều quỹ đạo vào biểu đồ T² theo a³ để thấy T²/a³ như nhau. Đơn vị: khoảng cách tính bằng đơn vị thiên văn AU (1 AU ≈ 1,496·10¹¹ m), thời gian tính bằng năm; 1 AU/năm ≈ 4,74 km/s. Kích thước Mặt Trời và hành tinh không theo tỉ lệ.",
   "learningGoals": [
     "Định luật I: mọi hành tinh chuyển động trên quỹ đạo elip mà Mặt Trời nằm ở một tiêu điểm, cách tâm elip một khoảng c = a·e; e = 0 cho quỹ đạo tròn.",

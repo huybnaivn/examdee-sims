@@ -7,6 +7,17 @@
   "grades": [
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-10/9",
+      "fit": "related"
+    },
+    {
+      "ref": "kntt/vat-li-10/10",
+      "fit": "related"
+    }
+  ],
+  "lessonsNote": "Sách KNTT không có bài riêng về ném thẳng đứng (bài Chuyển động ném dạy ném ngang, ném xiên).",
   "description": "Ném một vật thẳng đứng lên trên (hoặc xuống dưới) từ một độ cao với vận tốc ban đầu tùy chọn. Quan sát ảnh hoạt nghiệm của vật, vectơ vận tốc giảm dần về 0 ở điểm cao nhất rồi đổi chiều, cùng đồ thị vận tốc – thời gian và độ cao – thời gian. Có thể bật lực cản không khí để so sánh, và thử chọn vận tốc ném để điểm cao nhất trùng với độ cao mục tiêu.",
   "learningGoals": [
     "Vận dụng v = v₀ − g·t và y = y₀ + v₀·t − ½·g·t² (chiều dương hướng lên) cho chuyển động ném thẳng đứng.",

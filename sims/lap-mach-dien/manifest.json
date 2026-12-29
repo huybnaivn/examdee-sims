@@ -5,8 +5,21 @@
   "title": "Lắp mạch điện đơn giản",
   "subject": "physics",
   "grades": [
-    7,
-    9
+    8
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-8/22",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khtn-8/25",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khoa-hoc-5/9",
+      "fit": "related"
+    }
   ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
@@ -21,7 +34,7 @@
       "Liên hệ Khoa học tự nhiên 9: lắp được mạch điện và đo được giá trị cường độ dòng điện trong một đoạn mạch điện mắc nối tiếp, một đoạn mạch điện mắc song song."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Phần mạch nối tiếp, song song và công suất P = U·I thuộc lớp 9, ở lớp 8 nên dùng để quan sát định tính (tháo một bóng, bóng kia tắt hay sáng). Khối lớp 7–9 giữ theo bản cũ của sim."
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Phần mạch nối tiếp, song song và công suất P = U·I thuộc lớp 9, ở lớp 8 nên dùng để quan sát định tính (tháo một bóng, bóng kia tắt hay sáng). Khối lớp 7–9 giữ theo bản cũ của sim."
   },
   "description": "Ngôi nhà mô hình ba tầng lúc chập tối, cắt dọc để thấy bên trong: phòng bạn An, phòng ngủ có mèo, bếp, phòng khách của bà. Kéo pin, bóng đèn, công tắc, ampe kế, vôn kế từ khay đặt vào giữa hai trong số 20 chốt nối, rồi kéo từ chốt này sang chốt kia (hoặc chạm lần lượt hai chốt) để nối dây. Mạch kín thì đèn sáng thật và phòng có đèn sáng lên; đèn sáng mạnh hay yếu theo công suất P = U·I, chấm vàng chạy theo chiều dòng điện quy ước (từ cực + về cực −, đổi được sang chiều electron) nhanh chậm theo cường độ dòng điện. Bất ngờ chính: đoán rồi chạm vào một bóng để tháo ra, mắc nối tiếp thì cả nhà tối, mắc song song thì đèn kia vẫn sáng như cũ. Sơ đồ mạch điện với kí hiệu chuẩn tự vẽ bên cạnh, hoặc phủ lên nhà (màn hình nhỏ). Chỗ mạch hở nhấp nháy; đoản mạch thì dây đỏ rực, pin bốc khói và có lời giải thích; ampe kế mắc song song hoặc vôn kế mắc nối tiếp cũng cho thấy hậu quả và lí do. Bốn nhiệm vụ: thắp một đèn có công tắc, mắc hai đèn để tháo một bóng mà bóng kia vẫn sáng, đo I và U của đèn, đọc sơ đồ rồi lắp đúng. Giả thiết: dây dẫn, công tắc và pin không có điện trở đáng kể; ampe kế và vôn kế lí tưởng, chỉ số luôn dương; điện trở mỗi đèn không đổi. Chấm chuyển động và hình vẽ không theo tỉ lệ. Chỉ thí nghiệm với pin, không bao giờ với ổ cắm điện.",
   "learningGoals": [

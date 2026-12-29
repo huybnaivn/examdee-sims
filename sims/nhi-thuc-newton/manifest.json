@@ -5,8 +5,13 @@
   "title": "Nhị thức Niu-tơn và tam giác Pa-xcan",
   "subject": "math",
   "grades": [
-    10,
-    11
+    10
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-10/25",
+      "fit": "main"
+    }
   ],
   "description": "Khai triển (a + b)ⁿ với n từ 0 đến 12: mỗi số hạng hiện kèm hệ số Cₙᵏ, hàng tương ứng của tam giác Pa-xcan được tô sáng, và với n = 2, 3 có mô hình hình vuông, hình lập phương cạnh a + b được chia thành các mảnh a², ab, b² hay a³, a²b, ab², b³. Học sinh tìm hệ số của số hạng được yêu cầu bằng cách bấm vào số hạng đó; có thể thay số cho a, b để kiểm tra khai triển.",
   "learningGoals": [

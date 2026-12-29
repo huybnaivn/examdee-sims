@@ -5,8 +5,21 @@
   "title": "Biến động số lượng: vật ăn thịt và con mồi",
   "subject": "biology",
   "grades": [
-    8,
     12
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/sinh-hoc-12/26",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khtn-8/43",
+      "fit": "related"
+    },
+    {
+      "ref": "kntt/sinh-hoc-12/24",
+      "fit": "related"
+    }
   ],
   "description": "Quần thể thỏ (con mồi) và cáo (vật ăn thịt) biến động theo mô hình dR/dt = a·R·(1 − R/K) − b·R·F, dF/dt = e·b·R·F − d·F với e = 0,1 (ăn 10 con thỏ đủ nuôi thêm một con cáo). Đồ thị theo thời gian cho thấy số cáo lên xuống chậm hơn số thỏ; đồ thị pha cho thấy quỹ đạo quay quanh điểm cân bằng. Có thể bỏ giới hạn sức chứa để về mô hình cổ điển (dao động không tắt), và tạo sự kiện bất ngờ: săn bắt cáo, mùa đông khắc nghiệt. Quần thể còn dưới 1 con được coi là tuyệt chủng.",
   "learningGoals": [

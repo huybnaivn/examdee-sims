@@ -7,6 +7,20 @@
   "grades": [
     8
   ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-8/15",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-8/33",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-8/34",
+      "fit": "main"
+    }
+  ],
   "description": "Đi cùng Thalès sang Ai Cập cổ đại và đo những thứ không chạm tới được. Sáu việc, việc nào cũng đoán trước rồi tự tay kéo để thử: kéo thước dây đo hai cái bóng để tìm chiều cao kim tự tháp, cây chà là, cột đá (chọn số nào thì cây sào cao đúng số đó dựng lên để so với đỉnh); trượt thanh MN song song với BC trên cánh buồm ở ba chỗ để tìm tỉ số luôn bằng nhau; tính tỉ số để biết thanh buồm có song song thật không rồi kiểm tra bằng thanh mẫu; ngắm cho ba điểm thẳng hàng để đo bề rộng sông có cá sấu mà không phải qua sông; chia thanh gỗ thành những phần bằng nhau nhờ các bước chân đều nhau trên một đường chéo tùy ý; vá cánh buồm lớn gấp 2, gấp 3 lần để thấy chu vi gấp k lần còn diện tích gấp k² lần.",
   "learningGoals": [
     "Phát biểu và kiểm chứng định lí Thalès: MN // BC (M trên AB, N trên AC) thì AM/MB = AN/NC; hệ quả: AM/AB = AN/AC = MN/BC.",
@@ -31,7 +45,7 @@
       "Giải quyết được một số vấn đề thực tiễn gắn với định lí Thalès và tam giác đồng dạng, ví dụ đo khoảng cách giữa hai vị trí mà giữa chúng có vật cản hoặc chỉ đến được một trong hai vị trí, tính chiều cao của vật."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc, chưa gắn số bài của bộ sách nào. Tính chất đường phân giác có trong chương trình lớp 8 nhưng sim này chưa có. Tỉ số chu vi và tỉ số diện tích của hai tam giác đồng dạng (việc 6) giữ lại từ bản cũ; cần kiểm tra xem có nằm trong yêu cầu bắt buộc hay chỉ là phần mở rộng. Chuyện Thalès đo kim tự tháp bằng bóng là giai thoại; các số đo trong sim đều tự đặt."
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Tính chất đường phân giác có trong chương trình lớp 8 nhưng sim này chưa có. Tỉ số chu vi và tỉ số diện tích của hai tam giác đồng dạng (việc 6) giữ lại từ bản cũ; cần kiểm tra xem có nằm trong yêu cầu bắt buộc hay chỉ là phần mở rộng. Chuyện Thalès đo kim tự tháp bằng bóng là giai thoại; các số đo trong sim đều tự đặt."
   },
   "state": {
     "job": "Việc đang làm: \"pyramid\" đo chiều cao bằng bóng, \"sail\" thanh song song trên buồm, \"check\" xét song song, \"river\" đo bề rộng sông, \"split\" chia đều thanh gỗ, \"cloth\" buồm lớn gấp k lần",

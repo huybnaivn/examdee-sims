@@ -7,6 +7,12 @@
   "grades": [
     11
   ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-11/3",
+      "fit": "main"
+    }
+  ],
   "description": "Vẽ đồ thị y = a·sin(bx + c) + d (hoặc cos, tan) trên trục Ox chia theo bội của π. Thay đổi a, b, c, d để thấy biên độ, chu kì, độ dịch ngang, độ dịch dọc và tập giá trị thay đổi thế nào so với đồ thị hàm số gốc y = sin x, y = cos x hoặc y = tan x.",
   "learningGoals": [
     "Nhận ra |a| là biên độ và tập giá trị của y = a·sin(bx + c) + d là [d − |a|; d + |a|].",

@@ -5,7 +5,13 @@
   "title": "Giao thoa ánh sáng khe Y-âng",
   "subject": "physics",
   "grades": [
-    12
+    11
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-11/12",
+      "fit": "main"
+    }
   ],
   "description": "Thí nghiệm Y-âng với ánh sáng đơn sắc: chọn bước sóng (màu vân đổi theo), khoảng cách hai khe a và khoảng cách từ hai khe đến màn D. Hệ vân trên màn được vẽ cạnh đồ thị cường độ sáng theo tọa độ x. Kéo vạch đo trên màn để đọc tọa độ x, biết đó là vân sáng bậc mấy hay vân tối thứ mấy, và đếm số vân sáng, vân tối trong vùng quan sát rộng L. Hình vẽ thí nghiệm không theo tỉ lệ; đồ thị bỏ qua sự giảm cường độ do nhiễu xạ ở mỗi khe.",
   "learningGoals": [

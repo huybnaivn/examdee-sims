@@ -7,6 +7,16 @@
   "grades": [
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-10/10",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/vat-li-10/19",
+      "fit": "related"
+    }
+  ],
   "description": "Thả viên bi thép, quả bóng, lông chim hoặc tờ giấy từ một độ cao, trong không khí hoặc trong chân không, trên Trái Đất, Mặt Trăng hoặc nơi có g tự chọn. Có thể thả hai vật cạnh nhau. Quan sát các vết của vật sau những khoảng thời gian bằng nhau và đồ thị v–t, h–t. Mô hình: lực cản không khí tỉ lệ với v² (F = ½ρCAv², ρ = 1,2 kg/m³), bỏ qua lực đẩy Ác-si-mét; tờ giấy rơi nằm ngang.",
   "learningGoals": [
     "Trong chân không mọi vật rơi như nhau: t = √(2h/g), v = g·t, không phụ thuộc khối lượng.",

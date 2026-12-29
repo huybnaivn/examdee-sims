@@ -7,6 +7,12 @@
   "grades": [
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-10/29",
+      "fit": "main"
+    }
+  ],
   "description": "Hai đĩa tròn nhẵn trượt không ma sát trên bàn đệm khí rồi va chạm, nhìn từ trên xuống. Đặt khối lượng, vectơ vận tốc của từng đĩa (kéo đầu mũi tên hoặc dùng thanh trượt), hệ số hồi phục e và độ lệch tâm b để có va chạm xuyên tâm hoặc va chạm lệch. Quan sát đường đi của hai đĩa, các vectơ động lượng trước và sau va chạm cùng vectơ tổng của chúng, và so sánh động năng trước và sau.",
   "learningGoals": [
     "Động lượng là đại lượng vectơ: vectơ tổng động lượng của hệ hai đĩa được bảo toàn trong mọi va chạm, kể cả va chạm lệch.",

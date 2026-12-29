@@ -5,8 +5,17 @@
   "title": "Hệ số góc và vị trí hai đường thẳng",
   "subject": "math",
   "grades": [
-    8,
-    9
+    8
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-8/28",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-8/29",
+      "fit": "main"
+    }
   ],
   "description": "Hai đường thẳng d₁: y = a₁x + b₁ và d₂: y = a₂x + b₂ trên mặt phẳng tọa độ, chỉnh bằng thanh trượt. Tam giác hệ số góc cho thấy a là độ tăng của y khi x tăng 1 đơn vị, cung tròn cho góc α tạo bởi đường thẳng và trục Ox (tan α = a). Mô phỏng nhận biết hai đường thẳng cắt nhau, song song, trùng nhau, vuông góc và tìm giao điểm; có nhiệm vụ tìm đường thẳng song song hoặc vuông góc với d₁, có thể đi qua một điểm M cho trước.",
   "learningGoals": [

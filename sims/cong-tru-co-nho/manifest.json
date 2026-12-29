@@ -9,6 +9,24 @@
     3,
     4
   ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-2/19",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-3/54",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-3/55",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-4/22",
+      "fit": "main"
+    }
+  ],
   "description": "Đặt tính rồi tính hai số tự nhiên đến bốn chữ số. Phép tính viết theo cột dọc, bên cạnh là các khối đơn vị, chục, trăm, nghìn. Bấm từng bước để tính từng cột từ phải sang trái: khi cộng, đủ 10 khối thì gộp thành 1 khối của hàng bên trái (nhớ 1); khi trừ, không đủ để trừ thì đổi 1 khối của hàng bên trái thành 10 khối. Mỗi bước có lời đọc như trong sách giáo khoa (8 cộng 7 bằng 15, viết 5, nhớ 1). Ở chế độ luyện tập, học sinh tự bấm chữ số của từng cột. Phép trừ có số bị trừ bé hơn số trừ không được thực hiện ở mức này.",
   "learningGoals": [
     "Đặt tính thẳng cột và tính từ phải sang trái, từ hàng đơn vị.",

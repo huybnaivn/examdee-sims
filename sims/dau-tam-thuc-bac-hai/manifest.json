@@ -7,6 +7,12 @@
   "grades": [
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-10/17",
+      "fit": "main"
+    }
+  ],
   "description": "Đổi các hệ số của tam thức f(x) = ax² + bx + c: parabol được tô xanh ở phần f(x) > 0 và đỏ ở phần f(x) < 0, bảng xét dấu được lập ngay bên dưới theo quy tắc “trong trái, ngoài cùng”, và tập nghiệm của bất phương trình f(x) > 0, ≥ 0, < 0 hoặc ≤ 0 được viết thành khoảng, đoạn và tô trên trục số (đầu mút lấy hay không lấy). Chế độ luyện tập ẩn tập nghiệm để học sinh tự chọn.",
   "learningGoals": [
     "Xét dấu tam thức bậc hai theo dấu của a và của Δ: Δ < 0 thì f(x) luôn cùng dấu với a; Δ = 0 thì f(x) cùng dấu với a với mọi x ≠ −b/(2a); Δ > 0 thì “trong trái, ngoài cùng”.",

@@ -5,8 +5,21 @@
   "title": "Đòn bẩy và mômen lực",
   "subject": "physics",
   "grades": [
-    8,
-    10
+    8
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-8/18",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khtn-8/19",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/vat-li-10/21",
+      "fit": "related"
+    }
   ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
@@ -21,7 +34,7 @@
       "Liên hệ Vật lí 10: phát biểu và vận dụng được quy tắc mômen cho một số trường hợp đơn giản trong thực tế."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Có tài liệu viết là \"moment lực\", cần đối chiếu cách viết trong sách đang dùng. Phép tính M = F·d và điều kiện cân bằng tổng mômen thiên về Vật lí 10; ở lớp 8 nên dùng để so sánh định tính."
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Có tài liệu viết là \"moment lực\", cần đối chiếu cách viết trong sách đang dùng. Phép tính M = F·d và điều kiện cân bằng tổng mômen thiên về Vật lí 10; ở lớp 8 nên dùng để so sánh định tính."
   },
   "description": "Chiếc bập bênh ở sân chơi. Kéo mèo, xô cát, bạn An, bố, voi con hay hộp quà bí ẩn từ thảm dã ngoại lên thanh, trượt dọc thanh để đổi chỗ (mỗi bên 4 chỗ, cách trục 0,5 đến 2 m, hai bạn có thể ngồi chồng lên nhau). Thanh đang được chống nằm ngang: đoán bên nào xuống rồi bỏ chống ra xem thanh nghiêng thật. Mỗi chỗ ngồi có mũi tên lực, khoảng cách tới trục và mômen lực M = F·d; hai thanh màu phía trên so sánh tổng mômen lực hai bên. Bạn nhỏ 30 kg ngồi xa trục giữ thăng bằng được với voi con 120 kg ngồi sát trục. Lấy F = P = 10·m. Thanh đều, trục ở chính giữa nên trọng lượng của thanh không gây mômen lực; d đo dọc thanh, số liệu tính khi thanh nằm ngang (khi thanh nghiêng, cánh tay đòn hai bên giảm cùng một tỉ lệ nên kết quả so sánh không đổi). Khi hai bên bằng nhau, thanh tự trở về nằm ngang: đây là quy ước hiển thị. Hình vẽ và độ dài mũi tên không theo tỉ lệ.",
   "learningGoals": [

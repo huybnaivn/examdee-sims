@@ -5,8 +5,17 @@
   "title": "Điện trở của dây dẫn",
   "subject": "physics",
   "grades": [
-    9,
-    11
+    9
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-9/11",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/vat-li-11/23",
+      "fit": "related"
+    }
   ],
   "description": "Một dây dẫn quấn trên bảng, mắc với nguồn điện và ampe kế. Thay đổi chiều dài, tiết diện và chất làm dây (đồng, nhôm, sắt, nicrom, constantan) để thấy điện trở R = ρ·l/S và cường độ dòng điện I = U/R thay đổi; có thể tính đến nhiệt độ của dây theo R = R₀(1 + αΔt).",
   "learningGoals": [

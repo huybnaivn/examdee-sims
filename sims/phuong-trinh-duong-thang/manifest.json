@@ -7,6 +7,16 @@
   "grades": [
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-10/19",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-10/20",
+      "fit": "main"
+    }
+  ],
   "description": "Xác định đường thẳng d₁ trong mặt phẳng tọa độ bởi hai điểm, bởi một điểm và vectơ chỉ phương, hoặc bởi một điểm và vectơ pháp tuyến; kéo các điểm trên hình. Sim viết phương trình tham số, phương trình tổng quát ax + by + c = 0 và dạng y = kx + m khi d₁ có hệ số góc. Thêm đường thẳng d₂ để xét vị trí tương đối (cắt nhau, song song, trùng nhau, vuông góc), tìm giao điểm bằng định thức (quy tắc Cramer), tính góc giữa hai đường thẳng; thêm điểm M để tính khoảng cách từ M đến d₁.",
   "learningGoals": [
     "Lập phương trình tham số của đường thẳng đi qua một điểm và có vectơ chỉ phương u.",

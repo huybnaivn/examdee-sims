@@ -6,8 +6,21 @@
   "subject": "physics",
   "grades": [
     6,
-    10,
     12
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-6/10",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/vat-li-12/1",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khoa-hoc-4/2",
+      "fit": "related"
+    }
   ],
   "description": "Đun một khối nước đá có nhiệt độ ban đầu dưới 0 °C bằng bếp có công suất không đổi cho đến khi toàn bộ thành hơi nước. Đường biểu diễn nhiệt độ theo thời gian đi qua năm giai đoạn: đá nóng lên, nóng chảy ở 0 °C, nước nóng lên, sôi ở 100 °C, hơi nước nóng lên. Mô hình hạt cho thấy trạng thái của mẫu, bảng cho biết nhiệt lượng thu vào và thời gian của từng giai đoạn.",
   "learningGoals": [

@@ -8,6 +8,16 @@
     8,
     11
   ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-8/33",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/sinh-hoc-11/10",
+      "fit": "main"
+    }
+  ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
     "subject": "Khoa học tự nhiên",
@@ -21,7 +31,7 @@
       "Liên hệ Sinh học 11: mô tả được huyết áp, vận tốc máu và tổng tiết diện mạch thay đổi thế nào từ động mạch qua mao mạch tới tĩnh mạch."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018 (KHTN 8 và Sinh học 11), chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Nhiệm vụ 4 và công thức lưu lượng tim thiên về lớp 11; ở lớp 8 nên dừng ở nhiệm vụ 1, 2 và phần so sánh nhanh, chậm của nhiệm vụ 3."
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018 (KHTN 8 và Sinh học 11), chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Nhiệm vụ 4 và công thức lưu lượng tim thiên về lớp 11; ở lớp 8 nên dừng ở nhiệm vụ 1, 2 và phần so sánh nhanh, chậm của nhiệm vụ 3."
   },
   "description": "Cơ thể là một thị trấn, mạch máu là kênh, học sinh là người giao hàng đi trên bè hồng cầu. Nhiệm vụ 1: đoán bè qua tim mấy lần trong một vòng, rồi kéo bè qua từng chặng để lấy O₂ ở phổi, giao cho cơ quan đang gọi và mang CO₂ về; thả sai chỗ thì bè quay lại kèm lí do (van một chiều, vách ngăn, bỏ sót chặng). Nhiệm vụ 2: tự bóp tâm nhĩ rồi tâm thất, đủ 5 nhịp đầy liên tiếp; so hai ống đo của hai nửa tim; cho tim bơm 1 phút để biết máu ở đâu ra. Nhiệm vụ 3: giữ nhịp tim cho Minh chạy đuổi xe buýt, bố vừa hiến máu, ông có động mạch bị hẹp. Nhiệm vụ 4 (lớp 11): kéo bè đo từ động mạch chủ tới tĩnh mạch chủ, đọc huyết áp, tốc độ và tổng tiết diện. Tim nhìn từ phía trước nên nửa phải của cơ thể ở bên trái màn hình; màu chỉ cho biết máu giàu O₂ (đỏ tươi) hay nghèo O₂ (đỏ thẫm). Mô hình đơn giản, số liệu trung bình của người lớn, đã làm tròn: lúc nghỉ 75 nhịp/phút × 70 mL = 5,25 L/phút, khoảng 120/80 mmHg, 5 L máu; một chu kì 0,8 s gồm nhĩ co 0,1 s, thất co 0,3 s, dãn chung 0,4 s, giữ tỉ lệ này ở mọi nhịp tim (thật ra khi tim đập nhanh, pha dãn ngắn lại nhiều hơn). Vận động ở mức e: nhịp tim cần = 75 + (190 − 75)·e, thể tích tâm thu = 70·(1 + 0,4·e). Các cơ quan mắc song song: huyết áp trung bình = lưu lượng tim / tổng độ dẫn; khi tim bơm thiếu, mạch ở cơ co bớt để giữ huyết áp. Chỗ hẹp có sức cản tỉ lệ nghịch với luỹ thừa bậc bốn của bán kính. Tốc độ máu = lưu lượng tim / tổng tiết diện. Hình vẽ, tốc độ hạt và độ cao hai đồ thị dưới của nhiệm vụ 4 không theo tỉ lệ. Không phải lời khuyên y tế.",
   "learningGoals": [

@@ -5,8 +5,22 @@
   "title": "Năng lượng tái tạo: pin mặt trời và tua-bin gió",
   "subject": "physics",
   "grades": [
-    9,
-    10
+    6,
+    9
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-6/50",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khtn-9/17",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khoa-hoc-5/11",
+      "fit": "related"
+    }
   ],
   "description": "Hai nguồn năng lượng tái tạo đặt cạnh nhau: pin mặt trời (diện tích, hiệu suất, góc tia nắng, số giờ nắng) và tua-bin gió (chiều dài cánh, tốc độ gió, hệ số công suất). Xem công suất, điện năng mỗi ngày, so sánh với nhu cầu điện của một hộ gia đình và quan sát công suất gió tỉ lệ với lập phương tốc độ gió.",
   "learningGoals": [

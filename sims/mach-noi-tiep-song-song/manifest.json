@@ -5,8 +5,13 @@
   "title": "Mạch nối tiếp và song song",
   "subject": "physics",
   "grades": [
-    9,
-    11
+    9
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-9/12",
+      "fit": "main"
+    }
   ],
   "description": "Mắc hai hoặc ba điện trở (bóng đèn) nối tiếp hoặc song song vào nguồn điện. Thay đổi hiệu điện thế, từng điện trở và đóng, ngắt các khóa K để so sánh điện trở tương đương, cường độ dòng điện, hiệu điện thế và công suất của từng điện trở; đèn sáng hơn khi công suất lớn hơn.",
   "learningGoals": [

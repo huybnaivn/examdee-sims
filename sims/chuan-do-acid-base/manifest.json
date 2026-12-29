@@ -7,6 +7,12 @@
   "grades": [
     11
   ],
+  "lessons": [
+    {
+      "ref": "kntt/hoa-hoc-11/2",
+      "fit": "main"
+    }
+  ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
     "subject": "Hóa học",
@@ -19,7 +25,7 @@
       "Thực hiện được thí nghiệm chuẩn độ acid – base."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Theo trí nhớ, thí nghiệm trong chương trình là chuẩn độ NaOH bằng HCl; ở đây NaOH nằm trong burette và acid trong bình, cần đối chiếu. Phần CH₃COOH, methyl da cam và pH khác 7 tại điểm tương đương là mở rộng."
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Theo trí nhớ, thí nghiệm trong chương trình là chuẩn độ NaOH bằng HCl; ở đây NaOH nằm trong burette và acid trong bình, cần đối chiếu. Phần CH₃COOH, methyl da cam và pH khác 7 tại điểm tương đương là mở rộng."
   },
   "description": "Bàn thí nghiệm chuẩn độ. Học sinh kéo lọ chất chỉ thị tới miệng bình tam giác để nhỏ 3 giọt, xoay cần khóa burette (đóng, nhỏ giọt, thành dòng) hoặc chạm khóa để nhỏ đúng 1 giọt, kéo bình qua lại để lắc. Màu loang ở chỗ giọt NaOH chạm nước rồi tan, càng gần lúc đổi màu càng lâu tan, tới khi một giọt làm cả bình đổi màu; đường cong pH tự vẽ bên cạnh. Mục đích: tìm nồng độ một mẫu acid bí ẩn bằng cách dừng đúng giọt rồi tính C = C(NaOH) × V(NaOH) : V(acid), so với nồng độ thật. pH tính chính xác từ cân bằng điện tích ở 25 °C (Kw = 10⁻¹⁴, Kₐ của CH₃COOH = 1,75·10⁻⁵), hệ số hoạt độ bằng 1, thể tích cộng được, 1 giọt = 0,05 mL. Hình không theo tỉ lệ; tốc độ lan màu chỉ minh họa.",
   "learningGoals": [

@@ -7,6 +7,16 @@
   "grades": [
     11
   ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-11/17",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/vat-li-11/20",
+      "fit": "related"
+    }
+  ],
   "description": "Đặt tối đa ba điện tích điểm trên mặt phẳng (trong chân không), chỉnh dấu, độ lớn và kéo chúng đến vị trí tùy ý. Lưới mũi tên cho biết hướng của điện trường; kéo điểm M để đọc vectơ cường độ điện trường E (độ lớn, hướng, các vectơ thành phần) và điện thế V tại đó.",
   "learningGoals": [
     "Vận dụng công thức cường độ điện trường của một điện tích điểm: E = k·|q| / r² với k = 9·10⁹ N·m²/C².",
