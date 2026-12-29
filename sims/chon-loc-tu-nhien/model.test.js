@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import {
   JOBS, JOB_IDS, HERD, MEAL, NIGHTS, TREE, TREE_ROWS, PEEKS, ROOM, RISK, NOTICE, LITTER, ROUNDS, MAX_ROUNDS, COLONIES, RESISTANT, THROAT, COURSE, WELL, BED, GOAL_SIZE, MAX_SEASONS,
   WILD_SEASONS, DROP, ISLANDS, ISLAND, DRIFT_GENS, REGION_GENS, OWL_EDGE, MIN_ISLES, MAX_ISLES, REGIONS, VILLAGES,
-  vn, pct, roll, nextSeed, drawOne, spotted, season, drugDay, restDay, seedling, mean, islandGen, byChance, tilt, stepOf, begin, reseed, initialState, actions, nextJob, act, message, foot, readout, sanitize,
+  vn, pct, roll, nextSeed, drawOne, spotted, season, drugDay, restDay, seedling, mean, islandGen, byChance, tilt, stepOf, guessText, begin, reseed, initialState, actions, nextJob, act, message, foot, readout, sanitize,
 } from "./model.js";
 
 const rng = seed => ({ r: seed >>> 0 });
@@ -208,7 +208,7 @@ test("job 6.1: five islands without an owl; one-sided runs are played again", ()
 test("job 6.2: the owl's region leans dark; a wrong region is crossed out; three islands before an answer", () => {
   let lean = 0, other = 0, n = 0;
   for (let seed = 1; seed < 400; seed++) {
-    const s = at(6, 1, seed), owl = s._m.owl; assert.equal(act(s, `a${owl + 1}`), null); run(s, "x10", "x100", "x100"); assert.ok(s._m.isles.every(r => r.length === MIN_ISLES && r.every(([d]) => d.length === REGION_GENS + 1)));
+    const s = at(6, 1, seed), owl = s._m.owl; assert.equal(act(s, `a${owl + 1}`), null); run(s, "x10", "x100", "x100"); assert.ok(s._m.isles[owl].slice(1).every(([d]) => d.at(-1) >= 65), "with an owl even a herd of 100 leans clearly"); assert.ok(s._m.isles.every(r => r.length === MIN_ISLES && r.every(([d]) => d.length === REGION_GENS + 1)));
     const t = s._m.isles.map(r => tilt(r.slice(1))); lean += t[owl][0]; other += t[(owl + 1) % 3][0]; n += 2;
     const bad = (owl + 1) % 3; run(s, `a${bad + 1}`); assert.ok(!s.judged && message(s).text.startsWith(`Vùng ${REGIONS[bad]}`)); assert.equal(act(s, `a${bad + 1}`), null);
     const e = run(s, `a${owl + 1}`); assert.ok(s.judged); assert.deepEqual(names(e), ["job-done"]);
@@ -228,7 +228,7 @@ test("job 6.2: a right answer that the islands do not support is called luck, a 
 
 // ---------- what is said ----------
 /** Every text the learner can see now, with the place it stands in. */
-const words = s => [message(s).text, ...foot(s), readout(s), ...actions(s).flatMap(a => [a.label, a.short ?? ""])];
+const words = s => [message(s).text, ...foot(s), readout(s), guessText(s), ...actions(s).flatMap(a => [a.label, a.short ?? ""])];
 const JUNK = /undefined|NaN|null|Infinity|\[object|\$\{|  |\.\.|^\s|\s$/;
 /** Compare the numbers and claims in the sentence with a fresh count of the model. */
 function honest(s) {
@@ -249,11 +249,12 @@ function honest(s) {
   if (key === "5.0" && m.means.length > 1 && !s.judged && !m.dead && m.means.at(-1) < GOAL_SIZE) { assert.notEqual(vn(m.means.at(-1)), vn(GOAL_SIZE)); has(`${vn(m.means.at(-1))}/10`); }
   if (key === "5.1" && s.judged) { assert.ok(m.means[0] - m.means.at(-1) >= DROP && m.gap > 0); has(`từ ${vn(m.means[0])} còn ${vn(m.means.at(-1))}`); }
   if (key === "6.0" && s.judged) { const e = m.isles.map(q => q.at(-1)), u = e.filter(d => d > 5).length, w = e.filter(d => d < 5).length; assert.ok(u && w); has(`${u} đảo nhiều con sẫm hơn, ${w} đảo nhiều con sáng hơn`); if (u + w < 5) has(`${5 - u - w} đảo vẫn 5 và 5`); }
-  if (key === "6.1" && m.said >= 0) { const r = m.isles[m.said], u = r.filter(([d, n]) => d.at(-1) > n / 2).length; has(s.judged ? `${u}/${r.length} đảo` : `${u} đảo ngả về sẫm`); assert.equal(text.startsWith("Đúng rồi"), s.judged && u * 2 > r.length); if (!s.judged && u * 2 > r.length) has("chỉ là may rủi"); }
+  if (key === "6.1" && m.said >= 0) { const r = m.isles[m.said], u = r.filter(([d, n]) => d.at(-1) > n / 2).length; has(s.judged ? `${u}/${r.length} đảo` : `${u} đảo ngả về sẫm`); assert.equal(text.startsWith("Đúng rồi"), s.judged && u * 2 > r.length); if (!s.judged && u * 2 > r.length) has("chỉ là may rủi"); if (!s.judged && m.wrong.length === 2) has("Chỉ còn vùng"); }
 }
 test("before the guess nothing on screen or in the panel gives the answer away", () => {
   for (const [j, k] of STEPS) {
     const s = at(j, k, 12); if (!stepOf(s).guess) continue;
+    assert.equal(guessText(s), "chưa đoán"); { const t = at(j, k, 12); run(t, "g3"); assert.equal(guessText(t), stepOf(t).guess[2]); }
     assert.equal(message(s).text, stepOf(s).ask); assert.deepEqual(actions(s).map(a => a.group), ["guess", "guess", "guess"]);
     assert.ok(foot(s).every(q => /^(Hình vẽ và số liệu|Mô hình) minh hoạ/.test(q)), "the footnote waits for the guess");
     for (const a of ["owl", "grow", "coal", "sand", "nS", "s1", "day", "pill", "v1", "rabbit", "run", "next"]) assert.equal(act(s, a), null);

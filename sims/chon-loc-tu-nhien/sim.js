@@ -1,7 +1,7 @@
 import { mount, clamp } from "../../kit/v1/kit.js";
 import {
   JOBS, JOB_IDS, PAPERS, COAT, VILLAGES, REGIONS, HERD, MEAL, TREE, TREE_ROWS, PEEKS, ROOM, SAND_GENS, LITTER, COLONIES, THROAT, COURSE, WELL, BED, GOAL_SIZE, ISLAND, DRIFT_GENS, MAX_ISLES,
-  initialState, sanitize, begin, reseed, actions, act, message, foot, readout, stepOf, tilt, vn,
+  initialState, sanitize, begin, reseed, actions, act, message, foot, readout, guessText, stepOf, tilt, vn,
 } from "./model.js";
 
 const FONT = 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif';
@@ -202,7 +202,7 @@ function paper(q, w, h, color, seed = 0) {
 let G = null;
 function geo(view, s) {
   const { w, h } = view, small = w < 620 || h < 500, pad = small ? 6 : 16, gap = small ? 4 : 10;
-  const head = small ? 34 : 60, fh = small ? 14 : 22, sh = small ? 84 : clamp(h * 0.2, 118, 156), bh = small ? 56 : 84;
+  const head = small ? 34 : 60, fh = small ? 14 : 22, sh = small ? 84 : clamp(h * 0.2, 118, 156), bh = small ? 63 : 84;
   const bub = { x: small ? 40 : 100, y: head + (small ? 1 : 4), h: bh }; bub.w = w - bub.x - pad;
   const strip = { x: pad, y: h - fh - gap - sh, w: w - 2 * pad, h: sh }, y = bub.y + bub.h + gap;
   const A = { x: pad, y, w: w - 2 * pad, h: Math.max(60, strip.y - gap - y) };
@@ -834,7 +834,7 @@ const CARVED = {
 function drawHead(c, s, g) {
   const sm = g.small, J = JOBS[s.job], x = sm ? 40 : 100, w = g.blocks[0].x - x - (sm ? 4 : 16);
   txt(c, sm ? `${s.job}. ${J.name}` : `Việc ${s.job}. ${J.name}`, x, sm ? 12 : 23, { size: sm ? 13 : 24, weight: 800, maxW: w });
-  const t = `${J.grade}${J.steps > 1 ? ` · bước ${s.step + 1}/${J.steps}` : ""}`; txt(c, t, x, sm ? 26 : 47, { size: sm ? 9.5 : 14, weight: 700, color: SON, maxW: w });
+  const t = `${J.grade} · bước ${s.step + 1}/${J.steps}${s.guess && !sm ? ` · em đoán: ${guessText(s)}` : ""}`; txt(c, t, x, sm ? 26 : 47, { size: sm ? 9.5 : 14, weight: 700, color: SON, maxW: w });
   for (const b of g.blocks) {
     const on = b.job === s.job, done = s.finished.includes(String(b.job)), hot = s._hover && inside(s._hover, b), k = b.w / 42, y = b.y - (hot && !on ? 2 : 0);
     c.fillStyle = "rgba(43,33,28,.3)"; rr(c, b.x + 2 * k, y + 3 * k, b.w, b.h, 6 * k); c.fill();
@@ -986,6 +986,7 @@ mount({
   ],
   readouts: [
     { label: "Lúc này", value: readout },
+    { label: "Em đoán", value: guessText },
     { label: "Dấu son", value: s => `${s.finished.length}/${JOB_IDS.length} việc` },
   ],
 });

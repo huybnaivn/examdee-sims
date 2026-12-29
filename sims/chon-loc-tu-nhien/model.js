@@ -538,7 +538,7 @@ const STEPS = {
         if (s.judged && up * 2 <= n) return `Đúng là vùng ${v}, nhưng mới ${up}/${n} đảo ngả về con sẫm nên lần này em đoán trúng nhờ may. May rủi thì mỗi đảo một hướng; chọn lọc kéo các đảo về một hướng, càng nhiều đảo và đàn càng đông càng thấy rõ.`;
         if (s.judged) return `Đúng rồi, vùng ${v}: ${up}/${n} đảo ngả về con sẫm. May rủi thì mỗi đảo một hướng, chọn lọc thì kéo các đảo về cùng một hướng. Theo Darwin: biến dị cá thể có sẵn, đấu tranh sinh tồn giữ lại con có lợi.`;
         const rest = REGIONS.filter((q, i) => !m.wrong.includes(i)), more = rest.length < 2 ? `Chỉ còn vùng ${rest[0]}: xem các đảo ở đó ngả về đâu.` : `${n < MAX_ISLES ? "Thả thêm đảo rồi so" : "So lại"} vùng ${rest.join(" và ")} nhé.`;
-        return `Vùng ${v}: ${up} đảo ngả về sẫm, ${down} đảo ngả về sáng. Vùng này không có cú${up * 2 > n ? ": trông giống có cú nhưng chỉ là may rủi, đàn nhỏ hay bị thế" : ". Có cú thì trên đá đen, con sẫm được lợi ở hầu hết các đảo"}. ${more}`;
+        return `Vùng ${v}: ${up} đảo ngả về sẫm, ${down} đảo ngả về sáng. ${up * 2 > n ? "Đó chỉ là may rủi, vùng này không có cú. Có cú thì ngay cả đàn 100 con cũng lệch hẳn về sẫm" : "Vùng này không có cú. Có cú thì trên đá đen, con sẫm được lợi ở hầu hết các đảo"}. ${more}`;
       }
       return n < MIN_ISLES ? `Mỗi vùng mới có ${n} đảo. Ít đảo thì khó biết là do cú hay do may rủi: thả ít nhất ${MIN_ISLES} đảo.` : `Mỗi vùng đã có ${n} đảo. Em thấy vùng nào có cú? Chưa chắc thì thả thêm, đàn đông thì may rủi bớt ảnh hưởng.`;
     },
@@ -652,6 +652,9 @@ export function foot(s) {
   if (!stepOf(s).guess || s.guess) return stepOf(s).foot;
   return s.job === 4 && s.step ? ["Mô hình minh hoạ, không phải lời khuyên chữa bệnh.", "Mô hình minh hoạ, không phải lời khuyên"] : ["Hình vẽ và số liệu minh hoạ.", "Hình vẽ và số liệu minh hoạ"];
 }
+
+/** What the learner guessed in this step, in the words of the choice. */
+export const guessText = s => { const g = stepOf(s).guess; return !g ? "bước này không cần đoán" : s.guess ? g[s.guess - 1] : "chưa đoán"; };
 
 /** One line for the panel: the crowd in numbers. Before the guess it only says what the question already says. */
 export function readout(s) {
