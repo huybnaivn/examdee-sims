@@ -21,30 +21,190 @@
       "fit": "related"
     }
   ],
-  "description": "Chọn hai nguyên tố trong H, C, N, O, F, Na, Mg, Cl, K, Ca. Sim tính hiệu độ âm điện Δχ, xếp loại liên kết theo ngưỡng trong sách giáo khoa (Δχ < 0,4: cộng hóa trị không phân cực; 0,4 ≤ Δχ < 1,7: cộng hóa trị phân cực; Δχ ≥ 1,7: ion), lập công thức hợp chất theo hóa trị, vẽ sơ đồ Lewis (sự nhường, nhận electron với liên kết ion; các cặp electron dùng chung với liên kết cộng hóa trị) và kiểm tra quy tắc octet.",
+  "description": "Xưởng kim hoàn của bác Bồ Các. Mỗi nguyên tử là một mặt dây có 8 ổ ngọc ở lớp ngoài cùng, mỗi viên ngọc là 1 electron lớp ngoài cùng. Sáu việc, việc nào cũng đoán trước rồi tự tay thử: (1) kéo electron từ kim loại sang phi kim, thêm nguyên tử cho tới khi mọi lớp ngoài cùng đủ 8 để tìm ra NaCl, MgCl₂, Na₂O, MgO, Al₂O₃; (2) thả electron vào khoảng giữa để góp chung, làm ra Cl₂, H₂, O₂, H₂O, N₂, HCl, NH₃, CH₄, CO₂ kèm công thức Lewis; (3) xếp từng cặp nguyên tử vào hộp không phân cực, phân cực hay ion theo hiệu độ âm điện Δχ, gặp ngoại lệ HF; (4) đặt ion quanh một Na⁺ rồi gõ cho lớp ion trượt, thấy hạt muối không có phân tử NaCl và vì sao muối giòn; (5) đun nước đá và muối ăn, đếm liên kết O–H khi nước chảy rồi sôi; (6) nối mạch thử muối rắn, muối chảy, nước muối, nước đường, nước HCl. Độ âm điện theo thang Pauling; mốc 0,4 và 1,7 chỉ là quy ước gần đúng. Mô hình vẽ electron thành viên ngọc trên vòng tròn phẳng, không theo tỉ lệ; electron thật không đứng yên và phân tử thật không phẳng như hình. Quy tắc octet là xu hướng, có ngoại lệ; nguyên tử không “muốn” gì, trạng thái đủ 8 (với H là 2) ở đây có năng lượng thấp hơn. Nhiệt độ nóng chảy: nước đá 0 °C, NaCl 801 °C ở áp suất khí quyển; thời gian đun được rút ngắn.",
   "learningGoals": [
-    "Dùng hiệu độ âm điện Δχ để dự đoán liên kết cộng hóa trị không phân cực, cộng hóa trị phân cực hay liên kết ion, và biết ngưỡng này chỉ gần đúng (ví dụ HF).",
-    "Mô tả sự hình thành liên kết ion bằng sự nhường và nhận electron để tạo các ion có lớp vỏ giống khí hiếm.",
-    "Mô tả liên kết cộng hóa trị bằng các cặp electron dùng chung: liên kết đơn, đôi, ba.",
-    "Lập công thức hợp chất hai nguyên tố theo hóa trị và kiểm tra quy tắc octet (duet với H)."
+    "Giải thích được sự tạo thành ion dương, ion âm khi kim loại cho và phi kim nhận electron, và nêu được liên kết ion là lực hút tĩnh điện giữa các ion trái dấu.",
+    "Tìm được công thức hợp chất ion bằng cách cho số electron cho bằng số electron nhận, tổng điện tích bằng 0.",
+    "Giải thích được liên kết cộng hóa trị bằng các cặp electron dùng chung, phân biệt liên kết đơn, đôi, ba và đọc được công thức Lewis của phân tử đơn giản.",
+    "Dùng hiệu độ âm điện để dự đoán loại liên kết và biết đây là quy ước gần đúng, có ngoại lệ như HF.",
+    "Mô tả được tinh thể NaCl là mạng ion, mỗi ion có 6 ion trái dấu sát quanh, không có phân tử NaCl riêng lẻ.",
+    "Giải thích được vì sao hợp chất ion khó nóng chảy, giòn và chỉ dẫn điện khi ion di chuyển được; vì sao nước đá chảy mà liên kết O–H không đứt."
   ],
   "state": {
-    "a": "Kí hiệu nguyên tố thứ nhất: H, C, N, O, F, Na, Mg, Cl, K hoặc Ca",
-    "b": "Kí hiệu nguyên tố thứ hai, cùng danh sách; có thể trùng nguyên tố thứ nhất (H₂, N₂, O₂, F₂, Cl₂)",
-    "showShells": "true nếu hiện cấu hình electron theo lớp của hai nguyên tố"
+    "job": "Việc đang làm: give (cho hẳn), share (góp chung), ruler (thước Δχ), salt (hạt muối), melt (nung chảy), lamp (đèn thử)",
+    "g1": "Câu đoán thứ nhất của việc đang làm: mã phương án đã chọn, none nếu chưa đoán",
+    "g2": "Câu đoán thứ hai của việc đang làm (chỉ có ở salt và melt), none nếu chưa đoán",
+    "done": "Các việc đã xong, ghi bằng số thứ tự 1–6 viết liền, ví dụ 134",
+    "made": "Các món đã làm xong ở việc 1 và 2, cách nhau bằng dấu cách, ví dụ NaCl H2O",
+    "give": "Món của việc 1: NaCl, MgCl2, Na2O, MgO hoặc Al2O3",
+    "nM": "Số nguyên tử kim loại trên nhung ở việc 1 (1–3)",
+    "nX": "Số nguyên tử phi kim trên nhung ở việc 1 (1–3)",
+    "given": "Mỗi electron lớp ngoài của kim loại một kí tự, xếp theo từng nguyên tử: - còn ở kim loại, 0–2 đang ở phi kim số mấy",
+    "share": "Món của việc 2: Cl2, H2, O2, H2O, N2, HCl, NH3, CH4 hoặc CO2",
+    "pairs": "Mỗi nguyên tử gắn quanh nguyên tử giữa một chữ số: số cặp electron dùng chung với nó (0–3)",
+    "medal": "Cặp đang xem ở việc 3: 0–5 là Cl–Cl, H–Cl, C–H, Na–Cl, O–H, H–F; 6 là cặp tự chọn",
+    "hung": "7 kí tự cho 7 cặp ở việc 3: - chưa xếp, 0 không phân cực, 1 phân cực, 2 ion (hộp học sinh chọn)",
+    "a": "Kí hiệu nguyên tố thứ nhất của cặp tự chọn: H, C, N, O, F, Na, Mg, Cl, K hoặc Ca",
+    "b": "Kí hiệu nguyên tố thứ hai của cặp tự chọn, cùng danh sách; có thể trùng nguyên tố thứ nhất",
+    "slots": "6 kí tự cho 6 chỗ quanh Na⁺ ở việc 4: 1 đã có Cl⁻, 0 còn trống",
+    "split": "true khi hạt muối đã bị gõ tách lớp",
+    "lever": "Nhiệt độ muốn đun tới ở việc 5 (°C, −20 đến 900)",
+    "temp": "Nhiệt độ hiện tại ở việc 5 (°C)",
+    "ice": "Phần nước đá đã chảy (0–1)",
+    "salt": "Phần muối đã chảy (0–1)",
+    "seen": "Đã thấy chảy ở việc 5: 0 chưa gì, 1 nước đá, 2 cả muối",
+    "cup": "Cốc đang trên giá ở việc 6: 0 muối rắn, 1 muối chảy, 2 nước muối, 3 nước đường, 4 nước HCl; −1 chưa có",
+    "lamp": "5 kí tự cho 5 cốc: - chưa thử, 1 đoán đèn sáng, 0 đoán đèn tối"
   },
   "events": {
-    "bond-chosen": {
-      "kind": "result",
-      "description": "Học sinh chọn xong một cặp nguyên tố; sim xếp loại liên kết và lập công thức",
+    "guessed": {
+      "kind": "action",
+      "description": "Học sinh chọn một phương án đoán trước khi thử",
       "data": {
-        "a": "Chỉ số nguyên tố thứ nhất trong danh sách H, C, N, O, F, Na, Mg, Cl, K, Ca (0–9)",
-        "b": "Chỉ số nguyên tố thứ hai, cùng danh sách (0–9)",
+        "job": "Việc thứ mấy (1–6)",
+        "question": "Câu hỏi thứ mấy trong việc đó (việc 6: cốc thứ mấy)",
+        "choice": "Phương án thứ mấy theo thứ tự hiện trên màn hình, từ 1"
+      }
+    },
+    "electron-moved": {
+      "kind": "action",
+      "description": "Học sinh chuyển electron: cho, góp chung hoặc đưa trở lại",
+      "data": {
+        "job": "1 hoặc 2",
+        "way": "1 cho hẳn sang nguyên tử kia, 2 góp chung một cặp, 3 đưa trở lại",
+        "count": "Việc 1: số electron đang ở phi kim do kim loại cho; việc 2: số electron đang dùng chung"
+      }
+    },
+    "atoms-changed": {
+      "kind": "action",
+      "description": "Học sinh thêm hoặc bớt nguyên tử trên nhung",
+      "data": {
+        "job": "1 hoặc 2",
+        "first": "Việc 1: số nguyên tử kim loại; việc 2: luôn là 1 (nguyên tử giữa)",
+        "second": "Việc 1: số nguyên tử phi kim; việc 2: số nguyên tử gắn quanh"
+      }
+    },
+    "tried": {
+      "kind": "result",
+      "description": "Học sinh thử một cách không làm đủ lớp ngoài cùng; sim cho xem số đếm rồi trả electron về",
+      "data": {
+        "job": "1 hoặc 2",
+        "way": "1 cho hẳn (ở việc 2), 2 góp chung (ở việc 1), 3 phi kim đưa cho kim loại (ở việc 1)",
+        "metal": "Việc 1: số electron kim loại đếm được ở lớp ngoài cùng khi thử",
+        "nonmetal": "Việc 1: số electron phi kim đếm được khi thử",
+        "giver": "Việc 2: số electron nguyên tử cho còn lại",
+        "receiver": "Việc 2: số electron nguyên tử nhận có"
+      }
+    },
+    "compound-made": {
+      "kind": "result",
+      "description": "Mọi lớp ngoài cùng ở việc 1 đã đủ 8, ra một hợp chất ion",
+      "data": {
+        "order": "1 NaCl, 2 MgCl₂, 3 Na₂O, 4 MgO, 5 Al₂O₃",
+        "metals": "Số nguyên tử kim loại trên nhung",
+        "nonmetals": "Số nguyên tử phi kim trên nhung",
+        "electrons": "Số electron đã chuyển"
+      }
+    },
+    "molecule-made": {
+      "kind": "result",
+      "description": "Mọi nguyên tử ở việc 2 đã đủ lớp ngoài cùng, ra một phân tử",
+      "data": {
+        "order": "1–9 theo thứ tự trong danh sách món của việc 2",
+        "partners": "Số nguyên tử gắn quanh nguyên tử giữa",
+        "sharedPairs": "Tổng số cặp electron dùng chung"
+      }
+    },
+    "bond-sorted": {
+      "kind": "result",
+      "description": "Học sinh xếp một cặp nguyên tử vào một hộp ở việc 3",
+      "data": {
         "deltaChi": "Hiệu độ âm điện Δχ (thang Pauling, không đơn vị)",
-        "bondType": "Loại liên kết sim kết luận: 0 cộng hóa trị không phân cực, 1 cộng hóa trị phân cực, 2 ion; −1 nếu cặp không được xét",
-        "ruleType": "Loại liên kết chỉ theo ngưỡng Δχ (mã như bondType); khác bondType với HF; −1 nếu cặp không được xét",
-        "formula": "Chỉ số hợp chất trong danh sách của sim: 0 H2, 1 N2, 2 O2, 3 F2, 4 Cl2, 5 CH4, 6 NH3, 7 H2O, 8 HF, 9 HCl, 10 CO2, 11 CF4, 12 CCl4, 13 NF3, 14 NCl3, 15 OF2, 16 Cl2O, 17 ClF, 18 NaF, 19 NaCl, 20 Na2O, 21 MgF2, 22 MgCl2, 23 MgO, 24 KF, 25 KCl, 26 K2O, 27 CaF2, 28 CaCl2, 29 CaO; −1 nếu cặp không được xét"
+        "choice": "Hộp học sinh chọn: 0 không phân cực, 1 phân cực, 2 ion",
+        "bondType": "Loại liên kết thật: 0 cộng hóa trị không phân cực, 1 cộng hóa trị phân cực, 2 ion",
+        "ruleType": "Loại liên kết chỉ theo mốc Δχ (mã như bondType); khác bondType với HF",
+        "correct": "1 đúng, 0 sai; với HF cả phân cực lẫn ion đều tính đúng"
+      }
+    },
+    "ion-placed": {
+      "kind": "action",
+      "description": "Học sinh đặt một Cl⁻ sát Na⁺ ở việc 4",
+      "data": {
+        "placed": "Số Cl⁻ đang sát quanh Na⁺ (1–6)"
+      }
+    },
+    "ion-repelled": {
+      "kind": "action",
+      "description": "Học sinh đặt Na⁺ cạnh Na⁺, hai ion cùng dấu đẩy nhau",
+      "data": {
+        "placed": "Số Cl⁻ đang sát quanh Na⁺ (0–5)"
+      }
+    },
+    "crystal-split": {
+      "kind": "result",
+      "description": "Học sinh gõ cho một lớp ion trượt đi, hạt muối tách ra",
+      "data": {
+        "layer": "Lớp trượt đi mấy ion (luôn là 1)"
+      }
+    },
+    "melted": {
+      "kind": "result",
+      "description": "Một chất ở việc 5 vừa chảy hết lần đầu",
+      "data": {
+        "substance": "1 nước đá, 2 muối ăn",
+        "temperature": "Nhiệt độ nóng chảy (°C): 0 hoặc 801"
+      }
+    },
+    "cup-placed": {
+      "kind": "action",
+      "description": "Học sinh đưa một cốc lên giá đo ở việc 6",
+      "data": {
+        "sample": "1 muối rắn, 2 muối chảy, 3 nước muối, 4 nước đường, 5 nước HCl"
+      }
+    },
+    "lamp-tested": {
+      "kind": "result",
+      "description": "Đóng mạch sau khi học sinh đoán đèn sáng hay tối",
+      "data": {
+        "sample": "1 muối rắn, 2 muối chảy, 3 nước muối, 4 nước đường, 5 nước HCl",
+        "guess": "1 đoán đèn sáng, 0 đoán đèn tối",
+        "conducts": "1 dẫn điện, 0 không",
+        "correct": "1 đoán đúng, 0 đoán sai"
+      }
+    },
+    "prediction-correct": {
+      "kind": "goal",
+      "description": "Kết quả thử khớp với điều học sinh đã đoán trước (mỗi câu báo một lần)",
+      "data": {
+        "job": "Việc thứ mấy (1–6)",
+        "question": "Câu hỏi thứ mấy trong việc đó (việc 6: cốc thứ mấy)"
+      }
+    },
+    "job-done": {
+      "kind": "goal",
+      "description": "Học sinh làm xong một việc: việc 1 và 2 cần hai món khác nhau, việc 3 đủ 6 cặp, việc 4 gõ tách hạt muối, việc 5 muối chảy, việc 6 thử đủ 5 cốc (mỗi việc báo một lần, kể cả khi đoán sai)",
+      "data": {
+        "job": "Việc thứ mấy (1–6)"
       }
     }
+  },
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Hóa học",
+    "grade": 10,
+    "topic": "Liên kết hóa học",
+    "content": "Quy tắc octet, liên kết ion, liên kết cộng hóa trị",
+    "requirements": [
+      "Trình bày và vận dụng được quy tắc octet với các nguyên tố nhóm A.",
+      "Trình bày được khái niệm và sự hình thành liên kết ion; nêu được cấu tạo tinh thể NaCl và giải thích được vì sao hợp chất ion thường ở trạng thái rắn trong điều kiện thường.",
+      "Trình bày được khái niệm và lấy được ví dụ về liên kết cộng hóa trị khi áp dụng quy tắc octet; viết được công thức Lewis của một số chất đơn giản.",
+      "Phân biệt được liên kết đơn, đôi, ba và các loại liên kết cộng hóa trị không phân cực, phân cực, liên kết ion dựa theo độ âm điện."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Hai mốc Δχ 0,4 và 1,7 là quy ước, có sách dùng cách viết khác, cần đối chiếu với sách đang dùng. Liên kết cho – nhận chưa có trong sim. Việc 6 (thử tính dẫn điện), trường hợp nước HCl và việc gõ vỡ tinh thể là phần mở rộng hoặc liên hệ. Với KHTN 7 chỉ nên dùng việc 1, 2 và 6."
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành xưởng kim hoàn: electron là viên ngọc cầm kéo được. Sáu việc, việc nào cũng đoán trước rồi tự tay thử: cho hẳn electron, góp chung electron, thước Δχ với ngoại lệ HF, hạt muối không có phân tử, nước đá chảy mà O–H không đứt, đèn thử dẫn điện. Thử sai thì sim cho xem số đếm thật rồi trả electron về. Giữ nguyên phần hóa học và các bài kiểm tra cũ, thêm Al₂O₃. Bản cũ chỉ có hai ô chọn nguyên tố rồi hiện sẵn kết luận và hình vẽ: không có gì để làm bằng tay, không có câu đoán, không có mục tiêu, không nói tới tinh thể, nóng chảy hay dẫn điện."
   }
 }

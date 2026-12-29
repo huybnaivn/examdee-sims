@@ -17,68 +17,187 @@
       "fit": "related"
     }
   ],
-  "description": "Chia đều một số chấm (0 đến 60) vào các nhóm (0 đến 10 nhóm). Mô phỏng vẽ các nhóm với số chấm bằng nhau, khung chấm còn dư, viết phép chia a : b = q (dư r), đẳng thức a = b × q + r kèm điều kiện số dư bé hơn số chia, và cho biết đó là phép chia hết hay phép chia có dư. Chọn số chia bằng 0 thì mô phỏng báo không có phép chia cho 0. Hoạt động đặt tính rồi tính thực hiện từng bước phép chia số có đến bốn chữ số cho số có một hoặc hai chữ số (chia, nhân, trừ, hạ) kèm lời đọc từng bước và phép thử lại. Hoạt động luyện tập hỏi thương và số dư của một phép chia trong phạm vi 99, có gợi ý khi số dư còn lớn hơn hoặc bằng số chia.",
+  "description": "Khu rừng mùa thu có các bạn sóc và một gốc cây đầy hạt dẻ. Em kéo từng hạt chia đều cho các bạn, xúc hạt vào hộp cho đầy, sửa bài làm có số dư quá lớn của Sóc Con, chở cả nhóm qua suối, thêm từng hạt để thấy số dư chạy vòng 0, 1, 2, … rồi quay về 0, dựng lại số bị chia đã lem trên nhãn, và đặt tính rồi tính với túi 10 hạt, thùng 100 hạt. Việc nào cũng đoán trước rồi tự tay làm; chỗ nào chưa đúng thì cú mèo nói rõ vì sao: chưa đều, còn đủ cho thêm một lượt, có thuyền trống, số dư lớn hơn số chia. Mọi hạt đều được vẽ ra và không hạt nào biến mất. Phần tự do cho chọn số bị chia từ 0 đến 60, số chia từ 0 đến 10, và đặt tính với số có đến bốn chữ số; chọn số chia là 0 thì được nhắc không có phép chia cho số 0. Đổi được thứ đem chia và mùa trong rừng.",
   "learningGoals": [
-    "Hiểu phép chia là chia đều thành các nhóm bằng nhau; phần không đủ chia thêm là số dư.",
-    "Viết được a : b = q (dư r) và a = b × q + r với 0 ≤ r < b.",
-    "Phân biệt phép chia hết (số dư bằng 0) và phép chia có dư; nhận biết a chia hết cho b.",
-    "Biết số dư luôn bé hơn số chia và không có phép chia cho 0.",
-    "Thực hiện đặt tính rồi tính phép chia theo từng bước: chia, nhân, trừ, hạ.",
-    "Thử lại phép chia bằng phép nhân và phép cộng."
+    "Chia đều một số đồ vật và viết được phép chia: 13 : 4 = 3 (dư 1).",
+    "Gọi đúng số bị chia, số chia, thương, số dư.",
+    "Phân biệt phép chia hết (không thừa) và phép chia có dư.",
+    "Giải thích được vì sao số dư luôn bé hơn số chia: còn nhiều bằng số chia thì vẫn chia thêm được một lượt.",
+    "Thấy khi thêm từng hạt, số dư tăng dần rồi quay về 0; thêm đúng một hộp thì số dư không đổi.",
+    "Phân biệt chia đều (mỗi bạn mấy hạt) và chia theo nhóm (được mấy hộp), nói đúng đơn vị của thương và số dư.",
+    "Biết khi nào phải lấy thêm 1 (chở hết mọi người) và khi nào bỏ phần dư (chỉ tính hộp đầy).",
+    "Tìm số bị chia khi biết số chia, thương và số dư: lấy số chia nhân với thương rồi cộng số dư.",
+    "Đặt tính rồi tính phép chia từ trái sang phải: chia, nhân, trừ, hạ.",
+    "Lớp 6: viết a = b × q + r với 0 ≤ r < b, và biết không có phép chia cho số 0."
   ],
   "state": {
-    "mode": "Hoạt động: \"share\" (chia đều chấm vào các nhóm), \"long\" (đặt tính rồi tính), \"practice\" (luyện tập)",
-    "a": "Số bị chia trong hoạt động chia đều: số chấm (số nguyên từ 0 đến 60)",
-    "b": "Số chia trong hoạt động chia đều: số nhóm (số nguyên từ 0 đến 10; bằng 0 thì không có phép chia)",
-    "bigA": "Số bị chia khi đặt tính (số nguyên từ 0 đến 9999)",
-    "bigB": "Số chia khi đặt tính (số nguyên từ 2 đến 99)",
-    "step": "Số bước chia đã hiện khi đặt tính (0 là chưa chia; tối đa bằng số chữ số của thương)",
-    "qa": "Số bị chia của câu luyện tập (0 đến 99)",
-    "qb": "Số chia của câu luyện tập (2 đến 9)",
-    "ansQ": "Thương học sinh đang chọn trong câu luyện tập (0 đến 12)",
-    "ansR": "Số dư học sinh đang chọn trong câu luyện tập (0 đến 9)"
+    "mode": "Việc đang làm: \"share\" (chia đều), \"pack\" (đóng hộp), \"fix\" (sửa bài của Sóc Con), \"boat\" (qua suối), \"ring\" (vòng số dư), \"lost\" (số bị lem), \"column\" (đặt tính), \"free\" (tự do)",
+    "round": "Câu trong việc đang làm, tính từ 1 (số bị lem có 2 câu, tự do có 1, các việc khác có 3 câu)",
+    "step": "Bước trong câu: \"guess\" (đang đoán), \"act\" (đang làm), \"ask\" (đang trả lời câu hỏi), \"done\" (đã xong)",
+    "guess": "Điều em đã đoán ở câu này, dạng chữ; rỗng là chưa đoán",
+    "tried": "Các câu trả lời đã chọn mà chưa đúng ở câu này",
+    "told": "Lời nhắc đang hiện sau lần kiểm tra chưa đúng, ví dụ \"uneven\" (chưa đều), \"more\" (còn chia thêm được); rỗng là không có",
+    "n": "Số bị chia đang dùng; ở vòng số dư và số bị lem là số hạt đã có",
+    "d": "Số chia đang dùng",
+    "got": "Số hạt mỗi bạn hoặc mỗi hộp đang có, hay số bạn trên mỗi thuyền",
+    "stones": "Số hòn đá trên vòng số dư (0 là chưa đặt)",
+    "digits": "Các chữ số của thương đã viết khi đặt tính",
+    "kind": "Phần tự do làm gì: \"share\" (chia đều), \"pack\" (xếp vào hộp), \"column\" (đặt tính)",
+    "a": "Phần tự do: số bị chia (số nguyên 0–60)",
+    "b": "Phần tự do: số chia (số nguyên 0–10; bằng 0 thì không có phép chia)",
+    "bigA": "Phần tự do, đặt tính: số bị chia (số nguyên 0–9999)",
+    "bigB": "Phần tự do, đặt tính: số chia (số nguyên 2–99)",
+    "letters": "true để viết thêm dạng a = b × q + r của lớp 6 ở phần tự do",
+    "lamps": "Bảy hạt dẻ vàng của bảy việc, \"1\" là đã xong, ví dụ \"1000000\"",
+    "item": "Thứ đem chia: \"chestnut\" (hạt dẻ), \"berry\" (quả dâu), \"candy\" (viên kẹo)",
+    "season": "Mùa trong rừng: \"autumn\", \"spring\", \"winter\""
   },
   "events": {
+    "job-opened": {
+      "kind": "action",
+      "description": "Mở một việc, sang câu tiếp theo hoặc làm lại câu này",
+      "data": {
+        "job": "Việc số mấy: 1 chia đều, 2 đóng hộp, 3 sửa bài, 4 qua suối, 5 vòng dư, 6 số bị lem, 7 đặt tính, 8 tự do",
+        "round": "Câu số mấy trong việc đó"
+      }
+    },
+    "guess-made": {
+      "kind": "action",
+      "description": "Em chọn một điều đoán trước khi làm",
+      "data": {
+        "job": "Việc số mấy: 1 chia đều, 2 đóng hộp, 3 sửa bài, 4 qua suối, 5 vòng dư, 6 số bị lem, 7 đặt tính, 8 tự do",
+        "round": "Câu số mấy trong việc đó",
+        "guess": "Điều em đoán (chữ hoặc số)"
+      }
+    },
+    "thing-moved": {
+      "kind": "action",
+      "description": "Đưa một hạt (hay một bạn sóc) cho một bạn, vào hộp hoặc lên thuyền; hoặc lấy lại",
+      "data": {
+        "to": "Bạn, hộp hoặc thuyền thứ mấy, tính từ 1; 0 là lấy lại về chỗ cũ",
+        "count": "Số thứ ở chỗ đó sau khi chuyển",
+        "left": "Số thứ còn lại, chưa chia"
+      }
+    },
+    "round-dealt": {
+      "kind": "action",
+      "description": "Chia một lượt: phát mỗi bạn 1 hạt, xếp đầy 1 hộp hoặc cho lên đầy 1 thuyền",
+      "data": {
+        "given": "Số thứ vừa chia; 0 là không đủ cho một lượt hoặc hết chỗ",
+        "left": "Số thứ còn lại, chưa chia"
+      }
+    },
+    "boats-changed": {
+      "kind": "action",
+      "description": "Thêm hoặc bớt một thuyền",
+      "data": {
+        "boats": "Số thuyền",
+        "left": "Số bạn còn trên bờ"
+      }
+    },
+    "thing-added": {
+      "kind": "action",
+      "description": "Vòng số dư: thêm 1 hạt vào hộp",
+      "data": {
+        "dividend": "Số bị chia mới",
+        "divisor": "Số chia",
+        "quotient": "Thương: số hộp đầy",
+        "remainder": "Số dư: số hạt lẻ"
+      }
+    },
+    "stones-changed": {
+      "kind": "action",
+      "description": "Vòng số dư: thêm hoặc bớt một hòn đá",
+      "data": {
+        "stones": "Số hòn đá"
+      }
+    },
+    "pile-built": {
+      "kind": "action",
+      "description": "Số bị lem: thêm hoặc bớt hộp hay hạt lẻ trên khăn",
+      "data": {
+        "boxes": "Số hộp đầy trên khăn",
+        "loose": "Số hạt lẻ trên khăn"
+      }
+    },
+    "numbers-changed": {
+      "kind": "action",
+      "description": "Phần tự do: bấm Số khác để lấy phép chia mới",
+      "data": {
+        "dividend": "Số bị chia",
+        "divisor": "Số chia"
+      }
+    },
+    "work-checked": {
+      "kind": "result",
+      "description": "Em báo đã làm xong và được kiểm tra",
+      "data": {
+        "job": "Việc số mấy: 1 chia đều, 2 đóng hộp, 3 sửa bài, 4 qua suối, 5 vòng dư, 6 số bị lem, 7 đặt tính, 8 tự do",
+        "dividend": "Số bị chia",
+        "divisor": "Số chia",
+        "left": "Số thứ còn lại, chưa chia",
+        "right": "1 là đúng, 0 là chưa đúng"
+      }
+    },
+    "answer-checked": {
+      "kind": "result",
+      "description": "Em trả lời câu hỏi sau khi làm xong",
+      "data": {
+        "job": "Việc số mấy: 1 chia đều, 2 đóng hộp, 3 sửa bài, 4 qua suối, 5 vòng dư, 6 số bị lem, 7 đặt tính, 8 tự do",
+        "round": "Câu số mấy trong việc đó",
+        "answer": "Câu trả lời đã chọn",
+        "right": "1 là đúng, 0 là chưa đúng",
+        "wrongTries": "Số lần đã chọn sai ở câu này"
+      }
+    },
+    "digit-tried": {
+      "kind": "result",
+      "description": "Đặt tính: em chọn một chữ số của thương",
+      "data": {
+        "partial": "Số đang đem chia ở bước này",
+        "divisor": "Số chia",
+        "digit": "Chữ số em chọn",
+        "right": "1 là đúng, 0 là chưa đúng"
+      }
+    },
     "divided": {
       "kind": "result",
-      "description": "Một phép chia vừa được thực hiện xong: học sinh đổi số bị chia hoặc số chia khi chia đều, đi đến bước cuối khi đặt tính, hoặc trả lời đúng câu luyện tập. Không báo khi số chia bằng 0.",
+      "description": "Một phép chia đã làm xong",
       "data": {
+        "job": "Việc số mấy: 1 chia đều, 2 đóng hộp, 3 sửa bài, 4 qua suối, 5 vòng dư, 6 số bị lem, 7 đặt tính, 8 tự do",
+        "round": "Câu số mấy trong việc đó",
         "dividend": "Số bị chia",
         "divisor": "Số chia",
         "quotient": "Thương",
-        "remainder": "Số dư (0 nếu chia hết)"
+        "remainder": "Số dư (0 là phép chia hết)",
+        "guessRight": "1 là đoán đúng, 0 là đoán sai, -1 là không có phần đoán"
       }
     },
-    "correct-answer": {
+    "job-done": {
       "kind": "goal",
-      "description": "Học sinh trả lời đúng cả thương và số dư của câu luyện tập",
+      "description": "Xong hết các câu của một việc, việc đó được một hạt dẻ vàng; mỗi việc báo một lần",
       "data": {
-        "dividend": "Số bị chia",
-        "divisor": "Số chia",
-        "quotient": "Thương",
-        "remainder": "Số dư",
-        "wrongTries": "Số lần kiểm tra sai trước khi đúng"
+        "job": "Việc số mấy: 1 chia đều, 2 đóng hộp, 3 sửa bài, 4 qua suối, 5 vòng dư, 6 số bị lem, 7 đặt tính"
       }
-    },
-    "wrong-answer": {
-      "kind": "action",
-      "description": "Học sinh bấm kiểm tra với thương hoặc số dư chưa đúng",
-      "data": {
-        "dividend": "Số bị chia",
-        "divisor": "Số chia",
-        "quotient": "Thương học sinh chọn",
-        "remainder": "Số dư học sinh chọn"
-      }
-    },
-    "new-division": {
-      "kind": "action",
-      "description": "Học sinh bấm \"Phép chia khác\" để lấy một phép chia ngẫu nhiên khi đặt tính",
-      "data": {}
-    },
-    "new-question": {
-      "kind": "action",
-      "description": "Học sinh bấm \"Câu khác\" để lấy câu luyện tập mới",
-      "data": {}
     }
+  },
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Toán",
+    "grade": 3,
+    "topic": "Số và phép tính",
+    "content": "Phép nhân, phép chia; phép chia hết và phép chia có dư",
+    "requirements": [
+      "Lớp 3: nhận biết và thực hiện được phép chia hết và phép chia có dư.",
+      "Lớp 3: thực hiện được phép chia số có nhiều chữ số cho số có một chữ số.",
+      "Lớp 3: giải quyết được một số vấn đề gắn với phép chia trong tình huống thực tế.",
+      "Lớp 6: thực hiện được phép chia trong tập hợp số tự nhiên."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Sáu việc đầu dùng số trong các bảng chia từ 2 đến 6 và hợp với Bài 25 của lớp 3. Việc Đặt tính (chia số có hai, ba chữ số) nên làm sau, khi đã học chia số có nhiều chữ số cho số có một chữ số; số chia có hai chữ số và dạng a = b × q + r chỉ có ở phần tự do, dành cho lớp lớn hơn. Khi tìm số bị chia, lời nhắc viết số chia nhân với thương; sách có thể viết thương nhân với số chia, kết quả như nhau."
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành khu rừng của các bạn sóc: kéo từng hạt dẻ từ gốc cây vào đĩa lá, kéo hộp để xúc cho đầy, sửa tờ bài có số dư 7 khi chia cho 5, chở 17 bạn qua suối mỗi thuyền 5 bạn, nhảy trên vòng đá đánh số để thấy số dư đi vòng và không bao giờ bằng số chia, dựng lại số bị chia bị lem bằng hộp và hạt lẻ, đặt tính có túi 10 và thùng 100 đi kèm. Việc nào cũng đoán trước, tự tay làm, rồi mới viết phép chia; lỗi hay gặp (chia không đều, quên số dư, số dư lớn hơn số chia, lúc nào cũng thêm một thuyền) đều có lời giải thích bằng chính số hạt đang thấy. Bản cũ là các chấm tròn tự xếp sẵn vào khung khi kéo thanh trượt, dùng chữ a, b, q, r với học sinh lớp 3, và một câu hỏi chọn số chỉ báo đúng sai: em không tự chia, không đoán, không biết để làm gì."
   }
 }
