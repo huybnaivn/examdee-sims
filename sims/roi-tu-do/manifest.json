@@ -17,38 +17,93 @@
       "fit": "related"
     }
   ],
-  "description": "Thả viên bi thép, quả bóng, lông chim hoặc tờ giấy từ một độ cao, trong không khí hoặc trong chân không, trên Trái Đất, Mặt Trăng hoặc nơi có g tự chọn. Có thể thả hai vật cạnh nhau. Quan sát các vết của vật sau những khoảng thời gian bằng nhau và đồ thị v–t, h–t. Mô hình: lực cản không khí tỉ lệ với v² (F = ½ρCAv², ρ = 1,2 kg/m³), bỏ qua lực đẩy Ác-si-mét; tờ giấy rơi nằm ngang.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Vật lí",
+    "grade": 10,
+    "topic": "Động học",
+    "content": "Sự rơi tự do",
+    "requirements": [
+      "Thực hiện thí nghiệm và lập luận dựa vào sự biến đổi vận tốc trong chuyển động thẳng, rút ra được công thức tính gia tốc; nêu được ý nghĩa, đơn vị của gia tốc.",
+      "Vận dụng được các công thức của chuyển động thẳng biến đổi đều.",
+      "Thảo luận để thiết kế phương án hoặc lựa chọn phương án và thực hiện phương án, đo được gia tốc rơi tự do bằng dụng cụ thực hành.",
+      "Liên hệ chủ đề Động lực học: mô tả được bằng ví dụ thực tế và biểu diễn được bằng hình vẽ lực cản khi một vật chuyển động trong không khí."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Phần tính trừ thời gian tiếng “tõm” truyền lên (việc 4, câu 2) và lực cản tỉ lệ với bình phương tốc độ (việc 6) là mở rộng: ở lớp 10 chỉ cần hiểu định tính, sim không yêu cầu tính lực cản. Giá trị g của các thiên thể (Trái Đất 9,8; Mặt Trăng 1,62; Sao Hỏa 3,71; Sao Kim 8,87; Sao Mộc 24,79 m/s²) và tốc độ truyền âm 340 m/s ghi theo hiểu biết chung, giống sim con lắc đơn, cần đối chiếu với sách đang dùng."
+  },
+  "description": "Tháp chuông cổ của mèo Miu, chuyên thả đồ từ trạng thái nghỉ. Sáu việc, việc nào cũng đoán trước rồi tự tay thử: (1) kéo vòng dây mở cửa sập: bi thép và bi gỗ cùng cỡ gần như cùng lúc (từ 2 m chênh 0,003 s, kéo thang máy lên 20 m thì chênh gần 0,1 s), rồi tờ giấy vo tròn và tờ giấy phẳng nặng như nhau; (2) kéo cần bơm rút dần không khí trong ống thủy tinh để thấy lông chim đuổi kịp bi thép; (3) kéo ba quả chuông dọc lòng tháp cho chuông kêu đều nhịp: các quãng phải gần đúng 1 : 3 : 5 : 7; (4) thả đá xuống giếng tối, từ giây trên đồng hồ tính ra độ sâu h = ½gt², kéo thước dây và thả gàu để kiểm tra, câu 2 phải bớt thời gian tiếng “tõm” chạy lên; (5) cắm cờ để dưa rơi trúng xe rơm chạy đều: cửa sổ cao gấp 4 thì chỉ rơi lâu gấp 2; (6) Miu nhảy khinh khí cầu, xem lực cản lớn dần tới gần bằng trọng lượng, rồi bung dù đúng lúc để hạ cánh êm mà không quá lâu. Tháp tự do: đổi hai vật, độ cao 1–20 m, có hoặc không có không khí, nơi thả (Trái Đất, Mặt Trăng, Sao Hỏa, Sao Kim, Sao Mộc; ngoài Trái Đất luôn thả trong ống chân không), nhịp chụp ảnh mờ, đồ thị v–t hoặc h–t. Mô hình: chỉ có trọng lực và lực cản F = ½ρCAv² (ρ = 1,2 kg/m³), bỏ qua lực đẩy Ác-si-mét và gió; g = 9,8 m/s², âm truyền 340 m/s. Mọi thời gian, tốc độ tính bằng công thức chính xác của phương trình này nên không phụ thuộc tốc độ khung hình; riêng 1,5 s dù đang mở được tính từng bước 1 ms. Tờ giấy phẳng và lông chim được coi là rơi thẳng, không chao liệng. Ba viên bi đều có đường kính 4 cm; đồ vật, Miu và chuột vẽ to hơn thật, độ cao thì đúng tỉ lệ. Tốc độ phát (quay chậm 4 lần, đúng tốc độ thật, tua nhanh) luôn ghi trên màn hình.",
   "learningGoals": [
-    "Trong chân không mọi vật rơi như nhau: t = √(2h/g), v = g·t, không phụ thuộc khối lượng.",
-    "Rơi tự do là chuyển động thẳng nhanh dần đều: quãng đường đi được trong các khoảng thời gian bằng nhau liên tiếp tỉ lệ 1 : 3 : 5 : 7…",
-    "Giải thích vì sao trong không khí lông chim và tờ giấy rơi chậm hơn viên bi: lực cản làm vật nhẹ, diện tích lớn sớm đạt tốc độ giới hạn.",
-    "Đọc đồ thị v–t và h–t của vật rơi; so sánh sự rơi trên Trái Đất và Mặt Trăng."
+    "Rơi tự do là rơi chỉ dưới tác dụng của trọng lực: không có không khí thì mọi vật rơi nhanh như nhau, không phụ thuộc khối lượng, và không vật nào lơ lửng.",
+    "Trong không khí vật nặng hơn cùng cỡ tới trước một chút; vật rơi chậm hẳn là vì lực cản lớn so với trọng lượng, không phải vì nhẹ.",
+    "Rơi tự do là chuyển động thẳng nhanh dần đều: quãng đường đi được trong các khoảng thời gian bằng nhau liên tiếp tỉ lệ 1 : 3 : 5 : 7.",
+    "Dùng h = ½gt² và t = √(2h/g): rơi lâu gấp 2 thì xa gấp 4, cao gấp 4 thì chỉ rơi lâu gấp 2; tính độ sâu giếng và chọn lúc thả.",
+    "Khi lực cản tăng tới gần bằng trọng lượng, vật rơi với tốc độ gần như không đổi; dù rộng làm tốc độ ấy nhỏ đi.",
+    "Đọc đồ thị v–t, h–t của vật rơi và tính g của một nơi từ độ cao và thời gian rơi đo được."
   ],
   "state": {
-    "height": "Độ cao thả vật (m)",
-    "object1": "Vật 1: \"steel\" (viên bi thép), \"ball\" (quả bóng), \"feather\" (lông chim) hoặc \"paper\" (tờ giấy)",
-    "medium": "Môi trường: \"air\" (không khí, có lực cản) hoặc \"vacuum\" (chân không)",
-    "place": "Nơi thả: \"earth\" (g = 9,81 m/s²), \"moon\" (g = 1,62 m/s²) hoặc \"custom\" (dùng gCustom)",
-    "gCustom": "Gia tốc rơi tự do tự chọn (m/s²), chỉ có tác dụng khi place = \"custom\"",
-    "two": "true nếu thả thêm vật 2 bên cạnh vật 1",
-    "object2": "Vật 2 (cùng các giá trị như object1), chỉ có tác dụng khi two = true",
-    "interval": "Khoảng thời gian giữa hai vết liên tiếp của vật (s)",
-    "time": "Thời gian từ lúc thả (s); 0 là vật còn ở độ cao thả, lớn hơn thời gian rơi là vật đã chạm đất"
+    "job": "Việc đang làm: \"race\" (1), \"pump\" (2), \"bells\" (3), \"well\" (4), \"cart\" (5), \"chute\" (6) hoặc \"free\" (tháp tự do)",
+    "part": "Câu thứ mấy của việc: 0 hoặc 1 (chỉ race và well có câu thứ hai)",
+    "guess": "Dự đoán: \"none\", \"a\", \"b\" hoặc \"c\" (đáp án thứ 1, 2, 3 trên màn hình); chưa đoán thì chưa chỉnh được gì",
+    "obj1": "Vật trên cửa sập trái: \"steel\" (bi thép), \"wood\" (bi gỗ), \"pong\" (bóng bàn), \"crumple\" (giấy vo), \"paper\" (giấy phẳng) hoặc \"feather\" (lông chim)",
+    "obj2": "Vật trên cửa sập phải (cùng các giá trị như obj1)",
+    "height": "Độ cao thả ở việc 1 và tháp tự do (m), 1–20",
+    "strokes": "Việc 2: số nhịp bơm đã kéo, 0–7; mỗi nhịp còn lại một phần tư lượng không khí",
+    "bell1": "Việc 3: chuông 1 cách cửa sập (m)",
+    "bell2": "Việc 3: chuông 2 cách cửa sập (m)",
+    "bell3": "Việc 3: chuông 3 cách cửa sập (m); các chuông cách nhau ít nhất 1 m, chuông 4 cố định ở 19,6 m",
+    "rope": "Việc 4: chiều dài thước dây (m), 1–40",
+    "timed": "Việc 4: true khi đã nghe tiếng “tõm” và đồng hồ đã dừng",
+    "flag": "Việc 5: cờ cách chỗ dưa rơi (m), 0–13; giữa xe tới cờ thì dưa được thả",
+    "cartSpeed": "Việc 5: tốc độ xe rơm (m/s), 1–5",
+    "window": "Việc 5: cửa sổ cao (m), 5–20",
+    "canopy": "Việc 6: đường kính dù (m), 1–4",
+    "air": "Tháp tự do: true nếu có không khí; chỉ có tác dụng khi place = \"earth\"",
+    "place": "Tháp tự do: nơi thả \"earth\" (g = 9,8), \"moon\" (1,62), \"mars\" (3,71), \"venus\" (8,87) hoặc \"jupiter\" (24,79 m/s²)",
+    "interval": "Tháp tự do: khoảng thời gian giữa hai ảnh mờ (s): 0,05; 0,1; 0,2 hoặc 0,5",
+    "graph": "Tháp tự do: đồ thị trên bảng, \"v\" (v–t) hoặc \"h\" (h–t)",
+    "wellNo": "Việc 4, câu 2: giếng thứ mấy, 1–3",
+    "sound": "true nếu bật âm thanh: chuông, tiếng rơi, tiếng “tõm”; mặc định tắt"
   },
   "events": {
+    "object-placed": {
+      "kind": "action",
+      "description": "Học sinh đặt một vật lên cửa sập",
+      "data": {
+        "slot": "Cửa sập 1 (trái) hoặc 2 (phải)",
+        "object": "Vật thứ mấy trên khay: 1 bi thép, 2 bi gỗ, 3 bóng bàn, 4 giấy vo, 5 giấy phẳng, 6 lông chim"
+      }
+    },
+    "pumped": {
+      "kind": "action",
+      "description": "Học sinh kéo một nhịp bơm, hoặc mở van cho không khí vào lại",
+      "data": {
+        "strokes": "Số nhịp bơm đang tính (0 sau khi mở van)",
+        "left": "Lượng không khí còn lại so với lúc đầu (%)"
+      }
+    },
     "release": {
       "kind": "action",
-      "description": "Học sinh thả vật (bấm “Thả vật” hoặc “Chạy”)",
+      "description": "Học sinh cho vật rơi: mở cửa sập, thả đá, cho xe chạy để thả dưa, hoặc cho Miu nhảy",
       "data": {
-        "height": "Độ cao thả (m)",
+        "height": "Độ cao thả (m); 0 ở việc giếng để không lộ độ sâu",
         "gravity": "Gia tốc rơi tự do (m/s²)",
-        "air": "1 nếu thả trong không khí, 0 nếu trong chân không",
-        "objects": "Số vật được thả (1 hoặc 2)"
+        "air": "Lượng không khí so với bình thường: 1 là không khí thường, 0 là chân không",
+        "objects": "Số vật được thả"
+      }
+    },
+    "chute-opened": {
+      "kind": "action",
+      "description": "Học sinh bung dù",
+      "data": {
+        "altitude": "Độ cao lúc bung (m)",
+        "speed": "Tốc độ lúc bung (m/s)",
+        "time": "Thời gian từ lúc nhảy (s)"
       }
     },
     "landed": {
       "kind": "result",
-      "description": "Một vật vừa chạm đất (mỗi vật một sự kiện)",
+      "description": "Một vật vừa chạm đất ở việc 1, việc 2 hoặc tháp tự do (mỗi vật một sự kiện)",
       "data": {
         "object": "Số thứ tự vật (1 hoặc 2)",
         "time": "Thời gian rơi (s)",
@@ -56,6 +111,71 @@
         "height": "Độ cao thả (m)",
         "gravity": "Gia tốc rơi tự do (m/s²)"
       }
+    },
+    "bells-rung": {
+      "kind": "result",
+      "description": "Bi đã rơi qua cả bốn quả chuông",
+      "data": {
+        "beat1": "Từ lúc thả tới chuông 1 (s)",
+        "beat2": "Từ chuông 1 tới chuông 2 (s)",
+        "beat3": "Từ chuông 2 tới chuông 3 (s)",
+        "beat4": "Từ chuông 3 tới chuông 4 (s)"
+      }
+    },
+    "splash-heard": {
+      "kind": "result",
+      "description": "Nghe tiếng “tõm”, đồng hồ dừng",
+      "data": {
+        "time": "Số chỉ đồng hồ, gồm cả lúc âm truyền lên (s)"
+      }
+    },
+    "rope-tested": {
+      "kind": "result",
+      "description": "Gàu đã xuống hết chiều dài dây",
+      "data": {
+        "rope": "Chiều dài dây (m)",
+        "error": "Dây trừ độ sâu thật (m); âm là còn thiếu",
+        "ok": "1 nếu chạm nước vừa đủ, 0 nếu không"
+      }
+    },
+    "cart-tested": {
+      "kind": "result",
+      "description": "Dưa đã rơi tới nơi",
+      "data": {
+        "flag": "Cờ cách chỗ dưa rơi (m)",
+        "time": "Thời gian dưa rơi (s)",
+        "offset": "Lúc đó giữa xe còn cách chỗ rơi (m); âm là đã qua",
+        "hit": "1 nếu trúng xe, 0 nếu trượt"
+      }
+    },
+    "touchdown": {
+      "kind": "result",
+      "description": "Miu chạm đất",
+      "data": {
+        "time": "Thời gian cả chuyến (s)",
+        "speed": "Tốc độ lúc chạm đất (m/s)",
+        "canopy": "Đường kính dù (m)",
+        "opened": "Lúc bung dù (s), −1 nếu không bung"
+      }
+    },
+    "prediction-correct": {
+      "kind": "goal",
+      "description": "Dự đoán được chính lần thử của học sinh xác nhận là đúng (mỗi câu một lần)",
+      "data": {
+        "mission": "Việc thứ mấy (1–6)",
+        "part": "Câu thứ mấy (1–2)"
+      }
+    },
+    "mission-done": {
+      "kind": "goal",
+      "description": "Hoàn thành một việc (mỗi việc một lần)",
+      "data": {
+        "mission": "Việc thứ mấy (1–6)"
+      }
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành tháp chuông của mèo Miu: kéo vòng dây mở cửa sập, kéo thang máy đổi độ cao, kéo cần bơm rút không khí, kéo chuông cho đều nhịp, kéo thước dây đo giếng, cắm cờ đón xe rơm, bấm bung dù; sáu việc đều đoán trước và chỉ hiện kết quả sau khi thả, lời nhận xét nói vì sao và cách sửa, có tháp tự do để tùy chỉnh. Giữ mô hình lực cản và công thức chính xác của bản cũ, thêm bi cùng cỡ khác khối lượng, giấy vo, bơm, thời gian âm truyền, dù mở dần. Đổi g Trái Đất từ 9,81 thành 9,8 m/s² theo sách. Bản cũ mở ra là một lần rơi đã xong với đủ kết quả, chỉ có thanh trượt và danh sách chọn: không câu hỏi, không đoán trước, không kéo thả trong cảnh; bi thép và quả bóng khác cả cỡ lẫn khối lượng nên không so được riêng khối lượng. Bỏ g tự nhập (thay bằng năm nơi thả) và quả bóng nhựa (thay bằng bóng bàn)."
   }
 }

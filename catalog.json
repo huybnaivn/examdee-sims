@@ -1001,7 +1001,7 @@
     "slug": "bang-tuan-hoan",
     "version": "1.0.0",
     "status": "needs-rework",
-    "title": "Xu hướng biến đổi trong bảng tuần hoàn",
+    "title": "Bảng tuần hoàn các nguyên tố hóa học",
     "subject": "chemistry",
     "grades": [
       7,
@@ -1048,38 +1048,245 @@
         "fit": "main"
       }
     ],
-    "description": "Bảng tuần hoàn 36 nguyên tố đầu tiên (hydrogen đến krypton). Chọn một tính chất (bán kính nguyên tử, độ âm điện Pauling, năng lượng ion hóa thứ nhất hoặc tính kim loại) để tô màu các ô theo giá trị, và chọn một chu kì hoặc một nhóm A để vẽ biểu đồ cột dọc theo chu kì hoặc nhóm đó. Bấm vào một ô để xem vị trí, cấu hình electron (kể cả hai ngoại lệ Cr và Cu) và các số liệu của nguyên tố. Bán kính là bán kính tính toán; khí hiếm không có độ âm điện; tính kim loại được tô theo loại nguyên tố và so sánh bằng độ âm điện.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Khoa học tự nhiên",
+      "grade": 7,
+      "topic": "Nguyên tử. Nguyên tố hóa học. Sơ lược về bảng tuần hoàn các nguyên tố hóa học",
+      "content": "Sơ lược về bảng tuần hoàn các nguyên tố hóa học",
+      "requirements": [
+        "Nêu được các nguyên tắc xây dựng bảng tuần hoàn các nguyên tố hóa học.",
+        "Mô tả được cấu tạo bảng tuần hoàn gồm: ô, nhóm, chu kì.",
+        "Sử dụng được bảng tuần hoàn để chỉ ra các nhóm nguyên tố/nguyên tố kim loại, các nhóm nguyên tố/nguyên tố phi kim, nhóm nguyên tố khí hiếm trong bảng tuần hoàn.",
+        "Hóa học 10: Nêu được về lịch sử phát minh định luật tuần hoàn và bảng tuần hoàn các nguyên tố hóa học.",
+        "Hóa học 10: Mô tả được cấu tạo của bảng tuần hoàn các nguyên tố hóa học và nêu được các khái niệm liên quan (ô, chu kì, nhóm).",
+        "Hóa học 10: Giải thích được xu hướng biến đổi bán kính nguyên tử trong một chu kì, trong một nhóm A dựa theo lực hút tĩnh điện của hạt nhân với electron ngoài cùng và dựa theo số lớp electron tăng trong một nhóm.",
+        "Hóa học 10: Nhận xét và giải thích được xu hướng biến đổi độ âm điện và tính kim loại, phi kim của nguyên tử các nguyên tố trong một chu kì, trong một nhóm A.",
+        "Hóa học 10: Phát biểu được định luật tuần hoàn; trình bày được ý nghĩa của bảng tuần hoàn: mối liên hệ giữa vị trí với tính chất và ngược lại."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018 (Khoa học tự nhiên 7 và Hóa học 10), chưa đối chiếu văn bản gốc, câu chữ có thể lệch. Cần giáo viên xác nhận: lớp 7 chỉ cần việc 1, 2, 3 và 8; việc 2 dùng cách xếp electron của 20 nguyên tố đầu. Bán kính là số tính toán của Clementi, sách có thể dùng bộ số khác nhưng cùng xu hướng. Sách phổ thông thường xếp á kim vào phi kim, ở đây tách riêng và có ghi chú. Phần Mendeleev đoán ô trống, thử điện và nam châm neodymium là phần mở rộng."
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành chuyến tàu đêm của Mendeleev. Mục đích rõ ràng: tìm ra vì sao bảng có hình dạng ấy và vì sao biết chỗ là đoán được tính chất. Tám toa, tám việc ngắn, việc nào cũng đoán trước rồi tự tay làm: kéo thanh đồng để tìm chỗ tính chất lặp lại và đổi chỗ hai lá Ar, K; đưa khách vào toa và ghế theo lớp electron; thử điện, đập búa rồi kẻ đường ranh kim loại; đoán ô trống từ bốn ô quanh nó rồi mở ngăn kéo; rê kính đo bán kính rồi xếp bốn nguyên tử; thả kim loại vào nước sau kính an toàn; kéo co đôi electron để tìm nguyên tố mạnh nhất và yếu nhất; giải câu đố trên bảng đủ 118 ô hoặc tra cứu tự do. Bản cũ chỉ có 36 ô tô màu và một biểu đồ cột: chọn hai danh sách rồi đọc số, không có việc để làm, không có gì để đoán, không cho thấy vì sao bảng được xếp như vậy."
+    },
+    "description": "Trên chuyến tàu đêm cùng Mendeleev, học sinh tự dựng lại bảng tuần hoàn qua tám việc ngắn. (1) Xếp bài: 18 lá xếp theo khối lượng, kéo thanh đồng đổi số lá mỗi hàng để tìm ra tính chất lặp lại sau 8 lá, đổi chỗ Ar và K cho đúng cột, rồi nhận ra thứ tự thật là số proton. (2) Soát vé: nhìn hình các lớp electron để đưa khách vào đúng toa (chu kì) và ghế (nhóm A). (3) Thử điện: chạm hai dây dẫn và đập búa từng mẫu, kéo đường ranh giữa kim loại và phi kim. (4) Ô trống: đặt As vào đúng cột, đoán khối lượng, khối lượng riêng và hóa trị của Ge hoặc Ga từ các ô quanh nó, mở ngăn kéo để so với dự đoán năm 1871 và số đo ngày nay. (5) To nhỏ: rê kính ngắm đo bán kính dọc chu kì 3 và nhóm IA, rồi xếp bốn nguyên tử từ nhỏ đến to. (6) Sau kính: xem kim loại phản ứng với nước và đoán mẫu thứ tư. (7) Kéo co: cho hai nguyên tử tranh đôi electron chung để tìm độ âm điện lớn nhất và nhỏ nhất. (8) Bảng 118 ô: tám câu đố, hoặc xem tự do và tô màu theo loại, bán kính, độ âm điện, năng lượng ion hóa.",
     "learningGoals": [
-      "Viết cấu hình electron của nguyên tử có Z ≤ 36 theo thứ tự mức năng lượng 1s 2s 2p 3s 3p 4s 3d 4p, và nhận ra hai ngoại lệ Cr ([Ar]3d⁵4s¹) và Cu ([Ar]3d¹⁰4s¹).",
-      "Xác định chu kì (số lớp electron) và nhóm (số electron hóa trị, nhóm A hoặc B) từ số hiệu nguyên tử Z.",
-      "Nêu xu hướng trong các nhóm A: theo chiều tăng Z, trong một chu kì bán kính nguyên tử giảm, độ âm điện tăng; trong một nhóm bán kính tăng, độ âm điện giảm.",
-      "Liên hệ tính kim loại với bán kính, độ âm điện và năng lượng ion hóa; nhận ra các ngoại lệ trong dãy năng lượng ion hóa (Be > B, N > O)."
+      "Giải thích được vì sao bảng có dạng hàng và cột: xếp theo chiều tăng số proton thì tính chất lặp lại đều đặn, các nguyên tố giống nhau rơi vào cùng một cột.",
+      "Nêu được vì sao Ar đứng trước K dù nặng hơn: thứ tự theo số hiệu nguyên tử, không theo khối lượng.",
+      "Từ hình các lớp electron của nguyên tử nhóm A suy ra chu kì (số lớp) và nhóm (số electron lớp ngoài cùng), biết ngoại lệ He.",
+      "Chỉ ra được vùng kim loại, phi kim, á kim và khí hiếm; biết hơn 2/3 số nguyên tố là kim loại và H là phi kim dù ở cột đầu.",
+      "Dự đoán được khối lượng, khối lượng riêng và hóa trị của một nguyên tố còn thiếu từ các ô quanh nó.",
+      "Nêu và giải thích được xu hướng chung của bán kính, tính kim loại và độ âm điện theo chu kì và theo nhóm A."
     ],
     "state": {
-      "prop": "Tính chất dùng để tô màu và vẽ biểu đồ: \"radius\" (bán kính nguyên tử, pm), \"en\" (độ âm điện Pauling), \"ie\" (năng lượng ion hóa thứ nhất, kJ/mol), \"metal\" (tính kim loại: tô theo loại nguyên tố, biểu đồ dùng độ âm điện)",
-      "line": "Dãy được vẽ biểu đồ: \"p1\"…\"p4\" là chu kì 1–4, \"g1\"…\"g8\" là nhóm IA…VIIIA",
-      "z": "Số hiệu nguyên tử Z của nguyên tố đang chọn (1–36)"
+      "job": "Việc đang làm: sort, seat, lamp, gap, size, water, tug hoặc board",
+      "g1": "Câu đoán 1 của việc đang làm (none nếu chưa đoán); giá trị tùy việc",
+      "g2": "Câu đoán 2 của việc đang làm (none nếu chưa đoán)",
+      "done": "Các việc 1–7 đã xong, chuỗi chữ số tăng dần, ví dụ \"135\"",
+      "row": "Việc 1: số lá mỗi hàng (6–10)",
+      "order": "Việc 1: thứ tự 18 lá, các số hiệu nguyên tử 3–20 cách nhau bằng dấu phẩy",
+      "cardA": "Việc 1: lá thứ nhất chọn ở bảng điều khiển để đổi chỗ (số hiệu nguyên tử)",
+      "cardB": "Việc 1: lá thứ hai chọn ở bảng điều khiển để đổi chỗ (số hiệu nguyên tử)",
+      "trip": "Việc 2: chuyến khách số mấy (1–3)",
+      "seated": "Việc 2: số khách đã ngồi đúng chỗ (0–5)",
+      "miss": "Việc 2: chỗ sai vừa thử, chu kì × 10 + nhóm, 0 nếu không có",
+      "slips": "Việc 2: số lần xếp sai chỗ",
+      "car": "Việc 2: toa (chu kì) chọn ở bảng điều khiển (1–4)",
+      "chair": "Việc 2: ghế (nhóm A) chọn ở bảng điều khiển (1–8)",
+      "tested": "Việc 3: các mẫu đã thử, số hiệu nguyên tử cách nhau bằng dấu phẩy",
+      "l2": "Việc 3: số mẫu ở bên trái đường ranh, chu kì 2 (0–7)",
+      "l3": "Việc 3: số mẫu ở bên trái đường ranh, chu kì 3 (0–7)",
+      "l4": "Việc 3: số mẫu ở bên trái đường ranh, chu kì 4 (0–7)",
+      "l5": "Việc 3: số mẫu ở bên trái đường ranh, chu kì 5 (0–7)",
+      "checked": "Việc 3: đã chốt đường ranh hiện tại chưa",
+      "probe": "Việc 3: mẫu đang chọn hoặc vừa thử (số hiệu nguyên tử)",
+      "hole": "Việc 4: ô trống cần đoán: Ge (dưới Si) hoặc Ga (dưới Al)",
+      "mass": "Việc 4: khối lượng nguyên tử em đoán, amu (20–130), 20 là chưa đoán",
+      "dens": "Việc 4: khối lượng riêng em đoán, g/cm³ (1–9), 1 là chưa đoán",
+      "arms": "Việc 4: số nguyên tử H giữ được em đoán (2, 3, 4), 0 là chưa đoán",
+      "opened": "Việc 4: đã mở ngăn kéo chưa",
+      "look": "Việc 5: nguyên tử đang ngắm (số hiệu nguyên tử 3–20)",
+      "seen": "Việc 5: các nguyên tử đã đo, cách nhau bằng dấu phẩy",
+      "set": "Việc 5: bộ bốn nguyên tử để xếp (1–3)",
+      "rank": "Việc 5: thứ tự em xếp, từ nhỏ đến to, cách nhau bằng dấu phẩy",
+      "batch": "Việc 6: bộ kim loại: IA (Li, Na, K rồi Rb) hoặc P3 (Na, Mg, Al rồi Ca)",
+      "dropped": "Việc 6: các bể đã thả kim loại (1–4), cách nhau bằng dấu phẩy",
+      "top": "Việc 7: nguyên tố đang giữ dây ở lượt tìm độ âm điện lớn nhất",
+      "low": "Việc 7: nguyên tố đang giữ dây ở lượt tìm độ âm điện nhỏ nhất",
+      "left": "Việc 7: người giữ dây trong trận gần nhất, 0 nếu chưa kéo",
+      "right": "Việc 7: người thách đấu trong trận gần nhất, 0 nếu chưa kéo",
+      "pulls": "Việc 7: số trận đã kéo",
+      "rival": "Việc 7: người thách đấu chọn ở bảng điều khiển (số hiệu nguyên tử)",
+      "riddle": "Việc 8: câu đố số mấy (1–8), 0 là xem bảng tự do",
+      "pick": "Việc 8: ô đang chọn (số hiệu nguyên tử 1–118)",
+      "answered": "Việc 8: ô vừa chốt làm lời đáp, 0 nếu chưa chốt",
+      "solved": "Việc 8: các câu đố đã giải, cách nhau bằng dấu phẩy",
+      "layer": "Việc 8, xem tự do: tô màu theo class (loại), radius (bán kính), en (độ âm điện) hoặc ie (năng lượng ion hóa thứ nhất)"
     },
     "events": {
-      "select-element": {
+      "guessed": {
         "kind": "action",
-        "description": "Học sinh chọn một nguyên tố (bấm vào ô, vào cột của biểu đồ hoặc kéo thanh trượt Z)",
+        "description": "Học sinh chọn một câu đoán.",
         "data": {
-          "z": "Số hiệu nguyên tử Z",
-          "period": "Chu kì của nguyên tố (1–4)",
-          "column": "Cột trong bảng tuần hoàn (1–18)"
+          "job": "Số thứ tự việc (1–7)",
+          "question": "Câu đoán thứ mấy (1 hoặc 2)",
+          "choice": "Lựa chọn thứ mấy trong danh sách (từ 1)"
+        }
+      },
+      "cards-swapped": {
+        "kind": "action",
+        "description": "Việc 1: đổi chỗ hai lá bài.",
+        "data": {
+          "first": "Số hiệu nguyên tử của lá thứ nhất",
+          "second": "Số hiệu nguyên tử của lá thứ hai",
+          "tidy": "Số cột đã đồng đều sau khi đổi"
+        }
+      },
+      "cards-dealt": {
+        "kind": "action",
+        "description": "Việc 1: xếp lại các lá theo khối lượng."
+      },
+      "seated": {
+        "kind": "result",
+        "description": "Việc 2: đưa một khách vào một chỗ.",
+        "data": {
+          "z": "Số hiệu nguyên tử của khách",
+          "period": "Toa đã chọn (chu kì)",
+          "group": "Ghế đã chọn (nhóm A, 1–8)",
+          "correct": "1 nếu đúng chỗ, ngược lại 0"
+        }
+      },
+      "sample-tested": {
+        "kind": "result",
+        "description": "Việc 3: thử một mẫu bằng đèn và búa.",
+        "data": {
+          "z": "Số hiệu nguyên tử của mẫu",
+          "light": "Đèn: 0 không sáng, 1 sáng mờ, 2 sáng",
+          "malleable": "1 nếu đập thì bẹp, 0 nếu vỡ vụn hoặc không đập được"
+        }
+      },
+      "border-checked": {
+        "kind": "result",
+        "description": "Việc 3: chốt đường ranh kim loại, phi kim.",
+        "data": {
+          "wrong": "Số mẫu đứng nhầm bên (không tính á kim)",
+          "tested": "Số mẫu đã thử",
+          "correct": "1 nếu không mẫu nào nhầm bên, ngược lại 0"
+        }
+      },
+      "drawer-opened": {
+        "kind": "result",
+        "description": "Việc 4: mở ngăn kéo để so dự đoán với số đo.",
+        "data": {
+          "z": "Số hiệu nguyên tử của nguyên tố trong ngăn kéo (32 hoặc 31)",
+          "massError": "Khối lượng nguyên tử em đoán trừ số đo (amu)",
+          "densityError": "Khối lượng riêng em đoán trừ số đo (g/cm³)",
+          "hands": "Số nguyên tử H giữ được em đoán",
+          "close": "Số dự đoán đạt trong ba (0–3)"
+        }
+      },
+      "atom-measured": {
+        "kind": "result",
+        "description": "Việc 5: ngắm và đo bán kính một nguyên tử.",
+        "data": {
+          "z": "Số hiệu nguyên tử",
+          "radius": "Bán kính nguyên tử tính toán (pm)",
+          "seen": "Số nguyên tử đã đo"
         }
       },
       "line-charted": {
         "kind": "result",
-        "description": "Biểu đồ một tính chất dọc theo một chu kì hoặc một nhóm A vừa được vẽ (sau khi đổi tính chất hoặc dãy)",
+        "description": "Việc 5: đo xong cả một dãy (chu kì 3 hoặc nhóm IA) và so được bán kính đầu dãy với cuối dãy.",
         "data": {
-          "property": "Chỉ số tính chất: 0 bán kính nguyên tử, 1 độ âm điện, 2 năng lượng ion hóa thứ nhất, 3 tính kim loại (giá trị là độ âm điện)",
-          "period": "Chu kì được vẽ (1–4), 0 nếu vẽ theo nhóm",
-          "group": "Số thứ tự nhóm A được vẽ (1–8 cho IA–VIIIA), 0 nếu vẽ theo chu kì",
-          "first": "Giá trị của nguyên tố đầu dãy có số liệu (pm, không đơn vị hoặc kJ/mol tùy tính chất)",
-          "last": "Giá trị của nguyên tố cuối dãy có số liệu (cùng đơn vị)",
-          "count": "Số nguyên tố trong dãy có số liệu"
+          "period": "Chu kì của dãy, 0 nếu là nhóm",
+          "group": "Nhóm A của dãy, 0 nếu là chu kì",
+          "first": "Bán kính của nguyên tử đầu dãy (pm)",
+          "last": "Bán kính của nguyên tử cuối dãy (pm)",
+          "count": "Số nguyên tử trong dãy"
+        }
+      },
+      "atom-ranked": {
+        "kind": "action",
+        "description": "Việc 5: đặt một nguyên tử vào chỗ kế tiếp, xếp từ nhỏ đến to.",
+        "data": {
+          "z": "Số hiệu nguyên tử",
+          "place": "Chỗ thứ mấy (1–4)"
+        }
+      },
+      "atom-taken-back": {
+        "kind": "action",
+        "description": "Việc 5: lấy một nguyên tử ra khỏi hàng xếp.",
+        "data": {
+          "z": "Số hiệu nguyên tử"
+        }
+      },
+      "ranking-cleared": {
+        "kind": "action",
+        "description": "Việc 5: lấy hết các nguyên tử ra để xếp lại."
+      },
+      "metal-dropped": {
+        "kind": "result",
+        "description": "Việc 6: thả một mẩu kim loại vào nước.",
+        "data": {
+          "z": "Số hiệu nguyên tử của kim loại",
+          "period": "Chu kì",
+          "group": "Nhóm A (số thứ tự)"
+        }
+      },
+      "tugged": {
+        "kind": "result",
+        "description": "Việc 7: hai nguyên tử kéo đôi electron chung.",
+        "data": {
+          "holder": "Số hiệu nguyên tử của người giữ dây",
+          "newcomer": "Số hiệu nguyên tử của người thách đấu",
+          "holderEN": "Độ âm điện Pauling của người giữ dây",
+          "newcomerEN": "Độ âm điện Pauling của người thách đấu"
+        }
+      },
+      "tug-restarted": {
+        "kind": "action",
+        "description": "Việc 7: kéo lại từ đầu."
+      },
+      "select-element": {
+        "kind": "action",
+        "description": "Việc 8: chọn một ô trên bảng 118 nguyên tố.",
+        "data": {
+          "z": "Số hiệu nguyên tử",
+          "period": "Chu kì (1–7)",
+          "column": "Cột trong bảng (1–18), 0 nếu thuộc họ lanthanide hoặc actinide"
+        }
+      },
+      "riddle-answered": {
+        "kind": "result",
+        "description": "Việc 8: chốt lời đáp cho câu đố.",
+        "data": {
+          "riddle": "Câu đố số mấy (1–8)",
+          "z": "Số hiệu nguyên tử của ô đã chốt",
+          "correct": "1 nếu đúng, ngược lại 0"
+        }
+      },
+      "prediction-correct": {
+        "kind": "goal",
+        "description": "Câu đoán trước được thí nghiệm hoặc phép đo xác nhận là đúng.",
+        "data": {
+          "job": "Số thứ tự việc (1–7)",
+          "question": "Câu đoán thứ mấy (1 hoặc 2)"
+        }
+      },
+      "riddle-solved": {
+        "kind": "goal",
+        "description": "Việc 8: giải đúng một câu đố.",
+        "data": {
+          "riddle": "Câu đố số mấy (1–8)"
+        }
+      },
+      "job-done": {
+        "kind": "goal",
+        "description": "Hoàn thành một việc từ 1 đến 7.",
+        "data": {
+          "job": "Số thứ tự việc (1–7)"
         }
       }
     },
@@ -17641,42 +17848,183 @@
         "fit": "main"
       }
     ],
-    "description": "Lắp pin điện hóa từ hai điện cực kim loại (Mg, Zn, Fe, Cu, Ag), mỗi điện cực nhúng trong dung dịch muối 1 M của chính nó, nối bằng cầu muối KNO₃ và mạch ngoài có điện trở R và vôn kế. Sim xác định anode (kim loại có thế điện cực chuẩn âm hơn) và cathode, tính E°pin = E°catot − E°anot, viết các nửa phản ứng và phản ứng chung, vẽ chiều electron ở mạch ngoài và sự di chuyển của K⁺, NO₃⁻ trong cầu muối. Khi cho pin hoạt động qua R trong thời gian t: I = E°pin/R, Q = I·t, n(e) = Q/F; anode mòn đi, cathode dày lên theo bảo toàn electron. Thế điện cực chuẩn dùng: Mg −2,37; Zn −0,763; Fe −0,440; Cu +0,340; Ag +0,799 V. Bỏ qua điện trở trong và sự thay đổi nồng độ. Hình không theo tỉ lệ.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Hóa học",
+      "grade": 12,
+      "topic": "Pin điện và điện phân",
+      "content": "Thế điện cực và nguồn điện hóa học",
+      "requirements": [
+        "Mô tả được cặp oxi hóa – khử kim loại; nêu được giá trị thế điện cực chuẩn là đại lượng đánh giá khả năng khử giữa các dạng khử, khả năng oxi hóa giữa các dạng oxi hóa.",
+        "Sử dụng bảng giá trị thế điện cực chuẩn để so sánh tính khử, tính oxi hóa và tính được sức điện động của pin điện hóa tạo bởi hai cặp oxi hóa – khử.",
+        "Nêu được cấu tạo, nguyên tắc hoạt động của pin Galvani, ưu nhược điểm chính một số loại pin khác như acquy, pin nhiên liệu.",
+        "Lắp ráp được pin đơn giản (pin đinh sắt – đồng, pin chanh…) và đo được sức điện động của pin."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons."
+    },
+    "description": "Bão làm Đảo Đèn mất điện. Học sinh tự tay làm sáu việc để thắp lại sáu ngôi nhà và gọi thuyền về: nhúng zinc thẳng vào dung dịch CuSO₄ (nóng lên mà đèn vẫn tối), tách hai nửa phản ứng ra hai cốc rồi thử bắc dây copper, que thủy tinh, cầu muối; cắm cờ cực âm và đổi kim loại để đảo cực; tìm cặp kim loại đủ 1,5 V cho radio trên thước E°; nối chanh cho LED sáng; kéo mặt trăng qua tám giờ rồi cân hai thanh. Việc nào cũng đoán trước, làm rồi mới biết đáp án; việc thứ bảy là bàn tự lắp. Thế điện cực chuẩn dùng: Zn −0,763; Fe −0,440; Ni −0,257; Cu +0,340; Ag +0,799 V, ion 1 M, 25 °C. Bỏ qua điện trở trong của pin trong cốc và sự thay đổi nồng độ. Pin chanh 0,95 V, 1000 Ω mỗi quả là số minh họa. Không có Mg, Na trên bàn vì chúng còn phản ứng với nước. Ion, electron vẽ phóng to, số lượng tượng trưng; hình không theo tỉ lệ.",
     "learningGoals": [
-      "Xác định anode (cực âm, kim loại có E° nhỏ hơn bị oxi hóa) và cathode (cực dương, ion kim loại có E° lớn hơn bị khử) của pin điện hóa.",
-      "Tính suất điện động chuẩn E°pin = E°catot − E°anot từ bảng thế điện cực chuẩn; hai điện cực giống nhau thì E°pin = 0.",
-      "Viết nửa phản ứng ở mỗi điện cực và phản ứng xảy ra trong pin.",
-      "Mô tả chiều electron ở mạch ngoài (từ anode sang cathode) và vai trò của cầu muối (K⁺ về phía cathode, NO₃⁻ về phía anode).",
-      "Tính khối lượng anode giảm và cathode tăng theo điện lượng Q = I·t và bảo toàn electron."
+      "Giải thích được vì sao phải tách hai nửa phản ứng: Zn chạm thẳng Cu²⁺ thì chỉ tỏa nhiệt, tách ra thì electron phải đi qua dây dẫn.",
+      "Nêu được vai trò của cầu muối: chỉ ion chạy (cation về phía cathode, anion về phía anode), electron không đi qua; thiếu cầu muối thì mạch ngừng.",
+      "Xác định được anode (cực âm, bị oxi hóa) và cathode (cực dương, có sự khử), chiều electron và chiều dòng điện quy ước.",
+      "Tính được E°pin = E°cathode − E°anode và chọn cặp kim loại đủ số vôn; biết thanh to hay cốc đầy không làm đổi số vôn.",
+      "Giải thích được pin chanh lấy năng lượng từ phản ứng của zinc, không phải từ điện có sẵn trong quả chanh.",
+      "Tính được khối lượng anode giảm, cathode tăng theo điện lượng và bảo toàn electron (1 Zn ứng với 1 Cu nhưng với 2 Ag)."
     ],
     "state": {
-      "left": "Kim loại điện cực bên trái: \"Mg\", \"Zn\", \"Fe\", \"Cu\" hoặc \"Ag\" (nhúng trong dung dịch muối 1 M của nó)",
-      "right": "Kim loại điện cực bên phải, cùng các giá trị như left",
-      "R": "Điện trở mạch ngoài R (Ω)",
-      "duration": "Thời gian đóng mạch đã đặt (s); pin tự ngắt khi t đạt giá trị này",
-      "t": "Thời gian pin đã phát điện trong lần chạy này (s)"
+      "job": "Việc đang làm: dip (nhúng thẳng), bridge (còn thiếu gì), pole (cực nào âm), radio (gọi thuyền), lemon (đèn chanh), weigh (ai gầy đi), free (tự lắp)",
+      "step": "Bước trong việc đang làm, từ 0",
+      "g1, g2": "Câu đoán thứ nhất và thứ hai của việc đang làm (rỗng = chưa đoán)",
+      "react": "Phần CuSO₄ đã phản ứng trong việc nhúng thẳng (0–1)",
+      "left, right": "Kim loại ở cốc trái, cốc phải: Zn, Fe, Ni, Cu, Ag",
+      "bridge": "Thứ đang bắc giữa hai cốc: none, wire (dây copper), glass (que thủy tinh), salt (cầu muối KNO₃)",
+      "closed": "Mạch ngoài đã đóng chưa (radio, tự lắp)",
+      "big": "Dùng thanh kim loại to",
+      "full": "Rót đầy hai cốc",
+      "lemons": "Số quả chanh nối tiếp (1–4)",
+      "nail": "Đinh cắm vào chanh: Zn hoặc Cu",
+      "hours": "Thời gian pin đã chạy (giờ, 0–8)",
+      "weighed": "Thanh đã cân: L (trái), R (phải), LR (cả hai)",
+      "R": "Điện trở của đèn ở bàn tự lắp (Ω)",
+      "done": "Các việc đã xong, cách nhau bằng dấu phẩy",
+      "correct": "Các câu đã đoán đúng, ví dụ dip1, bridge2",
+      "ions": "Hiện ion và electron",
+      "current": "Ghi thêm chiều dòng điện quy ước",
+      "kin": "Nguồn điện hóa học khác đang đọc: none hoặc tên loại"
     },
     "events": {
-      "cell-assembled": {
-        "kind": "result",
-        "description": "Học sinh vừa chọn xong một điện cực, tức là lắp xong một pin",
+      "guessed": {
+        "kind": "action",
+        "description": "Học sinh vừa trả lời một câu đoán",
         "data": {
-          "anode": "Chỉ số kim loại làm anode: 0 Mg, 1 Zn, 2 Fe, 3 Cu, 4 Ag (bằng cathode khi hai điện cực giống nhau)",
-          "cathode": "Chỉ số kim loại làm cathode, cùng cách đánh số",
-          "emf": "Suất điện động chuẩn E°pin (V)"
+          "job": "Việc 1–6",
+          "question": "Câu thứ mấy trong việc (1 hoặc 2)",
+          "option": "Phương án đã chọn, đếm từ 1 theo thứ tự hiện trên màn hình"
         }
       },
-      "run-stopped": {
-        "kind": "result",
-        "description": "Một lần cho pin hoạt động vừa dừng (hết thời gian đã đặt hoặc học sinh ngắt mạch)",
+      "zinc-dropped": {
+        "kind": "action",
+        "description": "Học sinh thả thanh zinc vào cốc CuSO₄",
+        "data": {}
+      },
+      "bridge-lifted": {
+        "kind": "action",
+        "description": "Học sinh nhấc cầu muối (hoặc vật đang bắc) ra khỏi hai cốc",
+        "data": {}
+      },
+      "half-cell-placed": {
+        "kind": "action",
+        "description": "Học sinh đặt một thanh kim loại cùng dung dịch của nó vào một bên",
         "data": {
-          "time": "Thời gian pin đã phát điện (s)",
-          "charge": "Điện lượng Q = I·t đã qua mạch (C)",
-          "anodeMassLoss": "Khối lượng anode giảm (g)",
-          "cathodeMassGain": "Khối lượng cathode tăng (g)",
-          "emf": "Suất điện động chuẩn E°pin (V)"
+          "side": "1 cốc trái, 2 cốc phải",
+          "metal": "Chỉ số kim loại: 0 Mg, 1 Zn, 2 Fe, 3 Cu, 4 Ag, 5 Ni"
+        }
+      },
+      "switched": {
+        "kind": "action",
+        "description": "Học sinh đóng hoặc ngắt mạch ngoài",
+        "data": {
+          "closed": "1 đóng, 0 ngắt"
+        }
+      },
+      "job-opened": {
+        "kind": "action",
+        "description": "Học sinh mở một việc",
+        "data": {
+          "job": "Việc 1–7 (7 là bàn tự lắp)"
+        }
+      },
+      "job-restarted": {
+        "kind": "action",
+        "description": "Học sinh làm lại việc đang mở",
+        "data": {
+          "job": "Việc 1–7"
+        }
+      },
+      "dip-finished": {
+        "kind": "result",
+        "description": "Zinc nhúng thẳng đã phản ứng hết với Cu²⁺",
+        "data": {
+          "temperature": "Nhiệt độ cao nhất (°C)",
+          "zincLoss": "Khối lượng zinc tan ra (g)",
+          "copperGain": "Khối lượng copper bám vào (g)",
+          "lamp": "Đèn có sáng không (luôn là 0)"
+        }
+      },
+      "bridge-tried": {
+        "kind": "result",
+        "description": "Học sinh bắc một vật qua hai cốc và thấy đèn sáng hay tối",
+        "data": {
+          "bridge": "0 không có, 1 dây copper, 2 que thủy tinh, 3 cầu muối",
+          "flowing": "1 có dòng điện, 0 không"
+        }
+      },
+      "cell-measured": {
+        "kind": "result",
+        "description": "Một pin vừa được đo khi mạch kín",
+        "data": {
+          "left": "Kim loại cốc trái: 0 Mg, 1 Zn, 2 Fe, 3 Cu, 4 Ag, 5 Ni",
+          "right": "Kim loại cốc phải, cùng cách đánh số",
+          "voltage": "E°(phải) − E°(trái) (V); âm nghĩa là cốc phải là cực âm",
+          "flowing": "1 có dòng điện, 0 không"
+        }
+      },
+      "led-tested": {
+        "kind": "result",
+        "description": "Học sinh thử LED với một dãy chanh",
+        "data": {
+          "lemons": "Số quả nối tiếp",
+          "zinc": "1 nếu cắm đinh zinc, 0 nếu cắm đinh copper",
+          "voltage": "Sức điện động của dãy (V)",
+          "current": "Dòng điện qua LED (mA)",
+          "lit": "1 sáng, 0 tối"
+        }
+      },
+      "night-passed": {
+        "kind": "result",
+        "description": "Pin đã thắp đèn đủ tám giờ",
+        "data": {
+          "hours": "Số giờ",
+          "charge": "Điện lượng đã qua dây (C)"
+        }
+      },
+      "strip-weighed": {
+        "kind": "result",
+        "description": "Học sinh cân một thanh kim loại sau đêm chạy",
+        "data": {
+          "side": "1 thanh trái, 2 thanh phải",
+          "metal": "Chỉ số kim loại: 0 Mg, 1 Zn, 2 Fe, 3 Cu, 4 Ag, 5 Ni",
+          "before": "Khối lượng lúc đầu (g)",
+          "after": "Khối lượng lúc cân (g)"
+        }
+      },
+      "prediction-correct": {
+        "kind": "goal",
+        "description": "Học sinh đoán đúng một câu trước khi thấy kết quả (mỗi câu báo một lần)",
+        "data": {
+          "job": "Việc 1–6",
+          "question": "Câu 1 hoặc 2"
+        }
+      },
+      "job-done": {
+        "kind": "goal",
+        "description": "Học sinh làm xong một việc (mỗi việc báo một lần)",
+        "data": {
+          "job": "Việc 1–6"
+        }
+      },
+      "storm-over": {
+        "kind": "goal",
+        "description": "Xong cả sáu việc: sáu ngôi nhà sáng đèn và thuyền về tới đảo",
+        "data": {
+          "jobs": "Số việc đã xong (6)"
         }
       }
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành câu chuyện Đảo Đèn mất điện: sáu việc làm bằng tay (nhúng zinc, bắc cầu muối, cắm cờ cực âm, ghép cặp kim loại trên thước E°, nối chanh, kéo mặt trăng rồi cân) và một bàn tự lắp; việc nào cũng đoán trước rồi mới thấy kết quả. Thêm nickel, bỏ Mg khỏi bàn vì Mg còn phản ứng với nước; sửa E° của Mg từ −2,37 thành −2,356 V cho cùng một bảng số. Bản cũ chỉ có hai ô chọn kim loại, điện trở và nút chạy: không có câu hỏi, không thử được vật khác thay cầu muối, không có nhiệm vụ."
     },
     "url": "/pin-dien-hoa/1.0.0/index.html",
     "thumbnailUrl": "/pin-dien-hoa/1.0.0/thumb.png"
@@ -18315,38 +18663,93 @@
         "fit": "related"
       }
     ],
-    "description": "Thả viên bi thép, quả bóng, lông chim hoặc tờ giấy từ một độ cao, trong không khí hoặc trong chân không, trên Trái Đất, Mặt Trăng hoặc nơi có g tự chọn. Có thể thả hai vật cạnh nhau. Quan sát các vết của vật sau những khoảng thời gian bằng nhau và đồ thị v–t, h–t. Mô hình: lực cản không khí tỉ lệ với v² (F = ½ρCAv², ρ = 1,2 kg/m³), bỏ qua lực đẩy Ác-si-mét; tờ giấy rơi nằm ngang.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Vật lí",
+      "grade": 10,
+      "topic": "Động học",
+      "content": "Sự rơi tự do",
+      "requirements": [
+        "Thực hiện thí nghiệm và lập luận dựa vào sự biến đổi vận tốc trong chuyển động thẳng, rút ra được công thức tính gia tốc; nêu được ý nghĩa, đơn vị của gia tốc.",
+        "Vận dụng được các công thức của chuyển động thẳng biến đổi đều.",
+        "Thảo luận để thiết kế phương án hoặc lựa chọn phương án và thực hiện phương án, đo được gia tốc rơi tự do bằng dụng cụ thực hành.",
+        "Liên hệ chủ đề Động lực học: mô tả được bằng ví dụ thực tế và biểu diễn được bằng hình vẽ lực cản khi một vật chuyển động trong không khí."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Phần tính trừ thời gian tiếng “tõm” truyền lên (việc 4, câu 2) và lực cản tỉ lệ với bình phương tốc độ (việc 6) là mở rộng: ở lớp 10 chỉ cần hiểu định tính, sim không yêu cầu tính lực cản. Giá trị g của các thiên thể (Trái Đất 9,8; Mặt Trăng 1,62; Sao Hỏa 3,71; Sao Kim 8,87; Sao Mộc 24,79 m/s²) và tốc độ truyền âm 340 m/s ghi theo hiểu biết chung, giống sim con lắc đơn, cần đối chiếu với sách đang dùng."
+    },
+    "description": "Tháp chuông cổ của mèo Miu, chuyên thả đồ từ trạng thái nghỉ. Sáu việc, việc nào cũng đoán trước rồi tự tay thử: (1) kéo vòng dây mở cửa sập: bi thép và bi gỗ cùng cỡ gần như cùng lúc (từ 2 m chênh 0,003 s, kéo thang máy lên 20 m thì chênh gần 0,1 s), rồi tờ giấy vo tròn và tờ giấy phẳng nặng như nhau; (2) kéo cần bơm rút dần không khí trong ống thủy tinh để thấy lông chim đuổi kịp bi thép; (3) kéo ba quả chuông dọc lòng tháp cho chuông kêu đều nhịp: các quãng phải gần đúng 1 : 3 : 5 : 7; (4) thả đá xuống giếng tối, từ giây trên đồng hồ tính ra độ sâu h = ½gt², kéo thước dây và thả gàu để kiểm tra, câu 2 phải bớt thời gian tiếng “tõm” chạy lên; (5) cắm cờ để dưa rơi trúng xe rơm chạy đều: cửa sổ cao gấp 4 thì chỉ rơi lâu gấp 2; (6) Miu nhảy khinh khí cầu, xem lực cản lớn dần tới gần bằng trọng lượng, rồi bung dù đúng lúc để hạ cánh êm mà không quá lâu. Tháp tự do: đổi hai vật, độ cao 1–20 m, có hoặc không có không khí, nơi thả (Trái Đất, Mặt Trăng, Sao Hỏa, Sao Kim, Sao Mộc; ngoài Trái Đất luôn thả trong ống chân không), nhịp chụp ảnh mờ, đồ thị v–t hoặc h–t. Mô hình: chỉ có trọng lực và lực cản F = ½ρCAv² (ρ = 1,2 kg/m³), bỏ qua lực đẩy Ác-si-mét và gió; g = 9,8 m/s², âm truyền 340 m/s. Mọi thời gian, tốc độ tính bằng công thức chính xác của phương trình này nên không phụ thuộc tốc độ khung hình; riêng 1,5 s dù đang mở được tính từng bước 1 ms. Tờ giấy phẳng và lông chim được coi là rơi thẳng, không chao liệng. Ba viên bi đều có đường kính 4 cm; đồ vật, Miu và chuột vẽ to hơn thật, độ cao thì đúng tỉ lệ. Tốc độ phát (quay chậm 4 lần, đúng tốc độ thật, tua nhanh) luôn ghi trên màn hình.",
     "learningGoals": [
-      "Trong chân không mọi vật rơi như nhau: t = √(2h/g), v = g·t, không phụ thuộc khối lượng.",
-      "Rơi tự do là chuyển động thẳng nhanh dần đều: quãng đường đi được trong các khoảng thời gian bằng nhau liên tiếp tỉ lệ 1 : 3 : 5 : 7…",
-      "Giải thích vì sao trong không khí lông chim và tờ giấy rơi chậm hơn viên bi: lực cản làm vật nhẹ, diện tích lớn sớm đạt tốc độ giới hạn.",
-      "Đọc đồ thị v–t và h–t của vật rơi; so sánh sự rơi trên Trái Đất và Mặt Trăng."
+      "Rơi tự do là rơi chỉ dưới tác dụng của trọng lực: không có không khí thì mọi vật rơi nhanh như nhau, không phụ thuộc khối lượng, và không vật nào lơ lửng.",
+      "Trong không khí vật nặng hơn cùng cỡ tới trước một chút; vật rơi chậm hẳn là vì lực cản lớn so với trọng lượng, không phải vì nhẹ.",
+      "Rơi tự do là chuyển động thẳng nhanh dần đều: quãng đường đi được trong các khoảng thời gian bằng nhau liên tiếp tỉ lệ 1 : 3 : 5 : 7.",
+      "Dùng h = ½gt² và t = √(2h/g): rơi lâu gấp 2 thì xa gấp 4, cao gấp 4 thì chỉ rơi lâu gấp 2; tính độ sâu giếng và chọn lúc thả.",
+      "Khi lực cản tăng tới gần bằng trọng lượng, vật rơi với tốc độ gần như không đổi; dù rộng làm tốc độ ấy nhỏ đi.",
+      "Đọc đồ thị v–t, h–t của vật rơi và tính g của một nơi từ độ cao và thời gian rơi đo được."
     ],
     "state": {
-      "height": "Độ cao thả vật (m)",
-      "object1": "Vật 1: \"steel\" (viên bi thép), \"ball\" (quả bóng), \"feather\" (lông chim) hoặc \"paper\" (tờ giấy)",
-      "medium": "Môi trường: \"air\" (không khí, có lực cản) hoặc \"vacuum\" (chân không)",
-      "place": "Nơi thả: \"earth\" (g = 9,81 m/s²), \"moon\" (g = 1,62 m/s²) hoặc \"custom\" (dùng gCustom)",
-      "gCustom": "Gia tốc rơi tự do tự chọn (m/s²), chỉ có tác dụng khi place = \"custom\"",
-      "two": "true nếu thả thêm vật 2 bên cạnh vật 1",
-      "object2": "Vật 2 (cùng các giá trị như object1), chỉ có tác dụng khi two = true",
-      "interval": "Khoảng thời gian giữa hai vết liên tiếp của vật (s)",
-      "time": "Thời gian từ lúc thả (s); 0 là vật còn ở độ cao thả, lớn hơn thời gian rơi là vật đã chạm đất"
+      "job": "Việc đang làm: \"race\" (1), \"pump\" (2), \"bells\" (3), \"well\" (4), \"cart\" (5), \"chute\" (6) hoặc \"free\" (tháp tự do)",
+      "part": "Câu thứ mấy của việc: 0 hoặc 1 (chỉ race và well có câu thứ hai)",
+      "guess": "Dự đoán: \"none\", \"a\", \"b\" hoặc \"c\" (đáp án thứ 1, 2, 3 trên màn hình); chưa đoán thì chưa chỉnh được gì",
+      "obj1": "Vật trên cửa sập trái: \"steel\" (bi thép), \"wood\" (bi gỗ), \"pong\" (bóng bàn), \"crumple\" (giấy vo), \"paper\" (giấy phẳng) hoặc \"feather\" (lông chim)",
+      "obj2": "Vật trên cửa sập phải (cùng các giá trị như obj1)",
+      "height": "Độ cao thả ở việc 1 và tháp tự do (m), 1–20",
+      "strokes": "Việc 2: số nhịp bơm đã kéo, 0–7; mỗi nhịp còn lại một phần tư lượng không khí",
+      "bell1": "Việc 3: chuông 1 cách cửa sập (m)",
+      "bell2": "Việc 3: chuông 2 cách cửa sập (m)",
+      "bell3": "Việc 3: chuông 3 cách cửa sập (m); các chuông cách nhau ít nhất 1 m, chuông 4 cố định ở 19,6 m",
+      "rope": "Việc 4: chiều dài thước dây (m), 1–40",
+      "timed": "Việc 4: true khi đã nghe tiếng “tõm” và đồng hồ đã dừng",
+      "flag": "Việc 5: cờ cách chỗ dưa rơi (m), 0–13; giữa xe tới cờ thì dưa được thả",
+      "cartSpeed": "Việc 5: tốc độ xe rơm (m/s), 1–5",
+      "window": "Việc 5: cửa sổ cao (m), 5–20",
+      "canopy": "Việc 6: đường kính dù (m), 1–4",
+      "air": "Tháp tự do: true nếu có không khí; chỉ có tác dụng khi place = \"earth\"",
+      "place": "Tháp tự do: nơi thả \"earth\" (g = 9,8), \"moon\" (1,62), \"mars\" (3,71), \"venus\" (8,87) hoặc \"jupiter\" (24,79 m/s²)",
+      "interval": "Tháp tự do: khoảng thời gian giữa hai ảnh mờ (s): 0,05; 0,1; 0,2 hoặc 0,5",
+      "graph": "Tháp tự do: đồ thị trên bảng, \"v\" (v–t) hoặc \"h\" (h–t)",
+      "wellNo": "Việc 4, câu 2: giếng thứ mấy, 1–3",
+      "sound": "true nếu bật âm thanh: chuông, tiếng rơi, tiếng “tõm”; mặc định tắt"
     },
     "events": {
+      "object-placed": {
+        "kind": "action",
+        "description": "Học sinh đặt một vật lên cửa sập",
+        "data": {
+          "slot": "Cửa sập 1 (trái) hoặc 2 (phải)",
+          "object": "Vật thứ mấy trên khay: 1 bi thép, 2 bi gỗ, 3 bóng bàn, 4 giấy vo, 5 giấy phẳng, 6 lông chim"
+        }
+      },
+      "pumped": {
+        "kind": "action",
+        "description": "Học sinh kéo một nhịp bơm, hoặc mở van cho không khí vào lại",
+        "data": {
+          "strokes": "Số nhịp bơm đang tính (0 sau khi mở van)",
+          "left": "Lượng không khí còn lại so với lúc đầu (%)"
+        }
+      },
       "release": {
         "kind": "action",
-        "description": "Học sinh thả vật (bấm “Thả vật” hoặc “Chạy”)",
+        "description": "Học sinh cho vật rơi: mở cửa sập, thả đá, cho xe chạy để thả dưa, hoặc cho Miu nhảy",
         "data": {
-          "height": "Độ cao thả (m)",
+          "height": "Độ cao thả (m); 0 ở việc giếng để không lộ độ sâu",
           "gravity": "Gia tốc rơi tự do (m/s²)",
-          "air": "1 nếu thả trong không khí, 0 nếu trong chân không",
-          "objects": "Số vật được thả (1 hoặc 2)"
+          "air": "Lượng không khí so với bình thường: 1 là không khí thường, 0 là chân không",
+          "objects": "Số vật được thả"
+        }
+      },
+      "chute-opened": {
+        "kind": "action",
+        "description": "Học sinh bung dù",
+        "data": {
+          "altitude": "Độ cao lúc bung (m)",
+          "speed": "Tốc độ lúc bung (m/s)",
+          "time": "Thời gian từ lúc nhảy (s)"
         }
       },
       "landed": {
         "kind": "result",
-        "description": "Một vật vừa chạm đất (mỗi vật một sự kiện)",
+        "description": "Một vật vừa chạm đất ở việc 1, việc 2 hoặc tháp tự do (mỗi vật một sự kiện)",
         "data": {
           "object": "Số thứ tự vật (1 hoặc 2)",
           "time": "Thời gian rơi (s)",
@@ -18354,7 +18757,72 @@
           "height": "Độ cao thả (m)",
           "gravity": "Gia tốc rơi tự do (m/s²)"
         }
+      },
+      "bells-rung": {
+        "kind": "result",
+        "description": "Bi đã rơi qua cả bốn quả chuông",
+        "data": {
+          "beat1": "Từ lúc thả tới chuông 1 (s)",
+          "beat2": "Từ chuông 1 tới chuông 2 (s)",
+          "beat3": "Từ chuông 2 tới chuông 3 (s)",
+          "beat4": "Từ chuông 3 tới chuông 4 (s)"
+        }
+      },
+      "splash-heard": {
+        "kind": "result",
+        "description": "Nghe tiếng “tõm”, đồng hồ dừng",
+        "data": {
+          "time": "Số chỉ đồng hồ, gồm cả lúc âm truyền lên (s)"
+        }
+      },
+      "rope-tested": {
+        "kind": "result",
+        "description": "Gàu đã xuống hết chiều dài dây",
+        "data": {
+          "rope": "Chiều dài dây (m)",
+          "error": "Dây trừ độ sâu thật (m); âm là còn thiếu",
+          "ok": "1 nếu chạm nước vừa đủ, 0 nếu không"
+        }
+      },
+      "cart-tested": {
+        "kind": "result",
+        "description": "Dưa đã rơi tới nơi",
+        "data": {
+          "flag": "Cờ cách chỗ dưa rơi (m)",
+          "time": "Thời gian dưa rơi (s)",
+          "offset": "Lúc đó giữa xe còn cách chỗ rơi (m); âm là đã qua",
+          "hit": "1 nếu trúng xe, 0 nếu trượt"
+        }
+      },
+      "touchdown": {
+        "kind": "result",
+        "description": "Miu chạm đất",
+        "data": {
+          "time": "Thời gian cả chuyến (s)",
+          "speed": "Tốc độ lúc chạm đất (m/s)",
+          "canopy": "Đường kính dù (m)",
+          "opened": "Lúc bung dù (s), −1 nếu không bung"
+        }
+      },
+      "prediction-correct": {
+        "kind": "goal",
+        "description": "Dự đoán được chính lần thử của học sinh xác nhận là đúng (mỗi câu một lần)",
+        "data": {
+          "mission": "Việc thứ mấy (1–6)",
+          "part": "Câu thứ mấy (1–2)"
+        }
+      },
+      "mission-done": {
+        "kind": "goal",
+        "description": "Hoàn thành một việc (mỗi việc một lần)",
+        "data": {
+          "mission": "Việc thứ mấy (1–6)"
+        }
       }
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành tháp chuông của mèo Miu: kéo vòng dây mở cửa sập, kéo thang máy đổi độ cao, kéo cần bơm rút không khí, kéo chuông cho đều nhịp, kéo thước dây đo giếng, cắm cờ đón xe rơm, bấm bung dù; sáu việc đều đoán trước và chỉ hiện kết quả sau khi thả, lời nhận xét nói vì sao và cách sửa, có tháp tự do để tùy chỉnh. Giữ mô hình lực cản và công thức chính xác của bản cũ, thêm bi cùng cỡ khác khối lượng, giấy vo, bơm, thời gian âm truyền, dù mở dần. Đổi g Trái Đất từ 9,81 thành 9,8 m/s² theo sách. Bản cũ mở ra là một lần rơi đã xong với đủ kết quả, chỉ có thanh trượt và danh sách chọn: không câu hỏi, không đoán trước, không kéo thả trong cảnh; bi thép và quả bóng khác cả cỡ lẫn khối lượng nên không so được riêng khối lượng. Bỏ g tự nhập (thay bằng năm nơi thả) và quả bóng nhựa (thay bằng bóng bàn)."
     },
     "url": "/roi-tu-do/1.0.0/index.html",
     "thumbnailUrl": "/roi-tu-do/1.0.0/thumb.png"
@@ -20721,40 +21189,141 @@
         "fit": "main"
       }
     ],
-    "description": "Tam giác ABC vuông tại A với góc nhọn B = α. Kéo đỉnh C để đổi góc, kéo đỉnh B để phóng to, thu nhỏ tam giác. Cạnh đối, cạnh kề, cạnh huyền được tô màu theo góc đang xét; sin, cos, tan, cot được tính từ độ dài các cạnh. Tam giác đồng dạng nhỏ hơn cho cùng tỉ số. Xét góc C = 90° − α để thấy quan hệ giữa hai góc phụ nhau, và làm nhiệm vụ tìm góc khi biết một tỉ số lượng giác.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Toán",
+      "grade": 9,
+      "topic": "Hệ thức lượng trong tam giác vuông",
+      "content": "Tỉ số lượng giác của góc nhọn",
+      "requirements": [
+        "Nhận biết được các giá trị sin (sine), côsin (cosine), tang (tangent), côtang (cotangent) của góc nhọn.",
+        "Giải thích được tỉ số lượng giác của các góc nhọn đặc biệt (góc 30°, 45°, 60°) và của hai góc phụ nhau.",
+        "Tính được giá trị (đúng hoặc gần đúng) tỉ số lượng giác của góc nhọn bằng máy tính cầm tay.",
+        "Giải quyết được một số vấn đề thực tiễn gắn với tỉ số lượng giác của góc nhọn (ví dụ: tính độ dài đoạn thẳng, độ lớn góc)."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Mô phỏng cho sẵn bảng giá trị làm tròn đến ba chữ số thập phân thay cho máy tính cầm tay. Việc \"Thả mấy mét?\" tính cạnh từ một góc và một cạnh, gần với bài hệ thức giữa cạnh và góc, nhưng ở đây chỉ dùng định nghĩa sin, cos, tan."
+    },
+    "description": "Hội thả diều trên đê: dây diều, mặt đất và đường thẳng đứng qua diều luôn tạo thành một tam giác vuông. Sáu việc, việc nào cũng đoán trước rồi tự tay thử: thả dài dây gấp đôi xem tỉ số đối/huyền có đổi không; gắn thẻ đối, kề, huyền rồi bật đèn đặt ở đỉnh góc để kiểm tra; chọn sin, cos hay tan để tính số mét dây cho diều chạm chuông; đắp con dốc 10% và 100% để thấy phần trăm là tan của góc; kéo góc lên gấp đôi xem độ cao có gấp đôi không; gấp tờ giấy vuông và tam giác đều để tìm giá trị đúng ở 30°, 45°, 60°. Cuối cùng là bầu trời tự do với bốn tỉ số và thử thách tìm góc.",
     "learningGoals": [
-      "Xác định cạnh đối, cạnh kề, cạnh huyền đối với một góc nhọn và viết sin α = đối/huyền, cos α = kề/huyền, tan α = đối/kề, cot α = kề/đối.",
-      "Giải thích vì sao tỉ số lượng giác chỉ phụ thuộc vào góc, không phụ thuộc kích thước tam giác (tam giác đồng dạng).",
-      "Vận dụng tỉ số lượng giác của hai góc phụ nhau: sin α = cos(90° − α), tan α = cot(90° − α).",
-      "Kiểm chứng tan α · cot α = 1, sin²α + cos²α = 1 và nhớ giá trị lượng giác của góc 30°, 45°, 60°.",
-      "Tìm góc nhọn khi biết một tỉ số lượng giác của nó."
+      "Xác định đúng cạnh đối, cạnh kề, cạnh huyền theo góc nhọn đang xét, kể cả khi đổi góc hoặc xoay tam giác.",
+      "Giải thích vì sao tỉ số lượng giác chỉ phụ thuộc vào góc, không phụ thuộc tam giác to hay nhỏ; sin và cos luôn nhỏ hơn 1 còn tan có thể lớn hơn 1.",
+      "Chọn đúng tỉ số sin, cos hoặc tan để tính một cạnh khi biết một góc nhọn và một cạnh, hoặc tìm góc khi biết hai cạnh.",
+      "Vận dụng sin α = cos(90° − α) với hai góc phụ nhau, và nhận ra góc gấp đôi thì tỉ số không gấp đôi.",
+      "Tự dựng lại giá trị đúng của tỉ số lượng giác góc 30°, 45°, 60° từ nửa hình vuông và nửa tam giác đều."
     ],
     "state": {
-      "alpha": "Góc B = α (độ, số nguyên từ 5 đến 85)",
-      "bc": "Độ dài cạnh huyền BC (cm)",
-      "atC": "true nếu đang xét góc C = 90° − α (cạnh đối và cạnh kề đổi vai trò)",
-      "showSimilar": "true nếu hiện tam giác A'BC' đồng dạng với cạnh huyền bằng một nửa",
-      "task": "Nhiệm vụ tìm góc: 0 không có; 1 sin α = 0,5; 2 cos α = 0,5; 3 tan α = 1; 4 sin α = 0,8; 5 tan α = 2; 6 cos α = 0,9; 7 cot α = 3 (α làm tròn đến độ)",
-      "taskDone": "true khi nhiệm vụ hiện tại đã đạt"
+      "job": "Việc đang làm: size (thả thêm dây), sides (đối hay kề), reel (thả mấy mét), slope (dốc mấy độ), double (góc gấp đôi), paper (gấp giấy), free (tự do)",
+      "round": "Bài thứ mấy trong việc đó, tính từ 0 (sides có 4 bài, các việc khác 3 bài, free 1)",
+      "pick": "Câu trả lời đã chọn (0–2), −1 nếu chưa chọn",
+      "alpha": "Góc nhọn α ở đỉnh B (độ). Bài thả dài dây dùng tam giác 3-4-5 cố định, α ≈ 36,9°, không theo số này",
+      "len": "Độ dài dây diều, là cạnh huyền (m)",
+      "rows": "Các lần đã đo ở việc size: độ dài dây (bài 1) hoặc góc (bài 2 và 3)",
+      "found": "true khi hình đã được đưa tới chỗ cần xem và thả ra",
+      "tags": "Ba thẻ đối, kề, huyền đang ở cạnh nào (0–2 theo thứ tự cạnh của bài), −1 nếu chưa đặt",
+      "lit": "true khi đã bật đèn kiểm tra ba thẻ",
+      "set": "Số mét học sinh đặt ở việc reel (số nguyên)",
+      "thrown": "true khi đã thử số mét đang đặt",
+      "rise": "Độ cao con dốc (m) khi đi ngang 100 m",
+      "tilt": "Góc nghiêng của cây thước đo dốc (độ)",
+      "folded": "true khi tờ giấy đã gấp",
+      "slots": "Tấm số đang nằm ở tử và mẫu (0–2), −1 nếu trống",
+      "atC": "true nếu ở phần tự do đang xét góc C = 90° − α",
+      "task": "Thử thách tìm góc ở phần tự do: 0 không có; 1 sin α = 0,5; 2 cos α = 0,5; 3 tan α = 1; 4 sin α = 0,8; 5 tan α = 2; 6 cos α = 0,9; 7 cot α = 3 (α làm tròn đến độ)",
+      "won": "Các bài đã xong của sáu việc, mỗi việc một số, mỗi bit một bài",
+      "kite": "Kiểu diều: sao, thoi, ca, buom",
+      "color": "Màu diều: son, cham, nghe, la"
     },
     "events": {
-      "drag-vertex": {
+      "round-started": {
         "kind": "action",
-        "description": "Học sinh kéo một đỉnh của tam giác rồi thả",
+        "description": "Học sinh mở hoặc làm lại một bài",
         "data": {
-          "vertex": "1 đỉnh C (đổi góc), 2 đỉnh B (đổi kích thước)",
-          "angle": "Góc α sau khi thả (độ)",
-          "hypotenuse": "Cạnh huyền BC sau khi thả (cm)"
+          "job": "Việc thứ mấy (1 size, 2 sides, 3 reel, 4 slope, 5 double, 6 paper, 7 free)",
+          "round": "Bài thứ mấy trong việc, tính từ 1"
         }
       },
-      "angle-committed": {
+      "guess-made": {
+        "kind": "action",
+        "description": "Học sinh chọn một câu trả lời hoặc một tỉ số",
+        "data": {
+          "job": "Việc thứ mấy (1 size, 2 sides, 3 reel, 4 slope, 5 double, 6 paper, 7 free)",
+          "round": "Bài thứ mấy trong việc, tính từ 1",
+          "choice": "Câu trả lời thứ mấy (1–3)"
+        }
+      },
+      "shape-dragged": {
+        "kind": "action",
+        "description": "Học sinh kéo diều, đèn lồng, đỉnh dốc hoặc cây thước rồi thả tay",
+        "data": {
+          "angle": "Góc α sau khi thả (độ)",
+          "hypotenuse": "Cạnh huyền sau khi thả (m)"
+        }
+      },
+      "tag-placed": {
+        "kind": "action",
+        "description": "Học sinh đặt một thẻ tên cạnh, hoặc gỡ ra",
+        "data": {
+          "tag": "1 đối, 2 kề, 3 huyền",
+          "side": "Cạnh thứ mấy của tam giác (1–3), 0 = gỡ ra"
+        }
+      },
+      "paper-folded": {
+        "kind": "action",
+        "description": "Học sinh gấp tờ giấy",
+        "data": {}
+      },
+      "tile-placed": {
+        "kind": "action",
+        "description": "Học sinh đặt một số vào phân số, hoặc gỡ ra",
+        "data": {
+          "tile": "Tấm số thứ mấy (1–3)",
+          "slot": "1 tử số, 2 mẫu số, 0 = gỡ ra"
+        }
+      },
+      "ratio-measured": {
         "kind": "result",
-        "description": "Học sinh chỉnh xong góc hoặc kích thước tam giác",
+        "description": "Tam giác sau khi học sinh thả tay và các tỉ số của góc α (làm tròn đến 4 chữ số thập phân)",
         "data": {
           "angle": "Góc α (độ)",
+          "hypotenuse": "Cạnh huyền (m)",
           "sin": "sin α",
           "cos": "cos α",
           "tan": "tan α"
+        }
+      },
+      "answered": {
+        "kind": "result",
+        "description": "Câu trả lời của học sinh vừa được hình kiểm tra",
+        "data": {
+          "job": "Việc thứ mấy (1 size, 2 sides, 3 reel, 4 slope, 5 double, 6 paper, 7 free)",
+          "round": "Bài thứ mấy trong việc, tính từ 1",
+          "correct": "1 đúng, 0 chưa đúng"
+        }
+      },
+      "length-tried": {
+        "kind": "result",
+        "description": "Học sinh thử số mét đã tính",
+        "data": {
+          "job": "Việc thứ mấy (1 size, 2 sides, 3 reel, 4 slope, 5 double, 6 paper, 7 free)",
+          "round": "Bài thứ mấy trong việc, tính từ 1",
+          "length": "Số mét đã đặt",
+          "hit": "1 trúng (đúng khi làm tròn đến mét), 0 trượt"
+        }
+      },
+      "solved": {
+        "kind": "goal",
+        "description": "Học sinh làm xong một bài lần đầu",
+        "data": {
+          "job": "Việc thứ mấy (1 size, 2 sides, 3 reel, 4 slope, 5 double, 6 paper, 7 free)",
+          "round": "Bài thứ mấy trong việc, tính từ 1"
+        }
+      },
+      "job-done": {
+        "kind": "goal",
+        "description": "Học sinh làm xong mọi bài của một việc",
+        "data": {
+          "job": "Việc thứ mấy (1 size, 2 sides, 3 reel, 4 slope, 5 double, 6 paper, 7 free)"
         }
       },
       "angle-found": {
@@ -20762,9 +21331,13 @@
         "description": "Học sinh tìm đúng góc α (làm tròn đến độ) có tỉ số lượng giác được yêu cầu",
         "data": {
           "angle": "Góc tìm được (độ)",
-          "task": "Số thứ tự nhiệm vụ (xem state.task)"
+          "task": "Số thứ tự thử thách (xem state.task)"
         }
       }
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành hội thả diều trên đê: kéo diều, đèn lồng, con dốc, cây thước, tờ giấy và các thẻ ngay trong hình; 6 việc với 19 bài, bài nào cũng đoán hoặc tự đặt trước rồi mới thử; đèn đặt ở đỉnh góc chỉ ra cạnh đối; tính số mét rồi thả diều chạm chuông, thả quà trúng giỏ, dựng sào tới diều; con dốc đắp bằng tay với thước đo góc; gấp giấy để tìm giá trị đúng; mỗi lần sai đều nói vì sao; đổi được kiểu và màu diều; thử thách tìm góc của bản cũ nằm ở phần tự do. Bản cũ chỉ có một tam giác, vài thanh trượt và bảng bốn tỉ số: không có mục đích, không đoán trước, không có bất ngờ, không nói tới lỗi hay gặp."
     },
     "url": "/ti-so-luong-giac/1.0.0/index.html",
     "thumbnailUrl": "/ti-so-luong-giac/1.0.0/thumb.png"
