@@ -2,7 +2,7 @@
   "slug": "cung-phan-xa",
   "version": "1.0.0",
   "status": "needs-rework",
-  "title": "Cung phản xạ và thời gian phản xạ",
+  "title": "Cung phản xạ và thời gian phản ứng",
   "subject": "biology",
   "grades": [
     8
@@ -17,102 +17,250 @@
       "fit": "related"
     }
   ],
-  "description": "Phần 1: xung thần kinh chạy trên cung phản xạ rụt tay khi chạm vật nóng (thụ quan → nơron hướng tâm → trung ương thần kinh → nơron li tâm → cơ quan phản ứng) với tốc độ dẫn truyền chọn được; so sánh thời gian của phản xạ qua tủy sống với phản ứng có ý thức qua não theo t = L/v cộng thời gian xử lí ở trung ương. Học sinh sắp xếp đúng thứ tự các bộ phận của cung phản xạ. Phần 2: tự đo thời gian phản xạ bằng cách bấm khi màn hình chuyển xanh hoặc bắt thước rơi (đổi quãng đường rơi d ra thời gian bằng t = √(2d/g)); ghi nhiều lượt, tính trung bình và độ lệch chuẩn; bấm sớm bị loại.",
+  "description": "Sáu tập truyện tranh về một câu hỏi: cơ thể trả lời thế nào khi em chưa kịp nghĩ, và mất bao lâu? Tập 1: kéo tay bạn Na chạm quai nồi nóng, xem quay chậm: tay đã rụt rồi não mới thấy đau; rồi thử trường hợp phải chờ não ra lệnh. Tập 2: nối năm bộ phận của cung phản xạ vào năm chặng, chạy thử để thấy tin kẹt ở đâu, rồi rút bớt một bộ phận. Tập 3: khám bốn người có chân hỏng ở bốn chỗ khác nhau bằng bốn phép thử, dán đúng chỗ hỏng khi đã đủ bằng chứng. Tập 4: đo thời gian phản ứng của chính em bằng thước rơi t = √(2d : g), đèn, chuông hoặc chọn hình; nhiều lần đo, trung bình và độ dao động; so với phản xạ của Na. Tập 5: tập cho chó Mực quen tiếng chuông, làm mất thói quen đó, rồi xếp sáu phản xạ vào hai giỏ không điều kiện và có điều kiện. Tập 6: cho hai sợi thần kinh đua nhau, tìm tốc độ dẫn đủ nhanh cho hươu cao cổ. Câu nào có dự đoán thì phải đoán trước mới được xem kết quả.",
   "learningGoals": [
-    "Nêu được các bộ phận của cung phản xạ theo đường đi của xung thần kinh.",
-    "Giải thích vì sao phản xạ qua tủy sống nhanh hơn phản ứng có ý thức qua não (đường dẫn ngắn hơn, ít thời gian xử lí hơn).",
-    "Tính thời gian dẫn truyền bằng t = L/v và nhận ra ảnh hưởng của tốc độ dẫn truyền (sợi có hay không có bao myelin).",
-    "Đo thời gian phản xạ nhiều lần, tính trung bình và độ lệch chuẩn; hiểu vì sao loại các lần bấm sớm.",
-    "Đổi quãng đường rơi của thước ra thời gian phản xạ bằng t = √(2d/g)."
+    "Kể đúng thứ tự năm bộ phận của cung phản xạ (cơ quan thụ cảm, nơron hướng tâm, trung ương thần kinh, nơron li tâm, cơ quan phản ứng) và giải thích vì sao thiếu một bộ phận thì mất phản xạ.",
+    "Giải thích vì sao tay rụt khỏi vật nóng trước khi thấy đau: tủy sống ra lệnh ngay và đồng thời báo lên não.",
+    "Suy ra chỗ hỏng trên đường dây thần kinh từ kết quả của các phép thử cảm giác, cử động và phản xạ.",
+    "Đo thời gian phản ứng nhiều lần, tính trung bình, so sánh có tính đến độ dao động; phân biệt phản ứng có ý thức với phản xạ.",
+    "Phân biệt phản xạ không điều kiện và phản xạ có điều kiện; nêu được vai trò của lặp lại và củng cố.",
+    "Tính thời gian tin thần kinh đi bằng t = L : v và nêu ảnh hưởng của chiều dài và bao myelin."
   ],
   "state": {
-    "part": "Phần đang xem: \"arc\" (cung phản xạ) hoặc \"game\" (đo thời gian phản xạ)",
-    "speedV": "Tốc độ dẫn truyền xung thần kinh trên sợi thần kinh (m/s, 1 đến 120)",
-    "slow": "Tốc độ phát hình của hoạt cảnh cung phản xạ so với thực (0,05; 0,02 hoặc 0,005)",
-    "compare": "true nếu chạy cả đường phản ứng có ý thức qua não để so sánh",
-    "t": "Thời gian từ lúc kích thích trong hoạt cảnh (s)",
-    "showNames": "true nếu hiện tên các bộ phận trên hình",
-    "o1": "Bộ phận học sinh xếp ở vị trí 1: \"receptor\" (thụ quan), \"afferent\" (nơron hướng tâm), \"centre\" (trung ương thần kinh), \"efferent\" (nơron li tâm), \"effector\" (cơ quan phản ứng)",
-    "o2": "Bộ phận học sinh xếp ở vị trí 2 (giá trị như o1)",
-    "o3": "Bộ phận học sinh xếp ở vị trí 3 (giá trị như o1)",
-    "o4": "Bộ phận học sinh xếp ở vị trí 4 (giá trị như o1)",
-    "o5": "Bộ phận học sinh xếp ở vị trí 5 (giá trị như o1)",
-    "orderAttempts": "Số lần học sinh kiểm tra thứ tự cung phản xạ",
-    "ordered": "true nếu học sinh đã xếp đúng thứ tự",
-    "orderChecked": "true nếu thứ tự hiện tại đã được kiểm tra",
-    "mode": "Cách đo thời gian phản xạ: \"screen\" (bấm khi màn hình chuyển xanh) hoặc \"ruler\" (bắt thước rơi dài 50 cm)",
-    "setSize": "Số lượt đo trong một loạt (3 đến 10)",
-    "phase": "Trạng thái lượt đo: idle, waiting (chờ tín hiệu), go (đã có tín hiệu), false (bấm sớm), slow (quá 2 s), missed (thước rơi qua tay), trial (vừa đo xong một lượt), set (xong một loạt)",
-    "clock": "Thời gian từ đầu lượt đo đang chờ (s)",
-    "waitUntil": "Thời điểm có tín hiệu tính từ đầu lượt (s, ngẫu nhiên 1,5 đến 4)",
+    "job": "Tập truyện đang mở (1 đến 6)",
+    "part": "Câu đang mở trong tập (1 đến 3, tùy tập)",
+    "g11": "Lựa chọn đoán tập 1 câu a: rụt tay hay thấy đau xảy ra trước (0 là chưa đoán, 1 đến 3 theo thứ tự các nút)",
+    "g12": "Lựa chọn đoán tập 1 câu b: chờ não ra lệnh thì lâu gấp mấy lần (0 là chưa đoán, 1 đến 3 theo thứ tự các nút)",
+    "g21": "Lựa chọn đoán tập 2: thiếu một bộ phận thì phản xạ còn không (0 là chưa đoán, 1 đến 3 theo thứ tự các nút)",
+    "g31": "Lựa chọn đoán tập 3: hỏng một chỗ thì mất gì (0 là chưa đoán, 1 đến 3 theo thứ tự các nút)",
+    "g41": "Lựa chọn đoán tập 4 câu a: em nhanh hay chậm hơn phản xạ của Na (0 là chưa đoán, 1 đến 3 theo thứ tự các nút)",
+    "g42": "Lựa chọn đoán tập 4 câu b: tín hiệu thứ hai làm em nhanh hay chậm hơn; đáp án do chính số đo của học sinh quyết định (0 là chưa đoán, 1 đến 3 theo thứ tự các nút)",
+    "g51": "Lựa chọn đoán tập 5 câu a: khi nào chuông làm Mực chảy nước bọt (0 là chưa đoán, 1 đến 3 theo thứ tự các nút)",
+    "g52": "Lựa chọn đoán tập 5 câu b: chỉ rung chuông mà không cho ăn thì sao (0 là chưa đoán, 1 đến 3 theo thứ tự các nút)",
+    "g61": "Lựa chọn đoán tập 6 câu a: sợi nào đưa tin tới trước (0 là chưa đoán, 1 đến 3 theo thứ tự các nút)",
+    "g62": "Lựa chọn đoán tập 6 câu b: tốc độ dẫn hươu cao cổ cần (0 là chưa đoán, 1 đến 3 theo thứ tự các nút)",
+    "slow": "Tốc độ phát phim của tập 1 so với thật (0,04; 0,02; 0,1 hoặc 1)",
+    "sawReal": "true nếu đã xem trọn cảnh phản xạ rụt tay",
+    "sawAsked": "true nếu đã xem trọn cảnh phải chờ não ra lệnh",
+    "o1": "Bộ phận đặt ở chặng 1: \"\" (trống), \"receptor\" (cơ quan thụ cảm), \"afferent\" (nơron hướng tâm), \"centre\" (trung ương thần kinh), \"efferent\" (nơron li tâm), \"effector\" (cơ quan phản ứng)",
+    "o2": "Bộ phận đặt ở chặng 2 (giá trị như o1)",
+    "o3": "Bộ phận đặt ở chặng 3 (giá trị như o1)",
+    "o4": "Bộ phận đặt ở chặng 4 (giá trị như o1)",
+    "o5": "Bộ phận đặt ở chặng 5 (giá trị như o1)",
+    "orderAttempts": "Số lần chạy thử đường dây ở tập 2",
+    "sawWorks": "true nếu đường dây đủ năm bộ phận đã chạy được",
+    "sawGap": "true nếu đã chạy thử khi thiếu đúng một bộ phận khác trung ương thần kinh",
+    "patient": "Người đang ngồi khám (1 chú Tư, 2 cô Lan, 3 anh Bình, 4 bà Sáu là ca làm thêm)",
+    "tFeel": "true nếu đã thử chạm bông cho người đang khám",
+    "tMove": "true nếu đã thử nhờ duỗi chân",
+    "tReflex": "true nếu đã thử gõ gối",
+    "tShock": "true nếu đã thử kích điện nhẹ vào cơ",
+    "c1": "true nếu đã tìm đúng chỗ hỏng của người số 1",
+    "c2": "true nếu đã tìm đúng chỗ hỏng của người số 2",
+    "c3": "true nếu đã tìm đúng chỗ hỏng của người số 3",
+    "c4": "true nếu đã tìm đúng chỗ hỏng của người số 4",
+    "mode": "Tín hiệu đang dùng ở tập 4: \"ruler\" (thước rơi dài 1 m), \"light\" (đèn sáng), \"sound\" (tiếng chuông), \"choice\" (hình tròn thì bấm, hình vuông thì để yên)",
+    "setSize": "Số lần đo trong một loạt (3 đến 10)",
+    "phase": "Trạng thái lần đo: idle, waiting (chờ tín hiệu), go (đã có tín hiệu), hold (đang hiện hình vuông), false (bấm sớm), fooled (bấm nhầm hình vuông), kept (để yên hình vuông), slow (quá 4 s), missed (thước rơi qua tay), trial (vừa đo xong một lần), set (xong một loạt)",
+    "waitUntil": "Thời gian chờ tín hiệu của lần đo (s, ngẫu nhiên 1,5 đến 4)",
+    "decoy": "true nếu lần này hiện hình vuông (chỉ khi mode là choice)",
     "seed": "Hạt giống sinh thời gian chờ ngẫu nhiên",
-    "trials": "Mảng thời gian phản xạ hợp lệ của loạt hiện tại (ms, tối đa 10 lượt)",
+    "trials": "Mảng thời gian phản ứng hợp lệ của loạt đang đo (ms, tối đa 10)",
+    "sets": "Loạt đo đã xong gần nhất của từng tín hiệu: tên tín hiệu và mảng thời gian (ms)",
+    "base": "Tín hiệu của loạt làm mốc so sánh, \"\" khi chưa có",
+    "other": "Tín hiệu của loạt được so với mốc, \"\" khi chưa có",
     "falseStarts": "Số lần bấm sớm (trước tín hiệu hoặc sớm hơn 100 ms sau tín hiệu)",
-    "lastRt": "Thời gian phản xạ của lượt gần nhất (ms)",
-    "lastDistance": "Quãng đường thước rơi đọc được ở lượt gần nhất (m, làm tròn đến mm)"
+    "lastRt": "Thời gian phản ứng của lần gần nhất (ms)",
+    "lastDistance": "Quãng thước rơi đọc được ở lần gần nhất (m, làm tròn đến mm)",
+    "sound": "true nếu bật tiếng chuông của Mực ở tập 5",
+    "bondA": "Mức Mực đã quen chuông ở câu a (0 đến 1, số minh họa)",
+    "bondB": "Mức Mực còn nhớ chuông ở câu b (0 đến 1, số minh họa)",
+    "logA": "Số giọt nước bọt mỗi lần rung chuông ở câu a, tối đa 12 lần gần nhất; n là có cho ăn, −1 − n là không cho ăn",
+    "logB": "Như logA, cho câu b",
+    "sawQuiet": "true nếu đã thấy chuông lúc đầu không làm chảy nước bọt",
+    "sawTrained": "true nếu đã thấy chuông một mình làm Mực chảy từ 5 giọt trở lên",
+    "sawFade": "true nếu đã thấy chuông hết tác dụng sau khi thôi cho ăn",
+    "sorted": "Số thẻ phản xạ đã xếp đúng giỏ (0 đến 6)",
+    "shortLen": "Chiều dài sợi thần kinh trần ở tập 6 (m, 0,01 đến 0,3)",
+    "sawRace": "true nếu đã xem hai sợi đua",
+    "speedV": "Tốc độ dẫn của sợi thần kinh hươu cao cổ (m/s, 1 đến 120)",
+    "tried": "Số lần cho hươu giẫm thử",
+    "sawInTime": "true nếu đã tìm được tốc độ đủ nhanh (cơ nhận lệnh trong 0,1 s)"
   },
   "events": {
-    "stimulate": {
+    "hand-touched": {
       "kind": "action",
-      "description": "Học sinh tạo kích thích để xung thần kinh chạy trên cung phản xạ",
-      "data": {}
+      "description": "Học sinh cho tay Na chạm quai nồi",
+      "data": {
+        "road": "1 là phản xạ qua tủy sống, 2 là phải chờ não ra lệnh"
+      }
+    },
+    "reflex-timed": {
+      "kind": "result",
+      "description": "Cảnh chạm nồi chạy xong",
+      "data": {
+        "road": "1 là phản xạ, 2 là chờ não",
+        "muscle": "Lúc cơ nhận lệnh (ms)",
+        "pain": "Lúc não thấy đau (ms)"
+      }
+    },
+    "part-placed": {
+      "kind": "action",
+      "description": "Học sinh đặt một bộ phận của cung phản xạ",
+      "data": {
+        "part": "Bộ phận: 1 cơ quan thụ cảm, 2 nơron hướng tâm, 3 trung ương, 4 nơron li tâm, 5 cơ quan phản ứng",
+        "socket": "Chặng 1 đến 5; 0 là trả về khay"
+      }
+    },
+    "arc-run": {
+      "kind": "result",
+      "description": "Học sinh chạy thử đường dây",
+      "data": {
+        "passed": "Số chặng tin đi qua được (0 đến 5)",
+        "works": "1 nếu tay rụt được",
+        "missing": "Số chặng còn trống"
+      }
     },
     "arc-ordered": {
       "kind": "goal",
-      "description": "Học sinh sắp xếp đúng thứ tự năm bộ phận của cung phản xạ",
+      "description": "Học sinh nối đúng năm bộ phận của cung phản xạ",
       "data": {
-        "attempts": "Số lần kiểm tra cho đến khi đúng"
+        "attempts": "Số lần chạy thử cho đến khi đúng"
       }
     },
-    "order-wrong": {
-      "kind": "action",
-      "description": "Học sinh kiểm tra một thứ tự cung phản xạ chưa đúng",
+    "patient-tested": {
+      "kind": "result",
+      "description": "Học sinh làm một phép thử với người bệnh",
       "data": {
-        "attempts": "Số lần kiểm tra đến lúc này",
-        "correctPositions": "Số vị trí đã đúng (0 đến 5)"
+        "patient": "Người số 1 đến 4",
+        "test": "1 chạm bông, 2 nhờ duỗi chân, 3 gõ gối, 4 kích cơ",
+        "works": "1 nếu phép thử cho kết quả bình thường"
+      }
+    },
+    "diagnosis": {
+      "kind": "result",
+      "description": "Học sinh kết luận chỗ hỏng",
+      "data": {
+        "patient": "Người số 1 đến 4",
+        "site": "1 nơron hướng tâm, 2 nơron li tâm, 3 đường nối tủy sống với não, 4 cơ",
+        "tests": "Số phép thử đã làm",
+        "solved": "1 nếu đúng và đủ bằng chứng"
       }
     },
     "trial-start": {
       "kind": "action",
-      "description": "Học sinh bắt đầu một lượt đo thời gian phản xạ",
-      "data": {}
+      "description": "Học sinh bắt đầu một lần đo thời gian phản ứng",
+      "data": {
+        "signal": "Tín hiệu: 1 thước rơi, 2 đèn sáng, 3 tiếng chuông, 4 phải chọn hình"
+      }
     },
     "trial": {
       "kind": "result",
-      "description": "Một lượt đo hợp lệ",
+      "description": "Một lần đo hợp lệ",
       "data": {
-        "reactionTime": "Thời gian phản xạ (ms); với thước rơi là t = √(2d/g)",
-        "distance": "Quãng đường thước rơi đọc được (cm); 0 khi đo bằng màn hình"
+        "reactionTime": "Thời gian phản ứng (ms); với thước rơi là t = √(2d : g)",
+        "distance": "Quãng thước rơi đọc được (cm); 0 với tín hiệu khác",
+        "signal": "Tín hiệu: 1 thước rơi, 2 đèn sáng, 3 tiếng chuông, 4 phải chọn hình"
       }
     },
     "trial-set": {
       "kind": "result",
       "description": "Xong một loạt đo",
       "data": {
-        "count": "Số lượt hợp lệ trong loạt",
-        "mean": "Thời gian phản xạ trung bình (ms)",
+        "count": "Số lần hợp lệ trong loạt",
+        "mean": "Trung bình (ms)",
         "sd": "Độ lệch chuẩn mẫu, chia n − 1 (ms)",
-        "falseStarts": "Tổng số lần bấm sớm"
+        "falseStarts": "Tổng số lần bấm sớm",
+        "signal": "Tín hiệu: 1 thước rơi, 2 đèn sáng, 3 tiếng chuông, 4 phải chọn hình"
       }
     },
     "false-start": {
       "kind": "action",
-      "description": "Học sinh bấm trước tín hiệu hoặc quá sớm sau tín hiệu; lượt bị loại",
+      "description": "Học sinh bấm trước tín hiệu hoặc quá sớm sau tín hiệu; lần đó bị loại",
       "data": {
         "falseStarts": "Tổng số lần bấm sớm"
       }
     },
     "trial-missed": {
       "kind": "action",
-      "description": "Học sinh không bấm kịp (quá 2 s, hoặc thước đã rơi qua tay)",
+      "description": "Học sinh không bấm kịp (thước rơi qua tay, hoặc quá 4 s)",
       "data": {
-        "limit": "Thời gian tối đa của lượt (ms)"
+        "limit": "Thời gian tối đa của lần đo (ms)"
       }
     },
     "clear-trials": {
       "kind": "action",
-      "description": "Học sinh xoá các lượt đo",
+      "description": "Học sinh xóa loạt đang đo",
       "data": {}
+    },
+    "dog-trial": {
+      "kind": "result",
+      "description": "Xong một lần rung chuông hoặc cho ăn",
+      "data": {
+        "kind": "1 chỉ rung chuông, 2 rung chuông rồi cho ăn, 3 chỉ cho ăn",
+        "bellDrops": "Số giọt nước bọt khi nghe chuông",
+        "foodDrops": "Số giọt nước bọt khi ăn"
+      }
+    },
+    "card-sorted": {
+      "kind": "action",
+      "description": "Học sinh bỏ một thẻ phản xạ vào giỏ",
+      "data": {
+        "card": "Thẻ số 1 đến 6",
+        "right": "1 nếu đúng giỏ"
+      }
+    },
+    "fibre-raced": {
+      "kind": "result",
+      "description": "Hai sợi thần kinh đua xong",
+      "data": {
+        "shortLength": "Chiều dài sợi trần (m)",
+        "shortTime": "Thời gian của sợi trần (ms)",
+        "longTime": "Thời gian của sợi có vỏ (ms)",
+        "shortWins": "1 nếu sợi trần tới trước"
+      }
+    },
+    "giraffe-tested": {
+      "kind": "result",
+      "description": "Học sinh cho hươu cao cổ giẫm thử",
+      "data": {
+        "speed": "Tốc độ dẫn (m/s)",
+        "time": "Thời gian từ bàn chân tới lúc cơ nhận lệnh (ms)",
+        "inTime": "1 nếu không quá 100 ms"
+      }
+    },
+    "guess-right": {
+      "kind": "goal",
+      "description": "Dự đoán của học sinh khớp với điều vừa xảy ra",
+      "data": {
+        "job": "Tập",
+        "part": "Câu"
+      }
+    },
+    "job-done": {
+      "kind": "goal",
+      "description": "Học sinh làm xong mọi câu của một tập",
+      "data": {
+        "job": "Tập 1 đến 6"
+      }
     }
+  },
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Khoa học tự nhiên",
+    "grade": 8,
+    "topic": "Sinh học cơ thể người",
+    "content": "Hệ thần kinh và các giác quan ở người",
+    "requirements": [
+      "Nêu được chức năng của hệ thần kinh.",
+      "Kể tên được bộ phận trung ương (não, tủy sống) và bộ phận ngoại biên của hệ thần kinh.",
+      "Phần mở rộng (Sinh học 11): nêu được các bộ phận của một cung phản xạ; phân biệt được phản xạ không điều kiện và phản xạ có điều kiện."
+    ],
+    "verified": false,
+    "note": "Yêu cầu cần đạt được viết theo trí nhớ, câu chữ có thể khác văn bản chương trình; chưa đối chiếu với sách. Tên năm bộ phận theo cách gọi của KHTN 8; cách gọi khác: thụ quan, nơron cảm giác, nơron vận động, cơ quan đáp ứng. Dùng làm bài chính ở lớp 8; phần khám đường dây thần kinh, bao myelin và phản xạ có điều kiện đi xa hơn, hợp với Sinh học 11."
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại hoàn toàn thành sáu tập truyện tranh: chạm nồi nóng quay chậm, nối đường dây phản xạ, khám chỗ hỏng, tự đo thời gian phản ứng, tập cho chó Mực, đua hai sợi thần kinh và hươu cao cổ. Mỗi tập đoán trước rồi tự tay thử. Bản cũ chỉ là một hoạt cảnh có sẵn để ngồi xem, xếp thứ tự bằng ô chọn; phần bấm nhanh bị gọi nhầm là thời gian phản xạ trong khi đó là phản ứng có ý thức; thời gian được cộng dồn theo khung hình nên kém chính xác. Giữ lại mô hình đường dẫn, thống kê và phép tính thước rơi; đổi g từ 9,81 sang 9,8 m/s²."
   }
 }
