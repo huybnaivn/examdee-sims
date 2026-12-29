@@ -13,37 +13,180 @@
       "fit": "main"
     }
   ],
-  "description": "Hòa tan một chất rắn vào nước ở 25 °C: chọn chất tan (NaCl, đường saccharose, CuSO₄, KMnO₄, NaOH), thay đổi khối lượng chất tan cho vào và thể tích nước, làm bay hơi hoặc thêm nước. Mô phỏng cho biết khối lượng chất tan và dung dịch, nồng độ phần trăm C% và nồng độ mol; màu dung dịch đậm dần theo nồng độ, và khi vượt quá độ tan thì dung dịch bão hòa, phần dư nằm ở đáy cốc. Quy ước: coi thể tích dung dịch bằng thể tích nước, khối lượng riêng của nước là 1 g/mL; độ tan là giá trị làm tròn của chất khan ở 25 °C.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Khoa học tự nhiên",
+    "grade": 8,
+    "topic": "Phản ứng hóa học",
+    "content": "Dung dịch và nồng độ",
+    "requirements": [
+      "Nêu được dung dịch là hỗn hợp lỏng đồng nhất của các chất đã tan trong nhau.",
+      "Nêu được định nghĩa độ tan của một chất trong nước, nồng độ phần trăm, nồng độ mol.",
+      "Tính được độ tan, nồng độ phần trăm, nồng độ mol theo công thức.",
+      "Tiến hành được thí nghiệm pha một dung dịch theo một nồng độ cho trước."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Phần trộn hai dung dịch bằng đòn bẩy (cách khác của sơ đồ đường chéo) và phần chất tan chiếm thể tích khi pha 1 M là mở rộng để giải thích, không phải yêu cầu bắt buộc. Độ tan ở 25 °C là số làm tròn; 212 mL cho 1 mol đường saccharose đã tan là số gần đúng cho dung dịch khoảng 1 M."
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành phòng pha dung dịch của trạm cứu hộ rùa biển, do bác sĩ Bạch Tuộc phụ trách. Một câu hỏi xuyên suốt: dung dịch đặc hay loãng tới mức nào, và điều gì làm nó thay đổi? Bảy việc, việc nào có câu hỏi cũng đoán trước rồi tự tay thử: thả phao so hai bình rồi xả bỏ một nửa; cân thử 10 g muối với 100 g nước rồi pha đúng đơn; pha loãng bể cho rùa, cá ngựa, cua; đặt chú cua đỡ đòn cân để đoán nồng độ khi trộn hai xô; kéo mặt trời phơi nước biển tới bão hòa; pha 1 M trong bình có vạch; tự pha và điền sổ tay. Trả lời sai được chính thí nghiệm chỉ ra vì sao sai. Đổi được cặp bình, đơn pha, khách, cặp xô, cỡ bình và chất tan. Bản cũ chỉ có một cốc với danh sách chọn chất, hai thanh trượt và hai nút: C% và C mol hiện sẵn, không có mục đích, không có gì để đoán, không gặp các lỗi hay mắc như coi 10 g trong 100 g nước là 10 %."
+  },
+  "description": "Phòng pha dung dịch của một trạm cứu hộ rùa biển. Học sinh trả lời câu hỏi dung dịch đặc hay loãng tới mức nào và điều gì làm nó thay đổi, qua bảy việc: so hai bình nước muối bằng phao rồi xả bỏ một nửa; pha đúng khối lượng và đúng C% theo đơn; pha loãng nước trong bể cho từng con vật; đoán nồng độ khi trộn hai xô bằng một đòn cân; phơi nắng nước biển cho tới khi bão hòa và tách muối; pha nước đường 1 M bằng bình có vạch; tự pha với NaCl, đường saccharose, CuSO₄, KMnO₄ hoặc NaOH. Mỗi việc đoán trước, tự tay kéo đồ trong cảnh để kiểm tra, rồi xem phép tính từ khối lượng hay thể tích thật trên bàn. Quy ước: ở phần tự pha, coi thể tích dung dịch bằng thể tích nước, nước 1 g/mL, 25 °C; ở phần bình có vạch, thể tích là thể tích thật của dung dịch. Vạch phao, độ mặn mỗi con vật cần, tốc độ bay hơi và số chấm tròn là minh họa.",
   "learningGoals": [
-    "Tính nồng độ phần trăm C% = m_ct / m_dd · 100% và nồng độ mol C_M = n / V.",
-    "Giải thích vì sao khi pha loãng, lượng chất tan không đổi còn nồng độ giảm (C₁V₁ = C₂V₂).",
-    "Phân biệt dung dịch chưa bão hòa và dung dịch bão hòa; dùng độ tan để tính lượng chất tan tối đa trong một lượng nước.",
-    "Dự đoán hiện tượng chất tan kết tinh trở lại khi làm bay hơi nước của dung dịch bão hòa."
+    "Giải thích được nồng độ phần trăm so khối lượng chất tan với khối lượng cả dung dịch: 10 g muối trong 100 g nước là 9,1 %, không phải 10 %.",
+    "Tính và pha được một dung dịch có khối lượng và C% cho trước: m_ct = C% × m_dd / 100, phần còn lại là nước.",
+    "Dự đoán được nồng độ khi thêm nước, thêm chất tan, làm bay hơi, rót bớt, và giải thích bằng lượng chất tan và lượng dung dịch.",
+    "Tìm được nồng độ khi trộn hai dung dịch cùng chất tan; chỉ ra kết quả nằm giữa hai nồng độ và gần dung dịch nặng hơn, không phải tổng.",
+    "Dùng độ tan để giải thích vì sao dung dịch bão hòa không thể đặc thêm; chất chưa tan không tính vào chất tan.",
+    "Tính nồng độ mol C = n / V với V là thể tích dung dịch, và giải thích vì sao phải thêm nước tới vạch thay vì đổ 1 mol vào 1 L nước."
   ],
   "state": {
-    "solute": "Mã chất tan: nacl, saccharose, cuso4, kmno4 hoặc naoh",
-    "added": "Khối lượng chất tan đã cho vào cốc, gồm cả phần chưa tan (g), 0–300",
-    "water": "Thể tích nước trong cốc (mL), 20–500; 1 mL nước nặng 1 g",
-    "saturationReported": "Sự kiện saturated đã được báo trong phiên này hay không (chỉ báo một lần; Đặt lại cho phép báo lại)"
+    "job": "Việc đang làm: same (1), ten (2), dilute (3), mix (4), sun (5), flask (6), free (7)",
+    "g1": "Câu đoán thứ nhất của việc đang làm; none nếu chưa đoán",
+    "g2": "Câu đoán thứ hai của việc đang làm; none nếu chưa đoán",
+    "done": "Số thứ tự các việc đã xong, viết liền, ví dụ \"124\"",
+    "checked": "Hỗn hợp, bể, đòn cân hay bình hiện tại đã được đem thử chưa",
+    "pair": "Việc 1: cặp bình đang dùng (1–3)",
+    "tested": "Việc 1: các bình đã thả phao, gồm chữ a (bình nhỏ) và b (bình to)",
+    "left": "Việc 1: khối lượng dung dịch còn trong bình to (g), 200–400",
+    "order": "Việc 2: 0 là lần thử 10 g muối với 100 g nước, 1–4 là đơn pha",
+    "salt": "Việc 2: khối lượng muối trong cốc (g), 0–60",
+    "poured": "Việc 2: khối lượng nước trong cốc (g), 0–600",
+    "tank": "Việc 3: 1 rùa Na, 2 cá ngựa Tí, 3 cua Càng",
+    "extra": "Việc 3: khối lượng nước đã thêm vào bể (kg), 0–700",
+    "buckets": "Việc 4: cặp xô đang dùng (1–4)",
+    "pivot": "Việc 4: chỗ đặt chú cua, cũng là nồng độ học sinh đoán (%), 0–25",
+    "tries": "Việc 4: số lần đã thả đòn cân với cặp xô này",
+    "sea": "Việc 5: khối lượng nước còn trong bể phơi (g), 50–965; muối ban đầu 35 g",
+    "crumbs": "Việc 5: số lần thả thêm 10 g muối sau khi đã bão hòa, 0–3",
+    "flask": "Việc 6: 0 là lần thử trong ca, 1–3 là bình có vạch",
+    "packs": "Việc 6: số gói đường đã cho vào, mỗi gói 0,25 mol, 0–5",
+    "fill": "Việc 6: thể tích nước đã thêm vào bình có vạch (mL)",
+    "solute": "Việc 7: mã chất tan: nacl, saccharose, cuso4, kmno4 hoặc naoh",
+    "added": "Việc 7: khối lượng chất tan đã cho vào cốc, gồm cả phần chưa tan (g), 0–300",
+    "water": "Việc 7: thể tích nước trong cốc (mL), 20–500; 1 mL nước nặng 1 g",
+    "saturationReported": "Sự kiện saturated đã được báo trong phiên này hay không (chỉ báo một lần; Đặt lại cho phép báo lại)",
+    "found": "Việc 7: các cách đã ghi vào sổ tay: d đặc hơn, l loãng đi, k không đổi"
   },
   "events": {
-    "evaporate": {
+    "guessed": {
       "kind": "action",
-      "description": "Học sinh bấm nút làm bay hơi bớt nước",
+      "description": "Học sinh chọn một câu trả lời đoán trước, trong bong bóng lời thoại hoặc trên bảng điều khiển",
       "data": {
-        "water": "Thể tích nước sau khi bay hơi (mL)"
+        "job": "Số thứ tự việc (1–7)",
+        "question": "Câu đoán thứ mấy của việc đó (1–2)",
+        "choice": "Số thứ tự lựa chọn, tính từ 1"
       }
     },
-    "add-water": {
+    "drained": {
       "kind": "action",
-      "description": "Học sinh bấm nút thêm nước",
+      "description": "Việc 1: xả bớt dung dịch ở bình to",
       "data": {
-        "water": "Thể tích nước sau khi thêm (mL)"
+        "left": "Khối lượng dung dịch còn lại (g)"
+      }
+    },
+    "spooned": {
+      "kind": "action",
+      "description": "Cho thêm muối vào cốc (việc 2) hoặc vào bể đã bão hòa (việc 5)",
+      "data": {
+        "mass": "Khối lượng muối vừa cho (g)",
+        "total": "Tổng khối lượng muối đã cho vào (g)"
+      }
+    },
+    "poured": {
+      "kind": "action",
+      "description": "Thêm nước ở việc 2, 3 hoặc 6 (gửi một lần khi thả tay khỏi vòi hoặc mỗi lần bấm nút)",
+      "data": {
+        "job": "2, 3 hoặc 6",
+        "amount": "Lượng nước vừa thêm: g ở việc 2, kg ở việc 3, mL ở việc 6",
+        "total": "Tổng lượng nước đã thêm, cùng đơn vị"
+      }
+    },
+    "emptied": {
+      "kind": "action",
+      "description": "Đổ đi để pha lại từ đầu",
+      "data": {
+        "job": "2, 3 hoặc 6"
+      }
+    },
+    "sunned": {
+      "kind": "action",
+      "description": "Việc 5: phơi nắng cho bay hơi bớt nước",
+      "data": {
+        "water": "Khối lượng nước còn lại (g)",
+        "percent": "Nồng độ phần trăm của dung dịch (%)"
+      }
+    },
+    "sugar-added": {
+      "kind": "action",
+      "description": "Việc 6: cho đường vào ca hoặc vào bình",
+      "data": {
+        "packs": "Tổng số gói 0,25 mol đã cho",
+        "mol": "Tổng số mol đường (mol)"
+      }
+    },
+    "mixed": {
+      "kind": "action",
+      "description": "Việc 7: thêm chất tan, thêm nước, làm bay hơi hoặc rót bỏ một nửa",
+      "data": {
+        "added": "Khối lượng chất tan trong cốc, gồm cả phần chưa tan (g)",
+        "water": "Thể tích nước trong cốc (mL)"
+      }
+    },
+    "floated": {
+      "kind": "result",
+      "description": "Việc 1: thả phao vào một bình và đọc nồng độ",
+      "data": {
+        "jug": "1 bình nhỏ, 2 bình to",
+        "percent": "Nồng độ phần trăm (%)"
+      }
+    },
+    "handed-in": {
+      "kind": "result",
+      "description": "Việc 2: giao cốc đã pha để kiểm tra theo đơn",
+      "data": {
+        "order": "Số thứ tự đơn (1–4)",
+        "salt": "Khối lượng muối (g)",
+        "water": "Khối lượng nước (g)",
+        "percent": "Nồng độ phần trăm (%)",
+        "correct": "1 nếu cả khối lượng và nồng độ lệch không quá 2 % so với đơn, 0 nếu không"
+      }
+    },
+    "tank-tested": {
+      "kind": "result",
+      "description": "Việc 3: mời con vật vào bể để thử độ mặn",
+      "data": {
+        "tank": "1 rùa Na, 2 cá ngựa Tí, 3 cua Càng",
+        "added": "Khối lượng nước đã thêm (kg)",
+        "percent": "Nồng độ phần trăm (%)",
+        "correct": "1 nếu nồng độ lệch không quá 2 % so với mức cần, 0 nếu không"
+      }
+    },
+    "beam-released": {
+      "kind": "result",
+      "description": "Việc 4: thả đòn cân đặt ở nồng độ đã đoán",
+      "data": {
+        "buckets": "Cặp xô (1–4)",
+        "guess": "Nồng độ học sinh đoán (%)",
+        "percent": "Nồng độ thật của hỗn hợp (%)",
+        "tries": "Lần thử thứ mấy với cặp xô này",
+        "correct": "1 nếu thăng bằng, 0 nếu lệch"
+      }
+    },
+    "flask-corked": {
+      "kind": "result",
+      "description": "Việc 6: đậy nắp bình để kiểm tra",
+      "data": {
+        "flask": "Số thứ tự bình (1–3)",
+        "volume": "Thể tích dung dịch (mL)",
+        "molar": "Nồng độ mol (mol/L); 0 nếu đường chưa tan hết",
+        "correct": "1 nếu đúng số mol và đúng vạch (lệch không quá 1 mL), 0 nếu không"
       }
     },
     "concentration": {
       "kind": "result",
-      "description": "Nồng độ của dung dịch sau khi học sinh đổi xong chất tan, lượng chất tan hoặc lượng nước (thả thanh trượt, chọn chất, bấm nút)",
+      "description": "Việc 7: nồng độ của dung dịch sau khi học sinh đổi xong chất tan, lượng chất tan hoặc lượng nước",
       "data": {
         "cPercent": "Nồng độ phần trăm C% (%)",
         "cM": "Nồng độ mol (mol/L)",
@@ -53,13 +196,36 @@
         "water": "Thể tích nước (mL)"
       }
     },
+    "noted": {
+      "kind": "result",
+      "description": "Việc 7: sổ tay ghi được một kiểu thay đổi mới",
+      "data": {
+        "kind": "1 đặc hơn, 2 loãng đi, 3 không đổi",
+        "found": "Số kiểu đã ghi (1–3)"
+      }
+    },
     "saturated": {
       "kind": "goal",
-      "description": "Dung dịch bão hòa lần đầu trong phiên (báo một lần; Đặt lại cho phép báo lại)",
+      "description": "Việc 7: dung dịch bão hòa lần đầu trong phiên (báo một lần; Đặt lại cho phép báo lại)",
       "data": {
         "solute": "Mã chất tan",
         "added": "Khối lượng chất tan đã cho vào (g)",
         "water": "Thể tích nước (mL)"
+      }
+    },
+    "prediction-correct": {
+      "kind": "goal",
+      "description": "Điều đã đoán được thí nghiệm xác nhận là đúng (báo một lần cho mỗi câu của mỗi ví dụ)",
+      "data": {
+        "job": "Số thứ tự việc (1–7)",
+        "question": "Câu đoán thứ mấy của việc đó (1–2); ở việc 4 là đặt đúng ngay lần thả đầu tiên"
+      }
+    },
+    "job-done": {
+      "kind": "goal",
+      "description": "Hoàn thành một việc lần đầu trong phiên (việc 4 cần xong một cặp xô có khối lượng khác nhau; việc 7 cần đủ ba kiểu trong sổ tay)",
+      "data": {
+        "job": "Số thứ tự việc (1–7)"
       }
     }
   }
