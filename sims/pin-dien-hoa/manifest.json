@@ -13,41 +13,182 @@
       "fit": "main"
     }
   ],
-  "description": "Lắp pin điện hóa từ hai điện cực kim loại (Mg, Zn, Fe, Cu, Ag), mỗi điện cực nhúng trong dung dịch muối 1 M của chính nó, nối bằng cầu muối KNO₃ và mạch ngoài có điện trở R và vôn kế. Sim xác định anode (kim loại có thế điện cực chuẩn âm hơn) và cathode, tính E°pin = E°catot − E°anot, viết các nửa phản ứng và phản ứng chung, vẽ chiều electron ở mạch ngoài và sự di chuyển của K⁺, NO₃⁻ trong cầu muối. Khi cho pin hoạt động qua R trong thời gian t: I = E°pin/R, Q = I·t, n(e) = Q/F; anode mòn đi, cathode dày lên theo bảo toàn electron. Thế điện cực chuẩn dùng: Mg −2,37; Zn −0,763; Fe −0,440; Cu +0,340; Ag +0,799 V. Bỏ qua điện trở trong và sự thay đổi nồng độ. Hình không theo tỉ lệ.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Hóa học",
+    "grade": 12,
+    "topic": "Pin điện và điện phân",
+    "content": "Thế điện cực và nguồn điện hóa học",
+    "requirements": [
+      "Mô tả được cặp oxi hóa – khử kim loại; nêu được giá trị thế điện cực chuẩn là đại lượng đánh giá khả năng khử giữa các dạng khử, khả năng oxi hóa giữa các dạng oxi hóa.",
+      "Sử dụng bảng giá trị thế điện cực chuẩn để so sánh tính khử, tính oxi hóa và tính được sức điện động của pin điện hóa tạo bởi hai cặp oxi hóa – khử.",
+      "Nêu được cấu tạo, nguyên tắc hoạt động của pin Galvani, ưu nhược điểm chính một số loại pin khác như acquy, pin nhiên liệu.",
+      "Lắp ráp được pin đơn giản (pin đinh sắt – đồng, pin chanh…) và đo được sức điện động của pin."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons."
+  },
+  "description": "Bão làm Đảo Đèn mất điện. Học sinh tự tay làm sáu việc để thắp lại sáu ngôi nhà và gọi thuyền về: nhúng zinc thẳng vào dung dịch CuSO₄ (nóng lên mà đèn vẫn tối), tách hai nửa phản ứng ra hai cốc rồi thử bắc dây copper, que thủy tinh, cầu muối; cắm cờ cực âm và đổi kim loại để đảo cực; tìm cặp kim loại đủ 1,5 V cho radio trên thước E°; nối chanh cho LED sáng; kéo mặt trăng qua tám giờ rồi cân hai thanh. Việc nào cũng đoán trước, làm rồi mới biết đáp án; việc thứ bảy là bàn tự lắp. Thế điện cực chuẩn dùng: Zn −0,763; Fe −0,440; Ni −0,257; Cu +0,340; Ag +0,799 V, ion 1 M, 25 °C. Bỏ qua điện trở trong của pin trong cốc và sự thay đổi nồng độ. Pin chanh 0,95 V, 1000 Ω mỗi quả là số minh họa. Không có Mg, Na trên bàn vì chúng còn phản ứng với nước. Ion, electron vẽ phóng to, số lượng tượng trưng; hình không theo tỉ lệ.",
   "learningGoals": [
-    "Xác định anode (cực âm, kim loại có E° nhỏ hơn bị oxi hóa) và cathode (cực dương, ion kim loại có E° lớn hơn bị khử) của pin điện hóa.",
-    "Tính suất điện động chuẩn E°pin = E°catot − E°anot từ bảng thế điện cực chuẩn; hai điện cực giống nhau thì E°pin = 0.",
-    "Viết nửa phản ứng ở mỗi điện cực và phản ứng xảy ra trong pin.",
-    "Mô tả chiều electron ở mạch ngoài (từ anode sang cathode) và vai trò của cầu muối (K⁺ về phía cathode, NO₃⁻ về phía anode).",
-    "Tính khối lượng anode giảm và cathode tăng theo điện lượng Q = I·t và bảo toàn electron."
+    "Giải thích được vì sao phải tách hai nửa phản ứng: Zn chạm thẳng Cu²⁺ thì chỉ tỏa nhiệt, tách ra thì electron phải đi qua dây dẫn.",
+    "Nêu được vai trò của cầu muối: chỉ ion chạy (cation về phía cathode, anion về phía anode), electron không đi qua; thiếu cầu muối thì mạch ngừng.",
+    "Xác định được anode (cực âm, bị oxi hóa) và cathode (cực dương, có sự khử), chiều electron và chiều dòng điện quy ước.",
+    "Tính được E°pin = E°cathode − E°anode và chọn cặp kim loại đủ số vôn; biết thanh to hay cốc đầy không làm đổi số vôn.",
+    "Giải thích được pin chanh lấy năng lượng từ phản ứng của zinc, không phải từ điện có sẵn trong quả chanh.",
+    "Tính được khối lượng anode giảm, cathode tăng theo điện lượng và bảo toàn electron (1 Zn ứng với 1 Cu nhưng với 2 Ag)."
   ],
   "state": {
-    "left": "Kim loại điện cực bên trái: \"Mg\", \"Zn\", \"Fe\", \"Cu\" hoặc \"Ag\" (nhúng trong dung dịch muối 1 M của nó)",
-    "right": "Kim loại điện cực bên phải, cùng các giá trị như left",
-    "R": "Điện trở mạch ngoài R (Ω)",
-    "duration": "Thời gian đóng mạch đã đặt (s); pin tự ngắt khi t đạt giá trị này",
-    "t": "Thời gian pin đã phát điện trong lần chạy này (s)"
+    "job": "Việc đang làm: dip (nhúng thẳng), bridge (còn thiếu gì), pole (cực nào âm), radio (gọi thuyền), lemon (đèn chanh), weigh (ai gầy đi), free (tự lắp)",
+    "step": "Bước trong việc đang làm, từ 0",
+    "g1, g2": "Câu đoán thứ nhất và thứ hai của việc đang làm (rỗng = chưa đoán)",
+    "react": "Phần CuSO₄ đã phản ứng trong việc nhúng thẳng (0–1)",
+    "left, right": "Kim loại ở cốc trái, cốc phải: Zn, Fe, Ni, Cu, Ag",
+    "bridge": "Thứ đang bắc giữa hai cốc: none, wire (dây copper), glass (que thủy tinh), salt (cầu muối KNO₃)",
+    "closed": "Mạch ngoài đã đóng chưa (radio, tự lắp)",
+    "big": "Dùng thanh kim loại to",
+    "full": "Rót đầy hai cốc",
+    "lemons": "Số quả chanh nối tiếp (1–4)",
+    "nail": "Đinh cắm vào chanh: Zn hoặc Cu",
+    "hours": "Thời gian pin đã chạy (giờ, 0–8)",
+    "weighed": "Thanh đã cân: L (trái), R (phải), LR (cả hai)",
+    "R": "Điện trở của đèn ở bàn tự lắp (Ω)",
+    "done": "Các việc đã xong, cách nhau bằng dấu phẩy",
+    "correct": "Các câu đã đoán đúng, ví dụ dip1, bridge2",
+    "ions": "Hiện ion và electron",
+    "current": "Ghi thêm chiều dòng điện quy ước",
+    "kin": "Nguồn điện hóa học khác đang đọc: none hoặc tên loại"
   },
   "events": {
-    "cell-assembled": {
-      "kind": "result",
-      "description": "Học sinh vừa chọn xong một điện cực, tức là lắp xong một pin",
+    "guessed": {
+      "kind": "action",
+      "description": "Học sinh vừa trả lời một câu đoán",
       "data": {
-        "anode": "Chỉ số kim loại làm anode: 0 Mg, 1 Zn, 2 Fe, 3 Cu, 4 Ag (bằng cathode khi hai điện cực giống nhau)",
-        "cathode": "Chỉ số kim loại làm cathode, cùng cách đánh số",
-        "emf": "Suất điện động chuẩn E°pin (V)"
+        "job": "Việc 1–6",
+        "question": "Câu thứ mấy trong việc (1 hoặc 2)",
+        "option": "Phương án đã chọn, đếm từ 1 theo thứ tự hiện trên màn hình"
       }
     },
-    "run-stopped": {
-      "kind": "result",
-      "description": "Một lần cho pin hoạt động vừa dừng (hết thời gian đã đặt hoặc học sinh ngắt mạch)",
+    "zinc-dropped": {
+      "kind": "action",
+      "description": "Học sinh thả thanh zinc vào cốc CuSO₄",
+      "data": {}
+    },
+    "bridge-lifted": {
+      "kind": "action",
+      "description": "Học sinh nhấc cầu muối (hoặc vật đang bắc) ra khỏi hai cốc",
+      "data": {}
+    },
+    "half-cell-placed": {
+      "kind": "action",
+      "description": "Học sinh đặt một thanh kim loại cùng dung dịch của nó vào một bên",
       "data": {
-        "time": "Thời gian pin đã phát điện (s)",
-        "charge": "Điện lượng Q = I·t đã qua mạch (C)",
-        "anodeMassLoss": "Khối lượng anode giảm (g)",
-        "cathodeMassGain": "Khối lượng cathode tăng (g)",
-        "emf": "Suất điện động chuẩn E°pin (V)"
+        "side": "1 cốc trái, 2 cốc phải",
+        "metal": "Chỉ số kim loại: 0 Mg, 1 Zn, 2 Fe, 3 Cu, 4 Ag, 5 Ni"
+      }
+    },
+    "switched": {
+      "kind": "action",
+      "description": "Học sinh đóng hoặc ngắt mạch ngoài",
+      "data": {
+        "closed": "1 đóng, 0 ngắt"
+      }
+    },
+    "job-opened": {
+      "kind": "action",
+      "description": "Học sinh mở một việc",
+      "data": {
+        "job": "Việc 1–7 (7 là bàn tự lắp)"
+      }
+    },
+    "job-restarted": {
+      "kind": "action",
+      "description": "Học sinh làm lại việc đang mở",
+      "data": {
+        "job": "Việc 1–7"
+      }
+    },
+    "dip-finished": {
+      "kind": "result",
+      "description": "Zinc nhúng thẳng đã phản ứng hết với Cu²⁺",
+      "data": {
+        "temperature": "Nhiệt độ cao nhất (°C)",
+        "zincLoss": "Khối lượng zinc tan ra (g)",
+        "copperGain": "Khối lượng copper bám vào (g)",
+        "lamp": "Đèn có sáng không (luôn là 0)"
+      }
+    },
+    "bridge-tried": {
+      "kind": "result",
+      "description": "Học sinh bắc một vật qua hai cốc và thấy đèn sáng hay tối",
+      "data": {
+        "bridge": "0 không có, 1 dây copper, 2 que thủy tinh, 3 cầu muối",
+        "flowing": "1 có dòng điện, 0 không"
+      }
+    },
+    "cell-measured": {
+      "kind": "result",
+      "description": "Một pin vừa được đo khi mạch kín",
+      "data": {
+        "left": "Kim loại cốc trái: 0 Mg, 1 Zn, 2 Fe, 3 Cu, 4 Ag, 5 Ni",
+        "right": "Kim loại cốc phải, cùng cách đánh số",
+        "voltage": "E°(phải) − E°(trái) (V); âm nghĩa là cốc phải là cực âm",
+        "flowing": "1 có dòng điện, 0 không"
+      }
+    },
+    "led-tested": {
+      "kind": "result",
+      "description": "Học sinh thử LED với một dãy chanh",
+      "data": {
+        "lemons": "Số quả nối tiếp",
+        "zinc": "1 nếu cắm đinh zinc, 0 nếu cắm đinh copper",
+        "voltage": "Sức điện động của dãy (V)",
+        "current": "Dòng điện qua LED (mA)",
+        "lit": "1 sáng, 0 tối"
+      }
+    },
+    "night-passed": {
+      "kind": "result",
+      "description": "Pin đã thắp đèn đủ tám giờ",
+      "data": {
+        "hours": "Số giờ",
+        "charge": "Điện lượng đã qua dây (C)"
+      }
+    },
+    "strip-weighed": {
+      "kind": "result",
+      "description": "Học sinh cân một thanh kim loại sau đêm chạy",
+      "data": {
+        "side": "1 thanh trái, 2 thanh phải",
+        "metal": "Chỉ số kim loại: 0 Mg, 1 Zn, 2 Fe, 3 Cu, 4 Ag, 5 Ni",
+        "before": "Khối lượng lúc đầu (g)",
+        "after": "Khối lượng lúc cân (g)"
+      }
+    },
+    "prediction-correct": {
+      "kind": "goal",
+      "description": "Học sinh đoán đúng một câu trước khi thấy kết quả (mỗi câu báo một lần)",
+      "data": {
+        "job": "Việc 1–6",
+        "question": "Câu 1 hoặc 2"
+      }
+    },
+    "job-done": {
+      "kind": "goal",
+      "description": "Học sinh làm xong một việc (mỗi việc báo một lần)",
+      "data": {
+        "job": "Việc 1–6"
+      }
+    },
+    "storm-over": {
+      "kind": "goal",
+      "description": "Xong cả sáu việc: sáu ngôi nhà sáng đèn và thuyền về tới đảo",
+      "data": {
+        "jobs": "Số việc đã xong (6)"
       }
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành câu chuyện Đảo Đèn mất điện: sáu việc làm bằng tay (nhúng zinc, bắc cầu muối, cắm cờ cực âm, ghép cặp kim loại trên thước E°, nối chanh, kéo mặt trăng rồi cân) và một bàn tự lắp; việc nào cũng đoán trước rồi mới thấy kết quả. Thêm nickel, bỏ Mg khỏi bàn vì Mg còn phản ứng với nước; sửa E° của Mg từ −2,37 thành −2,356 V cho cùng một bảng số. Bản cũ chỉ có hai ô chọn kim loại, điện trở và nút chạy: không có câu hỏi, không thử được vật khác thay cầu muối, không có nhiệm vụ."
   }
 }
