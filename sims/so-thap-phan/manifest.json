@@ -13,57 +13,223 @@
       "fit": "main"
     }
   ],
-  "description": "Thêm, bớt các khối nghìn, trăm, chục, đơn vị, phần mười và phần trăm. Khi một hàng đủ 10 khối, 10 khối đó đổi thành 1 khối của hàng liền bên trái (có hoạt cảnh). Mô phỏng viết số bằng chữ số với dấu phẩy thập phân, đọc số bằng lời (mốt, lăm, linh/lẻ, mươi, phẩy, \"không năm\" cho 0,05) và điền bảng các hàng. Có thêm ba hoạt động: so sánh với số B (kể cả hai số thập phân có số chữ số khác nhau như 0,5 và 0,45), làm tròn đến hàng đã chọn, và xếp khối theo số mẫu.",
+  "description": "Khu vườn ốc sên trong sương sớm, có Sâu Đo dẫn đường. Em kéo chú kiến cưa que tre 1 m thành 10 khúc, rồi soi to và cưa tiếp để có 0,1 m, 0,01 m, 0,001 m; kéo kính lúp trên thước để tìm nhà của 0,45 ở giữa 0,4 và 0,5 rồi soi nữa, lần nào cũng thấy thêm số; xếp khúc 0,1 m và mẩu 0,01 m làm đường đua để thấy 0,5 m dài hơn 0,45 m; lát ô gạch và đổi 10 ô lấy 1 thanh, 10 thanh lấy 1 tấm; đặt thẻ số 0 vào cuối số hay ngay sau dấu phẩy rồi xem ốc đứng yên hay lùi lại; kéo dấu phẩy đi lạc về đúng chỗ để bé Mi không cao 13,5 m. Việc nào cũng đoán trước rồi tự tay làm; chỗ nào chưa đúng thì Sâu Đo nói rõ vì sao bằng chính số que, số ô đang thấy. Phần tự do có bốn bánh xe số từ 0 đến 9,999, đọc số thành lời, chỉ chỗ của số trên thước, và làm tròn bằng cách cho ốc chạy mưa về cây nấm gần hơn. Đổi được vỏ của Ốc Tí và lúc trong ngày.",
   "learningGoals": [
-    "Hiểu giá trị của chữ số theo vị trí: mỗi hàng gấp 10 lần hàng liền bên phải.",
-    "Đổi 10 đơn vị của một hàng thành 1 đơn vị của hàng liền trên mà giá trị số không đổi.",
-    "Đọc, viết số tự nhiên và số thập phân; đọc đúng mốt, lăm, linh (lẻ), không năm.",
-    "So sánh hai số thập phân bằng cách so sánh lần lượt từng hàng từ trái sang phải; 0,5 = 0,50 > 0,45.",
-    "Làm tròn số thập phân đến hàng phần mười, hàng đơn vị, hàng chục, hàng trăm."
+    "Hiểu mỗi hàng bên phải bé hơn hàng liền trước 10 lần: 1 m, 0,1 m, 0,01 m, 0,001 m.",
+    "Viết được phân số thập phân thành số thập phân: 1/10 = 0,1; 1/100 = 0,01; 1/1000 = 0,001.",
+    "Gọi đúng phần nguyên, phần thập phân, hàng phần mười, hàng phần trăm, hàng phần nghìn; đọc đúng mốt, lăm, linh (lẻ), không trăm.",
+    "Tìm được chỗ của một số thập phân trên thước và thấy giữa hai số thập phân khác nhau luôn còn số khác.",
+    "So sánh hai số thập phân theo từng hàng từ trái sang phải, và giải thích được vì sao 0,45 < 0,5 dù 45 lớn hơn 5.",
+    "Đổi 10 đơn vị của một hàng thành 1 đơn vị của hàng liền bên trái: 0,09 + 0,01 = 0,1; 0,95 + 0,05 = 1.",
+    "Phân biệt số 0 ở tận cùng phần thập phân (0,5 = 0,50) với số 0 giữ chỗ (0,05 bé hơn 0,5 mười lần).",
+    "Biết dấu phẩy cho biết đâu là hàng đơn vị; dời dấu phẩy một chữ số thì số lớn lên hay bé đi 10 lần.",
+    "Làm tròn số thập phân đến hàng đơn vị, hàng phần mười, hàng phần trăm bằng cách xem số gần bên nào hơn."
   ],
   "state": {
-    "th": "Số khối nghìn (0 đến 9)",
-    "h": "Số khối trăm (0 đến 9)",
-    "t": "Số khối chục (0 đến 9)",
-    "u": "Số khối đơn vị (0 đến 9)",
-    "d": "Số khối phần mười (0 đến 9)",
-    "c": "Số khối phần trăm (0 đến 9); số A = 1000·th + 100·h + 10·t + u + d/10 + c/100",
-    "mode": "Hoạt động: \"build\" (đọc, viết số), \"compare\" (so sánh A với B), \"round\" (làm tròn A), \"target\" (xếp khối để được số mẫu)",
-    "bInt": "Phần nguyên của số B (0 đến 9999)",
-    "bD": "Chữ số hàng phần mười của B (0 đến 9)",
-    "bC": "Chữ số hàng phần trăm của B (0 đến 9)",
-    "roundTo": "Hàng làm tròn, tính bằng phần trăm: 10 (hàng phần mười), 100 (hàng đơn vị), 1000 (hàng chục), 10000 (hàng trăm)",
-    "target": "Số mẫu cần xếp trong hoạt động \"target\", tính bằng phần trăm (1234 nghĩa là 12,34)"
+    "mode": "Việc đang làm: \"cut\" (cưa mười), \"zoom\" (kính lúp), \"race\" (ốc đua), \"ten\" (đủ mười đổi một), \"zero\" (số 0 đứng đâu), \"comma\" (dấu phẩy đi lạc), \"free\" (tự do)",
+    "round": "Câu trong việc đang làm, từ 1 đến 3 (phần tự do chỉ có 1)",
+    "step": "Bước trong câu: \"guess\" (đang đoán), \"act\" (đang làm), \"done\" (đã xong)",
+    "guess": "Điều em đã đoán ở câu này, dạng mã chữ; rỗng là chưa đoán",
+    "told": "Lời nhắc đang hiện: \"flag\" (cờ sai chỗ), \"lane0\" hoặc \"lane1\" (đường của Ốc Tí hay Ốc Na chưa đúng), \"whole\" (không bỏ được chữ số phần nguyên), \"size\" (chưa đúng cỡ), \"left\", \"lefts\", \"right\", \"rights\" (dấu phẩy vừa sang trái hay phải một hoặc nhiều chữ số), \"home\" (ốc đã ở ngay dưới nấm); rỗng là không có",
+    "cuts": "Cưa mười: số nhát đã cưa (0–9)",
+    "at": "Kính lúp: khoảng đang soi trên thước, tính từ 0 đến 9",
+    "open": "Kính lúp: true khi kính đã mở ra hàng thước nhỏ hơn",
+    "flag": "Kính lúp: cờ đứng ở vạch thứ mấy của hàng thước đã mở (0–10)",
+    "deep": "Kính lúp, câu 3: số lần đã bấm Soi nữa (0–5)",
+    "laid": "Ốc đua: bốn số, gồm số khúc 0,1 m và số mẩu 0,01 m trên đường của Ốc Tí, rồi của Ốc Na",
+    "lane": "Ốc đua: đường vừa xếp, 0 là của Ốc Tí, 1 là của Ốc Na",
+    "u": "Đủ mười: số tấm (mỗi tấm là 1)",
+    "d": "Đủ mười: số thanh (mỗi thanh là 0,1), từ 0 đến 10; bằng 10 là phải đổi",
+    "c": "Đủ mười: số ô (mỗi ô là 0,01), từ 0 đến 10; bằng 10 là phải đổi",
+    "left": "Đủ mười: số ô hoặc thanh còn phải lát thêm",
+    "cards": "Số 0: các chữ số sau dấu phẩy trên hàng thẻ, dạng chữ, ví dụ \"50\" là 0,50",
+    "comma": "Dấu phẩy: số chữ số đứng trước dấu phẩy (1–4), tính cả các số 0 mờ ở đầu",
+    "v": "Phần tự do: số đang xem, tính bằng phần nghìn (số nguyên 0–9999; 2345 là 2,345)",
+    "place": "Phần tự do: hàng làm tròn, tính bằng phần nghìn: 1000 (hàng đơn vị), 100 (hàng phần mười), 10 (hàng phần trăm)",
+    "lamps": "Sáu việc, \"1\" là đã xong, ví dụ \"100000\"",
+    "shell": "Vỏ của Ốc Tí: \"swirl\" (nâu xoắn), \"candy\" (kẹo hồng), \"melon\" (dưa hấu), \"bee\" (ong vàng)",
+    "time": "Lúc trong ngày: \"morning\" (sớm mai), \"noon\" (nắng trưa), \"night\" (đêm đom đóm)"
   },
   "events": {
-    "block-change": {
+    "job-opened": {
       "kind": "action",
-      "description": "Học sinh thêm hoặc bớt một khối",
+      "description": "Mở một việc, sang câu tiếp theo hoặc làm lại câu này",
       "data": {
-        "place": "Giá trị một khối của hàng vừa đổi (1000, 100, 10, 1, 0.1 hoặc 0.01)",
-        "count": "Số khối của hàng đó sau khi thay đổi (và sau khi đổi 10 khối nếu có)",
-        "value": "Số A sau khi thay đổi"
+        "job": "Việc số mấy: 1 cưa mười, 2 kính lúp, 3 ốc đua, 4 đủ mười, 5 số 0, 6 dấu phẩy, 7 tự do",
+        "round": "Câu số mấy trong việc đó"
       }
     },
-    "regrouped": {
+    "guess-made": {
+      "kind": "action",
+      "description": "Em chọn một điều đoán trước khi làm",
+      "data": {
+        "job": "Việc số mấy: 1 cưa mười, 2 kính lúp, 3 ốc đua, 4 đủ mười, 5 số 0, 6 dấu phẩy, 7 tự do",
+        "round": "Câu số mấy trong việc đó",
+        "guess": "Điều em đoán, đúng như chữ trên nút"
+      }
+    },
+    "cut-made": {
+      "kind": "action",
+      "description": "Cưa mười: vừa cưa thêm",
+      "data": {
+        "cuts": "Số nhát đã cưa",
+        "pieces": "Số mảnh đang có"
+      }
+    },
+    "lens-moved": {
+      "kind": "action",
+      "description": "Kính lúp: dời kính đến một khoảng trên thước",
+      "data": {
+        "from": "Số ở đầu khoảng",
+        "to": "Số ở cuối khoảng"
+      }
+    },
+    "flag-moved": {
+      "kind": "action",
+      "description": "Kính lúp: dời cờ trên hàng thước đã mở",
+      "data": {
+        "tick": "Vạch thứ mấy, từ 0 đến 10"
+      }
+    },
+    "zoomed-on": {
+      "kind": "action",
+      "description": "Kính lúp, câu 3: soi thêm một lần nữa",
+      "data": {
+        "places": "Số chữ số sau dấu phẩy của số vừa tìm thấy"
+      }
+    },
+    "stick-laid": {
+      "kind": "action",
+      "description": "Ốc đua: xếp thêm hoặc lấy bớt một que",
+      "data": {
+        "lane": "Đường số mấy: 1 của Ốc Tí, 2 của Ốc Na",
+        "tenths": "Số khúc 0,1 m trên đường đó",
+        "hundredths": "Số mẩu 0,01 m trên đường đó"
+      }
+    },
+    "tile-laid": {
+      "kind": "action",
+      "description": "Đủ mười: lát thêm một ô hoặc một thanh",
+      "data": {
+        "size": "Giá trị của mảnh vừa lát: 0.01 hoặc 0.1",
+        "value": "Giá trị của cả sân"
+      }
+    },
+    "card-moved": {
+      "kind": "action",
+      "description": "Số 0: đặt, bỏ hoặc trả lại thẻ 0",
+      "data": {
+        "value": "Giá trị của số trên hàng thẻ, tính bằng mét"
+      }
+    },
+    "comma-moved": {
+      "kind": "action",
+      "description": "Dấu phẩy: dời dấu phẩy",
+      "data": {
+        "value": "Số mới, tính bằng mét"
+      }
+    },
+    "number-changed": {
+      "kind": "action",
+      "description": "Phần tự do: xoay bánh xe số hoặc bấm Số khác",
+      "data": {
+        "value": "Số mới"
+      }
+    },
+    "rain-started": {
+      "kind": "action",
+      "description": "Phần tự do: cho mưa để làm tròn số",
+      "data": {
+        "value": "Số đang xem",
+        "place": "Hàng làm tròn: 1, 0.1 hoặc 0.01"
+      }
+    },
+    "rain-stopped": {
+      "kind": "action",
+      "description": "Phần tự do: hết mưa, xem số tiếp",
+      "data": {
+        "value": "Số đang xem"
+      }
+    },
+    "flag-checked": {
       "kind": "result",
-      "description": "Mười khối của một hàng vừa được đổi thành một khối của hàng liền trên; giá trị số không đổi",
+      "description": "Kính lúp: em cắm cờ và được kiểm tra",
       "data": {
-        "place": "Giá trị một khối của hàng nhận thêm khối (1000, 100, 10, 1 hoặc 0.1)",
-        "value": "Số A sau khi đổi"
+        "value": "Số ở chỗ cờ",
+        "target": "Số cần tìm",
+        "right": "1 là đúng, 0 là chưa đúng"
       }
     },
-    "target-built": {
+    "snails-sent": {
+      "kind": "result",
+      "description": "Ốc đua: em thả ốc và hai đường được kiểm tra",
+      "data": {
+        "first": "Độ dài đường của Ốc Tí, tính bằng mét",
+        "second": "Độ dài đường của Ốc Na, tính bằng mét",
+        "right": "1 là cả hai đường đều đúng, 0 là chưa đúng"
+      }
+    },
+    "ten-traded": {
+      "kind": "result",
+      "description": "Đủ mười: đổi 10 mảnh lấy 1 mảnh của hàng liền bên trái; giá trị không đổi",
+      "data": {
+        "into": "Giá trị của mảnh nhận được: 0.1 hoặc 1",
+        "value": "Giá trị của cả sân"
+      }
+    },
+    "size-checked": {
+      "kind": "result",
+      "description": "Dấu phẩy: em báo đã đúng cỡ và được kiểm tra",
+      "data": {
+        "value": "Số đang ghi, tính bằng mét",
+        "right": "1 là đúng, 0 là chưa đúng"
+      }
+    },
+    "rounded": {
+      "kind": "result",
+      "description": "Phần tự do: em chọn cây nấm và số được làm tròn",
+      "data": {
+        "value": "Số đang xem",
+        "place": "Hàng làm tròn: 1, 0.1 hoặc 0.01",
+        "rounded": "Số đã làm tròn",
+        "right": "1 là chọn đúng nấm, 0 là chọn sai"
+      }
+    },
+    "round-done": {
+      "kind": "result",
+      "description": "Làm xong một câu",
+      "data": {
+        "job": "Việc số mấy: 1 cưa mười, 2 kính lúp, 3 ốc đua, 4 đủ mười, 5 số 0, 6 dấu phẩy",
+        "round": "Câu số mấy trong việc đó",
+        "guessRight": "1 là đoán đúng, 0 là đoán sai"
+      }
+    },
+    "job-done": {
       "kind": "goal",
-      "description": "Trong hoạt động xếp số theo mẫu, học sinh vừa xếp đúng số mẫu; báo một lần cho mỗi số mẫu",
+      "description": "Xong câu cuối của một việc; mỗi việc báo một lần",
       "data": {
-        "target": "Số mẫu"
+        "job": "Việc số mấy: 1 cưa mười, 2 kính lúp, 3 ốc đua, 4 đủ mười, 5 số 0, 6 dấu phẩy"
       }
-    },
-    "new-target": {
-      "kind": "action",
-      "description": "Học sinh bấm \"Số khác\" để lấy số mẫu mới",
-      "data": {}
     }
+  },
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Toán",
+    "grade": 5,
+    "topic": "Số và phép tính",
+    "content": "Số thập phân",
+    "requirements": [
+      "Đọc, viết được số thập phân.",
+      "Nhận biết được số thập phân gồm phần nguyên, phần thập phân và hàng của số thập phân.",
+      "Thể hiện được các số đo đại lượng bằng cách dùng số thập phân.",
+      "Nhận biết được cách so sánh hai số thập phân.",
+      "Làm tròn được một số thập phân tới số tự nhiên gần nhất hoặc tới số thập phân có một hoặc hai chữ số ở phần thập phân."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Việc Cưa mười, Kính lúp và phần đọc số hợp nhất với bài khái niệm số thập phân. So sánh, số 0 ở tận cùng, cộng đủ mười và làm tròn đi trước bài một chút hoặc để ôn, nên làm bằng que và ô, chưa cần quy tắc. Cách đọc phần thập phân có ba chữ số (0,035 đọc là không phẩy không trăm ba mươi lăm) theo cách đọc số có ba chữ số; nơi khác có thể đọc từng chữ số. Giáo viên nên xem lại lời đọc này."
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành khu vườn ốc sên với một ý duy nhất: mỗi hàng bên phải bé hơn 10 lần, dấu phẩy chỉ cho biết đâu là hàng đơn vị. Em kéo kiến cưa que tre, kéo kính lúp soi thước, xếp que cho ốc đua, lát ô và tự đổi mười lấy một, đặt thẻ số 0, kéo dấu phẩy đi lạc rồi thấy bé Mi to bằng ngôi nhà. Việc nào cũng đoán trước, tự tay làm, rồi mới viết kết quả; các lỗi hay gặp (0,45 lớn hơn 0,5 vì 45 lớn hơn 5; 0,09 + 0,01 = 0,010; số 0 nào cũng bỏ được; giữa 0,4 và 0,5 không có số nào) đều được trả lời bằng chính que và ô đang thấy. Bản cũ là một bảng khối có nút cộng trừ: khối tự đổi khi đủ 10, dấu so sánh và số làm tròn hiện sẵn, không có gì để đoán, không có tình huống nên em không biết số thập phân để làm gì, và chỉ đến hàng phần trăm."
   }
 }
