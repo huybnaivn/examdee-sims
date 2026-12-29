@@ -22,24 +22,88 @@
       "fit": "related"
     }
   ],
-  "description": "Kéo ba đỉnh A, B, C của tam giác trên lưới ô vuông. Hình vẽ cho biết độ dài ba cạnh, số đo ba góc và tổng của chúng, chu vi, diện tích, tên gọi của tam giác theo cạnh và theo góc. Khi tam giác vuông, ba hình vuông dựng trên ba cạnh minh họa định lí Pythagore. Có thể vẽ thêm ba đường trung tuyến với trọng tâm hoặc ba đường cao với trực tâm.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Toán",
+    "grade": 7,
+    "topic": "Hình học phẳng: tam giác (lớp 7); định lí Pythagore (lớp 8)",
+    "content": "Tổng ba góc của một tam giác, góc ngoài; quan hệ giữa góc và cạnh đối diện; định lí Pythagore và định lí Pythagore đảo",
+    "requirements": [
+      "Lớp 7: giải thích được định lí về tổng các góc trong một tam giác bằng 180°.",
+      "Lớp 7: giải thích được quan hệ giữa góc và cạnh đối diện trong một tam giác (đối diện với góc lớn hơn là cạnh lớn hơn và ngược lại).",
+      "Lớp 7: nhận biết được liên hệ về độ dài của ba cạnh trong một tam giác.",
+      "Lớp 8: giải thích được định lí Pythagore.",
+      "Lớp 8: tính được độ dài cạnh trong tam giác vuông bằng cách sử dụng định lí Pythagore; giải quyết được một số vấn đề thực tiễn gắn với định lí."
+    ],
+    "verified": false,
+    "note": "Nội dung và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc. Mỗi câu trong mô phỏng ghi rõ lớp 7 hay lớp 8. Câu \"Căng dây thành tam giác\" dùng bất đẳng thức tam giác, một bài khác của Toán 7 chưa có trong lessons của mô phỏng này."
+  },
+  "description": "Xưởng may buồm của bác Cua ở bến cảng, sáu việc, mỗi việc ba câu. Câu nào cũng phải đoán hoặc tự đặt số trước, thử xong mới thấy số đo. (1) Xé ba góc của một cánh buồm rồi ghép quanh cọc O: ba góc thành một góc bẹt; thử lại với buồm thật to, thật dẹt; sau đó căng dây song song với BC qua A để thấy lí do, vì xé và đo chỉ là thử, chưa phải chứng minh. (2) Mở miếng vá đúng số độ của góc còn thiếu và của góc ngoài; dựng hai cột để xem một tam giác có thể có hai góc vuông hay không. (3) Mở cần trục rồi xếp cạnh khi chỉ biết góc, xếp góc khi chỉ biết cạnh. (4) Chia sợi dây 12 đoạn: cách nào khép được, cách nào ra góc vuông; 8, 9, 12 trông như vuông nhưng không vuông. (5) Đổ hai bể vuông dựng trên hai cạnh góc vuông vào bể dựng trên cạnh huyền, kéo góc A thành nhọn, tù, rồi dời ba tam giác trong khung để chứng minh. (6) Cắt dây néo cột buồm, dựng thang, đưa ván qua cửa. Ngọn hải đăng là phần tự do: kéo ba đỉnh trên lưới, vẽ thêm ô vuông trên các cạnh, trung tuyến hoặc đường cao. Góc và chiều dài trong hình vẽ đúng số đo. Số có dấu ≈ là đã làm tròn; ba góc làm tròn được chỉnh để tổng in ra đúng 180°. Các bể coi như dày như nhau nên lượng nước tỉ lệ với diện tích; dây không dãn; ván coi như không có bề dày.",
   "learningGoals": [
-    "Kiểm chứng tổng ba góc của một tam giác luôn bằng 180°.",
-    "Phân loại tam giác theo cạnh (đều, cân) và theo góc (vuông, nhọn, tù).",
-    "Tính chu vi và diện tích S = ½ · đáy · chiều cao; nhận ra diện tích không đổi khi đỉnh di chuyển song song với đáy.",
-    "Phát biểu và kiểm chứng định lí Pythagore: trong tam giác vuông, bình phương cạnh huyền bằng tổng bình phương hai cạnh góc vuông.",
-    "Nhận biết ba đường trung tuyến đồng quy tại trọng tâm, ba đường cao đồng quy tại trực tâm (nằm ngoài tam giác khi tam giác tù)."
+    "Phát biểu được: tổng ba góc của một tam giác bằng 180°, dù tam giác to, nhỏ hay dẹt, và giải thích bằng hai góc so le trong khi kẻ qua A đường thẳng song song với BC.",
+    "Tính được góc còn lại khi biết hai góc; tính góc ngoài bằng tổng hai góc trong không kề với nó; giải thích vì sao tam giác không thể có hai góc vuông hoặc hai góc tù.",
+    "So sánh được các cạnh khi biết các góc và ngược lại: đối diện với góc lớn hơn là cạnh dài hơn.",
+    "Nhận ra khi nào ba độ dài tạo thành tam giác: tổng hai cạnh bất kì phải lớn hơn cạnh còn lại.",
+    "Phát biểu và giải thích được định lí Pythagore; nêu được rằng a² + b² = c² chỉ đúng khi góc đối diện cạnh c là góc vuông.",
+    "Dùng định lí Pythagore đảo để kiểm tra một góc có vuông thật hay không bằng phép tính, không dựa vào mắt nhìn.",
+    "Tính được cạnh huyền hoặc một cạnh góc vuông trong tình huống thực tế, không nhầm với cộng hai cạnh."
   ],
   "state": {
-    "ax": "Hoành độ đỉnh A (đơn vị lưới, 0 đến 14)",
-    "ay": "Tung độ đỉnh A (đơn vị lưới, 0 đến 11)",
-    "bx": "Hoành độ đỉnh B (đơn vị lưới, 0 đến 14)",
-    "by": "Tung độ đỉnh B (đơn vị lưới, 0 đến 11)",
-    "cx": "Hoành độ đỉnh C (đơn vị lưới, 0 đến 14)",
-    "cy": "Tung độ đỉnh C (đơn vị lưới, 0 đến 11)",
-    "show": "Hình vẽ thêm: \"none\" (không), \"medians\" (ba đường trung tuyến và trọng tâm G) hoặc \"altitudes\" (ba đường cao và trực tâm H)"
+    "job": "Việc đang làm: tear (xé góc), patch (vá góc), rank (cạnh dài nhất), rope (dây 12 đoạn), pour (đổ bể), stay (dây néo, thang, ván), free (tự do)",
+    "round": "Câu đang làm, 0 đến 2 (tự do chỉ có 0)",
+    "turn": "Bộ số của câu, 0 đến 2; bấm Làm lại thì sang bộ kế tiếp",
+    "pick": "Câu trả lời đã chọn, 0 đến 2 theo thứ tự nút; −1 là chưa đoán",
+    "ax": "Hoành độ đỉnh A (đơn vị lưới, 0 đến 14), dùng ở việc 1 và phần tự do",
+    "ay": "Tung độ đỉnh A (đơn vị lưới, 0 đến 11), dùng ở việc 1 và phần tự do",
+    "bx": "Hoành độ đỉnh B (đơn vị lưới, 0 đến 14), dùng ở việc 1 và phần tự do",
+    "by": "Tung độ đỉnh B (đơn vị lưới, 0 đến 11), dùng ở việc 1 và phần tự do",
+    "cx": "Hoành độ đỉnh C (đơn vị lưới, 0 đến 14), dùng ở việc 1 và phần tự do",
+    "cy": "Tung độ đỉnh C (đơn vị lưới, 0 đến 11), dùng ở việc 1 và phần tự do",
+    "tearing": "Việc 1: true khi đã lấy kéo ra, hình dạng buồm được giữ cố định",
+    "torn": "Việc 1: các góc đã nằm ở cọc O theo thứ tự đặt (0 = A, 1 = B, 2 = C)",
+    "seen": "Những trường hợp đã thử: \"big\" (buồm to), \"flat\" (buồm dẹt) ở việc 1; \"obtuse\" (góc A tù), \"acute\" (góc A nhọn) ở việc 5",
+    "lineUp": "Việc 1, câu 3: true khi dây song song với BC đã đi qua đỉnh A",
+    "slots": "Việc 1, câu 3: góc nằm ở chỗ trống bên trái và bên phải góc A (1 = B, 2 = C, −1 = trống)",
+    "deg": "Việc 2: độ mở của miếng vá (5–175°)",
+    "tried": "Việc 2 và 6: true khi số đang đặt đã được đem thử",
+    "beta": "Việc 2, câu 2: góc B của cột bên trái (40–110°, bước 5)",
+    "gamma": "Việc 2, câu 2: góc C của cột bên phải (40–110°, bước 5)",
+    "boom": "Việc 3, câu 1: góc A của cần trục (20–150°)",
+    "order": "Việc 3: các cạnh hoặc góc đã xếp, từ lớn đến nhỏ (0 = BC hoặc góc A, 1 = AC hoặc góc B, 2 = AB hoặc góc C)",
+    "checked": "Việc 3: true khi thứ tự đang xếp đã được đo",
+    "p": "Việc 4: nút của cọc thứ nhất trên dây 12 đoạn",
+    "q": "Việc 4: nút của cọc thứ hai; ba phần dây là p, q − p, 12 − q",
+    "pulled": "Việc 4: true khi dây đã được căng với cách chia này",
+    "pours": "Việc 5: các bể nhỏ đã đổ (1 = bể trên cạnh AC, 9 phần; 2 = bể trên cạnh AB, 16 phần)",
+    "apex": "Việc 5, câu 2: góc A (60–120°)",
+    "moved": "Việc 5, câu 3: các tam giác đã dời trong khung (1 đến 3)",
+    "len": "Việc 6: chiều dài dây hoặc độ cao của lá cờ học sinh đặt (m)",
+    "tilt": "Việc 6, câu 3: ván nghiêng bao nhiêu độ so với mặt sàn (0–90)",
+    "found": "true khi thí nghiệm của câu đã cho thấy điều cần thấy (hai góc từ 90° trở lên, BC dài nhất, ván lọt cửa)",
+    "show": "Phần tự do, hình vẽ thêm: squares (ô vuông trên ba cạnh), medians (trung tuyến, trọng tâm G), altitudes (đường cao, trực tâm H), none",
+    "won": "Các câu đã giải của sáu việc: mỗi việc một số từ 0 đến 7, mỗi câu một bit",
+    "cloth": "Màu vải buồm",
+    "pattern": "Hoa văn trên vải",
+    "hat": "Mũ của bác Cua"
   },
   "events": {
+    "round-started": {
+      "kind": "action",
+      "description": "Học sinh mở một câu (chọn thuyền, chấm câu, Tiếp theo hoặc Làm lại)",
+      "data": {
+        "job": "Việc thứ mấy: 1 xé góc, 2 vá góc, 3 cạnh dài nhất, 4 dây 12 đoạn, 5 đổ bể, 6 dây néo và thang, 7 tự do",
+        "round": "Câu thứ mấy trong việc đó (1–3)"
+      }
+    },
+    "guess-made": {
+      "kind": "action",
+      "description": "Học sinh chọn một câu trả lời",
+      "data": {
+        "job": "Việc thứ mấy: 1 xé góc, 2 vá góc, 3 cạnh dài nhất, 4 dây 12 đoạn, 5 đổ bể, 6 dây néo và thang, 7 tự do",
+        "round": "Câu thứ mấy trong việc đó (1–3)",
+        "choice": "Nút thứ mấy (1–3)"
+      }
+    },
     "vertex-dropped": {
       "kind": "action",
       "description": "Học sinh kéo một đỉnh rồi thả ra",
@@ -49,12 +113,140 @@
         "y": "Tung độ mới của đỉnh (đơn vị lưới)"
       }
     },
+    "corner-torn": {
+      "kind": "action",
+      "description": "Một góc vừa được xé và đặt cạnh cọc O",
+      "data": {
+        "corner": "1 = góc A, 2 = góc B, 3 = góc C",
+        "angle": "Số đo của góc như in trên hình (độ)",
+        "count": "Số góc đã ở cọc O"
+      }
+    },
+    "parallel-drawn": {
+      "kind": "action",
+      "description": "Dây song song với BC đã được kéo lên tới đỉnh A",
+      "data": {}
+    },
+    "angle-laid": {
+      "kind": "action",
+      "description": "Học sinh đặt bản sao góc B hoặc góc C cạnh góc A",
+      "data": {
+        "angle": "2 = góc B, 3 = góc C",
+        "place": "1 = bên trái góc A, 2 = bên phải, 0 = lấy ra",
+        "fits": "1 nếu khít, 0 nếu không"
+      }
+    },
+    "part-turned": {
+      "kind": "action",
+      "description": "Học sinh xoay cột, cần trục, góc A hoặc tấm ván rồi thả ra",
+      "data": {
+        "job": "Việc thứ mấy: 1 xé góc, 2 vá góc, 3 cạnh dài nhất, 4 dây 12 đoạn, 5 đổ bể, 6 dây néo và thang, 7 tự do",
+        "round": "Câu thứ mấy trong việc đó (1–3)",
+        "angle": "Số độ sau khi xoay"
+      }
+    },
+    "place-given": {
+      "kind": "action",
+      "description": "Học sinh cho một cạnh hoặc một góc vào thứ tự",
+      "data": {
+        "job": "Việc thứ mấy: 1 xé góc, 2 vá góc, 3 cạnh dài nhất, 4 dây 12 đoạn, 5 đổ bể, 6 dây néo và thang, 7 tự do",
+        "round": "Câu thứ mấy trong việc đó (1–3)",
+        "item": "1 = BC hoặc góc A, 2 = AC hoặc góc B, 3 = AB hoặc góc C",
+        "place": "Hạng được xếp (1–3), 0 nếu vừa bỏ ra"
+      }
+    },
+    "rope-divided": {
+      "kind": "action",
+      "description": "Học sinh dời cọc trên dây 12 đoạn",
+      "data": {
+        "first": "Số đoạn của phần thứ nhất",
+        "middle": "Số đoạn của phần giữa",
+        "last": "Số đoạn của phần thứ ba"
+      }
+    },
+    "triangle-moved": {
+      "kind": "action",
+      "description": "Học sinh dời một tam giác trong khung vuông",
+      "data": {
+        "triangle": "Tam giác thứ mấy (1–3)",
+        "count": "Số tam giác đã dời"
+      }
+    },
+    "angles-added": {
+      "kind": "result",
+      "description": "Ba góc của một cánh buồm đã ghép xong",
+      "data": {
+        "a": "Góc A in trên hình (độ)",
+        "b": "Góc B (độ)",
+        "c": "Góc C (độ)",
+        "sum": "Tổng ba góc, luôn là 180"
+      }
+    },
+    "number-tried": {
+      "kind": "result",
+      "description": "Học sinh thử số độ của miếng vá, chiều dài dây hoặc độ cao đầu thang",
+      "data": {
+        "job": "Việc thứ mấy: 1 xé góc, 2 vá góc, 3 cạnh dài nhất, 4 dây 12 đoạn, 5 đổ bể, 6 dây néo và thang, 7 tự do",
+        "round": "Câu thứ mấy trong việc đó (1–3)",
+        "value": "Số học sinh đặt (độ hoặc mét)",
+        "difference": "Số học sinh đặt trừ số đúng; 0 là đúng"
+      }
+    },
+    "order-checked": {
+      "kind": "result",
+      "description": "Học sinh đo để kiểm tra thứ tự đã xếp",
+      "data": {
+        "job": "Việc thứ mấy: 1 xé góc, 2 vá góc, 3 cạnh dài nhất, 4 dây 12 đoạn, 5 đổ bể, 6 dây néo và thang, 7 tự do",
+        "round": "Câu thứ mấy trong việc đó (1–3)",
+        "right": "1 nếu đúng cả ba, 0 nếu chưa"
+      }
+    },
+    "rope-pulled": {
+      "kind": "result",
+      "description": "Dây vừa được căng",
+      "data": {
+        "first": "Số đoạn của phần thứ nhất",
+        "middle": "Số đoạn của phần giữa",
+        "last": "Số đoạn của phần thứ ba",
+        "closes": "1 nếu khép thành tam giác, 0 nếu không",
+        "right": "1 nếu có góc vuông, 0 nếu không"
+      }
+    },
+    "water-poured": {
+      "kind": "result",
+      "description": "Vừa đổ một bể nhỏ, hoặc vừa thử một góc A tù hay nhọn",
+      "data": {
+        "water": "Tổng lượng nước đã đổ (phần)",
+        "room": "Sức chứa của bể trên cạnh BC, bằng BC² (phần, làm tròn 0,01)",
+        "angle": "Góc A (độ)"
+      }
+    },
+    "round-solved": {
+      "kind": "goal",
+      "description": "Giải xong một câu lần đầu; không báo lại khi mở trạng thái đã lưu",
+      "data": {
+        "job": "Việc thứ mấy: 1 xé góc, 2 vá góc, 3 cạnh dài nhất, 4 dây 12 đoạn, 5 đổ bể, 6 dây néo và thang, 7 tự do",
+        "round": "Câu thứ mấy trong việc đó (1–3)"
+      }
+    },
+    "job-finished": {
+      "kind": "goal",
+      "description": "Giải xong cả ba câu của một việc",
+      "data": {
+        "job": "Việc thứ mấy: 1 xé góc, 2 vá góc, 3 cạnh dài nhất, 4 dây 12 đoạn, 5 đổ bể, 6 dây néo và thang, 7 tự do",
+        "jobs": "Số việc đã xong (1–6)"
+      }
+    },
     "special-triangle": {
       "kind": "goal",
-      "description": "Tam giác vừa trở thành một tam giác đặc biệt (do kéo đỉnh, bấm nút tọa độ hoặc nút dựng tam giác đều); không phát lại khi loại tam giác chưa đổi",
+      "description": "Ở phần tự do, tam giác vừa trở thành một tam giác đặc biệt; không phát lại khi loại tam giác chưa đổi",
       "data": {
         "type": "Loại tam giác: \"right\" (vuông), \"isosceles\" (cân), \"right-isosceles\" (vuông cân) hoặc \"equilateral\" (đều)"
       }
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại toàn bộ trải nghiệm. Bản cũ chỉ là một tam giác kéo được trên lưới với bảng số bên cạnh: không có câu hỏi, không phải đoán, định lí hiện sẵn, tổng 180° chỉ là một dòng chữ. Bản mới là xưởng may buồm ở bến cảng với sáu việc, mười tám câu: xé và ghép góc, căng dây song song để thấy lí do, vá góc, cần trục, dây 12 đoạn, đổ bể vuông, xếp lại bốn tam giác, cắt dây néo, dựng thang, đưa ván qua cửa. Số đo chỉ hiện sau khi học sinh đã đoán hoặc đã thử. Phần toán đúng của bản cũ được giữ, kể cả trung tuyến, đường cao và tam giác đều, nay nằm ở phần tự do."
   }
 }

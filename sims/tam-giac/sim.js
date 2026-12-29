@@ -1,11 +1,11 @@
 import { mount, clamp } from "../../kit/v1/kit.js";
 import {
-  JOBS, WORK, JOB_NAMES, ROUNDS, GRADE, CLOTHS, PATTERNS, HATS, W, H, KNOTS, NAMES, SIDE_NAMES, CRANE, TANK, FRAME, DOOR, PROOF, SPLITS, DEG, POLE, BOOM, APEX, TILT, LEN,
+  JOBS, WORK, DEG, LEN, nextOf, JOB_NAMES, ROUNDS, GRADE, CLOTHS, PATTERNS, HATS, W, H, KNOTS, NAMES, SIDE_NAMES, CRANE, TANK, FRAME, DOOR, PROOF, SPLITS, POLE, BOOM, APEX, TILT,
   initialState, sanitize, rad, deg, num, about, points, measure, anglesOf, shownAngles, specialType, sideSquares, equilateralApexes, freeNumbers, coords,
-  inRound, isWon, wonCount, jobDone, jobsDone, startRound, again, nextOf, canShape, moveVertex, panelVertex, canCut, cut, tear, canGlue, glue, raise, layAngle, fits, tearKind,
+  inRound, isWon, wonCount, jobDone, jobsDone, startRound, again, canShape, moveVertex, panelVertex, canCut, cut, tear, canGlue, glue, raise, layAngle, fits, 
   patchOf, setDeg, panelDeg, panelLen, canTest, test, twinTop, crane, ranked, rankGoal, orderRight, tapRank, check, longestOf, largestOf,
-  parts, closing, isRight, ropeAngles, canPeg, setPeg, panelPeg, canPull, pull, tanks, water, pour, frameTriangles, moveTriangle, stayOf, maxLen, setLen, board,
-  canTurn, turn, drop, choices, pickRight, proved, isSolved, canPick, choose, book, title, words, footnote,
+  parts, closing, isRight, ropeAngles, canPeg, setPeg, panelPeg, canPull, pull, tanks, water, pour, frameTriangles, moveTriangle, stayOf, maxLen, setLen, board, catchTilt,
+  canTurn, turn, drop, choices, proved, isSolved, canPick, choose, book, title, words, footnote,
 } from "./model.js";
 
 const FONT = 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif';
@@ -107,7 +107,7 @@ function knob(c, [x, y], r, text, i, { hot = false, on = false, arrows } = {}) {
   shade(c, 5, 2, () => { c.fillStyle = on || hot ? DARK[i] ?? NAVY : CREAM; oval(c, x, y, r + (hot ? 1.5 : 0)); });
   c.strokeStyle = DARK[i] ?? NAVY; c.lineWidth = Math.max(2, r * 0.17); c.beginPath(); c.arc(x, y, r + (hot ? 1.5 : 0), 0, TAU); c.stroke();
   T(c, text, x, y + 0.5, { size: r * 1.15, bold: true, align: "center", color: on || hot ? "#fff" : DARK[i] ?? NAVY });
-  if (arrows !== undefined) for (const d of [-1, 1]) at(c, x + d * Math.cos(arrows) * (r + 6), y + d * Math.sin(arrows) * (r + 6), r / 14, q => { q.lineJoin = "round"; poly(q, [[-3, -5], [4, 0], [-3, 5]], NAVY, "#fff", 1.5); }, arrows + (d < 0 ? Math.PI : 0));
+  if (arrows !== undefined) for (const d of [-1, 1]) at(c, x + d * Math.cos(arrows) * (r * 1.62), y + d * Math.sin(arrows) * (r * 1.62), r / 11, q => { q.lineJoin = "round"; poly(q, [[-3, -6], [5, 0], [-3, 6]], CORAL, "#fff", 2); }, arrows + (d < 0 ? Math.PI : 0));
 }
 /** Plain letter beside a corner. */
 const letter = (c, p, text, i, size) => T(c, text, p[0], p[1], { size, bold: true, align: "center", color: DARK[i] ?? NAVY, halo: "rgba(240,250,248,.95)" });
@@ -173,7 +173,7 @@ function geo({ w, h }) {
   if (laid && laid.w === w && laid.h === h) return laid;
   const small = w < 600 || h < 520;
   const fh = small ? clamp(h * 0.14, 44, 58) : clamp(h * 0.165, 96, 126);
-  const foot = small ? 12 : 20, bh = small ? 38 : 56, m = small ? 5 : 18, ch = small ? 74 : 92;
+  const foot = small ? 13 : 25, bh = small ? 38 : 54, m = small ? 5 : 18, ch = small ? 74 : 92;
   const card = { x: m, y: fh + (small ? 3 : 8), w: w - 2 * m, h: ch };
   const bar = { x: 0, y: h - foot - bh - (small ? 4 : 8), w, h: foot + bh + (small ? 4 : 8), bh, foot };
   const y = card.y + ch + (small ? 4 : 10);
@@ -209,6 +209,18 @@ function harbour(c, g) {
     c.fillStyle = "rgba(70,125,125,.35)"; c.fillRect(joint, y, 1.6, ph);
     c.fillStyle = "rgba(40,80,90,.4)"; for (const d of [-7, 8]) for (const yy of [0.25, 0.75]) oval(c, joint + d, y + ph * yy, 1.4);
   }
+  // things left lying on the pier, pale so that they stay behind the work
+  const k0 = g.small ? 0.55 : 1, low = h - (g.small ? 74 : 128);
+  c.save(); c.globalAlpha = 0.5;
+  at(c, 14 * k0, low, k0, q => { q.lineCap = "round"; for (let i = 0; i < 5; i++) { q.strokeStyle = i % 2 ? "#a9c4b4" : "#bcd2c0"; q.lineWidth = 7; q.beginPath(); q.ellipse(0, 0, 16 + i * 9, 11 + i * 7, 0, 0, TAU); q.stroke(); } });
+  for (const [x, y, size, turn] of [[w * 0.36, fh + (h - fh) * 0.27, 13, 0.3], [w * 0.57, low + 22 * k0, 11, 1.1]]) at(c, x, y, k0, q => { // starfish
+    q.fillStyle = "#e9a88f"; q.beginPath();
+    for (let i = 0; i < 10; i++) { const [px, py] = polar([0, 0], i % 2 ? size * 0.42 : size, (i * TAU) / 10); q.lineTo(px, py); }
+    q.closePath(); q.fill(); q.strokeStyle = "#e9a88f"; q.lineWidth = 5; q.lineJoin = "round"; q.stroke();
+    q.fillStyle = "#fff"; for (let i = 0; i < 5; i++) oval(q, ...polar([0, 0], size * 0.5, (i * TAU) / 5), 1.1);
+  }, turn);
+  at(c, w * 0.47, fh + (h - fh) * 0.86, k0, q => { q.fillStyle = "#fbf3e2"; q.beginPath(); q.moveTo(0, 9); q.arc(0, 0, 11, Math.PI * 0.95, Math.PI * 2.05); q.closePath(); q.fill(); q.strokeStyle = "#c9b99a"; q.lineWidth = 1; for (let i = -2; i <= 2; i++) { q.beginPath(); q.moveTo(0, 8); q.lineTo(i * 4.4, -8 + Math.abs(i) * 1.6); q.stroke(); } }, 0.4);
+  c.restore();
   c.fillStyle = "#f3fbfa"; c.beginPath(); c.moveTo(0, fh - 1);
   for (let x = 0; x <= w; x += 8) c.lineTo(x, fh + Math.sin(x / 17) * 1.4 + 1);
   c.lineTo(w, fh - 2); c.lineTo(0, fh - 2); c.fill();
@@ -340,7 +352,7 @@ function barBox(c, s, g) {
   const b = g.bar;
   c.fillStyle = grad(c, b.y, g.h, "#1d4a66", "#123247"); c.fillRect(0, b.y, g.w, g.h - b.y);
   rope(c, [[-4, b.y], [g.w + 4, b.y]], g.small ? 4 : 6);
-  T(c, footnote(s), g.w / 2, g.h - b.foot / 2 - 0.5, { size: Math.min(g.small ? 8.5 : 11.5, (g.w - 12) / footnote(s).length * 2.02), align: "center", color: "#cfe6ea" });
+  T(c, footnote(s), g.w / 2, g.h - b.foot / 2 + (g.small ? 1 : 2), { size: Math.min(g.small ? 8.5 : 12, (g.w - 12) / footnote(s).length * 2.02), align: "center", color: "#cfe6ea" });
   for (const q of buttons(s, g)) {
     if (["tab", "dot"].includes(q.kind)) continue;
     const down = s._press === q.kind + (q.i ?? ""), hot = s._hot === q.kind + (q.i ?? "") && !q.off, r = g.small ? 9 : 14, dy = down ? 1.5 : 0;
@@ -357,12 +369,20 @@ function barBox(c, s, g) {
   }
 }
 
+/** A sheet of paper pinned to the pier: the work bench on the right. */
+function bench(c, g, x, y, w, h) {
+  const m = g.small;
+  shade(c, 8, 3, () => box(c, x, y, w, h, m ? 6 : 10, "rgba(255,252,243,.93)"));
+  rr(c, x + (m ? 3 : 6), y + (m ? 3 : 6), w - (m ? 6 : 12), h - (m ? 6 : 12), m ? 4 : 7); c.strokeStyle = "rgba(31,143,163,.28)"; c.lineWidth = 1; c.stroke();
+  for (const [a, b] of [[x + (m ? 7 : 13), y + (m ? 7 : 13)], [x + w - (m ? 7 : 13), y + (m ? 7 : 13)]]) { c.fillStyle = DEEP; oval(c, a, b + 1, m ? 2.6 : 5); c.fillStyle = CORAL; oval(c, a, b, m ? 2.4 : 4.6); c.fillStyle = "rgba(255,255,255,.6)"; oval(c, a - 1, b - 1, m ? 0.8 : 1.5); }
+}
+
 // ---------- job 1: tear ----------
 function tearGeo(g) {
-  const S = g.stage, m = g.small, lw = S.w * (m ? 0.57 : 0.57), pad = m ? 15 : 28;
+  const S = g.stage, m = g.small, lw = S.w * (m ? 0.57 : 0.6), pad = m ? 15 : 26;
   const u = Math.min((lw - 2 * pad) / W, (S.h - 2 * pad) / H), gx = S.x + pad + (lw - 2 * pad - u * W) / 2, gy = S.y + S.h / 2 + (u * H) / 2;
   const rx = S.x + lw, rw = S.w - lw;
-  return { u, rx, rw, O: [rx + rw / 2, S.y + S.h * (m ? 0.62 : 0.66)], cap: Math.min(rw / 2 - (m ? 16 : 34), S.h * 0.5), P: ([x, y]) => [gx + x * u, gy - y * u], inv: p => [(p.x - gx) / u, (gy - p.y) / u] };
+  return { u, rx, rw, O: [rx + rw / 2, S.y + S.h * (m ? 0.68 : 0.7)], cap: Math.min(rw / 2 - (m ? 15 : 34), S.h * 0.46), P: ([x, y]) => [gx + x * u, gy - y * u], inv: p => [(p.x - gx) / u, (gy - p.y) / u] };
 }
 /** The piece torn from corner i of P (px): a wedge with straight sides and a ragged edge, always inside the sail. */
 function wedge(P, i, cap) {
@@ -393,7 +413,6 @@ function drawWedge(c, w, at0, rot, { lift = 0, dash = false, alpha = 1, text, si
 }
 /** Turn that lays piece w beside those already at the peg; they are stacked from the right-hand rope upwards. */
 const laidRot = (w, before) => wrapA(-(before + w.ang) - w.a0);
-const bodyPts = (P, ws, off) => P.flatMap((p, i) => (off(i) ? wedgePts(ws[i], p).slice(1).sort(() => 0) : [p]));
 function sailBody(P, ws, off) { // walks A → B → C; the torn edge is followed from the side that comes first
   return P.flatMap((p, i) => {
     if (!off(i)) return [p];
@@ -405,11 +424,14 @@ function drawTear(c, s, g) {
   const z = tearGeo(g), m = g.small, live = canShape(s), P = points(s).map(z.P), ws = [0, 1, 2].map(i => wedge(P, i, z.cap)), G = centre(P);
   const meas = measure(s), shown = anglesOf(meas), all = s.torn.length === 3, solved = isSolved(s);
   // the peg and the rope where the corners are put together
-  const O = z.O, span = z.rw / 2 - (m ? 4 : 10), grow = all ? ease((s._line - 0.35) / 0.6) : 0;
+  bench(c, g, z.rx, g.stage.y + (m ? 0 : 4), z.rw, g.stage.h - (m ? 2 : 10));
+  const O = z.O, span = z.rw / 2 - (m ? 6 : 14), grow = all ? ease((s._line - 0.35) / 0.6) : 0;
   rope(c, [O, [O[0] + span, O[1]]], m ? 3.5 : 5);
   if (grow > 0) rope(c, [O, [O[0] - span * grow, O[1]]], m ? 3.5 : 5);
-  if (!s.torn.length) T(c, "Ghép góc ở đây", O[0], O[1] + (m ? 16 : 26), { size: m ? 10 : 14, bold: true, align: "center", color: NAVY, halo: "rgba(230,245,242,.9)" });
-  if (solved && grow > 0.98) { c.strokeStyle = GREEN; c.lineWidth = m ? 2 : 3; c.beginPath(); c.arc(O[0], O[1], z.cap + (m ? 5 : 9), Math.PI, 0); c.stroke(); pill(c, "góc bẹt", O[0], O[1] - z.cap - (m ? 6 : 12), m ? 10 : 14, { color: GREEN }); }
+  if (!s.torn.length && !solved) T(c, "?", O[0], O[1] - z.cap * 0.45, { size: z.cap * 0.62, bold: true, align: "center", color: "rgba(31,143,163,.32)" });
+  if (!s.torn.length) T(c, "Ghép góc ở đây", O[0], O[1] + (m ? 16 : 26), { size: m ? 10 : 14, bold: true, align: "center", color: NAVY, halo: "#fffcf3" });
+  const arc = Math.max(...ws.map(w => w.R)) + (m ? 6 : 10);
+  if (solved && grow > 0.98) { c.strokeStyle = GREEN; c.lineWidth = m ? 2 : 3; c.beginPath(); c.arc(O[0], O[1], arc, Math.PI, 0); c.stroke(); pill(c, "góc bẹt", O[0], O[1] - arc, m ? 10 : 14, { color: GREEN }); }
   // the sail
   const off = i => s.tearing && (!solved || true) && s.torn.includes(i) || s._drag?.kind === "corner" && s._drag.i === i || s._home?.i === i;
   if (solved) { cloth(c, P, s); ws.forEach((w, i) => drawWedge(c, w, P[i], 0, { alpha: 0.95 })); }
@@ -435,9 +457,9 @@ function cornerTurn(s, z, w) { // turns into place while it comes near the peg
   return laidRot(w, before) * ease(1 - (dist([x, y], z.O) - z.cap * 0.3) / (z.cap * 2.2));
 }
 function tryLog(c, s, g, z) {
-  const m = g.small, size = m ? 10 : 14, h = size * 1.9, y = g.stage.y + (m ? 0 : 4);
+  const m = g.small, size = m ? 10 : 14, h = size * 1.9, y = g.stage.y + (m ? 13 : 34);
   ["big", "flat"].forEach((k, i) => {
-    const on = s.seen.includes(k), w = z.rw / 2 - 4, x = z.rx + i * (w + 6);
+    const on = s.seen.includes(k), w = z.rw / 2 - (m ? 8 : 17), x = z.rx + (m ? 6 : 14) + i * (w + (m ? 4 : 6));
     box(c, x, y, w, h, 6, on ? "#dff3e6" : "rgba(255,250,240,.85)", on ? GREEN : "#7a9aa3");
     Tfit(c, `${k === "big" ? "Thật to" : "Thật dẹt"}: ${on ? "180°" : "?"}`, x + w / 2, y + h / 2 + 0.5, w - 6, { size, bold: true, align: "center", color: on ? GREEN : NAVY });
   });
@@ -489,7 +511,7 @@ function patchGeo(s, g) {
   const P = fitBase(q.b, q.c, { x: S.x + (m ? 18 : 40), y: S.y + (m ? 20 : 34), w: lw - (m ? 28 : 70), h: S.h - (m ? 42 : 76) }, ext ? 0.42 : 0);
   const rw = S.w - lw, w = wedge(P, 0, rw / 2 - (m ? 16 : 34)), R = ext ? Math.min(rw / 2 - (m ? 16 : 34), (P[2][0] - P[1][0]) * 0.4) : w.R;
   const spot = ext ? P[2] : P[0], from = ext ? -rad(s.deg) : rad(q.c); // canvas direction where the patch begins
-  return { q, P, w, R, ext, spot, from, F: [S.x + lw + rw / 2, S.y + S.h * (m ? 0.66 : 0.68)], end: Math.max(24, R + (m ? 0 : 0)) };
+  return { q, P, w, R, ext, spot, from, rw, F: [S.x + lw + rw / 2, S.y + S.h * (m ? 0.66 : 0.68)], end: Math.max(24, R + (m ? 0 : 0)) };
 }
 function drawFan(c, p, R, a0, open, { lift = 0, alpha = 1, hot = false } = {}) { // open in radians, clockwise from a0
   c.save(); c.globalAlpha = alpha;
@@ -500,7 +522,9 @@ function drawFan(c, p, R, a0, open, { lift = 0, alpha = 1, hot = false } = {}) {
   c.restore();
 }
 function drawPatch(c, s, g) {
-  const z = patchGeo(s, g), m = g.small, { q, P, w } = z, [A, B, C] = P, fs = m ? 12 : 17, done = isSolved(s);
+  const z = patchGeo(s, g), m = g.small, { q, P, w } = z, [A, B, C] = P, fs = m ? 12 : 17, done = isSolved(s), S = g.stage;
+  bench(c, g, z.F[0] - z.rw / 2, S.y + (m ? 0 : 4), z.rw, S.h - (m ? 2 : 10));
+  T(c, "Miếng vá", z.F[0], S.y + (m ? 15 : 34), { size: m ? 10.5 : 15, bold: true, align: "center", color: "#48626e" });
   if (z.ext) rope(c, [C, [C[0] + (C[0] - B[0]) * 0.42, C[1]]], m ? 3.5 : 5);
   cloth(c, z.ext ? P : sailBody(P, [w, w, w], i => i === 0), s);
   const known = z.ext ? [0, 1] : [1, 2];
@@ -512,12 +536,13 @@ function drawPatch(c, s, g) {
   const t = s._test ? ease(s._test.t) : s.tried ? 1 : s._fan, open = rad(s._deg), need = rad(q.need);
   const p = mixP(z.F, z.spot, t), a0 = mix(-open, z.ext ? -open : z.from, t);
   if (z.ext && t < 1) { c.strokeStyle = NAVY; c.lineWidth = 1.8; c.setLineDash([5, 4]); c.beginPath(); c.arc(C[0], C[1], z.R * 0.5, -need, 0); c.stroke(); c.setLineDash([]); T(c, "?", ...polar(C, z.R * 0.5 + fs * 0.9, -need / 2), { size: fs * 1.3, bold: true, align: "center" }); }
+  if (!z.ext && t < 1) line(c, [polar(A, w.R, rad(q.c)), A, polar(A, w.R, Math.PI - rad(q.b))], "rgba(23,52,72,.45)", 1.4, [4, 5]);
   if (!z.ext && t < 1) T(c, "?", ...polar(A, w.R * 0.45, (rad(q.c) + Math.PI - rad(q.b)) / 2), { size: fs * 1.7, bold: true, align: "center", color: DARK[0], halo: "rgba(255,250,235,.95)" });
   drawFan(c, p, z.R, a0, open, { lift: Math.sin(Math.PI * t), hot: s._drag?.kind === "fan" });
   if (t >= 1 && !done && Math.abs(open - need) > 0.02) {
     const s0 = z.ext ? -need : z.from + Math.min(open, need), s1 = z.ext ? -open : z.from + Math.max(open, need), lo = Math.min(s0, s1), hi = Math.max(s0, s1), gap = open < need;
     c.beginPath(); c.moveTo(...z.spot); c.arc(z.spot[0], z.spot[1], z.R, lo, hi); c.closePath(); c.fillStyle = gap ? "rgba(21,56,79,.18)" : "rgba(120,20,0,.45)"; c.fill(); c.strokeStyle = BAD; c.lineWidth = 2; c.setLineDash([5, 4]); c.stroke(); c.setLineDash([]);
-    pill(c, gap ? "hở" : "chờm", ...polar(z.spot, z.R + (m ? 12 : 22), (lo + hi) / 2), m ? 10 : 15, { color: BAD, area: g.stage });
+    pill(c, gap ? "hở" : "chờm", ...(z.ext ? polar(z.spot, z.R + (m ? 13 : 22), -0.75) : polar(z.spot, z.R + (m ? 12 : 22), (lo + hi) / 2)), m ? 10 : 15, { color: BAD, area: g.stage });
   }
   if (t < 0.05) { // at the bench: open it like a fan
     const tip = polar(z.F, Math.max(z.R, m ? 36 : 60) + (m ? 6 : 8), -open), txt = [z.F[0], z.F[1] + (m ? 17 : 28)];
@@ -525,6 +550,12 @@ function drawPatch(c, s, g) {
     line(c, [z.F, tip], NAVY, 2);
     pill(c, `mở ${s.deg}°`, ...txt, m ? 13 : 19, { color: DARK[0] });
     knob(c, tip, g.kr, "", 0, { hot: s._drag?.kind === "fan" || s._hot === "fan", arrows: -open + Math.PI / 2 });
+  }
+  if (t >= 1 && !s._drag) { // the empty bench now shows what the tried number adds up to
+    const total = z.ext ? 180 : q.b + q.c + s.deg, sumText = !z.ext ? `${q.b}° + ${q.c}° + ${s.deg}° = ${total}°` : done ? `${q.c}° + ${s.deg}° = 180°` : "", w0 = z.rw - (m ? 14 : 30), y0 = S.y + S.h * 0.42;
+    if (sumText) Tfit(c, sumText, z.F[0], y0, w0, { size: m ? 14 : 22, bold: true, align: "center", color: done ? GREEN : BAD });
+    if (!done) block(c, "Chạm miếng vá để lấy về, hoặc bấm − +", z.F[0] - w0 / 2, y0 + (m ? 12 : 24), w0, m ? 40 : 70, { size: m ? 10.5 : 15, center: true, color: "#48626e" });
+    else block(c, z.ext ? "góc C và góc ngoài ACx kề bù" : "góc B + góc C + góc A", z.F[0] - w0 / 2, y0 + (m ? 10 : 20), w0, m ? 32 : 50, { size: m ? 10.5 : 15, center: true, color: "#48626e" });
   }
   if (t >= 1) { const o = z.ext ? -open / 2 : z.from + open / 2; T(c, `${s.deg}°`, ...polar(z.spot, z.R * (open > 1 ? 0.55 : 0.68), o), { size: m ? 12 : 19, bold: true, align: "center", color: "#fff", halo: DARK[0] }); }
   const G = centre(P);
@@ -581,14 +612,14 @@ function drawCrane(c, s, g) {
   side(1, `AC ${num(CRANE.ac)} m`, nAC, s._boom < 80 ? "right" : "center");
   side(2, `AB ${num(CRANE.ab)} m`, [mid(A, B)[0], A[1] + (m ? 18 : 30)]);
   if (asked) side(0, `BC ${about(t.sides[0], 2)} m`, outward(mid(B, C), A, m ? 14 : 26), "left");
-  const ang = (i, p, align) => pill(c, asked ? `${NAMES[i]} ${num(shown[i], 4)}°` : NAMES[i], ...p, fs, { color: DARK[i], crown: asked && top === i, align, area: g.stage });
+  const ang = (i, p, align) => pill(c, asked ? `${i < 2 ? `${NAMES[i]} ` : ""}${num(shown[i], 4)}°` : NAMES[i], ...p, fs, { color: DARK[i], crown: asked && top === i, align, area: g.stage });
   ang(0, [A[0] - (m ? 12 : 20), A[1] - (m ? 12 : 20)], "right"); ang(1, [B[0] + (m ? 8 : 14), B[1] - (m ? 1 : 2)], "left");
   const up = outward(C, G, g.kr + (m ? 13 : 24)); ang(2, [C[0], Math.min(up[1], C[1] - g.kr - (m ? 9 : 14))], "center");
   if (asked) knob(c, C, g.kr, "C", 2, { hot: s._drag?.kind === "boom" || s._hot === "boom", arrows: -rad(s._boom) + Math.PI / 2 });
 }
 function rankGeo(s, g) {
   const S = g.stage, m = g.small, t = ranked(s), lw = S.w * 0.56;
-  const P = fitBase(t.angles[1], t.angles[2], { x: S.x + (m ? 26 : 56), y: S.y + (m ? 24 : 42), w: lw - (m ? 46 : 104), h: S.h - (m ? 48 : 90) });
+  const P = fitBase(t.angles[1], t.angles[2], { x: S.x + (m ? 26 : 56), y: S.y + (m ? 24 : 42), w: lw - (m ? 62 : 118), h: S.h - (m ? 48 : 90) });
   return { t, P, G: centre(P), lw, rx: S.x + lw + (m ? 2 : 10), rw: S.w - lw - (m ? 2 : 10) };
 }
 const sideMid = (P, i) => mid(P[(i + 1) % 3], P[(i + 2) % 3]);
@@ -603,7 +634,7 @@ function drawRank(c, s, g) {
   P.forEach((p, i) => {
     const text = bySide ? `${NAMES[i]} ${num(t.angles[i], 0)}°` : NAMES[i], q = outward(p, G, m ? 15 : 27);
     if (!bySide) { knob(c, q, g.kr, NAMES[i], i, { hot: s._hot === `angle${i}`, on: s.order.includes(i) }); return; }
-    pill(c, text, ...q, fs, { color: DARK[i], area: S });
+    pill(c, text, ...q, fs, { color: DARK[i], area: { ...S, w: z.lw - 4 } });
   });
   [0, 1, 2].forEach(i => { // what is known, and the places given so far
     const q = outward(sideMid(P, i), G, m ? 13 : 24), n = s.order.indexOf(i);
@@ -630,9 +661,10 @@ function drawRank(c, s, g) {
 }
 
 // ---------- job 4: rope ----------
-function ropeGeo(s, g, list = parts(s)) {
+function ropeGeo(s, g, list = parts(s), lift = s._drag?.kind === "end" ? s._drag.lift : s._lift) {
   const S = g.stage, m = g.small, total = list[0] + list[1] + list[2], rows = s.round === 2;
-  const u = Math.min((S.w - (m ? 26 : 60)) / total, (S.h - (m ? 50 : 92)) / (rows ? 8.1 : 5.1)), y = S.y + S.h - (m ? 34 : 60), x0 = S.x + (S.w - total * u) / 2;
+  const u = Math.min((S.w - (m ? 26 : 60)) / total, (S.h - (m ? 50 : 92)) / (rows ? 8.1 : 5.1)), y = S.y + S.h - (m ? 34 : 60), over = Math.max(0, list[0] - list[1] - list[2]) - Math.max(0, list[2] - list[1] - list[0]); // an arm longer than all the rest would leave the picture
+  const x0 = S.x + (S.w - total * u) / 2 - over * u * lift;
   return { u, y, x0, total, B: [x0 + list[0] * u, y], C: [x0 + (list[0] + list[1]) * u, y] };
 }
 /** Where the two loose ends are when the rope has been lifted by `lift` (0 flat … 1 tight). */
@@ -643,9 +675,9 @@ function ropeEnds(z, list, lift) {
 const knots = (c, p, q, n, r) => { for (let i = 0; i <= n; i++) { const k = mixP(p, q, i / n); c.fillStyle = "#6e4a1f"; oval(c, ...k, r); c.fillStyle = "#f0d9a8"; oval(c, k[0] - r * 0.2, k[1] - r * 0.25, r * 0.5); } };
 function drawRope(c, s, g) {
   const m = g.small, S = g.stage, fs = m ? 13 : 20;
-  if (inRound(s, "rope", 2) && s.pick < 0) { // three ropes on the pier, still slack
-    SPLITS[2].forEach((k, i) => {
-      const u = (S.w - (m ? 24 : 80)) / 30, total = k[0] + k[1] + k[2], y = S.y + (S.h * (i + 0.62)) / 3, x = S.x + (S.w - total * u) / 2, r = m ? 2.6 : 5;
+  if (inRound(s, "rope", 0, 2) && s.pick < 0) { // three ropes on the pier, still slack
+    SPLITS[s.round].forEach((k, i) => {
+      const u = (S.w - (m ? 24 : 80)) / (s.round ? 30 : 12.6), total = k[0] + k[1] + k[2], y = S.y + (S.h * (i + 0.62)) / 3, x = S.x + (S.w - total * u) / 2, r = s.round ? (m ? 2.6 : 5) : m ? 4 : 7;
       rope(c, [[x, y], [x + total * u, y]], m ? 3 : 5);
       let a = 0; k.forEach((n, j) => { knots(c, [x + a * u, y], [x + (a + n) * u, y], n, r); pill(c, String(n), x + (a + n / 2) * u, y - (m ? 15 : 28), fs, { color: DARK[j] }); a += n; if (j < 2) { c.fillStyle = NAVY; oval(c, x + a * u, y, r * 1.9); } });
     });
@@ -663,8 +695,9 @@ function drawRope(c, s, g) {
     sector(c, P, i, m ? 18 : 32, { right, fill: right ? "#8fd6ab" : "#ffd9c4" });
     const q = polar(P[i], m ? 38 : 66, Math.atan2(centre(P)[1] - P[i][1], centre(P)[0] - P[i][0])); pill(c, text, ...q, fs, { color: right ? GREEN : BAD, area: S });
   }
+  if (s.round < 2) pill(c, `${list.join(" + ")} = 12 đoạn`, S.x + S.w / 2, S.y + (m ? 12 : 24), m ? 13 : 20, { color: NAVY });
   // how many knots each part has
-  const G = shut && kind === "triangle" ? centre([E, z.B, z.C]) : [(z.B[0] + z.C[0]) / 2, z.y - 900], tag = (n, p, q, i) => { const k = mid(p, q), o = shut && kind === "triangle" ? outward(k, G, m ? 16 : 28) : [k[0], z.y + (m ? 17 : 32)]; pill(c, String(n), ...o, fs, { color: DARK[i], area: S }); };
+  const G = shut && kind === "triangle" ? centre([E, z.B, z.C]) : [(z.B[0] + z.C[0]) / 2, z.y - 900], tag = (n, p, q, i) => { const k = mid(p, q), o = shut && kind === "triangle" ? outward(k, G, m ? 16 : 28) : [k[0], z.y + (m ? 23 : 36)]; pill(c, String(n), ...o, fs, { color: DARK[i], area: S }); };
   if (flat) { const gap = kind === "gap"; tag(list[1], z.B, z.C, 1); pill(c, String(list[0]), mid(b, e)[0], b[1] - (m ? 15 : 28), fs, { color: DARK[0] }); pill(c, String(list[2]), mid(d, f)[0], d[1] - (m ? 15 : 28), fs, { color: DARK[2] }); if (gap) gapMark(c, g, e, f, Math.max(...list) - (12 - Math.max(...list))); }
   else { tag(list[1], z.B, z.C, 1); tag(list[0], z.B, E, 0); tag(list[2], z.C, F, 2); }
   const pegs = canPeg(s);
@@ -710,7 +743,6 @@ function drawTanks(c, s, g) {
     if (left > 0) { const a = mixP(p1, p2, left), b = mixP(p0, p3, left); poly(c, [p0, p1, a, b], WATER); c.save(); path(c, [p0, p1, a, b]); c.clip(); for (let k = 1; k < n; k++) { line(c, [mixP(p0, p1, k / n), mixP(p3, p2, k / n)], "rgba(255,255,255,.6)", 1.2); line(c, [mixP(p1, p2, k / n), mixP(p0, p3, k / n)], "rgba(255,255,255,.6)", 1.2); } c.restore(); }
     poly(c, q, null, DARK[i], m ? 2 : 3);
     if (asked) pill(c, `${sq[i]}`, ...mid(p0, p2), fs, { color: DARK[i] });
-    if (inRound(s, "pour", 0) && asked && !s.pours.includes(i) && !s._drag) { const k = 0.5 + 0.5 * Math.sin(s._clock * 4 + i), o = mid(p0, p2), to = mixP(o, mid(px.big[0], px.big[2]), 0.42 + 0.06 * k); line(c, [mixP(o, to, 0.4), to], CORAL, m ? 2 : 3, [6, 5]); at(c, ...to, m ? 0.8 : 1.2, v => poly(v, [[-5, -5], [5, 0], [-5, 5]], CORAL), Math.atan2(to[1] - o[1], to[0] - o[0])); }
   }
   // the sail in the middle
   const P = [px.A, px.B, px.C];
@@ -719,14 +751,17 @@ function drawTanks(c, s, g) {
   sector(c, P, 0, m ? 13 : 26, { right });
   const G = centre(P), l = (text, i) => T(c, text, ...outward(sideMid(P, i), G, m ? -8 : -15), { size: m ? 11 : 17, bold: true, align: "center", color: DARK[i], halo: "rgba(255,250,235,.95)" });
   l("3", 1); l("4", 2);
-  const bigText = !asked ? "?" : inRound(s, "pour", 0) ? (proved(s) ? "25" : "?") : about(room);
-  pill(c, bigText === "?" ? "?" : `BC² ${bigText.startsWith("≈") ? bigText : `= ${bigText}`}`, (B[0] + C[0]) / 2, B[1] + side * 0.66, m ? 13 : 20, { color: NAVY });
-  if (inRound(s, "pour", 1)) {
-    if (asked) { pill(c, `nước 25`, (B[0] + C[0]) / 2, B[1] + side * 0.66 + (m ? 21 : 34), m ? 11 : 16, { color: "#0f5d86" }); if (over > 0.02) pill(c, `tràn ${about(over)}`, C2[0] + 1.25 * z.u + 3, C2[1] - (m ? 10 : 16), m ? 10 : 14, { color: BAD, area: g.stage }); }
-    const y = g.stage.y + g.stage.h - (m ? 26 : 44); ["obtuse", "acute"].forEach((k, i) => { const on = s.seen.includes(k); if (asked) pill(c, `${on ? "✓" : "○"} góc A ${k === "obtuse" ? "tù" : "nhọn"}`, g.stage.x, g.stage.y + (m ? 10 : 18) + i * (m ? 20 : 34), m ? 10.5 : 15, { color: on ? GREEN : NAVY, align: "left" }); });
+  for (const [i, pts] of [[1, px.ca], [2, px.ab]])
+    if (inRound(s, "pour", 0) && asked && !s.pours.includes(i) && !s._drag) { const k = 0.5 + 0.5 * Math.sin(s._clock * 4 + i), o = mid(pts[0], pts[2]), to = mixP(o, mid(px.big[0], px.big[2]), 0.62 + 0.05 * k); line(c, [mixP(o, to, 0.24), to], CORAL, m ? 2 : 3, [6, 5]); at(c, ...to, m ? 0.8 : 1.2, v => poly(v, [[-5, -5], [5, 0], [-5, 5]], CORAL), Math.atan2(to[1] - o[1], to[0] - o[0])); }
+  const text = inRound(s, "pour", 1) ? "BC²" : proved(s) ? "BC² = 25" : "?";
+  pill(c, text, (B[0] + C[0]) / 2, B[1] + side * 0.66, m ? 13 : 20, { color: NAVY });
+  if (inRound(s, "pour", 1) && asked) { // what the learner compares, in one column beside the figure
+    const S = g.stage, size = m ? 11 : 17, room10 = Math.round(tanks(s).sq[0] * 10) / 10, rest = room10 - 25, y = k => S.y + (m ? 10 : 18) + k * (m ? 20.5 : 35);
+    ["obtuse", "acute"].forEach((k, i) => { const on = s.seen.includes(k); pill(c, `${on ? "✓" : "○"} góc A ${k === "obtuse" ? "tù" : "nhọn"}`, S.x, y(i), m ? 10.5 : 15, { color: on ? GREEN : NAVY, align: "left" }); });
+    [[`góc A = ${s.apex}°`, DARK[0]], ["nước: 25", "#0f5d86"], [`bể to: ${about(tanks(s).sq[0])}`, NAVY], rest > 0 ? [`thiếu ${s.apex === 120 ? "" : "≈ "}${num(rest)}`, BAD] : rest < 0 ? [`tràn ${s.apex === 60 ? "" : "≈ "}${num(-rest)}`, BAD] : ["vừa đầy", GREEN]].forEach(([k, color], i) => pill(c, k, S.x + S.w, y(i), size, { color, align: "right" }));
   }
   letter(c, [px.B[0] - (m ? 9 : 15), px.B[1] + (m ? 5 : 8)], "B", 1, m ? 13 : 19); letter(c, [px.C[0] + (m ? 9 : 15), px.C[1] + (m ? 5 : 8)], "C", 2, m ? 13 : 19);
-  if (inRound(s, "pour", 1) && asked) { knob(c, [px.A[0], px.A[1] - g.kr * 0.7], g.kr, "A", 0, { hot: s._drag?.kind === "apex" || s._hot === "apex", arrows: Math.PI / 2 }); pill(c, `góc A = ${s.apex}°`, g.stage.x + g.stage.w, g.stage.y + (m ? 10 : 18), m ? 12 : 18, { color: DARK[0], align: "right" }); }
+  if (inRound(s, "pour", 1) && asked) { knob(c, [px.A[0], px.A[1] - g.kr * 0.7], g.kr, "A", 0, { hot: s._drag?.kind === "apex" || s._hot === "apex", arrows: Math.PI / 2 }) }
   else letter(c, [px.A[0], px.A[1] - (m ? 9 : 15)], "A", 0, m ? 13 : 19);
 }
 function frameGeo(g) {
@@ -747,7 +782,7 @@ function drawFrame(c, s, g) {
     const dx = held ? s._drag.dx : mix(from[0], t.slide[0] * z.u, k), dy = held ? s._drag.dy : mix(from[1], -t.slide[1] * z.u, k);
     const q = t.pts.map(p => { const r = z.P(p); return [r[0] + dx, r[1] + dy]; });
     cloth(c, q, s, { blur: held ? 16 : 4, stitch: false });
-    sector(c, q, 0, m ? 13 : 26, { right: true, fill: "#fff" });
+    { const e = m ? 8 : 15, a0 = Math.atan2(q[1][1] - q[0][1], q[1][0] - q[0][0]), a1 = Math.atan2(q[2][1] - q[0][1], q[2][0] - q[0][0]), v1 = polar(q[0], e, a0), v2 = polar(q[0], e, a1); line(c, [v1, polar(v1, e, a1), v2], NAVY, 1.6, [], "butt"); }
     if (i && !s.moved.includes(i) && s.pick >= 0 && !held) { const o = centre(q), d = Math.atan2(-t.slide[1], t.slide[0]), kk = Math.sin(s._clock * 4 + i) * 3; at(c, o[0] + Math.cos(d) * kk, o[1] + Math.sin(d) * kk, m ? 0.75 : 1.4, v => { line(v, [[-11, 0], [4, 0]], CORAL, 5); poly(v, [[2, -8], [13, 0], [2, 8]], CORAL); }, d); }
     if (!i) { const G = centre(q), l = (text, p) => T(c, text, ...p, { size: m ? 13 : 22, bold: true, align: "center", color: NAVY, halo: "rgba(255,250,235,.95)" }); l("a", outward(mid(q[0], q[1]), G, m ? -10 : -20)); l("b", outward(mid(q[0], q[2]), G, m ? -10 : -20)); if (!all) l("c", outward(mid(q[1], q[2]), G, m ? -9 : -18)); }
   });
@@ -785,13 +820,13 @@ function drawStay(c, s, g) {
     mast(c, z.foot, z.peak, m); rightMark(c, z.foot, -1, m);
     c.strokeStyle = NAVY; c.lineWidth = m ? 2.5 : 4; c.beginPath(); c.arc(z.ring[0], z.ring[1] - (m ? 3 : 5), m ? 4 : 6, 0, TAU); c.stroke();
     if (t < 1) { line(c, [z.ring, z.peak], NAVY, 1.8, [6, 6]); const k = mid(z.ring, z.peak); T(c, "? m", k[0] - (m ? 16 : 26), k[1] - (m ? 6 : 10), { size: fs * 1.25, bold: true, align: "center", halo: "rgba(255,255,255,.85)" }); }
-    pill(c, `${q.mast} m`, z.foot[0] + (m ? 10 : 18), (z.foot[1] + z.peak[1]) / 2, fs, { align: "left", area: S }); pill(c, `${q.foot} m`, (z.foot[0] + z.ring[0]) / 2, z.base - (m ? 10 : 17), fs);
     // the rope that was cut, on its way to the masthead
     if (t > 0) {
       const long = s.len, reach = Math.min(1, long / q.need) * t, end = mixP(z.ring, z.peak, reach), slack = long > q.need && t >= 1 ? Math.min(3.2, Math.sqrt(0.375 * q.need * (long - q.need))) * u : 0;
-      if (slack) { const pts = [], n = [0, 1]; for (let i = 0; i <= 24; i++) { const f = i / 24, p = mixP(z.ring, z.peak, f); pts.push([p[0] + n[0], Math.min(z.base - 3, p[1] + 4 * f * (1 - f) * slack)]); } rope(c, pts, w); pill(c, "thừa", pts[12][0] + (m ? 4 : 8), pts[12][1] + (m ? 12 : 20), fs, { color: BAD, area: S }); }
+      if (slack) { const pts = [], n = [0, 1]; for (let i = 0; i <= 24; i++) { const f = i / 24, p = mixP(z.ring, z.peak, f); pts.push([p[0] + n[0], Math.min(z.base - 3, p[1] + 4 * f * (1 - f) * slack)]); } rope(c, pts, w); pill(c, "thừa", ...outward(mid(z.ring, z.peak), z.foot, m ? 14 : 24), fs, { color: BAD, area: S }); }
       else { rope(c, [z.ring, end], w); if (t >= 1 && !done) { line(c, [end, z.peak], BAD, 2, [4, 4]); pill(c, "hụt", ...outward(mixP(end, z.peak, 0.5), z.foot, m ? 18 : 30), fs, { color: BAD, area: S }); } if (done) pill(c, `${s.len} m`, ...outward(mid(z.ring, z.peak), z.foot, m ? 20 : 34), fs * 1.1, { color: GREEN, area: S }); }
     }
+    pill(c, `${q.mast} m`, z.foot[0] + (m ? 10 : 18), (z.foot[1] + z.peak[1]) / 2, fs, { align: "left", area: S }); pill(c, `${q.foot} m`, mix(z.ring[0], z.foot[0], 0.62), z.base - (m ? 10 : 17), fs);
     // the tape: rope and drawing have the same scale
     const X = v => z.x0 + v * u, y = z.ty;
     box(c, X(0) - 8, y - (m ? 4 : 6), z.top * u + 16, m ? 19 : 31, 5, "#ffe9b0", "#9a7430", 1.4);
@@ -829,7 +864,7 @@ function drawDoor(c, s, g) {
     for (let i = 0; i < 3; i++) { k.fillStyle = "rgba(255,220,150,.12)"; k.fillRect(d.x, d.y + d.h * (0.62 + i * 0.12), d.w, 3); }
     k.restore();
   });
-  pill(c, "1 m", z.x, d.y - (m ? 9 : 16), fs, { area: S }); pill(c, "2 m", d.x - (m ? 10 : 20), d.y + d.h * 0.3, fs, { align: "right" });
+  pill(c, "1 m", d.x + d.w * 0.26, d.y - (m ? 9 : 17), fs, { area: S }); pill(c, "2 m", d.x - (m ? 10 : 20), d.y + d.h * 0.3, fs, { align: "right" });
   const inIt = b.fits, col = !asked ? "#e2a55c" : inIt ? "#58c48a" : "#e2a55c";
   line(c, [z.lo, z.hi], "#4b2b10", m ? 11 : 18); line(c, [z.lo, z.hi], col, m ? 8 : 13.5); line(c, [z.lo, z.hi], "rgba(255,255,255,.4)", m ? 2 : 3);
   if (asked) {
@@ -897,7 +932,7 @@ function draw(c, s, view) {
 }
 function confetti(c, s, g) { // little pennants
   const t = s._party;
-  for (let i = 0; i < 26; i++) { const x = rnd(i, 1) * g.w + Math.sin(t * 3 + i) * 12, y = g.fh + (t * (0.5 + rnd(i, 2)) * 0.42 - rnd(i, 3) * 0.3) * g.h; if (y < g.fh || y > g.bar.y) continue; c.globalAlpha = clamp(3 - t * 1.1, 0, 1); at(c, x, y, g.small ? 0.7 : 1.2, q => poly(q, [[-6, -5], [7, 0], [-6, 5]], [CORAL, GOLD, "#2f7fc4", "#2aa07a"][i % 4], "#fff", 1), t * 3 + i); }
+  for (let i = 0; i < 26; i++) { const x = rnd(i, 1) * g.w + Math.sin(t * 3 + i) * 12, y = g.fh + (t * (0.5 + rnd(i, 2)) * 0.42 - rnd(i, 3) * 0.3) * g.h; if (y < g.stage.y || y > g.bar.y) continue; c.globalAlpha = clamp(3 - t * 1.1, 0, 1); at(c, x, y, g.small ? 0.7 : 1.2, q => poly(q, [[-6, -5], [7, 0], [-6, 5]], [CORAL, GOLD, "#2f7fc4", "#2aa07a"][i % 4], "#fff", 1), t * 3 + i); }
   c.globalAlpha = 1;
 }
 
@@ -1059,7 +1094,7 @@ function grab(s, g, p) {
     return d[i] < (m ? 26 : 38) ? { kind: "side", i } : null;
   }
   if (s.job === "rope") {
-    if (inRound(s, "rope", 2) && s.pick < 0) return null;
+    if (inRound(s, "rope", 0, 2) && s.pick < 0) return null;
     const z = ropeGeo(s, g), ends = ropeEnds(z, parts(s), s._lift), pegs = canPeg(s) ? nearest([z.B, z.C], R) : -1, e = canPull(s) ? nearest(ends, R + 6) : -1;
     if (pegs >= 0 && (e < 0 || dist(q, [z.B, z.C][pegs]) <= dist(q, ends[e]))) return { kind: "peg", i: pegs };
     return e >= 0 ? { kind: "end", i: e } : null;
@@ -1090,7 +1125,7 @@ function drag(s, g, p) {
   else if (d.kind === "pole") { const z = twinGeo(s, g), o = d.i === 1 ? z.B : z.C, a = deg(Math.atan2(o[1] - p.y, (p.x - o[0]) * (d.i === 1 ? 1 : -1))); turn(s, d.key, a < -90 ? 180 : a); }
   else if (d.kind === "boom") { const z = craneGeo(s, g), a = deg(Math.atan2(z.A[1] - p.y, p.x - z.A[0])); turn(s, "boom", a < -90 ? 180 : a); s._boom = s.boom; }
   else if (d.kind === "apex") { let best = 90, top = Infinity; for (let v = APEX.min; v <= APEX.max; v++) { const y = Math.abs(tankGeo(s, g, v).px.A[1] - (p.y + d.oy)); if (y < top) { top = y; best = v; } } turn(s, "apex", best); s._apex = s.apex; }
-  else if (d.kind === "board") { const z = doorGeo(s, g, s.tilt), o = [z.x, (z.lo[1] + z.hi[1]) / 2]; turn(s, "tilt", clamp(deg(Math.atan2(o[1] - p.y, Math.max(0.01, p.x - o[0]))), 0, 90)); }
+  else if (d.kind === "board") { const z = doorGeo(s, g, s.tilt), o = [z.x, (z.lo[1] + z.hi[1]) / 2]; turn(s, "tilt", catchTilt(clamp(deg(Math.atan2(o[1] - p.y, Math.max(0.01, p.x - o[0]))), 0, 90))); }
   else if (d.kind === "peg") { const z = ropeGeo(s, g); if (setPeg(s, d.i, (p.x - z.x0) / z.u)) s._lift = Math.min(s._lift, 0.6); }
   else if (d.kind === "end") { const z = ropeGeo(s, g), list = parts(s), left = d.i === 0, o = left ? z.B : z.C, full = 180 - ropeAngles(list)[left ? 0 : 1]; const a = clamp(deg(Math.atan2(o[1] - p.y, (o[0] - p.x) * (left ? 1 : -1))), 0, 180); d.lift = clamp(full > 1 ? a / full : (z.y - p.y) / (z.u * 2), 0, 1); }
   else if (d.kind === "cutter") { const z = stayGeo(s, g); setLen(s, (p.x + d.ox - z.x0) / z.u); }

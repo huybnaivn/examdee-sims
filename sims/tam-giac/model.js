@@ -101,7 +101,7 @@ export function specialType(m) {
 }
 
 export const NAMES = ["A", "B", "C"];
-export const SIDE_NAMES = ["BC", "CA", "AB"]; // SIDE_NAMES[i] is opposite vertex i
+export const SIDE_NAMES = ["BC", "AC", "AB"]; // SIDE_NAMES[i] is opposite vertex i
 
 /** The classification in words, as a Vietnamese textbook would say it. */
 export function describe(m) {
@@ -535,6 +535,12 @@ export function setLen(s, v) {
   if (n !== s.len) { s.len = n; s.tried = false; }
   return s.len;
 }
+/** A finger is too coarse for the last degrees: a tilt within 3° of one that fits catches in the frame. */
+export function catchTilt(v) {
+  const n = Math.round(v);
+  for (let d = 0; d <= 3; d++) for (const w of [n - d, n + d]) if (board(w).fits) return w;
+  return v;
+}
 /** How the board stands in the doorway: its width and height, and what it knocks against. */
 export function board(tilt) {
   const w = DOOR.board * Math.cos(rad(tilt)), h = DOOR.board * Math.sin(rad(tilt));
@@ -654,7 +660,7 @@ export function question(s) {
     rank: r && [
       "Sàn AB dài 5 m, cần AC dài 4 m, không đổi. Mở góc A từ hẹp tới thật rộng thì cạnh nào của tam giác ABC dài nhất?",
       `Góc A = ${num(r.angles[0], 0)}°, góc B = ${num(r.angles[1], 0)}°, góc C = ${num(r.angles[2], 0)}°. Đừng đo: chạm ba cạnh theo thứ tự từ dài nhất đến ngắn nhất.`,
-      `AB = ${num(r.sides[2])} m, BC = ${num(r.sides[0])} m, CA = ${num(r.sides[1])} m. Đừng đo: chạm ba góc theo thứ tự từ lớn nhất đến nhỏ nhất.`,
+      `AB = ${num(r.sides[2])} m, BC = ${num(r.sides[0])} m, AC = ${num(r.sides[1])} m. Đừng đo: chạm ba góc theo thứ tự từ lớn nhất đến nhỏ nhất.`,
     ],
     rope: [
       "Dây thắt nút thành 12 đoạn bằng nhau, hai cọc chia dây làm ba phần. Cách chia nào KHÔNG căng được thành tam giác?",
@@ -677,6 +683,12 @@ export function question(s) {
 
 const say = (text, tone = "") => ({ text, tone });
 const REPICK = " Em chọn lại nhé.";
+/** What is still missing in the tank round with angle A, given where the learner holds A now. */
+const tankHint = s => {
+  const now = s.apex >= 100 ? "obtuse" : s.apex <= 80 ? "acute" : "";
+  if (now && !s.seen.includes(now)) return "Thả tay ra để ghi lại góc này.";
+  return s.seen.includes("obtuse") ? "Giờ kéo A lên cho góc A nhọn (từ 80° trở xuống)." : "Kéo A xuống cho góc A tù (từ 100° trở lên).";
+};
 
 /** What the crab says now: the question, then what to do, then why. tone: "", "good" or "bad". */
 export function words(s) {
@@ -773,7 +785,7 @@ export function words(s) {
   if (inRound(s, "pour", 1)) {
     const big = tanks(s).sq[0], b = `BC² ${eq(big)}`;
     const now = s.apex === 90 ? "Góc A = 90°: 9 + 16 = 25 = BC², vừa đầy." : s.apex > 90 ? `Góc A = ${s.apex}° (tù): ${b}, lớn hơn 9 + 16 = 25. Bể to không đầy.` : `Góc A = ${s.apex}° (nhọn): ${b}, nhỏ hơn 9 + 16 = 25. Nước tràn ra.`;
-    if (!proved(s)) return say(!s.seen.length && s.apex === 90 ? "Kéo đỉnh A xuống cho góc A tù. Xong kéo lên cho góc A nhọn." : `${now} ${s.seen.includes("obtuse") ? "Giờ kéo A lên cho góc A nhọn (từ 80° trở xuống)." : "Kéo A xuống cho góc A tù (từ 100° trở lên)."}`);
+    if (!proved(s)) return say(!s.seen.length && s.apex === 90 ? "Kéo đỉnh A xuống cho góc A tù. Xong kéo lên cho góc A nhọn." : `${now} ${tankHint(s)}`);
     return judge(`${now} Chỉ khi góc A vuông thì hai bể nhỏ mới vừa đầy bể to.`, `${now} Em nhớ lại lúc góc A tù.`);
   }
   if (inRound(s, "pour", 2)) {
@@ -817,8 +829,8 @@ function freeWords(s) {
   if (m.degenerate) return say(`${describe(m)}. Kéo một đỉnh ra chỗ khác nhé.`, "bad");
   const v = anglesOf(m), i = m.big, two = [(i + 1) % 3, (i + 2) % 3];
   const [x, y] = pairText(m.sq[two[0]] + m.sq[two[1]], m.sq[i]);
-  const cmp = m.byAngles === "right" ? "bằng nhau nên góc này vuông" : m.byAngles === "acute" ? "tổng lớn hơn nên tam giác nhọn" : "tổng nhỏ hơn nên tam giác tù";
-  return say(`${describe(m)}. ${sum(v)}. ${two.map(k => `${SIDE_NAMES[k]}²`).join(" + ")} ${exact(m.sq[two[0]] + m.sq[two[1]], 2) ? "=" : "≈"} ${x}, ${SIDE_NAMES[i]}² ${exact(m.sq[i], 2) ? "=" : "≈"} ${y}: ${cmp}.`);
+  const cmp = m.byAngles === "right" ? `bằng nhau nên góc ${NAMES[i]} vuông` : m.byAngles === "acute" ? "tổng lớn hơn nên tam giác nhọn" : "tổng nhỏ hơn nên tam giác tù";
+  return say(`${describe(m)}. ${sum(v)}. ${two.map(k => `${SIDE_NAMES[k]}²`).sort().join(" + ")} ${exact(m.sq[two[0]] + m.sq[two[1]], 2) ? "=" : "≈"} ${x}, ${SIDE_NAMES[i]}² ${exact(m.sq[i], 2) ? "=" : "≈"} ${y}: ${cmp}.`);
 }
 
 /** Lengths, perimeter and area in free play. The printed perimeter is the sum of the printed sides. */
@@ -832,7 +844,7 @@ export function freeNumbers(m) {
 /** One small line: what is a model, rounded or not to scale. */
 export function footnote(s) {
   return {
-    tear: s.round === 2 ? "Hình vẽ đúng số đo góc. Dây xy song song với BC." : "Số đo góc đã làm tròn sao cho tổng đúng 180°.",
+    tear: s.round === 2 ? "Hình vẽ đúng số đo góc. Dây xy song song với BC." : s.torn.length === 3 ? "Số đo từng góc hiện ra đã làm tròn. Các góc vẽ trong hình thì đúng số đo." : "Các góc vẽ trong hình đúng số đo.",
     patch: "Góc trong hình vẽ đúng số đo.",
     rank: s.round === 0 ? "Hình vẽ đúng tỉ lệ. Độ dài BC và hai góc B, C đã làm tròn." : "Hình vẽ đúng tỉ lệ. Số đo hiện sau khi em xếp xong.",
     rope: "Dây coi như không dãn, không tính độ dày của nút và cọc.",
