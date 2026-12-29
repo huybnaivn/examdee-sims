@@ -18,59 +18,162 @@
       "fit": "main"
     }
   ],
-  "description": "Dùng lực kế kéo một khối gỗ theo phương ngang trên mặt kính, mặt gỗ, thảm hoặc giấy nhám; khối gỗ đặt mặt rộng, mặt hẹp hoặc đặt trên các con lăn. Tay kéo mạnh dần (2 N mỗi giây): khi khối gỗ còn đứng yên, lực ma sát nghỉ bằng đúng lực kéo; khi lực kéo vượt quá lực ma sát nghỉ cực đại μn·N thì khối gỗ chuyển động, sau đó được kéo đều nên số chỉ lực kế bằng lực ma sát trượt μt·N (hoặc lực ma sát lăn μl·N khi đặt trên con lăn). Áp lực N = P = 10·m. Hệ số dùng trong mô hình (giá trị điển hình, làm tròn) theo thứ tự μn; μt; μl: mặt kính 0,25; 0,2; 0,005; mặt gỗ 0,45; 0,35; 0,01; thảm 0,6; 0,5; 0,04; giấy nhám 0,8; 0,65; 0,03. Đồ thị cho thấy số chỉ lực kế theo thời gian. Học sinh đo rồi xếp các mặt theo lực ma sát trượt từ nhỏ đến lớn.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Khoa học tự nhiên",
+    "grade": 6,
+    "topic": "Lực",
+    "content": "Lực ma sát",
+    "requirements": [
+      "Nêu được lực ma sát xuất hiện ở bề mặt tiếp xúc giữa hai vật; khái niệm lực ma sát trượt và lực ma sát nghỉ.",
+      "Nêu được tác dụng cản trở và tác dụng thúc đẩy chuyển động của lực ma sát.",
+      "Lấy được ví dụ về ảnh hưởng của lực ma sát trong an toàn giao thông đường bộ.",
+      "Liên hệ Vật lí 10: mô tả được bằng ví dụ thực tiễn và biểu diễn được bằng hình vẽ lực ma sát; dùng được công thức tính lực ma sát trượt."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Việc 1 đến 4 viết cho lớp 6, việc 5 và 6 cho lớp 10. Vật lăn chỉ dùng để so sánh trong đời sống. Kí hiệu μt, μn và cách gọi \"ma sát nghỉ lớn nhất\" cần đối chiếu với sách đang dùng. Hệ số ma sát là số điển hình đã làm tròn; mô hình bỏ qua sự phụ thuộc yếu của ma sát vào tốc độ."
+  },
+  "description": "Một ngày chuyển nhà cùng đội Trâu Khỏe (nhân vật vẽ), sáu việc, việc nào cũng đoán trước rồi tự tay làm trong cảnh. Lớp 6: (1) kéo rương 20 kg bằng lực kế: rương còn đứng yên thì lực ma sát nghỉ bằng đúng lực kéo, tới 90 N thì rương trượt và ma sát còn 70 N; (2) kéo con nghê đá 200 kg, rồi luồn ba con lăn xuống dưới; (3) chọn làm nhám, tra dầu hay kê con lăn cho bốn chỗ hai mặt chạm nhau, và xem ma sát của mặt đường đẩy bàn chân tới trước; (4) phanh xe trên đường ướt với lốp mòn và lốp còn rãnh. Lớp 10: (5) đo để thử ba lời đồn về diện tích tiếp xúc, tốc độ, khối lượng, rồi cắm cờ đoán số chỉ lực kế từ Fms = μt·N; (6) tự vẽ phản lực N và lực ma sát, xem rương chạy theo đúng các lực đã vẽ. Kho thử: đổi mặt sàn, cách đặt, khối lượng, bước chân. Mô hình: đứng yên thì ma sát bằng lực kéo, lớn nhất μn·N; trượt thì μt·N, không phụ thuộc diện tích và tốc độ; lăn thì μl·N; N = P = 10·m trên sàn ngang. Hệ số (số điển hình, làm tròn) theo thứ tự μn; μt; μl: mặt kính 0,25; 0,2; 0,005; sàn gỗ 0,45; 0,35; 0,01; thảm 0,6; 0,5; 0,04; giấy nhám 0,8; 0,65; 0,03. Lốp với mặt đường khi bánh bị hãm cứng: đường khô 0,8; đường ướt 0,5 (lốp còn rãnh) hoặc 0,25 (lốp mòn nhẵn); quãng đường trượt v²/(2μg).",
   "learningGoals": [
-    "Nhận biết lực ma sát nghỉ, lực ma sát trượt và lực ma sát lăn; lực ma sát nghỉ cân bằng với lực kéo khi vật còn đứng yên.",
-    "Nhận ra lực ma sát trượt phụ thuộc vào tính chất của mặt tiếp xúc (càng nhám càng lớn) và tăng tỉ lệ với áp lực, nhưng không phụ thuộc diện tích mặt tiếp xúc.",
-    "Thấy lực ma sát lăn nhỏ hơn lực ma sát trượt rất nhiều, giải thích vì sao dùng con lăn, bánh xe để di chuyển vật nặng.",
-    "Đọc đồ thị lực kéo theo thời gian: lực tăng đến lực ma sát nghỉ cực đại rồi giảm về lực ma sát trượt."
+    "Nhận biết lực ma sát xuất hiện ở chỗ hai mặt tiếp xúc; phân biệt lực ma sát nghỉ và lực ma sát trượt.",
+    "Thấy lực ma sát nghỉ không phải một con số cố định: nó bằng đúng lực kéo, cho tới mức lớn nhất thì vật trượt.",
+    "Nêu được khi nào ma sát có ích, khi nào có hại, và cách tăng hoặc giảm ma sát (làm nhám, tra dầu, dùng con lăn, giữ rãnh lốp).",
+    "Nhận ra lực ma sát chống lại sự trượt giữa hai mặt, nên có thể hướng tới trước và đẩy người hay vật đi (bước chân, rương trên xe).",
+    "Lớp 10: dùng Fms = μt·N để tính lực ma sát trượt; biết nó không phụ thuộc diện tích tiếp xúc và gần như không phụ thuộc tốc độ.",
+    "Lớp 10: vẽ đúng chiều và độ lớn của phản lực và lực ma sát khi vật đứng yên, trượt đều, trượt chậm dần, hoặc nằm yên trên xe đang nhanh dần."
   ],
   "state": {
-    "surface": "Mặt tiếp xúc: kinh (mặt kính), go (mặt gỗ), tham (thảm), giay (giấy nhám)",
-    "support": "Cách đặt khối gỗ: wide (mặt rộng tiếp xúc), narrow (mặt hẹp tiếp xúc), rollers (đặt trên các con lăn)",
-    "mass": "Khối lượng khối gỗ (kg, 0,1 đến 1)",
-    "time": "Thời gian từ lúc bắt đầu kéo (s); 0 là chưa kéo, lớn nhất là lúc kéo xong đoạn đường 0,4 m",
-    "fKinh": "Lực ma sát trượt đo được gần nhất trên mặt kính (N), 0 nếu chưa đo",
-    "fGo": "Lực ma sát trượt đo được gần nhất trên mặt gỗ (N), 0 nếu chưa đo",
-    "fTham": "Lực ma sát trượt đo được gần nhất trên thảm (N), 0 nếu chưa đo",
-    "fGiay": "Lực ma sát trượt đo được gần nhất trên giấy nhám (N), 0 nếu chưa đo",
-    "rank1": "Mặt học sinh xếp có lực ma sát trượt nhỏ nhất (mã như surface, rỗng nếu chưa chọn)",
-    "rank2": "Mặt xếp thứ hai",
-    "rank3": "Mặt xếp thứ ba",
-    "rank4": "Mặt học sinh xếp có lực ma sát trượt lớn nhất",
-    "verdict": "Kết quả lần kiểm tra xếp hạng gần nhất: right, wrong, hoặc rỗng nếu chưa kiểm tra"
+    "job": "Việc đang làm: pull (kéo rương), roll (con nghê đá), friend (bạn hay thù), tyre (lốp mòn ngày mưa), rumour (ba lời đồn), draw (vẽ lực), free (kho thử)",
+    "part": "Phần đang làm trong việc đó, từ 1",
+    "guess": "Câu trả lời đoán trước của phần này: none (chưa đoán), a, b hoặc c",
+    "done": "Các phần đã làm xong, cách nhau bằng dấu cách, ví dụ \"1.1 1.2 3.1\"",
+    "won": "true nếu phần đang mở đã làm xong",
+    "pull": "Lực kéo muốn có (N)",
+    "marks": "Việc 1: các lực kéo (N) mà rương đã đứng yên chịu được, cách nhau bằng dấu cách",
+    "logs": "Việc 2: số con lăn đã luồn dưới bệ (0 đến 3)",
+    "tool": "Việc 3: món đồ nghề vừa dùng: none, sand (làm nhám), oil (tra dầu), roller (kê con lăn)",
+    "side": "Việc 5: bên đang đặt trên sàn: a (đặt nằm, bước chậm, một rương) hoặc b (dựng đứng, bước nhanh, hai rương)",
+    "seenA": "Việc 5: đã đo được bên a (ở phần 4: đã đo tải đang đoán)",
+    "seenB": "Việc 5: đã đo được bên b",
+    "caseNo": "Việc 5 phần 4: tải thứ mấy (1 đến 4)",
+    "flag": "Việc 5 phần 4: số chỉ lực kế học sinh đoán (N)",
+    "tyre": "Việc 4: lốp xe: bald (mòn nhẵn), good (còn rãnh)",
+    "road": "Việc 4: mặt đường: wet (ướt), dry (khô)",
+    "kmh": "Việc 4: tốc độ xe lúc bắt đầu phanh (km/h)",
+    "wayTyre": "Việc 4: đã dừng kịp nhờ lốp còn rãnh",
+    "waySlow": "Việc 4: đã dừng kịp với lốp mòn nhờ chạy chậm",
+    "drawF": "Việc 6: lực ma sát học sinh vẽ (N, dương là sang phải)",
+    "drawN": "Việc 6: phản lực học sinh vẽ (N, hướng lên)",
+    "surface": "Kho thử: mặt sàn: kinh (mặt kính), go (sàn gỗ), tham (thảm), giay (giấy nhám)",
+    "support": "Kho thử: cách đặt rương: wide (mặt rộng), narrow (mặt hẹp), rollers (trên con lăn)",
+    "mass": "Kho thử: khối lượng rương (kg, 10 đến 60)",
+    "pace": "Kho thử: bước chân: slow (0,15 m/s), fast (0,45 m/s)",
+    "floors": "Kho thử: các mặt sàn đã đo được lực ma sát trượt, cách nhau bằng dấu cách"
   },
   "events": {
-    "start-moving": {
+    "job-opened": {
+      "kind": "action",
+      "description": "Học sinh mở một việc hoặc sang phần khác",
+      "data": {
+        "job": "Số thứ tự của việc (1 đến 6; 0 là kho thử)",
+        "part": "Phần trong việc đó, từ 1"
+      }
+    },
+    "guess": {
+      "kind": "action",
+      "description": "Học sinh trả lời câu hỏi đoán trước",
+      "data": {
+        "job": "Số thứ tự của việc (1 đến 6; 0 là kho thử)",
+        "part": "Phần trong việc đó, từ 1",
+        "choice": "Câu đã chọn: 1, 2 hoặc 3",
+        "right": "1 nếu đoán đúng, 0 nếu sai"
+      }
+    },
+    "rollers-in": {
+      "kind": "action",
+      "description": "Học sinh luồn thêm một con lăn xuống dưới con nghê đá",
+      "data": {
+        "count": "Số con lăn đã có dưới bệ (1 đến 3)"
+      }
+    },
+    "pulled": {
+      "kind": "action",
+      "description": "Học sinh buông vòng dây sau một lần kéo",
+      "data": {
+        "pull": "Lực kéo lúc buông (N): số lực kế chỉ nếu vật đang chạy, lực kéo đã chọn nếu vật đứng yên",
+        "moving": "1 nếu vật đang chuyển động lúc buông, 0 nếu đứng yên"
+      }
+    },
+    "slipped": {
       "kind": "result",
-      "description": "Lực kéo vừa vượt quá giới hạn và khối gỗ bắt đầu chuyển động",
+      "description": "Lực kéo vừa vượt quá mức ma sát nghỉ lớn nhất, vật bắt đầu trượt hoặc lăn",
       "data": {
-        "maxStatic": "Lực kéo lớn nhất mà khối gỗ còn đứng yên: lực ma sát nghỉ cực đại (N); khi đặt trên con lăn là lực ma sát lăn",
-        "moving": "Lực ma sát khi chuyển động: ma sát trượt, hoặc ma sát lăn khi đặt trên con lăn (N)",
-        "mass": "Khối lượng khối gỗ (kg)",
-        "normal": "Áp lực lên mặt tiếp xúc (N)",
-        "rollers": "1 nếu khối gỗ đặt trên con lăn, 0 nếu trượt"
+        "maxStatic": "Lực kéo lớn nhất mà vật còn đứng yên (N)",
+        "moving": "Lực ma sát khi chuyển động (N)",
+        "normal": "Áp lực lên sàn (N)"
       }
     },
-    "pull-again": {
-      "kind": "action",
-      "description": "Học sinh bấm nút kéo lại từ đầu",
-      "data": {}
-    },
-    "rank-check": {
-      "kind": "action",
-      "description": "Học sinh bấm kiểm tra thứ tự xếp các mặt theo lực ma sát trượt",
+    "measured": {
+      "kind": "result",
+      "description": "Vật trượt hoặc lăn đều đủ lâu nên số chỉ lực kế bằng lực ma sát",
       "data": {
-        "correct": "1 nếu xếp đúng, 0 nếu sai",
-        "measured": "Số mặt đã đo lực ma sát trượt (0 đến 4)"
+        "friction": "Lực ma sát đo được (N)",
+        "normal": "Áp lực lên sàn (N)",
+        "speed": "Tốc độ của vật (m/s)",
+        "rollers": "1 nếu đặt trên con lăn",
+        "narrow": "1 nếu dựng đứng trên mặt hẹp",
+        "surface": "Mặt sàn: 1 mặt kính, 2 sàn gỗ, 3 thảm, 4 giấy nhám"
       }
     },
-    "surfaces-ranked": {
+    "tool-tried": {
+      "kind": "result",
+      "description": "Xem xong kết quả của một món đồ nghề ở việc 3",
+      "data": {
+        "place": "Chỗ đang sửa: 1 đế dép, 2 bản lề, 3 phanh xe đẩy, 4 thùng hàng",
+        "tool": "Món đồ: 1 làm nhám, 2 tra dầu, 3 kê con lăn",
+        "fits": "1 nếu hợp, 0 nếu không"
+      }
+    },
+    "brake-test": {
+      "kind": "result",
+      "description": "Xe đã phanh và dừng hẳn",
+      "data": {
+        "distance": "Quãng đường trượt (m)",
+        "gap": "Khoảng còn lại tới đàn vịt (m), âm là đã vượt quá",
+        "speed": "Tốc độ lúc bắt đầu phanh (km/h)",
+        "newTyre": "1 nếu lốp còn rãnh, 0 nếu mòn nhẵn",
+        "wet": "1 nếu đường ướt, 0 nếu khô"
+      }
+    },
+    "drawing-checked": {
+      "kind": "result",
+      "description": "Xem xong đoạn phim chạy theo các lực học sinh vẽ",
+      "data": {
+        "friction": "Lực ma sát đã vẽ (N, dương là sang phải)",
+        "trueFriction": "Lực ma sát thật (N, dương là sang phải)",
+        "normal": "Phản lực đã vẽ (N)",
+        "trueNormal": "Phản lực thật (N)",
+        "right": "1 nếu vẽ đúng cả hai, 0 nếu sai"
+      }
+    },
+    "part-done": {
       "kind": "goal",
-      "description": "Học sinh xếp đúng bốn mặt theo lực ma sát trượt từ nhỏ đến lớn: kính, gỗ, thảm, giấy nhám",
+      "description": "Học sinh làm xong một phần của một việc lần đầu tiên",
       "data": {
-        "measured": "Số mặt đã đo lực ma sát trượt trước khi xếp (0 đến 4)"
+        "job": "Số thứ tự của việc (1 đến 6; 0 là kho thử)",
+        "part": "Phần trong việc đó, từ 1",
+        "guessRight": "1 nếu đoán trước đúng (hoặc phần này không có câu đoán), 0 nếu sai",
+        "tries": "Số lần thử, tính cả lần thành công"
       }
+    },
+    "floors-measured": {
+      "kind": "goal",
+      "description": "Học sinh đo được lực ma sát trượt trên đủ bốn mặt sàn ở kho thử",
+      "data": {}
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành một ngày chuyển nhà với sáu việc và một kho thử: học sinh đoán trước, rồi tự kéo dây lực kế, luồn con lăn, tra dầu, đổi lốp, cắm cờ và vẽ lực ngay trong cảnh; hình vẽ sai thì rương chạy đúng theo hình vẽ đó để học sinh tự thấy. Bản cũ chỉ có một khối gỗ tự kéo theo thời gian, đồ thị và ô xếp thứ tự: không kéo được bằng tay, không có câu đoán, không có chỗ ma sát có ích, không cho thấy ma sát đẩy vật tới trước, và chưa hợp với học sinh lớp 6."
   }
 }
