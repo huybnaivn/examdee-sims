@@ -7,6 +7,16 @@
   "grades": [
     12
   ],
+  "lessons": [
+    {
+      "ref": "kntt/sinh-hoc-12/24",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khtn-8/42",
+      "fit": "related"
+    }
+  ],
   "description": "So sánh tăng trưởng theo tiềm năng sinh học (đường cong chữ J, N = N₀eʳᵗ) với tăng trưởng trong môi trường có giới hạn (đường cong chữ S, mô hình logistic dN/dt = rN(1 − N/K)). Học sinh đặt kích thước ban đầu N₀, tốc độ tăng trưởng nội tại r và sức chứa của môi trường K; đồ thị N(t) và đồ thị tốc độ tăng trưởng dN/dt theo N (parabol, cực đại rK/4 tại N = K/2). Có thể khai thác một lượng cố định H mỗi năm để thấy khai thác vượt rK/4 làm quần thể bị diệt vong.",
   "learningGoals": [
     "Phân biệt tăng trưởng theo tiềm năng sinh học (chữ J) và tăng trưởng trong môi trường có giới hạn (chữ S).",

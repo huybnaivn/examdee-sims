@@ -7,6 +7,16 @@
   "grades": [
     6
   ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-6/43",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/vat-li-10/17",
+      "fit": "related"
+    }
+  ],
   "description": "Đem một phi hành gia, thùng dụng cụ, hòn đá hoặc quả cân đi cân bằng lực kế và cân đòn trên Trái Đất, Mặt Trăng, Sao Hỏa, Sao Mộc và trên trạm vũ trụ đang bay quanh Trái Đất. Cân đòn luôn chỉ cùng một khối lượng, còn số chỉ lực kế (trọng lượng P = m·g) thay đổi theo nơi cân; trên Trái Đất có thể lấy tròn P = 10·m như sách giáo khoa. Có thể che số chỉ lực kế để tự dự đoán rồi kiểm tra.",
   "learningGoals": [
     "Phân biệt khối lượng (lượng chất của vật, đo bằng cân, đơn vị kg) với trọng lượng (độ lớn lực hút tác dụng lên vật, đo bằng lực kế, đơn vị N).",

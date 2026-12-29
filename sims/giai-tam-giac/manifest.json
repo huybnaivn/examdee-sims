@@ -7,6 +7,16 @@
   "grades": [
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-10/6",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-10/5",
+      "fit": "related"
+    }
+  ],
   "description": "Cho ba yếu tố của tam giác ABC (ba cạnh; hai cạnh và góc xen giữa; một cạnh và hai góc kề; hai cạnh và một góc đối diện), sim giải tam giác từng bước, ghi rõ định lí côsin hay định lí sin được dùng, và vẽ tam giác đúng tỉ lệ. Tính diện tích bằng S = ½ab·sin C và công thức Hê-rông, bán kính đường tròn ngoại tiếp R = a/(2sin A) và nội tiếp r = S/p. Trường hợp hai cạnh và góc đối diện cho thấy có thể có 0, 1 hoặc 2 tam giác.",
   "learningGoals": [
     "Vận dụng định lí côsin a² = b² + c² − 2bc·cos A để tính cạnh khi biết hai cạnh và góc xen giữa, và tính góc khi biết ba cạnh.",

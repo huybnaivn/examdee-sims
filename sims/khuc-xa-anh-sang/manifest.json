@@ -5,8 +5,17 @@
   "title": "Khúc xạ ánh sáng",
   "subject": "physics",
   "grades": [
-    9,
-    11
+    9
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-9/5",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khtn-9/6",
+      "fit": "related"
+    }
   ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
@@ -22,7 +31,7 @@
       "Vận dụng kiến thức về sự khúc xạ và phản xạ toàn phần để giải thích một số hiện tượng thường gặp (nhìn vật dưới nước, sợi quang)."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Cần đối chiếu tên gọi: sim viết \"góc giới hạn\" (i_gh), chương trình lớp 9 có thể dùng \"góc tới hạn\". Theo trí nhớ, Vật lí 11 của chương trình 2018 không còn phần khúc xạ (phần này thuộc Vật lí 11 của chương trình cũ), nên lớp 11 trong mục grades cần xem lại."
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Cần đối chiếu tên gọi: sim viết \"góc giới hạn\" (i_gh), chương trình lớp 9 có thể dùng \"góc tới hạn\". Theo trí nhớ, Vật lí 11 của chương trình 2018 không còn phần khúc xạ (phần này thuộc Vật lí 11 của chương trình cũ), nên lớp 11 trong mục grades cần xem lại."
   },
   "description": "Một đêm bên hồ sen, nhìn cắt ngang mặt nước. Học sinh kéo chùm sáng để xoay đèn và làm năm việc. (1) Đoán tia sáng vào nước đi đường nào trong ba đường A, B, C, rồi rọi trúng rương báu dưới đáy: ngắm thẳng vào rương thì trượt vì tia gập lại gần pháp tuyến. (2) Vợt con cá mà bạn Na nhìn thấy ở chỗ nông hơn chỗ thật: vợt cán thẳng ngắm vào ảnh thì trượt, phải ngắm thấp hơn; còn đèn đội đầu đặt ngang mắt ngắm thẳng vào ảnh lại trúng, vì ánh sáng đi xuống gập đúng theo đường ánh sáng từ cá đi lên. (3) Đo góc i và r, tính n = sin i / sin r để gọi tên một chất lỏng bí ẩn. (4) Xoay đèn của chú thợ lặn tới khi không còn tia nào ra khỏi nước (phản xạ toàn phần), rồi dùng mặt nước làm gương rọi vào viên ngọc trong hang. (5) Uốn sợi quang vòng qua tảng đá và chỉnh đèn để ánh sáng phản xạ toàn phần dọc sợi tới hang của rùa con; thử lõi thủy tinh, kim cương, nước đá. Phần tự do là bàn đo khúc xạ: kéo các chất (không khí, nước đá, nước, dầu ăn, thủy tinh, kim cương) vào nửa trên hoặc nửa dưới, đặt đèn ở phía nào cũng được. Mọi góc tính từ pháp tuyến và được vẽ đúng số đo. Phần ánh sáng phản xạ tính theo công thức Fresnel cho ánh sáng không phân cực; tia yếu được vẽ sáng hơn thật để dễ thấy. Vị trí ảnh của cá tính cho hai mắt đặt ngang, đúng với mọi góc nhìn. Sợi quang vẽ to hơn thật rất nhiều, bỏ qua sự hấp thụ và phần phản xạ ở hai đầu sợi. Chiết suất các chất lỏng là giá trị gần đúng ở nhiệt độ phòng. Bỏ qua sự tán sắc.",
   "learningGoals": [

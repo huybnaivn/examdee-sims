@@ -7,6 +7,16 @@
   "grades": [
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-10/15",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/vat-li-10/18",
+      "fit": "related"
+    }
+  ],
   "description": "Kéo một vật trên mặt phẳng nằm ngang bằng một lực có thể điều chỉnh. Thay đổi lực kéo, khối lượng và hệ số ma sát để xem khi nào vật bắt đầu trượt, hợp lực và gia tốc thay đổi ra sao, vận tốc tăng thế nào theo thời gian.",
   "learningGoals": [
     "Nhận ra vật chỉ bắt đầu trượt khi lực kéo lớn hơn lực ma sát nghỉ cực đại μn·m·g.",

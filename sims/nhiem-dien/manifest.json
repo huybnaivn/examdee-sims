@@ -7,6 +7,12 @@
   "grades": [
     8
   ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-8/20",
+      "fit": "main"
+    }
+  ],
   "description": "Cọ xát thước nhựa, đũa thủy tinh hoặc bóng bay với mảnh len, mảnh lụa hoặc tóc và xem electron chuyển từ vật này sang vật kia theo dãy nhiễm điện (thủy tinh, tóc, len, lụa, cao su, nhựa: chất đứng trước dễ mất electron hơn). Dự đoán dấu điện tích trước khi cọ. Đưa vật nhiễm điện lại gần mẩu giấy vụn, cho hai vật nhiễm điện lại gần nhau để thấy chúng hút hay đẩy, và chạm vật vào điện nghiệm để thấy hai lá kim loại xòe ra. Mỗi dấu + hoặc − tượng trưng cho rất nhiều điện tích; chỉ electron di chuyển.",
   "learningGoals": [
     "Giải thích sự nhiễm điện do cọ xát: electron di chuyển từ vật này sang vật kia; vật mất electron nhiễm điện dương, vật nhận thêm electron nhiễm điện âm.",

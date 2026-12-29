@@ -5,7 +5,22 @@
   "title": "Xu hướng biến đổi trong bảng tuần hoàn",
   "subject": "chemistry",
   "grades": [
+    7,
     10
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-7/4",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/hoa-hoc-10/5",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/hoa-hoc-10/6",
+      "fit": "main"
+    }
   ],
   "description": "Bảng tuần hoàn 36 nguyên tố đầu tiên (hydrogen đến krypton). Chọn một tính chất (bán kính nguyên tử, độ âm điện Pauling, năng lượng ion hóa thứ nhất hoặc tính kim loại) để tô màu các ô theo giá trị, và chọn một chu kì hoặc một nhóm A để vẽ biểu đồ cột dọc theo chu kì hoặc nhóm đó. Bấm vào một ô để xem vị trí, cấu hình electron (kể cả hai ngoại lệ Cr và Cu) và các số liệu của nguyên tố. Bán kính là bán kính tính toán; khí hiếm không có độ âm điện; tính kim loại được tô theo loại nguyên tố và so sánh bằng độ âm điện.",
   "learningGoals": [

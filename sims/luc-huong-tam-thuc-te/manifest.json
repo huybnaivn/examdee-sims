@@ -7,6 +7,12 @@
   "grades": [
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-10/32",
+      "fit": "main"
+    }
+  ],
   "description": "Ba tình huống chuyển động tròn trong đời sống: ô tô qua khúc cua trên đường nằm ngang (lực ma sát nghỉ là lực hướng tâm, xe trượt khi v > √(μgR)), ô tô qua khúc cua trên mặt đường nghiêng (tốc độ lí tưởng v₀ = √(gR·tanα) không cần ma sát) và xô nước quay trong mặt phẳng thẳng đứng (nước không đổ khi tốc độ ở điểm cao nhất không nhỏ hơn √(gR)). Thay đổi tốc độ, bán kính, hệ số ma sát, góc nghiêng để xem các lực và chuyển động có còn giữ được hay không.",
   "learningGoals": [
     "Tính gia tốc hướng tâm aₕₜ = v²/R và lực hướng tâm Fₕₜ = m·v²/R; chỉ ra lực nào đóng vai trò lực hướng tâm trong từng tình huống.",

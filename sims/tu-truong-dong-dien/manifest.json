@@ -5,9 +5,25 @@
   "title": "Từ trường của dòng điện",
   "subject": "physics",
   "grades": [
-    9,
-    11,
     12
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-12/14",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khtn-7/19",
+      "fit": "related"
+    },
+    {
+      "ref": "kntt/khtn-7/20",
+      "fit": "related"
+    },
+    {
+      "ref": "kntt/vat-li-12/15",
+      "fit": "related"
+    }
   ],
   "description": "Quan sát từ trường của dòng điện chạy trong dây dẫn thẳng dài (nhìn từ đầu dây), trong vòng dây tròn và trong ống dây. Thay đổi cường độ và chiều dòng điện, bán kính vòng dây, số vòng và chiều dài ống dây; xem đường sức từ, lưới kim nam châm thử định hướng theo từ trường và kéo đầu dò để đo cảm ứng từ B tại từng điểm.",
   "learningGoals": [

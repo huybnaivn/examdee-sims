@@ -7,6 +7,12 @@
   "grades": [
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-10/11",
+      "fit": "main"
+    }
+  ],
   "description": "Hai vectơ a và b chung gốc O trên mặt phẳng tọa độ, kéo được đầu mút hoặc chỉnh bằng thanh trượt. Sim tính tích vô hướng theo định nghĩa a·b = |a|·|b|·cos(a, b) và theo tọa độ a₁b₁ + a₂b₂, cho thấy hai cách bằng nhau, vẽ hình chiếu vuông góc của b lên giá của a, và cho biết dấu của tích vô hướng ứng với góc nhọn, vuông hay tù.",
   "learningGoals": [
     "Tính tích vô hướng theo định nghĩa a·b = |a|·|b|·cos(a, b) và theo biểu thức tọa độ a·b = a₁b₁ + a₂b₂.",

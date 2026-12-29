@@ -5,8 +5,21 @@
   "title": "Nhiệt lượng và hiệu suất đun nước",
   "subject": "physics",
   "grades": [
-    8,
-    9
+    12
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-12/4",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khtn-8/27",
+      "fit": "related"
+    },
+    {
+      "ref": "kntt/vat-li-10/27",
+      "fit": "related"
+    }
   ],
   "description": "Đun sôi nước bằng ấm điện hoặc bếp gas. Chọn khối lượng nước, nhiệt độ ban đầu, công suất và hiệu suất của thiết bị rồi quan sát nhiệt độ tăng đến 100 °C. Mô phỏng tính nhiệt lượng nước thu vào Q = m·c·Δt, năng lượng thiết bị cung cấp, phần hao phí, thời gian đun, chi phí theo giá minh họa và so sánh hai thiết bị. Học sinh có thể dự đoán thời gian đun sôi trước khi chạy.",
   "learningGoals": [

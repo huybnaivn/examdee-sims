@@ -7,6 +7,16 @@
   "grades": [
     8
   ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-8/8",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khtn-8/9",
+      "fit": "main"
+    }
+  ],
   "description": "Cho dung dịch acid (HCl, H₂SO₄ loãng) hoặc dung dịch base (NaOH, Ca(OH)₂) vào ống nghiệm chứa quỳ tím, kim loại (Zn, Fe, Cu), oxide base (CuO), chất trung hòa (dung dịch NaOH hoặc HCl có phenolphthalein) hoặc muối (CaCO₃, BaCl₂, CuSO₄). Mô phỏng cho thấy hiện tượng (đổi màu, sủi bọt khí, chất rắn tan, kết tủa) và phương trình hóa học đã cân bằng; mỗi thí nghiệm điền một ô vào bảng tính chất 4 × 9.\n\nBảng kết quả (cột: quỳ tím | Zn | Fe | Cu | CuO | trung hòa | CaCO₃ | BaCl₂ | CuSO₄):\nHCl: đỏ | khí H₂ | khí H₂ | – | tan, dung dịch xanh lam | mất màu hồng | khí CO₂ | – | –\nH₂SO₄ loãng: đỏ | khí H₂ | khí H₂ | – | tan, dung dịch xanh lam | mất màu hồng | khí CO₂ | kết tủa trắng BaSO₄ | –\nNaOH: xanh | – | – | – | – | hóa hồng khi base dư | – | – | kết tủa xanh lam Cu(OH)₂\nCa(OH)₂: xanh | – | – | – | – | hóa hồng khi base dư | – | – | kết tủa xanh lam Cu(OH)₂\n\nĐiều kiện: dung dịch loãng, nhiệt độ thường. Zn với dung dịch base được ghi là không có hiện tượng ở điều kiện này (Zn chỉ tan trong kiềm đặc, nóng).",
   "learningGoals": [
     "Dung dịch acid làm quỳ tím hóa đỏ, dung dịch base làm quỳ tím hóa xanh.",

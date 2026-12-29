@@ -7,6 +7,12 @@
   "grades": [
     11
   ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-11/21",
+      "fit": "main"
+    }
+  ],
   "description": "Tụ điện phẳng nối với nguồn điện qua khóa K. Thay đổi diện tích bản, khoảng cách hai bản, điện môi (không khí, giấy, mica, thủy tinh hoặc ε tùy chọn) và hiệu điện thế nguồn để quan sát điện dung, điện tích, cường độ điện trường giữa hai bản và năng lượng của tụ. Ngắt nguồn rồi thay đổi tụ để thấy điện tích được giữ nguyên còn hiệu điện thế thay đổi.",
   "learningGoals": [
     "Vận dụng công thức điện dung của tụ điện phẳng: C = ε·ε₀·S/d; khoảng cách d tăng gấp đôi thì C giảm một nửa.",

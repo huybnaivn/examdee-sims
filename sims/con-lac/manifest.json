@@ -5,9 +5,19 @@
   "title": "Con lắc đơn",
   "subject": "physics",
   "grades": [
-    10,
     11
   ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-11/1",
+      "fit": "related"
+    },
+    {
+      "ref": "kntt/vat-li-11/5",
+      "fit": "related"
+    }
+  ],
+  "lessonsNote": "Sách KNTT không có bài riêng về con lắc đơn và chu kì theo chiều dài dây.",
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
     "subject": "Vật lí",
@@ -21,7 +31,7 @@
       "Liên hệ Vật lí 10: nêu được sai số hệ thống, sai số ngẫu nhiên và cách hạn chế khi đo các đại lượng vật lí; đo được gia tốc rơi tự do bằng dụng cụ thực hành."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Công thức T = 2π√(l/g) có trong sách Vật lí 11 nhưng cần đối chiếu mức độ yêu cầu. Ở lớp 10, sim phù hợp với phần đo đạc và sai số (việc 4, việc 6) và lực căng dây trong chuyển động tròn (việc 7). Chu kì phụ thuộc biên độ khi góc lớn (việc 2) và phép tính đồng hồ sai giây mỗi ngày (việc 5) là phần mở rộng. Giá trị g của các thiên thể ghi theo hiểu biết chung (Mặt Trăng 1,62; Sao Hỏa 3,71; Sao Kim 8,87; Trái Đất 9,8; Sao Mộc 24,79 m/s²), cần đối chiếu với bảng trong sách đang dùng."
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Công thức T = 2π√(l/g) có trong sách Vật lí 11 nhưng cần đối chiếu mức độ yêu cầu. Ở lớp 10, sim phù hợp với phần đo đạc và sai số (việc 4, việc 6) và lực căng dây trong chuyển động tròn (việc 7). Chu kì phụ thuộc biên độ khi góc lớn (việc 2) và phép tính đồng hồ sai giây mỗi ngày (việc 5) là phần mở rộng. Giá trị g của các thiên thể ghi theo hiểu biết chung (Mặt Trăng 1,62; Sao Hỏa 3,71; Sao Kim 8,87; Trái Đất 9,8; Sao Mộc 24,79 m/s²), cần đối chiếu với bảng trong sách đang dùng."
   },
   "description": "Xưởng đồng hồ của bác Tắc Kè, có cửa sổ tròn nhìn ra phố cổ. Học sinh kéo quả nặng sang bên, thả tay và xem điều gì quyết định chu kì của con lắc đơn. Bảy việc, việc nào cũng đoán trước: (1) thả cùng lúc hai quả nặng gấp nhau 4 lần: cùng nhịp; (2) kéo quả B ra 20° rồi 60° trở lên: góc nhỏ gần như cùng nhịp, góc lớn trễ thấy rõ; (3) đổi dây cho con lắc B lắc chậm gấp đôi: dây phải dài gấp 4; (4) tự bấm đồng hồ bấm giây 1 dao động và 10 dao động, sim báo khi học sinh đếm nửa dao động thành một hoặc đếm thiếu, thừa; (5) vặn ốc nâng, hạ quả lắc để sửa đồng hồ chạy sai mỗi ngày; (6) đo chu kì ở nơi lạ, tính g = 4π²l/T² kèm sai số rồi nhận ra hành tinh; (7) kéo xa dần tới khi sợi chỉ đứt: dây căng nhất ở chỗ thấp nhất, không phải ở biên. Băng giấy tự ghi dao động của từng con lắc và đánh số mỗi dao động toàn phần. Xưởng tự do cho đổi chiều dài dây, khối lượng, góc thả, nơi đặt con lắc, lực cản không khí. Con lắc chạy theo phương trình đầy đủ θ'' = −(g/l)·sin θ, đúng thời gian thật; T = 2π√(l/g) chỉ là công thức cho góc nhỏ và được so sánh công khai với số đo. Dây và góc vẽ đúng tỉ lệ, quả nặng thì không; l đo từ chỗ treo tới tâm quả nặng. Khi bật lực cản, lực cản tỉ lệ với bình phương tốc độ, tính cho quả cầu đường kính 8 cm trong không khí ở Trái Đất nên chỉ bật được khi xưởng đặt ở Trái Đất; bỏ qua lực đẩy của không khí. Góc thả tối đa 80° vì quá 90° dây sẽ chùng.",
   "learningGoals": [

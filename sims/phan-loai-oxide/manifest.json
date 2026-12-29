@@ -5,8 +5,13 @@
   "title": "Oxide: phân loại và tính chất",
   "subject": "chemistry",
   "grades": [
-    8,
-    10
+    8
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-8/10",
+      "fit": "main"
+    }
   ],
   "description": "Cho lần lượt 11 oxide (CaO, Na₂O, CuO, Fe₂O₃, CO₂, SO₂, P₂O₅, Al₂O₃, ZnO, CO, NO) vào nước có quỳ tím, dung dịch HCl và dung dịch NaOH; quan sát hiện tượng, đọc phương trình hóa học rồi xếp mỗi oxide vào loại oxide base, oxide acid, oxide lưỡng tính hoặc oxide trung tính. Có phần luyện gọi tên oxide theo danh pháp của chương trình 2018.",
   "learningGoals": [

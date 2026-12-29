@@ -5,7 +5,18 @@
   "title": "Đột biến nhiễm sắc thể",
   "subject": "biology",
   "grades": [
+    9,
     12
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-9/46",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/sinh-hoc-12/12",
+      "fit": "main"
+    }
   ],
   "description": "Hai phần. Đột biến cấu trúc: chọn một đoạn gene trên nhiễm sắc thể rồi gây mất đoạn, lặp đoạn, đảo đoạn hoặc chuyển đoạn sang một NST không tương đồng, và so sánh trình tự gene với NST ban đầu. Đột biến số lượng: chọn loài rồi tạo thể một (2n − 1), thể ba (2n + 1), thể tam bội (3n), thể tứ bội (4n); xem số NST và ví dụ như hội chứng Down (thể ba NST 21, 47 NST). Có thử thách tạo lại một bộ NST cho trước.",
   "learningGoals": [

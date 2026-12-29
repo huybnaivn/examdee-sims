@@ -10,6 +10,32 @@
     8,
     9
   ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-5/52",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-7/36",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-7/37",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-8/39",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-9/31",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-9/32",
+      "fit": "main"
+    }
+  ],
   "description": "Một khối hình không gian vẽ phối cảnh, kéo để xoay: hình hộp chữ nhật, hình lập phương, hình lăng trụ đứng tam giác, hình chóp tứ giác đều, hình trụ, hình nón, hình cầu. Đổi kích thước bằng thanh trượt để xem thể tích, diện tích xung quanh, diện tích toàn phần; cạnh khuất vẽ nét đứt. Có thể trải phẳng khối thành hình khai triển.",
   "learningGoals": [
     "Tính thể tích, diện tích xung quanh và diện tích toàn phần của hình hộp chữ nhật, hình lập phương, hình lăng trụ đứng tam giác, hình chóp tứ giác đều.",

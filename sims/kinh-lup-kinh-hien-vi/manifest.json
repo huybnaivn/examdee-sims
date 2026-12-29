@@ -5,7 +5,13 @@
   "title": "Kính lúp, kính hiển vi và kính thiên văn",
   "subject": "physics",
   "grades": [
-    11
+    9
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-9/10",
+      "fit": "main"
+    }
   ],
   "description": "Chọn kính lúp, kính hiển vi hoặc kính thiên văn; thay đổi tiêu cự các thấu kính và khoảng cách giữa chúng. Đường đi của tia sáng được vẽ qua từng thấu kính, cùng ảnh trung gian, ảnh cuối cùng và số bội giác. Nút \"Ngắm chừng ở vô cực\" đưa ảnh cuối ra vô cực.",
   "learningGoals": [

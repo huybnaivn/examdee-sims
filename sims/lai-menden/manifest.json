@@ -8,6 +8,16 @@
     9,
     12
   ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-9/37",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/sinh-hoc-12/8",
+      "fit": "main"
+    }
+  ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
     "subject": "Khoa học tự nhiên",
@@ -22,7 +32,7 @@
       "Sinh học 12: giải thích được kết quả các phép lai của Mendel; nêu được trội không hoàn toàn."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018 (KHTN 9 và Sinh học 12), chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Trội không hoàn toàn ở hoa phấn (đỏ × trắng ra hồng) là ví dụ quen thuộc của sách cũ, cần đối chiếu xem KHTN 9 mới có yêu cầu hay chỉ là mở rộng."
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018 (KHTN 9 và Sinh học 12), chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Trội không hoàn toàn ở hoa phấn (đỏ × trắng ra hồng) là ví dụ quen thuộc của sách cũ, cần đối chiếu xem KHTN 9 mới có yêu cầu hay chỉ là mở rộng."
   },
   "description": "Vườn đậu trong tu viện. Học sinh kéo cọ lấy phấn hoa cây này chấm sang hoa cây kia (hoặc trùm túi giấy để cây tự thụ phấn), kéo chốt gỗ đoán số hạt mỗi loại, rồi mở quả: 4, 40 hoặc 400 hạt được sinh ngẫu nhiên từ giao tử của bố mẹ và tự xếp theo loại. Kéo một hạt trong khay lên luống để gieo đời sau. Kiểu gene không bao giờ hiện ra; học sinh chỉ thấy màu và hình, rồi vào sổ lai đoán kiểu gene bố mẹ, tự kéo giao tử vào bảng Punnett và thử xem sơ đồ có khớp với hạt đã hái. Bốn khách bốn việc: đem hạt xanh đã biến mất ở F1 trở lại; xét cây hạt vàng là AA hay Aa bằng lai phân tích; tìm hạt vừa xanh vừa trơn từ giống vàng, trơn và xanh, nhăn; trồng một luống toàn hoa hồng (trội không hoàn toàn). Vườn tự do cho chọn cây và loại tính trạng. Màu và hình hạt là tính trạng của phôi (đời con) nên thấy ngay trong quả trên cây mẹ; màu hoa chỉ thấy khi cây con nở hoa. Hình không theo tỉ lệ, thời gian rút ngắn, mỗi quả vẽ 8 hạt (hoặc 4).",
   "learningGoals": [

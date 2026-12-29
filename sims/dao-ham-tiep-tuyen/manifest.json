@@ -5,8 +5,13 @@
   "title": "Đạo hàm và tiếp tuyến",
   "subject": "math",
   "grades": [
-    11,
-    12
+    11
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-11/31",
+      "fit": "main"
+    }
   ],
   "description": "Chọn một hàm số (x², x³ − 3x, sin x, eˣ, 1/x, √x) rồi kéo điểm M trên đồ thị. Hình vẽ tiếp tuyến tại M và cát tuyến MN với N có hoành độ x₀ + h; khi h giảm về 0, hệ số góc của cát tuyến tiến tới f′(x₀). Có thể vẽ thêm đồ thị của f′ ở bên dưới để thấy tung độ của nó chính là hệ số góc của tiếp tuyến.",
   "learningGoals": [

@@ -5,7 +5,18 @@
   "title": "Phản ứng trao đổi ion trong dung dịch",
   "subject": "chemistry",
   "grades": [
+    8,
     11
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-8/11",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/hoa-hoc-11/2",
+      "fit": "main"
+    }
   ],
   "description": "Trộn hai dung dịch chất điện li chọn từ danh sách (NaCl, AgNO₃, BaCl₂, Na₂SO₄, Na₂CO₃, HCl, NaOH, CuSO₄, CH₃COONa, NH₄Cl, KNO₃). Mô phỏng cho thấy các ion trong từng dung dịch trước khi trộn, hiện tượng sau khi trộn (kết tủa và màu của nó, khí thoát ra hoặc không có hiện tượng). Học sinh chọn cation và anion đã kết hợp với nhau, rồi kiểm tra: mô phỏng hiện phương trình phân tử, phương trình ion đầy đủ, phương trình ion rút gọn và các ion không tham gia phản ứng. Quy ước: Ag₂SO₄ và CH₃COOAg (ít tan) coi như tan trong dung dịch loãng; AgOH không bền nên viết sản phẩm là Ag₂O; Cu²⁺ với CO₃²⁻ viết đơn giản là CuCO₃; số ion vẽ trong cốc chỉ minh họa tỉ lệ.",
   "learningGoals": [

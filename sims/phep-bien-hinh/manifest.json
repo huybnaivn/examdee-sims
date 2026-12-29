@@ -7,6 +7,20 @@
   "grades": [
     11
   ],
+  "lessons": [
+    {
+      "ref": "kntt/chuyen-de-toan-11/2",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/chuyen-de-toan-11/3",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/chuyen-de-toan-11/4",
+      "fit": "main"
+    }
+  ],
   "description": "Một đa giác trên mặt phẳng tọa độ (tam giác, tứ giác hoặc ngũ giác, kéo được từng đỉnh) và ảnh của nó qua phép tịnh tiến theo vectơ, phép đối xứng trục (Ox, Oy, y = x, x = m, y = m), phép quay tâm O hoặc tâm I (90°, 180°, 270° hoặc góc tùy ý) và phép đối xứng tâm. Mỗi đỉnh được nối với ảnh của nó, tọa độ hình gốc và ảnh được liệt kê. Có thể thực hiện liên tiếp hai phép biến hình và xem phép hợp thành tương đương với phép nào.",
   "learningGoals": [
     "Tìm tọa độ ảnh của một điểm qua phép tịnh tiến, phép đối xứng trục, phép đối xứng tâm và phép quay.",

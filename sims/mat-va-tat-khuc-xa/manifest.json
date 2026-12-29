@@ -5,8 +5,17 @@
   "title": "Mắt và các tật khúc xạ",
   "subject": "physics",
   "grades": [
-    9,
-    11
+    8
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-8/37",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khtn-9/8",
+      "fit": "related"
+    }
   ],
   "description": "Mô hình mắt rút gọn: thể thủy tinh cách màng lưới 1,5 cm và tự điều tiết. Chọn mắt thường, mắt cận thị hoặc mắt viễn thị, đặt vật ở các khoảng cách khác nhau, quan sát ảnh hiện trước, đúng hay sau màng lưới, rồi chọn độ tụ của kính (coi như sát mắt) để ảnh rõ.",
   "learningGoals": [

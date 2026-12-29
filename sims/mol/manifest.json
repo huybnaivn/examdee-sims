@@ -5,8 +5,13 @@
   "title": "Mol và các đại lượng liên quan",
   "subject": "chemistry",
   "grades": [
-    8,
-    10
+    8
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-8/3",
+      "fit": "main"
+    }
   ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
@@ -21,7 +26,7 @@
       "Nêu được khái niệm thể tích mol của chất khí ở áp suất 1 bar và 25 °C; sử dụng được công thức V(L) = 24,79 · n để chuyển đổi giữa số mol và thể tích chất khí ở điều kiện chuẩn: áp suất 1 bar ở 25 °C."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Phần lớp 10 (dùng lại mol khi tính toán, viết số rất lớn bằng lũy thừa của 10) cũng cần giáo viên xác nhận. Số hạt cát và số người là ước tính thô; khối lượng mỗi hạt giống là số trung bình. Việc nhận khí trong bình bằng cách cân là phần vận dụng."
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Phần lớp 10 (dùng lại mol khi tính toán, viết số rất lớn bằng lũy thừa của 10) cũng cần giáo viên xác nhận. Số hạt cát và số người là ước tính thô; khối lượng mỗi hạt giống là số trung bình. Việc nhận khí trong bình bằng cách cân là phần vận dụng."
   },
   "review": {
     "round": 1,

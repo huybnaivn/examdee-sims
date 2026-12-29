@@ -7,6 +7,12 @@
   "grades": [
     12
   ],
+  "lessons": [
+    {
+      "ref": "kntt/hoa-hoc-12/22",
+      "fit": "main"
+    }
+  ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
     "subject": "Hóa học",
@@ -19,7 +25,7 @@
       "Thực hiện được (hoặc quan sát) thí nghiệm ăn mòn điện hóa đối với sắt và thí nghiệm bảo vệ sắt bằng phương pháp điện hóa, mô tả và giải thích hiện tượng."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách."
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons."
   },
   "description": "Ba lọ thủy tinh, mỗi lọ một đinh sắt. Học sinh tự pha thí nghiệm: kéo nước cất đun sôi, nước máy, nước muối, giấm, lớp dầu, chất hút ẩm, sơn, thanh kẽm, dây đồng thả vào từng lọ, rồi tua nhanh 30 ngày để xem đinh nào gỉ, gỉ nhanh hay chậm và vì sao. Tốc độ ăn mòn là thang minh họa định tính: chỉ đúng về thứ tự nhanh – chậm, không phải số đo thật.",
   "learningGoals": [

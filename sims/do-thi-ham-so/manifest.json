@@ -9,6 +9,20 @@
     9,
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-8/28",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-9/18",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-10/16",
+      "fit": "main"
+    }
+  ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
     "subject": "Toán",

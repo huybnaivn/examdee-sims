@@ -8,6 +8,24 @@
     6,
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-6/19",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/sinh-hoc-10/7",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/sinh-hoc-10/8",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khtn-6/18",
+      "fit": "related"
+    }
+  ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
     "subject": "Khoa học tự nhiên",

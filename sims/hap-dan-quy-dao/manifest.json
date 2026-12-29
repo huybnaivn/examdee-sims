@@ -5,8 +5,17 @@
   "title": "Lực hấp dẫn và quỹ đạo",
   "subject": "physics",
   "grades": [
-    10,
     11
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/chuyen-de-vat-li-11/1",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/vat-li-10/32",
+      "fit": "related"
+    }
   ],
   "description": "Phóng một hành tinh quanh một ngôi sao đứng yên. Chọn khối lượng sao, khoảng cách ban đầu và tốc độ ban đầu (vuông góc với đường nối sao và hành tinh) để xem quỹ đạo là đường tròn, elip hay hành tinh thoát khỏi sao; quan sát vết quỹ đạo, vectơ vận tốc và vectơ lực hấp dẫn. Mô phỏng dùng đơn vị rút gọn: khoảng cách tính bằng đơn vị thiên văn (1 AU ≈ 1,496·10¹¹ m), thời gian tính bằng năm, khối lượng tính bằng khối lượng Mặt Trời (M☉), nên G = 4π² AU³/(M☉·năm²); tốc độ 1 AU/năm ≈ 4,74 km/s. Hành tinh ở cách sao 1 M☉ một khoảng 1 AU sẽ quay một vòng hết đúng 1 năm với tốc độ 2π AU/năm ≈ 29,8 km/s. Khối lượng hành tinh rất nhỏ so với sao và không ảnh hưởng đến quỹ đạo.",
   "learningGoals": [

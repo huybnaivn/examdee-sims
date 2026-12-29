@@ -5,8 +5,13 @@
   "title": "Nồng độ dung dịch",
   "subject": "chemistry",
   "grades": [
-    8,
-    10
+    8
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-8/4",
+      "fit": "main"
+    }
   ],
   "description": "Hòa tan một chất rắn vào nước ở 25 °C: chọn chất tan (NaCl, đường saccharose, CuSO₄, KMnO₄, NaOH), thay đổi khối lượng chất tan cho vào và thể tích nước, làm bay hơi hoặc thêm nước. Mô phỏng cho biết khối lượng chất tan và dung dịch, nồng độ phần trăm C% và nồng độ mol; màu dung dịch đậm dần theo nồng độ, và khi vượt quá độ tan thì dung dịch bão hòa, phần dư nằm ở đáy cốc. Quy ước: coi thể tích dung dịch bằng thể tích nước, khối lượng riêng của nước là 1 g/mL; độ tan là giá trị làm tròn của chất khan ở 25 °C.",
   "learningGoals": [

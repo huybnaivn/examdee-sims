@@ -7,6 +7,12 @@
   "grades": [
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-10/12",
+      "fit": "main"
+    }
+  ],
   "description": "Ném ngang bi A từ độ cao h với vận tốc v₀, đồng thời thả rơi bi B từ cùng độ cao. Ảnh hoạt nghiệm chụp hai bi cách đều nhau một khoảng thời gian Δt cho thấy theo phương ngang bi A chuyển động thẳng đều, theo phương thẳng đứng bi A rơi tự do và luôn ngang hàng với bi B. Chọn v₀ và h để ném trúng giỏ đặt trên mặt đất. Hệ tọa độ: gốc O tại điểm ném, trục Ox nằm ngang theo hướng ném, trục Oy thẳng đứng hướng xuống; bỏ qua sức cản không khí; hai trục cùng tỉ lệ.",
   "learningGoals": [
     "Phân tích chuyển động ném ngang thành chuyển động thẳng đều theo phương ngang (x = v₀t) và rơi tự do theo phương thẳng đứng (y = ½gt²).",

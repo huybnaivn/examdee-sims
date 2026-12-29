@@ -30,7 +30,27 @@ Every sim must belong to, or at least clearly relate to, the Vietnamese school p
 }
 ```
 
-Set `"verified": true` only after someone has checked the topic and requirements against the official programme text or the textbook. Do not invent lesson numbers for a textbook series; leave them out until checked. `npm run check` requires `curriculum` on every approved sim.
+Set `"verified": true` only after someone has checked the topic and requirements against the official programme text or the textbook. `npm run check` requires `curriculum` on every approved sim.
+
+## Textbook lessons and grades
+
+Every sim names the textbook lessons it serves:
+
+```json
+"grades": [8],
+"lessons": [
+  { "ref": "kntt/khtn-8/3", "fit": "main" },
+  { "ref": "kntt/hoa-hoc-10/1", "fit": "related" }
+]
+```
+
+- A reference is `<series>/<book>/<lesson number>`. Titles, volumes and sources live once, in `books/<series>.json`; the only series now is `kntt` (Kết nối tri thức với cuộc sống), the national set from school year 2026-2027. Another series is another file in `books/`.
+- A book with `"module": true` is a Chuyên đề học tập (optional module), with its own lesson numbers.
+- `fit`: `main` when the lesson teaches exactly this, `related` when a teacher could reasonably open the sim there. No weak links.
+- `grades` are the grades of the `main` lessons (of the `related` ones when no lesson is `main`); `npm run check` compares them.
+- No lesson fits: `"lessons": []` and the reason in `"lessonsNote"`. Such a sim cannot be approved.
+- Never write a lesson number from memory. A lesson is `"checked": true` in `books/` only when two independent sites, or the printed book, show the same number and title. An approved sim needs checked lessons.
+- `catalog.json` carries each lesson in full (series, subject, grade, volume, number, title), so the product can filter by Khối lớp, Môn học, Bộ sách, Tập học.
 
 ## Rules
 

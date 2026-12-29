@@ -7,6 +7,16 @@
   "grades": [
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-10/17",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/vat-li-10/21",
+      "fit": "related"
+    }
+  ],
   "description": "Ba thí nghiệm về trọng tâm và cân bằng của vật rắn. (1) Treo một tấm phẳng đồng chất (chữ nhật, chữ L, tam giác, đa giác) vào chốt: tấm dao động rồi dừng lại khi trọng tâm nằm ngay dưới chốt; treo ở hai lỗ khác nhau để tìm trọng tâm là giao điểm của hai vết dây dọi, rồi đánh dấu × dự đoán. (2) Đặt một khối hộp đồng chất trên mặt nghiêng và tăng dần góc nghiêng: khối đổ khi giá của trọng lực rơi ra ngoài mặt chân đế. (3) Đặt viên bi trên mặt lõm, mặt lồi và mặt phẳng để phân biệt cân bằng bền, không bền và phiếm định.",
   "learningGoals": [
     "Xác định trọng tâm của một tấm phẳng mỏng bằng phương pháp dây dọi: trọng tâm là giao điểm của hai đường dây dọi vẽ khi treo vật ở hai điểm khác nhau.",

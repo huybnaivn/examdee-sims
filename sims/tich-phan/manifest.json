@@ -7,6 +7,16 @@
   "grades": [
     12
   ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-12/12",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-12/13",
+      "fit": "main"
+    }
+  ],
   "description": "Chọn một hàm số (x/2 + 1, x², 4 − x², sin x, eˣ) và đoạn [a; b] (kéo hai đầu trên trục hoành). Chia đoạn thành n phần bằng nhau (n từ 1 đến 100) và xấp xỉ diện tích hình thang cong bằng các hình chữ nhật (lấy đầu trái, đầu phải hoặc trung điểm) hoặc các hình thang, rồi so sánh với tích phân tính bằng nguyên hàm F(b) − F(a). Phần nằm trên trục hoành tô màu xanh, phần dưới trục tô màu đỏ.",
   "learningGoals": [
     "Hiểu tích phân ∫ₐᵇ f(x)dx = F(b) − F(a) là diện tích có dấu: phần trên trục hoành mang dấu cộng, phần dưới mang dấu trừ.",

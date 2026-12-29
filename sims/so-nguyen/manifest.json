@@ -7,6 +7,16 @@
   "grades": [
     6
   ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-6/14",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-6/13",
+      "fit": "related"
+    }
+  ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
     "subject": "Toán",
@@ -21,7 +31,7 @@
       "Nhận biết được ý nghĩa của số nguyên âm trong một số bài toán thực tiễn (độ cao so với mực nước biển)."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Theo trí nhớ, kí hiệu giá trị tuyệt đối |a| được học ở lớp 7 trong chương trình 2018, nên ở đây ý chính là \"khoảng cách tới 0\" (cách mặt nước mấy bậc), kí hiệu |a| chỉ ghi kèm và tắt được; cần đối chiếu."
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Theo trí nhớ, kí hiệu giá trị tuyệt đối |a| được học ở lớp 7 trong chương trình 2018, nên ở đây ý chính là \"khoảng cách tới 0\" (cách mặt nước mấy bậc), kí hiệu |a| chỉ ghi kèm và tắt được; cần đối chiếu."
   },
   "description": "Chiếc tàu nhỏ vừa lặn vừa bay được, đứng cạnh cột đo gắn trên vách đá, mặt nước là số 0. Mỗi quả bóng (+1) kéo tàu lên một bậc, mỗi vật nặng (−1) kéo xuống một bậc: tàu luôn ở số bằng số bóng trừ số vật nặng. Kéo đồ từ cầu tàu lên tàu là cộng, kéo đồ ra khỏi tàu là trừ, nên bỏ vật nặng ra, tức là trừ một số âm, thì tàu nổi lên. Khi trên tàu không có vật nặng để bỏ, học sinh mang cặp 0 (1 bóng và 1 vật nặng) vào trước: tàu đứng yên mà lại có thứ để bỏ. Phép tính đang làm được viết với đủ dấu ngoặc, gọi tên kiểu phép tính, nói vì sao tàu dừng ở đó, và vẽ lại trên trục số nằm ngang như trong sách. Mở đầu là một câu đoán: cắm cờ vào số em nghĩ rồi tự tay làm thử. Có 4 nhiệm vụ: rương vàng ở số nhỏ hơn (−7 hay −3), tìm hải âu ở số đối, nổi lên khi cầu tàu đã hết bóng, và đi từ 2 tới 6 bằng hai cách 2 + 4 và 2 − (−4). Cột đo từ −10 đến 10, tàu có 10 móc cho bóng và 10 móc cho vật nặng. Đây là mô hình để đếm, không phải lực nổi thật; hình không theo tỉ lệ.",
   "learningGoals": [

@@ -7,6 +7,20 @@
   "grades": [
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/hoa-hoc-10/11",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/hoa-hoc-10/12",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khtn-7/6",
+      "fit": "related"
+    }
+  ],
   "description": "Chọn hai nguyên tố trong H, C, N, O, F, Na, Mg, Cl, K, Ca. Sim tính hiệu độ âm điện Δχ, xếp loại liên kết theo ngưỡng trong sách giáo khoa (Δχ < 0,4: cộng hóa trị không phân cực; 0,4 ≤ Δχ < 1,7: cộng hóa trị phân cực; Δχ ≥ 1,7: ion), lập công thức hợp chất theo hóa trị, vẽ sơ đồ Lewis (sự nhường, nhận electron với liên kết ion; các cặp electron dùng chung với liên kết cộng hóa trị) và kiểm tra quy tắc octet.",
   "learningGoals": [
     "Dùng hiệu độ âm điện Δχ để dự đoán liên kết cộng hóa trị không phân cực, cộng hóa trị phân cực hay liên kết ion, và biết ngưỡng này chỉ gần đúng (ví dụ HF).",

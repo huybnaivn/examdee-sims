@@ -7,6 +7,12 @@
   "grades": [
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/hoa-hoc-10/21",
+      "fit": "main"
+    }
+  ],
   "description": "Thẻ tính chất của F₂, Cl₂, Br₂, I₂ (màu, thể, độ âm điện, bán kính nguyên tử) và xu hướng biến đổi trong nhóm VIIA. Thí nghiệm nhỏ nước chlorine, nước bromine, nước iodine vào dung dịch KCl, KBr, KI: quan sát có phản ứng hay không, sự đổi màu và phương trình hóa học; dự đoán cả bảng 3 × 3 trước khi làm. Màu dung dịch là minh họa gần đúng.",
   "learningGoals": [
     "Nêu được trạng thái, màu sắc của các đơn chất halogen ở điều kiện thường.",

@@ -5,8 +5,21 @@
   "title": "Sóng âm: độ cao và độ to",
   "subject": "physics",
   "grades": [
-    7,
-    11
+    7
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-7/12",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khtn-7/13",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/vat-li-11/8",
+      "fit": "related"
+    }
   ],
   "description": "Một loa phát ra âm có tần số và biên độ điều chỉnh được, truyền trong không khí, nước hoặc thép. Quan sát các phần tử môi trường dao động dọc theo phương truyền sóng tạo thành các chỗ nén, chỗ dãn, đồ thị áp suất theo vị trí, bước sóng λ = v/f, cường độ âm và mức cường độ âm tính bằng dB. Phân loại hạ âm, âm nghe được và siêu âm. Có thể bấm nút để nghe âm thật qua loa máy tính (không tự phát).",
   "learningGoals": [

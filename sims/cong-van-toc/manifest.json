@@ -7,6 +7,12 @@
   "grades": [
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-10/5",
+      "fit": "main"
+    }
+  ],
   "description": "Một chiếc thuyền qua sông có dòng nước chảy: chọn tốc độ và hướng mũi thuyền so với nước, tốc độ dòng nước, rồi cho thuyền xuất phát để xem ba vectơ vận tốc (thuyền–nước, nước–bờ, thuyền–bờ), quỹ đạo thật, thời gian qua sông và độ trôi theo dòng. Tìm hướng mũi thuyền để cập bến đúng điểm đối diện. Tình huống người đi trên tàu minh họa cộng vận tốc trên một đường thẳng.",
   "learningGoals": [
     "Phát biểu và vận dụng công thức cộng vận tốc: vectơ v₁₃ = v₁₂ + v₂₃ (1: vật, 2: hệ quy chiếu chuyển động, 3: hệ quy chiếu đứng yên).",

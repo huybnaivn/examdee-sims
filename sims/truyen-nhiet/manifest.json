@@ -7,6 +7,16 @@
   "grades": [
     8
   ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-8/28",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khoa-hoc-4/12",
+      "fit": "related"
+    }
+  ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
     "subject": "Khoa học tự nhiên",
@@ -20,7 +30,7 @@
       "Liên hệ: mô tả sơ lược được sự truyền năng lượng trong hiệu ứng nhà kính (làm riêng ở mô phỏng khác)."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Các con số hệ số dẫn nhiệt, định luật T⁴ và số oát chỉ dùng để tính và so sánh, không phải yêu cầu cần đạt của lớp 8."
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Các con số hệ số dẫn nhiệt, định luật T⁴ và số oát chỉ dùng để tính và so sánh, không phải yêu cầu cần đạt của lớp 8."
   },
   "review": {
     "round": 1,

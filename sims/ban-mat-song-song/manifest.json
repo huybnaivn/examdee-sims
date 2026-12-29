@@ -5,7 +5,17 @@
   "title": "Khúc xạ qua bản mặt song song và lăng kính phản xạ toàn phần",
   "subject": "physics",
   "grades": [
-    11
+    9
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-9/6",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khtn-9/5",
+      "fit": "related"
+    }
   ],
   "description": "Chiếu một tia sáng qua bản mặt song song đặt trong không khí, thay đổi góc tới, bề dày và chiết suất để thấy tia ló luôn song song với tia tới và bị dời ngang một đoạn d. Chế độ thứ hai dùng lăng kính tam giác vuông cân: nhờ phản xạ toàn phần ở góc tới 45°, tia sáng đổi hướng 90° hoặc quay ngược 180°. Chế độ thứ ba cho học sinh xoay hai lăng kính để lắp một kính tiềm vọng đưa tia sáng từ vật tới mắt.",
   "learningGoals": [

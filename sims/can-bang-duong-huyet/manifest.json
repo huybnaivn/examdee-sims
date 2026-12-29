@@ -7,6 +7,20 @@
   "grades": [
     11
   ],
+  "lessons": [
+    {
+      "ref": "kntt/sinh-hoc-11/13",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khtn-8/36",
+      "fit": "related"
+    },
+    {
+      "ref": "kntt/khtn-8/38",
+      "fit": "related"
+    }
+  ],
   "description": "Nồng độ glucose trong máu suốt một ngày (06:00 đến 06:00 hôm sau). Học sinh thêm bữa ăn (lượng carbohydrate) và các lần vận động vào thời điểm tùy chọn; tuyến tụy đáp lại bằng insulin khi glucose máu cao (tế bào nhận glucose, gan tổng hợp glycogen) hoặc glucagon khi glucose máu thấp (gan phân giải glycogen) theo cơ chế liên hệ ngược âm tính. So sánh người khỏe mạnh với đái tháo đường type 1 (tiết rất ít insulin) và type 2 (tế bào kháng insulin). Mô hình toán đã đơn giản hóa, chỉ để minh họa cơ chế: hormone tính theo đơn vị tương đối, khoảng cho phép lấy 3,9–7,8 mmol/L, ngưỡng thận 10 mmol/L; không dùng để chẩn đoán hay điều trị.",
   "learningGoals": [
     "Trình bày được cơ chế điều hòa nồng độ glucose máu: insulin làm giảm, glucagon làm tăng, gan dự trữ và giải phóng glucose dưới dạng glycogen.",

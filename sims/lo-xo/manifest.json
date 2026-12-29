@@ -7,6 +7,16 @@
   "grades": [
     11
   ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-11/5",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/vat-li-11/1",
+      "fit": "related"
+    }
+  ],
   "description": "Kéo vật nặng treo dưới lò xo thẳng đứng rồi thả để quan sát dao động. Thay đổi khối lượng, độ cứng lò xo, lực cản và gia tốc trọng trường để xem vị trí cân bằng, chu kỳ và các dạng năng lượng thay đổi thế nào.",
   "learningGoals": [
     "Xác định độ dãn của lò xo ở vị trí cân bằng: Δl₀ = m·g/k.",

@@ -7,6 +7,12 @@
   "grades": [
     8
   ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-8/17",
+      "fit": "main"
+    }
+  ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
     "subject": "Khoa học tự nhiên",
@@ -18,7 +24,7 @@
       "Liên hệ nội dung khối lượng riêng: dùng khối lượng riêng của vật và của chất lỏng để giải thích vật nổi, lơ lửng hay chìm."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc hay sách giáo khoa; không ghi số bài. Các bộ sách viết tên khác nhau (Archimedes, Acsimet, Ác-si-mét), cần đối chiếu cách viết đang dùng. Yêu cầu của chương trình về nổi và chìm là định tính; các phép tính số túi khí, số thùng hàng và lượng nước dằn là phần vận dụng F_A = d·V."
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc hay sách giáo khoa; bài trong sách ghi ở lessons. Các bộ sách viết tên khác nhau (Archimedes, Acsimet, Ác-si-mét), cần đối chiếu cách viết đang dùng. Yêu cầu của chương trình về nổi và chìm là định tính; các phép tính số túi khí, số thùng hàng và lượng nước dằn là phần vận dụng F_A = d·V."
   },
   "description": "Bến cảng của chú rái cá, chọn việc bằng 4 lá cờ hiệu. (1) Bàn đo: vật treo dưới cần cẩu có lực kế, kéo xuống bình tràn; nước tràn qua vòi vào cốc đặt trên cân. Hai thanh màu ở mặt sàn so sánh số niutơn lực kế bị giảm với trọng lượng phần chất lỏng tràn ra. Có khối đá và khối thép to bằng nhau, khúc gỗ, viên sỏi, trứng đà điểu, thùng tự chọn khối lượng và thể tích; 6 loại chất lỏng (nước, nước biển, dầu hỏa, nước muối đặc, thủy ngân, tự pha). Vật nổi thì phải lấy tay ấn mới ngập, thả ra thì bập bềnh rồi đứng yên. (2) Vớt đồ cổ dưới đáy bằng ít túi khí nhất: buộc túi, bơm khí, xem đủ nổi chưa. (3) Đập khối thép 780 kg thành lòng tàu, thả xuống nước, xếp thùng hàng nhiều nhất có thể mà không chìm. (4) Tàu ngầm bơm nước vào, ra để lơ lửng ngang hai chiếc bình cổ ở hai độ sâu. Ở việc 2, 3, 4 có hai cột P và F_A, phần do đáy hoặc bệ đỡ được xếp chồng lên F_A nên khi đứng yên hai cột luôn bằng nhau; chọn được nước sông, nước biển hoặc nước Biển Chết. Quy ước: g = 10 N/kg, d = 10·D, khối lượng riêng làm tròn ở khoảng 20 °C (nước 1000, nước biển 1030, dầu hỏa 800, nước muối đặc 1200, Biển Chết 1240, thủy ngân 13600 kg/m³). Bình đo, vật và cốc vẽ đúng tỉ lệ; mực nước, phần tràn và phần ngập tính từ thể tích thật. Bỏ qua ma sát ròng rọc, khối lượng túi khí; túi khí hở đáy nên thể tích không đổi khi nổi lên. Lực cản và tốc độ chuyển động là minh họa.",
   "learningGoals": [

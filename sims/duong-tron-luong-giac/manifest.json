@@ -5,8 +5,13 @@
   "title": "Đường tròn lượng giác",
   "subject": "math",
   "grades": [
-    10,
     11
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-11/1",
+      "fit": "main"
+    }
   ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
@@ -21,7 +26,7 @@
       "Liên hệ Toán 10: nhận biết được giá trị lượng giác của một góc từ 0° đến 180°; giải thích được hệ thức liên hệ giữa giá trị lượng giác của các góc phụ nhau, bù nhau."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Viết \"rađian\", có sách viết \"radian\", cần đối chiếu với sách đang dùng. Hệ thức Chasles và quan hệ hơn kém nhau π/2 không có trong mô phỏng. Lớp 10 chỉ dùng phần góc từ 0° đến 180° (nửa đường tròn đơn vị)."
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Viết \"rađian\", có sách viết \"radian\", cần đối chiếu với sách đang dùng. Hệ thức Chasles và quan hệ hơn kém nhau π/2 không có trong mô phỏng. Lớp 10 chỉ dùng phần góc từ 0° đến 180° (nửa đường tròn đơn vị)."
   },
   "description": "Vòng quay khổng lồ bên sông ban đêm là một đường tròn bán kính 1 (1 đơn vị = bán kính, 30 đến 50 m). Em kéo cabin vàng quanh vành; đèn trên in bóng cabin xuống mặt đất, đó là cos α; đèn bên in bóng lên tháp, đó là sin α. Năm việc, việc nào cũng đoán trước rồi mới thử: (1) góc gấp đôi thì cao có gấp đôi không, có mấy chỗ sin α = 1/2, cos α = −√2/2, sin α = −1; (2) kéo sợi dây dài đúng một bán kính nằm lên vành để gặp góc 1 rađian, đổi cỡ vòng quay mà góc không đổi, nửa vòng là π sợi, và thử xem π có phải là 180 không; (3) cắm cờ vào chỗ cabin sẽ dừng khi quay 750°, −60°, −405°, 11π/4; (4) đặt cabin thứ hai để hai bóng bằng nhau, đối nhau hoặc đổi vai, thấy tấm gương rồi chọn công thức β = 180° − α, −α, 180° + α, 90° − α; (5) mất điện, chỉ còn hai bóng trong ảnh, tìm góc. Chế độ tự do quay tới ±3 vòng, có thêm tan α trên trục tang và cot α trên trục côtang. Giá trị đúng (1/2, √2/2, √3/2, π/6…) hiện ở các góc đặc biệt, các góc khác ghi số gần đúng với dấu ≈. Mọi việc chấp nhận lệch tới 5°. Hai chùm sáng được coi là song song; cảnh vẽ minh họa, không theo tỉ lệ thật.",
   "learningGoals": [

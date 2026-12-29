@@ -8,6 +8,16 @@
     8,
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-8/7",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/hoa-hoc-10/19",
+      "fit": "main"
+    }
+  ],
   "description": "Hai bạn Dê và Voọc đứng trên pít-tông của hai xi lanh; khí sinh ra ở cốc nào thì đẩy bạn ấy lên, và bút vẽ ngay đường cong thể tích khí theo thời gian cùng một thước mL. Học sinh đoán trước, rồi kéo búa, nước nóng, nước đá, lọ acid hay thìa MnO₂ vào cốc và cho đua để kiểm tra: đập nhỏ, đun nóng, acid đặc hơn, so sánh công bằng, chất xúc tác, đọc đồ thị, hãm phản ứng cho kịp giờ, và phòng tự do. Kính lúp cho thấy số va chạm và phần va chạm đủ mạnh, đúng hướng. Một mô hình duy nhất đứng sau mọi hình: CaCO₃ + 2HCl với v = k·S·C(HCl), S giảm dần khi đá tan; H₂O₂ phân hủy bậc một, có hoặc không có MnO₂; hệ số nhiệt độ γ = 2 (quy tắc Van't Hoff gần đúng, thường 2–4); khí đo ở 25 °C, 1 bar, 24,79 L/mol. Số đo thời gian, bậc một theo acid, phần va chạm hiệu quả 5 % ở 25 °C và bốn tuần khi không có MnO₂ là số minh họa; nhiệt độ mỗi cốc giữ không đổi, bỏ qua khí tan.",
   "learningGoals": [
     "Phân biệt tốc độ phản ứng với lượng sản phẩm: đập nhỏ, đun nóng hay thêm chất xúc tác làm nhanh hơn nhưng lượng khí cuối không đổi.",
@@ -159,7 +169,7 @@
       "Lớp 10: tính được tốc độ trung bình của phản ứng; giải thích được ảnh hưởng của nồng độ, nhiệt độ, diện tích bề mặt, chất xúc tác; nêu được ý nghĩa của hệ số nhiệt độ Van't Hoff và vai trò của năng lượng hoạt hóa."
     ],
     "verified": false,
-    "note": "Viết theo trí nhớ, chưa đối chiếu với văn bản chương trình hay sách giáo khoa, nên không ghi số bài. Việc 1–5 và 7 hướng tới lớp 8; công thức và đèo năng lượng (tùy chọn “Hiện công thức”, kính lúp Eₐ) dành cho lớp 10. Tên chất theo danh pháp mới: acid, oxygen, hydrochloric acid."
+    "note": "Viết theo trí nhớ, chưa đối chiếu với văn bản chương trình hay sách giáo khoa; bài trong sách ghi ở lessons. Việc 1–5 và 7 hướng tới lớp 8; công thức và đèo năng lượng (tùy chọn “Hiện công thức”, kính lúp Eₐ) dành cho lớp 10. Tên chất theo danh pháp mới: acid, oxygen, hydrochloric acid."
   },
   "review": {
     "round": 1,

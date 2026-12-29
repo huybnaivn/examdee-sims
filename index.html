@@ -8,42 +8,92 @@
       body { font: 15px system-ui, sans-serif; margin: 24px; color: #1f2a44; background: #f7f9fd; }
       ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
       li { background: #fff; border: 1px solid #dfe5f0; border-radius: 12px; overflow: hidden; }
-      img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: left; display: block; }
+      img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: left; display: block; }
       div { padding: 10px 12px; }
       small { color: #6b7890; }
       li { position: relative; }
       .badge { position: absolute; top: 8px; left: 8px; padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; color: #fff; background: #c2410c; }
       .badge.approved { background: #15803d; }
       #count { color: #6b7890; margin: -8px 0 16px; }
+      form { display: flex; flex-wrap: wrap; gap: 10px 14px; margin: 0 0 16px; }
+      label { display: grid; gap: 4px; font-size: 13px; color: #56627a; }
+      select, input { font: inherit; font-size: 15px; min-height: 40px; padding: 0 10px; border: 1px solid #c9d3e4; border-radius: 8px; background: #fff; color: inherit; max-width: 100%; box-sizing: border-box; }
+      .lessons { list-style: disc; display: block; margin: 8px 0 0; padding: 0 0 0 18px; font-size: 13px; color: #3d4a63; }
+      .lessons li { background: none; border: 0; border-radius: 0; overflow: visible; margin-top: 3px; }
     </style>
   </head>
   <body>
     <h1>ExamDee Sims</h1>
-    <p id="count"></p>
+    <p id="count" role="status"></p>
+    <form id="filters">
+      <label>Khối lớp <select name="grade"></select></label>
+      <label>Môn học <select name="subject"></select></label>
+      <label>Bộ sách <select name="series"></select></label>
+      <label>Tập <select name="volume"></select></label>
+      <label>Tìm theo tên <input name="q" type="search" autocomplete="off" /></label>
+    </form>
     <ul id="list"></ul>
     <script type="module">
       // Dev gallery. Run `npm run catalog` after adding a sim.
       const list = document.getElementById("list");
       const sims = await (await fetch("catalog.json")).json();
-      const approved = sims.filter(sim => sim.status === "approved").length;
-      document.getElementById("count").textContent = `${sims.length} sim · ${approved} đã duyệt · ${sims.length - approved} chưa đạt, cần làm lại`;
-      for (const sim of sims) {
+
+      // A sim is shown when one of its lessons fits every chosen filter, in the order of the book.
+      const form = document.getElementById("filters");
+      const plain = text => text.normalize("NFD").replace(/\p{M}/gu, "").replace(/đ/gi, "d").toLowerCase();
+      const lessonText = l => `${l.module ? "Chuyên đề " : ""}${l.subject} ${l.grade}${l.volume ? ` tập ${l.volume}` : ""} · Bài ${l.lesson}. ${l.title}${l.checked ? "" : " (chưa đối chiếu)"}`;
+      const every = sims.flatMap(sim => sim.lessons);
+      const fill = (name, all, values, label = String) => {
+        for (const value of ["", ...new Set(values)]) form[name].append(new Option(value === "" ? all : label(value), value));
+      };
+      fill("grade", "Mọi lớp", every.map(l => l.grade).sort((a, b) => a - b), g => `Lớp ${g}`);
+      fill("subject", "Mọi môn", every.map(l => l.subject).sort((a, b) => a.localeCompare(b, "vi")));
+      fill("series", "Mọi bộ sách", every.map(l => l.series).sort(), id => every.find(l => l.series === id).seriesName);
+      fill("volume", "Mọi tập", [1, 2], v => `Tập ${v}`);
+      const asked = new URLSearchParams(location.search);
+      for (const name of ["grade", "subject", "series", "volume", "q"]) if (asked.has(name)) form[name].value = asked.get(name);
+
+      function card(sim, lessons) {
         const li = document.createElement("li");
         const img = Object.assign(document.createElement("img"), { loading: "lazy", decoding: "async", width: 600, height: 375, src: `sims/${sim.slug}/thumb.png`, alt: "" });
         const div = document.createElement("div");
         const a = Object.assign(document.createElement("a"), { href: `sims/${sim.slug}/index.html`, textContent: sim.title });
         const host = Object.assign(document.createElement("a"), { href: `host-demo.html?sim=${sim.slug}`, textContent: "host demo" });
         const meta = document.createElement("small");
-        meta.append(` · ${sim.subject} · lớp ${sim.grades.join(", ")} · `, host);
+        meta.append(` · lớp ${sim.grades.join(", ")} · `, host);
+        const books = Object.assign(document.createElement("ul"), { className: "lessons" });
+        for (const l of lessons) books.append(Object.assign(document.createElement("li"), { textContent: lessonText(l) + (l.fit === "related" ? " (liên quan)" : "") }));
+        if (!sim.lessons.length) books.append(Object.assign(document.createElement("li"), { textContent: sim.lessonsNote ?? "Chưa gắn bài trong sách" }));
         const badge = Object.assign(document.createElement("span"), {
           className: `badge ${sim.status}`,
           textContent: sim.status === "approved" ? "Đã duyệt" : "Chưa đạt",
         });
-        li.append(badge);
-        div.append(a, meta);
-        li.append(img, div);
-        list.append(li);
+        div.append(a, meta, books);
+        li.append(badge, img, div);
+        return li;
       }
+
+      function render() {
+        const want = Object.fromEntries(new FormData(form));
+        const picky = want.grade || want.subject || want.series || want.volume;
+        const fits = l => (!want.grade || l.grade === Number(want.grade)) && (!want.subject || l.subject === want.subject) && (!want.series || l.series === want.series) && (!want.volume || l.volume === Number(want.volume));
+        const shown = [];
+        for (const sim of sims) {
+          const lessons = sim.lessons.filter(fits);
+          if ((picky && !lessons.length) || (want.q && !plain(sim.title + " " + sim.lessons.map(l => l.title).join(" ")).includes(plain(want.q.trim())))) continue;
+          shown.push({ sim, lessons: picky ? lessons : sim.lessons });
+        }
+        const place = ({ lessons: [l] }) => (l.fit === "main" ? 0 : 1e6) + l.grade * 1e4 + (l.module ? 1e3 : 0) + l.lesson; // lessons that teach it come first
+        if (picky) shown.sort((a, b) => a.lessons[0].subject.localeCompare(b.lessons[0].subject, "vi") || place(a) - place(b));
+        const approved = shown.filter(({ sim }) => sim.status === "approved").length;
+        document.getElementById("count").textContent = shown.length ? `${shown.length} sim · ${approved} đã duyệt · ${shown.length - approved} chưa đạt, cần làm lại` : "Chưa có sim cho lựa chọn này";
+        list.replaceChildren(...shown.map(({ sim, lessons }) => card(sim, lessons)));
+        const query = new URLSearchParams(Object.entries(want).filter(([, v]) => v));
+        history.replaceState(null, "", query.size ? `?${query}` : location.pathname);
+      }
+      form.addEventListener("input", render);
+      form.addEventListener("submit", e => e.preventDefault());
+      render();
     </script>
   </body>
 </html>

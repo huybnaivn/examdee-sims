@@ -5,10 +5,13 @@
   "title": "Tỉ lệ bản đồ",
   "subject": "math",
   "grades": [
-    4,
-    5,
-    6,
-    7
+    5
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-5/37",
+      "fit": "main"
+    }
   ],
   "description": "Bản đồ một thị trấn tưởng tượng (1000 m × 500 m) có ghi tỉ lệ và thước tỉ lệ. Học sinh kéo hai đầu thước để đo độ dài trên bản đồ, rồi nhân với mẫu số của tỉ lệ và đổi đơn vị để được khoảng cách thực tế. Đổi tỉ lệ (1 : 5 000 đến 1 : 25 000) thì bản đồ to ra hoặc nhỏ lại nhưng khoảng cách thực tế không đổi. Phần luyện tập có các bài toán theo cả hai chiều: từ bản đồ ra thực tế và từ thực tế ra bản đồ.",
   "learningGoals": [

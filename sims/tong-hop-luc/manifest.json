@@ -7,6 +7,12 @@
   "grades": [
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-10/13",
+      "fit": "main"
+    }
+  ],
   "description": "Một vòng nhỏ treo vật nặng được giữ bởi hai hoặc ba sợi dây gắn lực kế. Kéo các chốt để đổi hướng dây, chỉnh số chỉ lực kế, quan sát hình bình hành lực và hợp lực cho tới khi vòng cân bằng. Tình huống thứ hai: đèn giao thông treo trên hai dây, tự tính lực căng mỗi dây rồi bật đáp số để kiểm tra.",
   "learningGoals": [
     "Tổng hợp hai lực đồng quy bằng quy tắc hình bình hành: F² = F₁² + F₂² + 2F₁F₂cos α, và bằng phương pháp chiếu lên hai trục Ox, Oy.",

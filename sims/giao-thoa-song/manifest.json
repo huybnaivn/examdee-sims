@@ -7,6 +7,12 @@
   "grades": [
     11
   ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-11/12",
+      "fit": "main"
+    }
+  ],
   "description": "Hai nguồn sóng kết hợp S₁, S₂ trên mặt nước tạo ra hình ảnh giao thoa. Thay đổi khoảng cách hai nguồn, bước sóng và độ lệch pha, quan sát các đường cực đại, cực tiểu, rồi kéo điểm M để đo hiệu đường đi d₂ − d₁ và biên độ dao động tại đó.",
   "learningGoals": [
     "Mô tả hiện tượng giao thoa của hai sóng kết hợp trên mặt nước.",

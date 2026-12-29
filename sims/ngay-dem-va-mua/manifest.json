@@ -5,8 +5,17 @@
   "title": "Ngày, đêm và các mùa trên Trái Đất",
   "subject": "physics",
   "grades": [
-    6,
-    10
+    6
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-6/52",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/chuyen-de-vat-li-10/5",
+      "fit": "related"
+    }
   ],
   "description": "Trái Đất có trục nghiêng chuyển động quanh Mặt Trời. Kéo Trái Đất trên quỹ đạo hoặc cho chạy để đổi ngày, xem nửa được chiếu sáng của Trái Đất, chọn vĩ độ (Hà Nội, TP Hồ Chí Minh, Xích đạo, Vòng cực) để thấy thời gian ban ngày và độ cao Mặt Trời lúc trưa thay đổi trong năm; các ngày Xuân phân, Hạ chí, Thu phân, Đông chí được đánh dấu.",
   "learningGoals": [

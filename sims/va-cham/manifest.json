@@ -7,6 +7,12 @@
   "grades": [
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-10/29",
+      "fit": "main"
+    }
+  ],
   "description": "Hai xe chạy trên đường ray thẳng không ma sát rồi va chạm trực diện. Đặt khối lượng, vận tốc ban đầu của từng xe (chiều dương hướng sang phải) và loại va chạm bằng hệ số hồi phục e, từ va chạm mềm (e = 0) đến va chạm đàn hồi (e = 1). So sánh động lượng và động năng của từng xe và của cả hệ trước và sau va chạm bằng biểu đồ cột và số đo.",
   "learningGoals": [
     "Tổng động lượng của hệ hai xe được bảo toàn trong mọi loại va chạm: m₁v₁ + m₂v₂ = m₁v₁′ + m₂v₂′.",

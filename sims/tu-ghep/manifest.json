@@ -7,6 +7,12 @@
   "grades": [
     11
   ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-11/21",
+      "fit": "main"
+    }
+  ],
   "description": "Ghép hai hoặc ba tụ điện nối tiếp, song song hoặc hỗn hợp rồi nối vào nguồn. Thay đổi điện dung từng tụ và hiệu điện thế nguồn để xem điện dung của bộ tụ, điện tích, hiệu điện thế và năng lượng của từng tụ. Thử thách: ghép bộ tụ có điện dung cho trước.",
   "learningGoals": [
     "Ghép song song: Cb = C₁ + C₂ + …, các tụ có cùng hiệu điện thế, Q = Q₁ + Q₂ + …",

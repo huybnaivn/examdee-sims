@@ -8,6 +8,24 @@
     9,
     12
   ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-9/40",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/sinh-hoc-12/2",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khtn-9/39",
+      "fit": "related"
+    },
+    {
+      "ref": "kntt/sinh-hoc-12/4",
+      "fit": "related"
+    }
+  ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
     "subject": "Sinh học",

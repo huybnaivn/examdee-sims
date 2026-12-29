@@ -7,6 +7,16 @@
   "grades": [
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-10/13",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-10/14",
+      "fit": "main"
+    }
+  ],
   "description": "Một mẫu số liệu gồm tối đa 20 điểm trên trục số từ 0 đến 20. Thêm, kéo hoặc xóa điểm để thấy số trung bình (điểm cân bằng của trục), trung vị, mốt, khoảng biến thiên, các tứ phân vị (biểu đồ hộp) và độ lệch chuẩn thay đổi. Mẫu có giá trị bất thường cho thấy số trung bình bị kéo lệch nhiều còn trung vị gần như đứng yên. Quy ước: Q₁, Q₃ là trung vị của nửa dưới và nửa trên (bỏ giá trị chính giữa khi n lẻ); độ lệch chuẩn chia cho n; mẫu mà mọi giá trị có tần số bằng nhau được coi là không có mốt; hai râu của biểu đồ hộp kéo dài đến giá trị nhỏ nhất và lớn nhất.",
   "learningGoals": [
     "Tính số trung bình, trung vị (n lẻ và n chẵn) và mốt của một mẫu số liệu.",

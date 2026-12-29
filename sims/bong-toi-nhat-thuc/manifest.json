@@ -5,7 +5,18 @@
   "title": "Bóng tối, nhật thực và nguyệt thực",
   "subject": "physics",
   "grades": [
-    7
+    7,
+    10
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-7/15",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/chuyen-de-vat-li-10/6",
+      "fit": "main"
+    }
   ],
   "description": "Phần 1: một nguồn sáng hẹp hoặc rộng (bóng đèn) chiếu vào vật cản đặt trước màn chắn. Kéo nguồn sáng và vật cản để thấy vùng bóng tối và bóng nửa tối trên màn thay đổi; các tia sáng đi qua mép vật cho biết ranh giới các vùng. Phần 2: Mặt Trời, Trái Đất và Mặt Trăng (không đúng tỉ lệ); kéo Mặt Trăng trên quỹ đạo để tạo nhật thực và nguyệt thực toàn phần hoặc một phần.",
   "learningGoals": [

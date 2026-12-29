@@ -7,6 +7,20 @@
   "grades": [
     11
   ],
+  "lessons": [
+    {
+      "ref": "kntt/vat-li-11/1",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/vat-li-11/3",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/vat-li-11/2",
+      "fit": "related"
+    }
+  ],
   "description": "Điểm M chuyển động tròn đều trên đường tròn bán kính A; hình chiếu P của nó trên trục Ox dao động điều hòa. Thay đổi biên độ, tần số góc và pha ban đầu, bật tắt đồ thị li độ, vận tốc, gia tốc theo thời gian để so sánh pha của chúng.",
   "learningGoals": [
     "Liên hệ dao động điều hòa x = A·cos(ωt + φ) với hình chiếu của chuyển động tròn đều.",

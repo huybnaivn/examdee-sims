@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test \"sims/**/*.test.js\"",
+    "test": "node --test \"sims/**/*.test.js\" \"scripts/*.test.js\"",
     "serve": "python3 -m http.server 5600",
     "catalog": "node scripts/catalog.mjs",
     "check": "node scripts/check.mjs",

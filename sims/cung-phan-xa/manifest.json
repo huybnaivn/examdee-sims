@@ -7,6 +7,16 @@
   "grades": [
     8
   ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-8/37",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/sinh-hoc-11/17",
+      "fit": "related"
+    }
+  ],
   "description": "Phần 1: xung thần kinh chạy trên cung phản xạ rụt tay khi chạm vật nóng (thụ quan → nơron hướng tâm → trung ương thần kinh → nơron li tâm → cơ quan phản ứng) với tốc độ dẫn truyền chọn được; so sánh thời gian của phản xạ qua tủy sống với phản ứng có ý thức qua não theo t = L/v cộng thời gian xử lí ở trung ương. Học sinh sắp xếp đúng thứ tự các bộ phận của cung phản xạ. Phần 2: tự đo thời gian phản xạ bằng cách bấm khi màn hình chuyển xanh hoặc bắt thước rơi (đổi quãng đường rơi d ra thời gian bằng t = √(2d/g)); ghi nhiều lượt, tính trung bình và độ lệch chuẩn; bấm sớm bị loại.",
   "learningGoals": [
     "Nêu được các bộ phận của cung phản xạ theo đường đi của xung thần kinh.",

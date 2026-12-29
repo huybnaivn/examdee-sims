@@ -7,6 +7,16 @@
   "grades": [
     7
   ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-7/8",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khtn-7/10",
+      "fit": "main"
+    }
+  ],
   "description": "Hai hoặc ba vật chạy trên cùng một đường thẳng với tốc độ do học sinh chọn; vật A có thể dừng lại một lúc ở giữa đường. Đồng hồ bấm giờ và các mốc quãng đường giúp đo tốc độ, đồ thị quãng đường – thời gian được vẽ ngay khi các vật chạy. Học sinh đọc tốc độ từ độ dốc của đồ thị và trả lời câu hỏi.",
   "learningGoals": [
     "Tính tốc độ v = s / t và đổi đơn vị: 1 m/s = 3,6 km/h.",

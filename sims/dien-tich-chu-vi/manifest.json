@@ -5,10 +5,25 @@
   "title": "Diện tích và chu vi",
   "subject": "math",
   "grades": [
-    3,
-    4,
-    5,
-    6
+    3
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-3/50",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-3/51",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-3/52",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-6/20",
+      "fit": "related"
+    }
   ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
@@ -23,7 +38,7 @@
       "Lớp 5 và 6 (liên hệ): tính được chu vi và diện tích của một hình bằng cách chia thành các hình đã biết cách tính."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc, chưa gắn số bài của bộ sách nào. Cần kiểm tra: ở lớp 3 học sinh thường mới dùng cm², còn m² có thể đến lớp 4 mới học; sim dùng m và m² vì gắn với hàng rào thật. Việc so sánh các hình cùng chu vi hoặc cùng diện tích có thể nằm ngoài yêu cầu bắt buộc của lớp 3, nên coi là phần khám phá."
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Cần kiểm tra: ở lớp 3 học sinh thường mới dùng cm², còn m² có thể đến lớp 4 mới học; sim dùng m và m² vì gắn với hàng rào thật. Việc so sánh các hình cùng chu vi hoặc cùng diện tích có thể nằm ngoài yêu cầu bắt buộc của lớp 3, nên coi là phần khám phá."
   },
   "review": {
     "round": 1,

@@ -8,6 +8,16 @@
     6,
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-6/42",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/vat-li-10/33",
+      "fit": "main"
+    }
+  ],
   "description": "Treo các quả nặng 50 g vào lò xo đặt cạnh thước và đọc độ dãn. Trong giới hạn đàn hồi, độ dãn tỉ lệ thuận với lực (F = k·Δl) và độ cứng k là hệ số góc của đồ thị F – Δl; vượt giới hạn, lò xo không trở về chiều dài ban đầu. So sánh một lò xo với hai lò xo ghép nối tiếp, ghép song song, và tự xác định độ cứng của một lò xo chưa biết.",
   "learningGoals": [
     "Nhận ra trong giới hạn đàn hồi, độ dãn của lò xo tỉ lệ thuận với trọng lượng vật treo; phát biểu định luật Húc F = k·Δl.",

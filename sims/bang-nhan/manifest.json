@@ -8,6 +8,40 @@
     2,
     3
   ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-2/39",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-2/40",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-3/5",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-3/6",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-3/9",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-3/10",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-3/11",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-3/12",
+      "fit": "main"
+    }
+  ],
   "description": "Tiệm bánh Trung thu của bà ở phố cổ. Em in bánh vào từng hộp cho đủ đơn (2 × 5 là 2 được lấy 5 lần), xoay mâm để thấy đổi chỗ hai thừa số thì tích không đổi, cắt mâm 7 × 8 thành hai phần dễ khi lỡ quên, đoán số hàng bánh mèo giấu dưới khăn, thêm hoặc bớt một hàng để tính nhẩm từ câu đã biết. Mỗi việc đều đoán trước rồi mới xem, xong việc thì một chiếc đèn lồng sáng. Cuối cùng là bức tường 81 ô gạch: gấp lại còn 45 ô, cất bảng 1, 2 và 5 còn 21 ô; luyện câu nào đúng thì ô đó và ô xoay ngang cùng sáng, câu sai sẽ sớm gặp lại. Không tính giờ, không trừ điểm. Có cả mâm tự do từ 0 đến 10.",
   "learningGoals": [
     "Hiểu a × b là a được lấy b lần: 2 × 5 = 2 + 2 + 2 + 2 + 2, khác với 5 × 2 = 5 + 5 dù cùng tích.",
@@ -235,7 +269,7 @@
       "Lớp 3: nhận biết được tính chất giao hoán của phép nhân và mối quan hệ giữa phép nhân với phép chia."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Cách đọc a × b là \"a được lấy b lần\" (số bánh trong một hàng đứng trước) theo cách viết quen thuộc trong sách giáo khoa, cần đối chiếu với bộ sách đang dùng. Lớp 2 chỉ nên dùng việc Xếp (bảng 2 và 5) và bộ luyện 2 và 5. Cắt mâm thành hai phần rồi cộng là tính chất phân phối, ở đây chỉ dùng để tự tìm lại kết quả, không gọi tên."
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Cách đọc a × b là \"a được lấy b lần\" (số bánh trong một hàng đứng trước) theo cách viết quen thuộc trong sách giáo khoa, cần đối chiếu với bộ sách đang dùng. Lớp 2 chỉ nên dùng việc Xếp (bảng 2 và 5) và bộ luyện 2 và 5. Cắt mâm thành hai phần rồi cộng là tính chất phân phối, ở đây chỉ dùng để tự tìm lại kết quả, không gọi tên."
   },
   "review": {
     "round": 1,

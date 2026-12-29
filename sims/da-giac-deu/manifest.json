@@ -7,6 +7,12 @@
   "grades": [
     6
   ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-6/18",
+      "fit": "main"
+    }
+  ],
   "description": "Xem từng bước dựng tam giác đều, hình vuông và lục giác đều bằng thước và compa trên giấy kẻ ô 1 cm; lục giác đều được chia thành sáu tam giác đều. Khi dựng xong, hình cho biết số đo mỗi góc, chu vi và diện tích. Ở hoạt động lát mặt phẳng, học sinh ghép các hình bằng nhau quanh một điểm để thấy tam giác đều, hình vuông, lục giác đều ghép vừa khít 360°, còn ngũ giác đều thì hở hoặc chồng lên nhau.",
   "learningGoals": [
     "Nhận biết tam giác đều, hình vuông, lục giác đều: các cạnh bằng nhau, các góc bằng nhau (60°, 90°, 120°).",

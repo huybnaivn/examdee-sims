@@ -8,6 +8,20 @@
     4,
     6
   ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-4/7",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-6/37",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-4/8",
+      "fit": "related"
+    }
+  ],
   "description": "Kéo hai cạnh Ox, Oy để tạo góc, rồi di chuyển và xoay thước đo góc: đặt tâm thước vào đỉnh O, cho một cạnh đi qua vạch 0 và đọc số đo trên thang trong hoặc thang ngoài tùy vạch 0 nằm ở đâu. Góc được gọi tên là góc nhọn, góc vuông, góc tù hay góc bẹt. Có hai bài luyện tập: đọc số đo của một góc cho sẵn và vẽ một góc có số đo cho trước.",
   "learningGoals": [
     "Nhận biết góc, đỉnh và hai cạnh của góc.",

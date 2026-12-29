@@ -2,10 +2,12 @@
 // and the kind used in code matches the declaration. Run with `npm run check`.
 import { readdir, readFile } from "node:fs/promises";
 import { join, resolve } from "node:path";
+import { lessonProblems, loadBooks } from "./lessons.mjs";
 
 const root = resolve(import.meta.dirname, "..");
 const KINDS = ["action", "result", "goal"]; // param and transport belong to the kit
 const BUILT_IN = ["param", "play", "pause", "reset"];
+const books = loadBooks();
 let failed = 0;
 const fail = (slug, msg) => (failed++, console.log(`FAIL ${slug}: ${msg}`));
 
@@ -28,6 +30,8 @@ for (const slug of (await readdir(join(root, "sims"))).sort()) {
   const k = manifest.curriculum;
   if (manifest.status === "approved" && !k) fail(slug, "an approved sim needs manifest.curriculum");
   if (k) for (const key of ["programme", "subject", "grade", "topic", "content", "requirements"]) if (k[key] == null) fail(slug, `manifest.curriculum.${key} is missing`);
+  // Which textbook lessons it belongs to; its grades follow from them.
+  for (const msg of lessonProblems(books, manifest)) fail(slug, msg);
   if (!code.includes(`version: "${manifest.version}"`)) fail(slug, "sim.js version differs from manifest.version");
   for (const [name, e] of Object.entries(declared)) {
     if (BUILT_IN.includes(name)) fail(slug, `"${name}" is a kit event, do not redeclare it`);

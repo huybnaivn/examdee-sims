@@ -8,6 +8,16 @@
     9,
     11
   ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-9/11",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/vat-li-11/23",
+      "fit": "main"
+    }
+  ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
     "subject": "Khoa học tự nhiên",
@@ -21,7 +31,7 @@
       "Liên hệ Vật lí 11: vẽ phác và thảo luận được về đường đặc trưng I – U của vật dẫn kim loại ở nhiệt độ xác định; mô tả được sơ lược ảnh hưởng của nhiệt độ lên điện trở của đèn sợi đốt."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách. Sim viết \"Ohm\" theo cách gọi trong chương trình mới (sách cũ viết \"Ôm\"). Lớp đường đặc trưng vôn–ampe, đèn sợi đốt và LED thiên về Vật lí 11; ở lớp 9 có thể dừng ở phiếu 1 đến 5."
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Sim viết \"Ohm\" theo cách gọi trong chương trình mới (sách cũ viết \"Ôm\"). Lớp đường đặc trưng vôn–ampe, đèn sợi đốt và LED thiên về Vật lí 11; ở lớp 9 có thể dừng ở phiếu 1 đến 5."
   },
   "description": "Buổi tối ở một tiệm sửa đồ điện nhỏ. Trên thảm hàn là một linh kiện nằm giữa hai kẹp cá sấu, bộ nguồn 0–12 V có núm lớn để xoay tay, một ampe kế kim đặt được ở trước hoặc sau linh kiện, và trang giấy kẻ ô có cây bút tự chấm điểm (U; I) mỗi lần thả núm. Có 6 phiếu việc, làm thứ tự nào cũng được: (1) vặn U gấp đôi thì I thế nào, và R có đổi không; (2) dòng điện có bị điện trở \"ăn\" bớt không: kéo ampe kế từ trước ra sau để kiểm tra; (3) hai điện trở mất nhãn, đường nào dốc hơn, cái nào R lớn hơn; (4) cứu ổ trứng: tính I = U : R để chọn cuộn dây nóng hoặc chọn U cho đúng dòng cần, quá dòng cho phép thì dây đứt nhưng trứng vẫn an toàn và thay cuộn mới được; (5) hộp bí ẩn: tìm R từ nhiều lần đo bằng ampe kế cũ chỉ đọc được tới 0,01 A; (6) đèn sợi đốt: đường cong lại vì sợi đốt nóng lên. Phiếu 1, 2, 5, 6 cho đoán trước; phiếu 1, 3, 5, 6 có câu hỏi phải trả lời từ số đo. Bàn thử tự do có điện trở tự chọn từ 10 Ω đến 2,2 kΩ, đèn, LED; kéo một kẹp sang đầu kia để đảo chiều; bật được đường đặc trưng vôn–ampe đủ bốn góc. Chấm xanh có dấu trừ là electron, trôi từ cực − sang cực +; mũi tên đỏ I là chiều dòng điện quy ước, ngược lại. Tốc độ trôi tỉ lệ với I nhưng phóng đại rất nhiều và chỉ so được khi cùng thang đo. Giả thiết: bỏ qua điện trở của dây nối, kẹp và ampe kế; điện trở và dây nóng có R không đổi; đèn sợi đốt là mô hình đơn giản (12 V – 0,5 A, điện trở vonfam tăng theo nhiệt độ, tỏa nhiệt bằng bức xạ, đo khi đã sáng ổn định); LED là loại 12 V có sẵn điện trở hạn dòng, coi như chỉ dẫn khi U lớn hơn 2 V. Chỉ thí nghiệm với pin hoặc nguồn tới 12 V, không bao giờ với ổ điện.",
   "learningGoals": [

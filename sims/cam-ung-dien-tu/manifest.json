@@ -5,8 +5,18 @@
   "title": "Cảm ứng điện từ",
   "subject": "physics",
   "grades": [
-    11,
+    9,
     12
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-9/14",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/vat-li-12/16",
+      "fit": "main"
+    }
   ],
   "description": "Đưa một nam châm thẳng lại gần, ra xa hoặc xuyên qua cuộn dây nối với điện kế (kéo nam châm, dùng thanh trượt hoặc cho nam châm tự chạy với tốc độ không đổi). Thay đổi số vòng dây, độ mạnh và chiều các cực của nam châm để quan sát từ thông, suất điện động cảm ứng trên kim điện kế và đồ thị theo thời gian, cùng chiều dòng điện cảm ứng theo định luật Len-xơ. Mô hình: nam châm được coi là lưỡng cực từ điểm trên trục cuộn dây, từ thông qua mỗi vòng Φ(x) = Φ₀ / (1 + (x/a)²)^(3/2) với a = 4 cm.",
   "learningGoals": [

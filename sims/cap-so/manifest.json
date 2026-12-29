@@ -7,6 +7,16 @@
   "grades": [
     11
   ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-11/6",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-11/7",
+      "fit": "main"
+    }
+  ],
   "description": "Chọn cấp số cộng hoặc cấp số nhân, số hạng đầu u₁, công sai d hoặc công bội q và số số hạng n. Các số hạng được vẽ thành điểm và cột, kèm công thức số hạng tổng quát và tổng n số hạng đầu đã thay số; với cấp số nhân có |q| < 1 có thêm tổng vô hạn. Có thể vẽ chồng cả hai loại dãy cùng u₁ để so sánh tăng đều (cộng) với tăng theo cấp số nhân.",
   "learningGoals": [
     "Tính số hạng tổng quát uₙ = u₁ + (n − 1)d của cấp số cộng và uₙ = u₁·qⁿ⁻¹ của cấp số nhân.",

@@ -8,6 +8,20 @@
     8,
     12
   ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-8/44",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/sinh-hoc-12/28",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/khoa-hoc-4/29",
+      "fit": "related"
+    }
+  ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
     "subject": "Khoa học tự nhiên",
@@ -21,7 +35,7 @@
       "Sinh học 12: phân tích được dòng năng lượng qua các bậc dinh dưỡng và tính được hiệu suất sinh thái."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018 (KHTN 8 và Sinh học 12), chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách."
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018 (KHTN 8 và Sinh học 12), chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons."
   },
   "description": "Một đồng cỏ do học sinh tự dựng. Kéo cỏ, châu chấu, thỏ, chuột, ếch, rắn, cú, vi khuẩn phân giải từ kệ vào đồng cỏ, rồi kéo từ loài bị ăn sang loài ăn nó để nối mũi tên (chiều của dòng năng lượng); nối ngược hay nối sai con mồi thì cảnh giải thích vì sao. Cho mùa trôi qua: loài có thức ăn ở lại, loài hết thức ăn yếu dần rồi biến mất. Kéo một loài (ếch, cỏ…) lên kệ để xem hậu quả lan qua lưới. Loài biến mất được suy ra đúng từ lưới: một loài tiêu thụ mất khi mọi nguồn thức ăn của nó đã mất. Số con tăng hay giảm chỉ minh họa, chỉ đúng chiều. Vi khuẩn phân giải biến xác và chất thải của mọi loài thành chất khoáng cho cỏ; thiếu chúng thì cỏ thưa đi; chúng không xếp vào bậc nào. Một loài có thể giữ nhiều bậc dinh dưỡng, mỗi chuỗi một bậc. Nút Tháp năng lượng xếp chính các loài của một chuỗi học sinh đã nối thành tháp: bậc k nhận E₀·eᵏ⁻¹, giả sử E₀ = 10 000 kJ, hiệu suất sinh thái e từ 5 % đến 20 %, kèm lời giải thích phần còn lại đi đâu.",
   "learningGoals": [

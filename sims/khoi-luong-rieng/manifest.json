@@ -5,8 +5,18 @@
   "title": "Khối lượng riêng",
   "subject": "physics",
   "grades": [
-    6,
-    8
+    8,
+    10
+  ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-8/13",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/vat-li-10/34",
+      "fit": "main"
+    }
   ],
   "description": "Chọn một trong chín vật được sơn cùng màu (làm bằng sắt, nhôm, đá, nhựa hoặc gỗ, có nhiều kích thước). Cân vật để biết khối lượng, đo thể tích bằng bình chia độ (V = V₂ − V₁) hoặc bằng bình tràn, tính khối lượng riêng D = m/V rồi đối chiếu bảng khối lượng riêng để nhận biết chất làm vật. Bảng kết quả cho thấy các vật cùng chất, khác kích thước có cùng khối lượng riêng.",
   "learningGoals": [

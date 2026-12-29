@@ -8,6 +8,20 @@
     9,
     10
   ],
+  "lessons": [
+    {
+      "ref": "kntt/khtn-9/43",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/sinh-hoc-10/16",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/sinh-hoc-10/17",
+      "fit": "main"
+    }
+  ],
   "curriculum": {
     "programme": "Chương trình giáo dục phổ thông 2018",
     "subject": "Khoa học tự nhiên và Sinh học",
@@ -22,7 +36,7 @@
       "Lớp 10: lập được bảng so sánh quá trình nguyên phân và quá trình giảm phân."
     ],
     "verified": false,
-    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; chưa gắn số bài của từng bộ sách."
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons."
   },
   "review": {
     "round": 1,

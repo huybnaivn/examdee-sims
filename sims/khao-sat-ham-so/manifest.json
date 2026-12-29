@@ -7,6 +7,16 @@
   "grades": [
     12
   ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-12/4",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-12/1",
+      "fit": "related"
+    }
+  ],
   "description": "Chỉnh các hệ số của hàm số y = ax³ + bx² + cx + d và quan sát đồ thị cùng đồ thị đạo hàm y′ ngay bên dưới (vùng y′ > 0 tô xanh, y′ < 0 tô đỏ). Sim đánh dấu điểm cực đại, cực tiểu, điểm uốn, các giao điểm với trục hoành và lập bảng biến thiên ngay trên hình. Khi a = 0 hàm số trở thành hàm bậc hai, bậc nhất hoặc hằng và sim xử lý đúng từng trường hợp.",
   "learningGoals": [
     "Tìm điểm tới hạn từ phương trình y′ = 3ax² + 2bx + c = 0 và phân biệt ba trường hợp theo Δ′ = b² − 3ac: hai cực trị, nghiệm kép (không có cực trị), vô nghiệm.",

@@ -7,6 +7,16 @@
   "grades": [
     7
   ],
+  "lessons": [
+    {
+      "ref": "kntt/toan-7/1",
+      "fit": "main"
+    },
+    {
+      "ref": "kntt/toan-7/5",
+      "fit": "related"
+    }
+  ],
   "description": "Biểu diễn số hữu tỉ a/b trên trục số bằng cách chia mỗi đoạn đơn vị thành b phần bằng nhau rồi đếm a phần kể từ 0. Xem số đó viết dưới dạng phân số tối giản, số thập phân hữu hạn hoặc vô hạn tuần hoàn (chu kì viết trong ngoặc), số đối và giá trị tuyệt đối là khoảng cách đến điểm 0. So sánh hai số hữu tỉ bằng cách quy đồng mẫu dương và luyện sắp xếp một bộ số theo thứ tự tăng dần.",
   "learningGoals": [
     "Biểu diễn được số hữu tỉ trên trục số bằng cách chia đoạn đơn vị thành các phần bằng nhau.",
