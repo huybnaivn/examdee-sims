@@ -5111,7 +5111,7 @@
     "slug": "cung-phan-xa",
     "version": "1.0.0",
     "status": "needs-rework",
-    "title": "Cung phản xạ và thời gian phản xạ",
+    "title": "Cung phản xạ và thời gian phản ứng",
     "subject": "biology",
     "grades": [
       8
@@ -5144,103 +5144,251 @@
         "fit": "related"
       }
     ],
-    "description": "Phần 1: xung thần kinh chạy trên cung phản xạ rụt tay khi chạm vật nóng (thụ quan → nơron hướng tâm → trung ương thần kinh → nơron li tâm → cơ quan phản ứng) với tốc độ dẫn truyền chọn được; so sánh thời gian của phản xạ qua tủy sống với phản ứng có ý thức qua não theo t = L/v cộng thời gian xử lí ở trung ương. Học sinh sắp xếp đúng thứ tự các bộ phận của cung phản xạ. Phần 2: tự đo thời gian phản xạ bằng cách bấm khi màn hình chuyển xanh hoặc bắt thước rơi (đổi quãng đường rơi d ra thời gian bằng t = √(2d/g)); ghi nhiều lượt, tính trung bình và độ lệch chuẩn; bấm sớm bị loại.",
+    "description": "Sáu tập truyện tranh về một câu hỏi: cơ thể trả lời thế nào khi em chưa kịp nghĩ, và mất bao lâu? Tập 1: kéo tay bạn Na chạm quai nồi nóng, xem quay chậm: tay đã rụt rồi não mới thấy đau; rồi thử trường hợp phải chờ não ra lệnh. Tập 2: nối năm bộ phận của cung phản xạ vào năm chặng, chạy thử để thấy tin kẹt ở đâu, rồi rút bớt một bộ phận. Tập 3: khám bốn người có chân hỏng ở bốn chỗ khác nhau bằng bốn phép thử, dán đúng chỗ hỏng khi đã đủ bằng chứng. Tập 4: đo thời gian phản ứng của chính em bằng thước rơi t = √(2d : g), đèn, chuông hoặc chọn hình; nhiều lần đo, trung bình và độ dao động; so với phản xạ của Na. Tập 5: tập cho chó Mực quen tiếng chuông, làm mất thói quen đó, rồi xếp sáu phản xạ vào hai giỏ không điều kiện và có điều kiện. Tập 6: cho hai sợi thần kinh đua nhau, tìm tốc độ dẫn đủ nhanh cho hươu cao cổ. Câu nào có dự đoán thì phải đoán trước mới được xem kết quả.",
     "learningGoals": [
-      "Nêu được các bộ phận của cung phản xạ theo đường đi của xung thần kinh.",
-      "Giải thích vì sao phản xạ qua tủy sống nhanh hơn phản ứng có ý thức qua não (đường dẫn ngắn hơn, ít thời gian xử lí hơn).",
-      "Tính thời gian dẫn truyền bằng t = L/v và nhận ra ảnh hưởng của tốc độ dẫn truyền (sợi có hay không có bao myelin).",
-      "Đo thời gian phản xạ nhiều lần, tính trung bình và độ lệch chuẩn; hiểu vì sao loại các lần bấm sớm.",
-      "Đổi quãng đường rơi của thước ra thời gian phản xạ bằng t = √(2d/g)."
+      "Kể đúng thứ tự năm bộ phận của cung phản xạ (cơ quan thụ cảm, nơron hướng tâm, trung ương thần kinh, nơron li tâm, cơ quan phản ứng) và giải thích vì sao thiếu một bộ phận thì mất phản xạ.",
+      "Giải thích vì sao tay rụt khỏi vật nóng trước khi thấy đau: tủy sống ra lệnh ngay và đồng thời báo lên não.",
+      "Suy ra chỗ hỏng trên đường dây thần kinh từ kết quả của các phép thử cảm giác, cử động và phản xạ.",
+      "Đo thời gian phản ứng nhiều lần, tính trung bình, so sánh có tính đến độ dao động; phân biệt phản ứng có ý thức với phản xạ.",
+      "Phân biệt phản xạ không điều kiện và phản xạ có điều kiện; nêu được vai trò của lặp lại và củng cố.",
+      "Tính thời gian tin thần kinh đi bằng t = L : v và nêu ảnh hưởng của chiều dài và bao myelin."
     ],
     "state": {
-      "part": "Phần đang xem: \"arc\" (cung phản xạ) hoặc \"game\" (đo thời gian phản xạ)",
-      "speedV": "Tốc độ dẫn truyền xung thần kinh trên sợi thần kinh (m/s, 1 đến 120)",
-      "slow": "Tốc độ phát hình của hoạt cảnh cung phản xạ so với thực (0,05; 0,02 hoặc 0,005)",
-      "compare": "true nếu chạy cả đường phản ứng có ý thức qua não để so sánh",
-      "t": "Thời gian từ lúc kích thích trong hoạt cảnh (s)",
-      "showNames": "true nếu hiện tên các bộ phận trên hình",
-      "o1": "Bộ phận học sinh xếp ở vị trí 1: \"receptor\" (thụ quan), \"afferent\" (nơron hướng tâm), \"centre\" (trung ương thần kinh), \"efferent\" (nơron li tâm), \"effector\" (cơ quan phản ứng)",
-      "o2": "Bộ phận học sinh xếp ở vị trí 2 (giá trị như o1)",
-      "o3": "Bộ phận học sinh xếp ở vị trí 3 (giá trị như o1)",
-      "o4": "Bộ phận học sinh xếp ở vị trí 4 (giá trị như o1)",
-      "o5": "Bộ phận học sinh xếp ở vị trí 5 (giá trị như o1)",
-      "orderAttempts": "Số lần học sinh kiểm tra thứ tự cung phản xạ",
-      "ordered": "true nếu học sinh đã xếp đúng thứ tự",
-      "orderChecked": "true nếu thứ tự hiện tại đã được kiểm tra",
-      "mode": "Cách đo thời gian phản xạ: \"screen\" (bấm khi màn hình chuyển xanh) hoặc \"ruler\" (bắt thước rơi dài 50 cm)",
-      "setSize": "Số lượt đo trong một loạt (3 đến 10)",
-      "phase": "Trạng thái lượt đo: idle, waiting (chờ tín hiệu), go (đã có tín hiệu), false (bấm sớm), slow (quá 2 s), missed (thước rơi qua tay), trial (vừa đo xong một lượt), set (xong một loạt)",
-      "clock": "Thời gian từ đầu lượt đo đang chờ (s)",
-      "waitUntil": "Thời điểm có tín hiệu tính từ đầu lượt (s, ngẫu nhiên 1,5 đến 4)",
+      "job": "Tập truyện đang mở (1 đến 6)",
+      "part": "Câu đang mở trong tập (1 đến 3, tùy tập)",
+      "g11": "Lựa chọn đoán tập 1 câu a: rụt tay hay thấy đau xảy ra trước (0 là chưa đoán, 1 đến 3 theo thứ tự các nút)",
+      "g12": "Lựa chọn đoán tập 1 câu b: chờ não ra lệnh thì lâu gấp mấy lần (0 là chưa đoán, 1 đến 3 theo thứ tự các nút)",
+      "g21": "Lựa chọn đoán tập 2: thiếu một bộ phận thì phản xạ còn không (0 là chưa đoán, 1 đến 3 theo thứ tự các nút)",
+      "g31": "Lựa chọn đoán tập 3: hỏng một chỗ thì mất gì (0 là chưa đoán, 1 đến 3 theo thứ tự các nút)",
+      "g41": "Lựa chọn đoán tập 4 câu a: em nhanh hay chậm hơn phản xạ của Na (0 là chưa đoán, 1 đến 3 theo thứ tự các nút)",
+      "g42": "Lựa chọn đoán tập 4 câu b: tín hiệu thứ hai làm em nhanh hay chậm hơn; đáp án do chính số đo của học sinh quyết định (0 là chưa đoán, 1 đến 3 theo thứ tự các nút)",
+      "g51": "Lựa chọn đoán tập 5 câu a: khi nào chuông làm Mực chảy nước bọt (0 là chưa đoán, 1 đến 3 theo thứ tự các nút)",
+      "g52": "Lựa chọn đoán tập 5 câu b: chỉ rung chuông mà không cho ăn thì sao (0 là chưa đoán, 1 đến 3 theo thứ tự các nút)",
+      "g61": "Lựa chọn đoán tập 6 câu a: sợi nào đưa tin tới trước (0 là chưa đoán, 1 đến 3 theo thứ tự các nút)",
+      "g62": "Lựa chọn đoán tập 6 câu b: tốc độ dẫn hươu cao cổ cần (0 là chưa đoán, 1 đến 3 theo thứ tự các nút)",
+      "slow": "Tốc độ phát phim của tập 1 so với thật (0,04; 0,02; 0,1 hoặc 1)",
+      "sawReal": "true nếu đã xem trọn cảnh phản xạ rụt tay",
+      "sawAsked": "true nếu đã xem trọn cảnh phải chờ não ra lệnh",
+      "o1": "Bộ phận đặt ở chặng 1: \"\" (trống), \"receptor\" (cơ quan thụ cảm), \"afferent\" (nơron hướng tâm), \"centre\" (trung ương thần kinh), \"efferent\" (nơron li tâm), \"effector\" (cơ quan phản ứng)",
+      "o2": "Bộ phận đặt ở chặng 2 (giá trị như o1)",
+      "o3": "Bộ phận đặt ở chặng 3 (giá trị như o1)",
+      "o4": "Bộ phận đặt ở chặng 4 (giá trị như o1)",
+      "o5": "Bộ phận đặt ở chặng 5 (giá trị như o1)",
+      "orderAttempts": "Số lần chạy thử đường dây ở tập 2",
+      "sawWorks": "true nếu đường dây đủ năm bộ phận đã chạy được",
+      "sawGap": "true nếu đã chạy thử khi thiếu đúng một bộ phận khác trung ương thần kinh",
+      "patient": "Người đang ngồi khám (1 chú Tư, 2 cô Lan, 3 anh Bình, 4 bà Sáu là ca làm thêm)",
+      "tFeel": "true nếu đã thử chạm bông cho người đang khám",
+      "tMove": "true nếu đã thử nhờ duỗi chân",
+      "tReflex": "true nếu đã thử gõ gối",
+      "tShock": "true nếu đã thử kích điện nhẹ vào cơ",
+      "c1": "true nếu đã tìm đúng chỗ hỏng của người số 1",
+      "c2": "true nếu đã tìm đúng chỗ hỏng của người số 2",
+      "c3": "true nếu đã tìm đúng chỗ hỏng của người số 3",
+      "c4": "true nếu đã tìm đúng chỗ hỏng của người số 4",
+      "mode": "Tín hiệu đang dùng ở tập 4: \"ruler\" (thước rơi dài 1 m), \"light\" (đèn sáng), \"sound\" (tiếng chuông), \"choice\" (hình tròn thì bấm, hình vuông thì để yên)",
+      "setSize": "Số lần đo trong một loạt (3 đến 10)",
+      "phase": "Trạng thái lần đo: idle, waiting (chờ tín hiệu), go (đã có tín hiệu), hold (đang hiện hình vuông), false (bấm sớm), fooled (bấm nhầm hình vuông), kept (để yên hình vuông), slow (quá 4 s), missed (thước rơi qua tay), trial (vừa đo xong một lần), set (xong một loạt)",
+      "waitUntil": "Thời gian chờ tín hiệu của lần đo (s, ngẫu nhiên 1,5 đến 4)",
+      "decoy": "true nếu lần này hiện hình vuông (chỉ khi mode là choice)",
       "seed": "Hạt giống sinh thời gian chờ ngẫu nhiên",
-      "trials": "Mảng thời gian phản xạ hợp lệ của loạt hiện tại (ms, tối đa 10 lượt)",
+      "trials": "Mảng thời gian phản ứng hợp lệ của loạt đang đo (ms, tối đa 10)",
+      "sets": "Loạt đo đã xong gần nhất của từng tín hiệu: tên tín hiệu và mảng thời gian (ms)",
+      "base": "Tín hiệu của loạt làm mốc so sánh, \"\" khi chưa có",
+      "other": "Tín hiệu của loạt được so với mốc, \"\" khi chưa có",
       "falseStarts": "Số lần bấm sớm (trước tín hiệu hoặc sớm hơn 100 ms sau tín hiệu)",
-      "lastRt": "Thời gian phản xạ của lượt gần nhất (ms)",
-      "lastDistance": "Quãng đường thước rơi đọc được ở lượt gần nhất (m, làm tròn đến mm)"
+      "lastRt": "Thời gian phản ứng của lần gần nhất (ms)",
+      "lastDistance": "Quãng thước rơi đọc được ở lần gần nhất (m, làm tròn đến mm)",
+      "sound": "true nếu bật tiếng chuông của Mực ở tập 5",
+      "bondA": "Mức Mực đã quen chuông ở câu a (0 đến 1, số minh họa)",
+      "bondB": "Mức Mực còn nhớ chuông ở câu b (0 đến 1, số minh họa)",
+      "logA": "Số giọt nước bọt mỗi lần rung chuông ở câu a, tối đa 12 lần gần nhất; n là có cho ăn, −1 − n là không cho ăn",
+      "logB": "Như logA, cho câu b",
+      "sawQuiet": "true nếu đã thấy chuông lúc đầu không làm chảy nước bọt",
+      "sawTrained": "true nếu đã thấy chuông một mình làm Mực chảy từ 5 giọt trở lên",
+      "sawFade": "true nếu đã thấy chuông hết tác dụng sau khi thôi cho ăn",
+      "sorted": "Số thẻ phản xạ đã xếp đúng giỏ (0 đến 6)",
+      "shortLen": "Chiều dài sợi thần kinh trần ở tập 6 (m, 0,01 đến 0,3)",
+      "sawRace": "true nếu đã xem hai sợi đua",
+      "speedV": "Tốc độ dẫn của sợi thần kinh hươu cao cổ (m/s, 1 đến 120)",
+      "tried": "Số lần cho hươu giẫm thử",
+      "sawInTime": "true nếu đã tìm được tốc độ đủ nhanh (cơ nhận lệnh trong 0,1 s)"
     },
     "events": {
-      "stimulate": {
+      "hand-touched": {
         "kind": "action",
-        "description": "Học sinh tạo kích thích để xung thần kinh chạy trên cung phản xạ",
-        "data": {}
+        "description": "Học sinh cho tay Na chạm quai nồi",
+        "data": {
+          "road": "1 là phản xạ qua tủy sống, 2 là phải chờ não ra lệnh"
+        }
+      },
+      "reflex-timed": {
+        "kind": "result",
+        "description": "Cảnh chạm nồi chạy xong",
+        "data": {
+          "road": "1 là phản xạ, 2 là chờ não",
+          "muscle": "Lúc cơ nhận lệnh (ms)",
+          "pain": "Lúc não thấy đau (ms)"
+        }
+      },
+      "part-placed": {
+        "kind": "action",
+        "description": "Học sinh đặt một bộ phận của cung phản xạ",
+        "data": {
+          "part": "Bộ phận: 1 cơ quan thụ cảm, 2 nơron hướng tâm, 3 trung ương, 4 nơron li tâm, 5 cơ quan phản ứng",
+          "socket": "Chặng 1 đến 5; 0 là trả về khay"
+        }
+      },
+      "arc-run": {
+        "kind": "result",
+        "description": "Học sinh chạy thử đường dây",
+        "data": {
+          "passed": "Số chặng tin đi qua được (0 đến 5)",
+          "works": "1 nếu tay rụt được",
+          "missing": "Số chặng còn trống"
+        }
       },
       "arc-ordered": {
         "kind": "goal",
-        "description": "Học sinh sắp xếp đúng thứ tự năm bộ phận của cung phản xạ",
+        "description": "Học sinh nối đúng năm bộ phận của cung phản xạ",
         "data": {
-          "attempts": "Số lần kiểm tra cho đến khi đúng"
+          "attempts": "Số lần chạy thử cho đến khi đúng"
         }
       },
-      "order-wrong": {
-        "kind": "action",
-        "description": "Học sinh kiểm tra một thứ tự cung phản xạ chưa đúng",
+      "patient-tested": {
+        "kind": "result",
+        "description": "Học sinh làm một phép thử với người bệnh",
         "data": {
-          "attempts": "Số lần kiểm tra đến lúc này",
-          "correctPositions": "Số vị trí đã đúng (0 đến 5)"
+          "patient": "Người số 1 đến 4",
+          "test": "1 chạm bông, 2 nhờ duỗi chân, 3 gõ gối, 4 kích cơ",
+          "works": "1 nếu phép thử cho kết quả bình thường"
+        }
+      },
+      "diagnosis": {
+        "kind": "result",
+        "description": "Học sinh kết luận chỗ hỏng",
+        "data": {
+          "patient": "Người số 1 đến 4",
+          "site": "1 nơron hướng tâm, 2 nơron li tâm, 3 đường nối tủy sống với não, 4 cơ",
+          "tests": "Số phép thử đã làm",
+          "solved": "1 nếu đúng và đủ bằng chứng"
         }
       },
       "trial-start": {
         "kind": "action",
-        "description": "Học sinh bắt đầu một lượt đo thời gian phản xạ",
-        "data": {}
+        "description": "Học sinh bắt đầu một lần đo thời gian phản ứng",
+        "data": {
+          "signal": "Tín hiệu: 1 thước rơi, 2 đèn sáng, 3 tiếng chuông, 4 phải chọn hình"
+        }
       },
       "trial": {
         "kind": "result",
-        "description": "Một lượt đo hợp lệ",
+        "description": "Một lần đo hợp lệ",
         "data": {
-          "reactionTime": "Thời gian phản xạ (ms); với thước rơi là t = √(2d/g)",
-          "distance": "Quãng đường thước rơi đọc được (cm); 0 khi đo bằng màn hình"
+          "reactionTime": "Thời gian phản ứng (ms); với thước rơi là t = √(2d : g)",
+          "distance": "Quãng thước rơi đọc được (cm); 0 với tín hiệu khác",
+          "signal": "Tín hiệu: 1 thước rơi, 2 đèn sáng, 3 tiếng chuông, 4 phải chọn hình"
         }
       },
       "trial-set": {
         "kind": "result",
         "description": "Xong một loạt đo",
         "data": {
-          "count": "Số lượt hợp lệ trong loạt",
-          "mean": "Thời gian phản xạ trung bình (ms)",
+          "count": "Số lần hợp lệ trong loạt",
+          "mean": "Trung bình (ms)",
           "sd": "Độ lệch chuẩn mẫu, chia n − 1 (ms)",
-          "falseStarts": "Tổng số lần bấm sớm"
+          "falseStarts": "Tổng số lần bấm sớm",
+          "signal": "Tín hiệu: 1 thước rơi, 2 đèn sáng, 3 tiếng chuông, 4 phải chọn hình"
         }
       },
       "false-start": {
         "kind": "action",
-        "description": "Học sinh bấm trước tín hiệu hoặc quá sớm sau tín hiệu; lượt bị loại",
+        "description": "Học sinh bấm trước tín hiệu hoặc quá sớm sau tín hiệu; lần đó bị loại",
         "data": {
           "falseStarts": "Tổng số lần bấm sớm"
         }
       },
       "trial-missed": {
         "kind": "action",
-        "description": "Học sinh không bấm kịp (quá 2 s, hoặc thước đã rơi qua tay)",
+        "description": "Học sinh không bấm kịp (thước rơi qua tay, hoặc quá 4 s)",
         "data": {
-          "limit": "Thời gian tối đa của lượt (ms)"
+          "limit": "Thời gian tối đa của lần đo (ms)"
         }
       },
       "clear-trials": {
         "kind": "action",
-        "description": "Học sinh xoá các lượt đo",
+        "description": "Học sinh xóa loạt đang đo",
         "data": {}
+      },
+      "dog-trial": {
+        "kind": "result",
+        "description": "Xong một lần rung chuông hoặc cho ăn",
+        "data": {
+          "kind": "1 chỉ rung chuông, 2 rung chuông rồi cho ăn, 3 chỉ cho ăn",
+          "bellDrops": "Số giọt nước bọt khi nghe chuông",
+          "foodDrops": "Số giọt nước bọt khi ăn"
+        }
+      },
+      "card-sorted": {
+        "kind": "action",
+        "description": "Học sinh bỏ một thẻ phản xạ vào giỏ",
+        "data": {
+          "card": "Thẻ số 1 đến 6",
+          "right": "1 nếu đúng giỏ"
+        }
+      },
+      "fibre-raced": {
+        "kind": "result",
+        "description": "Hai sợi thần kinh đua xong",
+        "data": {
+          "shortLength": "Chiều dài sợi trần (m)",
+          "shortTime": "Thời gian của sợi trần (ms)",
+          "longTime": "Thời gian của sợi có vỏ (ms)",
+          "shortWins": "1 nếu sợi trần tới trước"
+        }
+      },
+      "giraffe-tested": {
+        "kind": "result",
+        "description": "Học sinh cho hươu cao cổ giẫm thử",
+        "data": {
+          "speed": "Tốc độ dẫn (m/s)",
+          "time": "Thời gian từ bàn chân tới lúc cơ nhận lệnh (ms)",
+          "inTime": "1 nếu không quá 100 ms"
+        }
+      },
+      "guess-right": {
+        "kind": "goal",
+        "description": "Dự đoán của học sinh khớp với điều vừa xảy ra",
+        "data": {
+          "job": "Tập",
+          "part": "Câu"
+        }
+      },
+      "job-done": {
+        "kind": "goal",
+        "description": "Học sinh làm xong mọi câu của một tập",
+        "data": {
+          "job": "Tập 1 đến 6"
+        }
       }
+    },
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Khoa học tự nhiên",
+      "grade": 8,
+      "topic": "Sinh học cơ thể người",
+      "content": "Hệ thần kinh và các giác quan ở người",
+      "requirements": [
+        "Nêu được chức năng của hệ thần kinh.",
+        "Kể tên được bộ phận trung ương (não, tủy sống) và bộ phận ngoại biên của hệ thần kinh.",
+        "Phần mở rộng (Sinh học 11): nêu được các bộ phận của một cung phản xạ; phân biệt được phản xạ không điều kiện và phản xạ có điều kiện."
+      ],
+      "verified": false,
+      "note": "Yêu cầu cần đạt được viết theo trí nhớ, câu chữ có thể khác văn bản chương trình; chưa đối chiếu với sách. Tên năm bộ phận theo cách gọi của KHTN 8; cách gọi khác: thụ quan, nơron cảm giác, nơron vận động, cơ quan đáp ứng. Dùng làm bài chính ở lớp 8; phần khám đường dây thần kinh, bao myelin và phản xạ có điều kiện đi xa hơn, hợp với Sinh học 11."
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại hoàn toàn thành sáu tập truyện tranh: chạm nồi nóng quay chậm, nối đường dây phản xạ, khám chỗ hỏng, tự đo thời gian phản ứng, tập cho chó Mực, đua hai sợi thần kinh và hươu cao cổ. Mỗi tập đoán trước rồi tự tay thử. Bản cũ chỉ là một hoạt cảnh có sẵn để ngồi xem, xếp thứ tự bằng ô chọn; phần bấm nhanh bị gọi nhầm là thời gian phản xạ trong khi đó là phản ứng có ý thức; thời gian được cộng dồn theo khung hình nên kém chính xác. Giữ lại mô hình đường dẫn, thống kê và phép tính thước rơi; đổi g từ 9,81 sang 9,8 m/s²."
     },
     "url": "/cung-phan-xa/1.0.0/index.html",
     "thumbnailUrl": "/cung-phan-xa/1.0.0/thumb.png"
@@ -10190,24 +10338,167 @@
         "fit": "related"
       }
     ],
-    "description": "Đặt một vật sáng AB trước gương phẳng, gương cầu lõm hoặc gương cầu lồi. Kéo vật để đổi khoảng cách và chiều cao, đổi tiêu cự của gương cầu, quan sát các tia phản xạ dựng nên ảnh A′B′ rồi đọc vị trí, tính chất và số phóng đại của ảnh.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Khoa học tự nhiên",
+      "grade": 7,
+      "topic": "Ánh sáng",
+      "content": "Sự phản xạ ánh sáng; ảnh của vật qua gương phẳng",
+      "requirements": [
+        "Vẽ được hình biểu diễn và nêu được các khái niệm: tia sáng tới, tia sáng phản xạ, pháp tuyến, góc tới, góc phản xạ, mặt phẳng tới, ảnh.",
+        "Thực hiện được thí nghiệm rút ra định luật và phát biểu được nội dung định luật phản xạ ánh sáng.",
+        "Phân biệt được phản xạ và phản xạ khuếch tán.",
+        "Nêu được tính chất ảnh của vật qua gương phẳng.",
+        "Vận dụng định luật phản xạ ánh sáng để dựng ảnh của vật tạo bởi gương phẳng."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Gương cầu lõm, gương cầu lồi và công thức gương cầu (gian 6 và Bàn dựng ảnh) không phải nội dung chính của lớp 7 nên trên màn hình ghi là Mở rộng."
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành Nhà Gương ở hội chợ, xoay quanh một câu hỏi: hình thấy trong gương nằm ở đâu và vì sao. Có 5 gian chính và 1 gian mở rộng, tổng cộng 14 câu, câu nào cũng đoán trước rồi tự tay thử: quay gương rọi trúng sao và thay gương bằng giấy trắng; đặt nến 2 vào đúng chỗ ảnh của nến 1 sau tấm kính, nhìn từ nhiều phía, đặt giấy vào chỗ ảnh thì không hứng được gì; tìm chỗ nhìn trên gương để thấy Vịt trốn; cắt và treo gương ngắn nhất để Nhím, Thỏ hay Hươu soi được cả người, lùi xa cũng không thấy thêm; xoay mũi tên và lật tấm bìa có chữ của chính mình để biết gương đổi chiều nào; mở rộng với gương cầu lõm hứng nắng và gương cầu lồi ở khúc cua. Phép dựng ảnh và công thức gương cầu của bản cũ được giữ trong Bàn dựng ảnh. Bản cũ chỉ có hình dựng tia với bốn điều khiển: không có mục đích, không đoán trước, không có thí nghiệm nào cho thấy vì sao ảnh nằm sau gương, và nặng về công thức gương cầu trong khi bài học chính là gương phẳng."
+    },
+    "description": "Dạo sáu gian của Nhà Gương ở hội chợ cùng Nhím để trả lời một câu hỏi: cái hình mình thấy trong gương nằm ở đâu, và vì sao lại ở đúng chỗ đó? Đoán trước rồi tự tay thử: quay gương rọi trúng sao, đặt nến 2 vào chỗ ảnh của nến 1, tìm chỗ nhìn thấy Vịt trốn, cắt gương ngắn nhất mà vẫn soi được cả người, xem gương đổi bên nào. Phần mở rộng có gương cầu lõm, gương cầu lồi và bàn dựng ảnh bằng tia sáng.",
     "learningGoals": [
-      "Nhận ra ảnh qua gương phẳng là ảnh ảo, cùng chiều, bằng vật và cách gương một khoảng bằng khoảng cách từ vật đến gương.",
-      "Dựng ảnh qua gương cầu bằng các tia đặc biệt: tia song song với trục chính, tia tới đỉnh gương, tia qua tiêu điểm.",
-      "Kiểm chứng công thức gương cầu 1/f = 1/d + 1/d′ và số phóng đại k = −d′/d với quy ước dấu: gương lõm f > 0, gương lồi f < 0, ảnh thật d′ > 0, ảnh ảo d′ < 0.",
-      "Phân biệt các trường hợp của gương cầu lõm: vật ngoài tiêu điểm cho ảnh thật ngược chiều, vật trong khoảng tiêu cự cho ảnh ảo cùng chiều lớn hơn vật, vật ở tâm C cho ảnh thật bằng vật.",
-      "Nhận ra gương cầu lồi luôn cho ảnh ảo, cùng chiều, nhỏ hơn vật."
+      "Vận dụng định luật phản xạ ánh sáng: góc phản xạ bằng góc tới, cả hai đo từ pháp tuyến; gương quay một góc thì tia phản xạ quay góc gấp đôi.",
+      "Phân biệt phản xạ trên gương phẳng và phản xạ khuếch tán trên tờ giấy trắng: ở mỗi điểm vẫn đúng định luật phản xạ.",
+      "Tìm được bằng thí nghiệm vị trí ảnh của vật qua gương phẳng: ở sau gương, cách gương bằng khoảng cách từ vật đến gương, cao bằng vật, là ảnh ảo nên không hứng được trên màn chắn.",
+      "Giải thích được vì sao mắt thấy ảnh: ánh sáng đi từ vật tới gương rồi vào mắt, các tia phản xạ kéo dài gặp nhau ở ảnh; người đứng chỗ khác vẫn thấy ảnh ở đúng chỗ ấy.",
+      "Dựng được ảnh qua gương phẳng để giải bài toán thực tế: gương cao bằng nửa người, treo đúng độ cao, thì soi được cả người dù đứng gần hay xa.",
+      "Nhận ra gương phẳng chỉ đổi chiều trước sau; chữ trong gương bị ngược là do cách ta lật tấm bìa.",
+      "Mở rộng: gương cầu lõm gom ánh sáng Mặt Trời, gương cầu lồi cho vùng nhìn thấy rộng hơn gương phẳng; dựng ảnh qua gương cầu bằng các tia đặc biệt, với 1/f = 1/d + 1/d′ và k = −d′/d."
     ],
     "state": {
+      "job": "Gian đang chơi: beam (Rọi trúng sao), ghost (Ngọn nến ma), seek (Trốn tìm qua gương), tall (Gương soi cả người), swap (Gương đổi bên nào?), curved (Gương cong, mở rộng), free (Bàn dựng ảnh)",
+      "part": "Câu hỏi thứ mấy trong gian, tính từ 0. Gian beam và ghost có 3 câu, seek, tall, swap, curved có 2 câu",
+      "guess": "Dự đoán của học sinh cho câu đang mở: a, b, c, hoặc none (chưa đoán; khi đó chưa thử được gì)",
+      "lamp": "Gian beam: true khi đèn đang bật",
+      "tilt": "Gian beam: góc quay của gương so với nằm ngang (độ, −30 đến 30); dương là quay cùng chiều kim đồng hồ",
+      "starNo": "Gian beam, câu 2: ngôi sao vàng thứ mấy (1 đến 4)",
+      "surface": "Gian beam, câu 3: mặt đang đặt trên giá, mirror (gương phẳng) hoặc paper (tờ giấy trắng)",
+      "d1": "Gian ghost: khoảng cách từ nến 1 đến tấm kính (cm, 6 đến 30)",
+      "c2x": "Gian ghost: vị trí ngang của nến 2 hoặc tờ giấy (cm, −20 đến 20); nến 1 ở −11",
+      "c2z": "Gian ghost: khoảng cách từ nến 2 hoặc tờ giấy đến kính, ở phía sau kính (cm, 2 đến 34)",
+      "c2h": "Gian ghost: chiều cao nến 2 (10, 14 hoặc 18 cm)",
+      "eye": "Gian ghost: hướng Nhím đứng nhìn quanh bàn (độ, −35 đến 85); 0 là nhìn thẳng vào kính",
+      "m1": "Gian seek: chỗ Nhím nhìn trên gương (m, tính từ mép trái phòng)",
+      "m2": "Gian seek: chỗ Thỏ nhìn trên gương (m)",
+      "duckNo": "Gian seek: chỗ trốn thứ mấy của Vịt (1 đến 3)",
+      "friend": "Gian tall: ai đang soi gương, nhim (cao 120 cm, mắt cao 100 cm), tho (100 và 64 cm), huou (200 và 184 cm)",
+      "bottom": "Gian tall: độ cao mép dưới của gương so với sàn (cm)",
+      "top": "Gian tall: độ cao mép trên của gương (cm), luôn cao hơn mép dưới",
+      "stand": "Gian tall: khoảng cách từ người soi đến gương (cm, 40 đến 140)",
+      "dir": "Gian swap: hướng của mũi tên: up, down, window, door, mirror, back (lên, xuống, cửa sổ, cửa ra vào, vào gương, ra xa gương)",
+      "turn": "Gian swap: mặt chữ của tấm bìa, front (quay về phía ta), book (đã lật ngang kiểu mở sách), calendar (đã lật dọc kiểu lật lịch)",
+      "film": "Gian swap: true khi dùng tấm bìa trong suốt thay cho bìa giấy",
+      "word": "Gian swap: chữ trên tấm bìa do học sinh gõ (tối đa 9 kí tự)",
+      "pot": "Gian curved: khoảng cách từ nồi ngô đến gương cầu lõm, dọc trục chính (cm, 6 đến 110); gương có R = 100 cm",
+      "post": "Gian curved: gương treo ở khúc cua, plane (gương phẳng) hoặc convex (gương cầu lồi)",
       "mirrorType": "Loại gương: plane (gương phẳng), concave (gương cầu lõm, f > 0) hoặc convex (gương cầu lồi, f < 0)",
       "focal": "Độ lớn tiêu cự |f| của gương cầu (cm, 5 đến 25); bán kính cong R = 2|f|; không dùng với gương phẳng",
       "distance": "Khoảng cách d từ vật đến gương (cm, 2 đến 60)",
-      "height": "Chiều cao vật AB (cm, 1 đến 10)"
+      "height": "Chiều cao vật AB (cm, 1 đến 10)",
+      "done": "Các câu đã giải xong, cách nhau bằng dấu cách, ví dụ \"beam0 beam1\""
     },
     "events": {
+      "lamp-switched": {
+        "kind": "action",
+        "description": "Học sinh bật hoặc tắt đèn ở gian Rọi trúng sao",
+        "data": {
+          "on": "1 nếu đèn vừa bật, 0 nếu vừa tắt"
+        }
+      },
+      "mirror-turned": {
+        "kind": "action",
+        "description": "Học sinh quay gương rồi thả tay",
+        "data": {
+          "tilt": "Góc quay của gương (độ)",
+          "reflected": "Hướng của tia phản xạ so với phương thẳng đứng (độ), dương là lệch sang phải",
+          "star": "Hướng của ngôi sao cần rọi trúng (độ)"
+        }
+      },
+      "surface-changed": {
+        "kind": "action",
+        "description": "Học sinh thay gương phẳng bằng tờ giấy trắng hoặc ngược lại",
+        "data": {
+          "paper": "1 nếu trên giá là tờ giấy trắng, 0 nếu là gương phẳng"
+        }
+      },
+      "image-searched": {
+        "kind": "result",
+        "description": "Học sinh đặt nến 2 hoặc tờ giấy vào một chỗ sau kính, đổi nến hoặc dời nến 1",
+        "data": {
+          "behind": "Khoảng cách từ vật đang đặt đến kính, phía sau kính (cm)",
+          "sideways": "Độ lệch sang ngang so với ảnh của nến 1 (cm), dương là lệch sang phải",
+          "object": "Khoảng cách từ nến 1 đến kính (cm)",
+          "height": "Chiều cao nến 2 hoặc tờ giấy (cm)",
+          "match": "1 nếu đặt đúng chỗ của ảnh, 0 nếu chưa"
+        }
+      },
+      "looked-from": {
+        "kind": "action",
+        "description": "Học sinh cho Nhím đi vòng quanh bàn để nhìn từ hướng khác",
+        "data": {
+          "angle": "Hướng nhìn (độ), 0 là nhìn thẳng vào kính"
+        }
+      },
+      "glance-tested": {
+        "kind": "result",
+        "description": "Học sinh chọn chỗ nhìn trên gương; ánh sáng từ Vịt tới chỗ đó phản xạ có vào mắt không",
+        "data": {
+          "looker": "1 là Nhím, 2 là Thỏ",
+          "place": "Chỗ nhìn trên gương (m)",
+          "miss": "Tia phản xạ đi lệch mắt bao nhiêu (m); lệch không quá 0,02 là vào mắt",
+          "hit": "1 nếu ánh sáng vào mắt, 0 nếu không"
+        }
+      },
+      "mirror-checked": {
+        "kind": "result",
+        "description": "Kết quả soi gương sau khi cắt, treo lại gương, lùi lại hoặc đổi người soi",
+        "data": {
+          "size": "Chiều cao của gương (cm)",
+          "bottom": "Độ cao mép dưới của gương (cm)",
+          "distance": "Khoảng cách từ người đến gương (cm)",
+          "from": "Phần thân thấp nhất thấy được (cm tính từ sàn)",
+          "to": "Phần thân cao nhất thấy được (cm tính từ sàn)",
+          "whole": "1 nếu thấy cả người, 0 nếu không"
+        }
+      },
+      "arrow-pointed": {
+        "kind": "action",
+        "description": "Học sinh xoay mũi tên đồ chơi trước gương",
+        "data": {
+          "towardsMirror": "1 nếu mũi tên chỉ vào gương hoặc ra xa gương, 0 nếu chỉ hướng khác",
+          "flipped": "1 nếu ảnh của mũi tên chỉ ngược lại, 0 nếu chỉ cùng hướng"
+        }
+      },
+      "card-turned": {
+        "kind": "action",
+        "description": "Học sinh lật tấm bìa có chữ hoặc đổi sang bìa trong",
+        "data": {
+          "way": "0 là mặt chữ quay về phía ta, 1 là lật kiểu mở sách, 2 là lật kiểu lật lịch",
+          "film": "1 nếu dùng bìa trong, 0 nếu dùng bìa giấy"
+        }
+      },
+      "pot-hung": {
+        "kind": "result",
+        "description": "Học sinh treo nồi ngô trước gương cầu lõm hứng nắng",
+        "data": {
+          "distance": "Khoảng cách từ nồi đến gương (cm)",
+          "rays": "Số tia phản xạ trúng nồi trong 12 tia vẽ ra"
+        }
+      },
+      "bend-seen": {
+        "kind": "result",
+        "description": "Học sinh treo gương phẳng hoặc gương cầu lồi ở khúc cua",
+        "data": {
+          "convex": "1 nếu là gương cầu lồi, 0 nếu là gương phẳng",
+          "seen": "Số bạn trong ngõ Nhím thấy được qua gương, trên 8"
+        }
+      },
       "move-object": {
         "kind": "action",
-        "description": "Học sinh kéo vật AB trên hình rồi thả",
+        "description": "Học sinh kéo vật AB trên bàn dựng ảnh rồi thả",
         "data": {
           "distance": "Khoảng cách vật d (cm)",
           "height": "Chiều cao vật AB (cm)"
@@ -10220,6 +10511,21 @@
           "imageDistance": "Khoảng cách ảnh d′ (cm); dương: ảnh thật ở trước gương, âm: ảnh ảo ở sau gương",
           "magnification": "Số phóng đại k = −d′/d; dương: ảnh cùng chiều, âm: ảnh ngược chiều",
           "real": "1 nếu ảnh thật, 0 nếu ảnh ảo"
+        }
+      },
+      "prediction-correct": {
+        "kind": "goal",
+        "description": "Dự đoán đầu tiên của học sinh cho một câu hỏi được thí nghiệm xác nhận là đúng. Mỗi câu nhiều nhất một lần",
+        "data": {
+          "mission": "Số thứ tự của gian (1 đến 6)",
+          "part": "Câu hỏi thứ mấy trong gian, tính từ 1"
+        }
+      },
+      "mission-done": {
+        "kind": "goal",
+        "description": "Học sinh giải xong mọi câu hỏi của một gian. Mỗi gian một lần",
+        "data": {
+          "mission": "Số thứ tự của gian: 1 Rọi trúng sao, 2 Ngọn nến ma, 3 Trốn tìm qua gương, 4 Gương soi cả người, 5 Gương đổi bên nào?, 6 Gương cong (mở rộng)"
         }
       }
     },
@@ -16481,37 +16787,180 @@
         "fit": "main"
       }
     ],
-    "description": "Hòa tan một chất rắn vào nước ở 25 °C: chọn chất tan (NaCl, đường saccharose, CuSO₄, KMnO₄, NaOH), thay đổi khối lượng chất tan cho vào và thể tích nước, làm bay hơi hoặc thêm nước. Mô phỏng cho biết khối lượng chất tan và dung dịch, nồng độ phần trăm C% và nồng độ mol; màu dung dịch đậm dần theo nồng độ, và khi vượt quá độ tan thì dung dịch bão hòa, phần dư nằm ở đáy cốc. Quy ước: coi thể tích dung dịch bằng thể tích nước, khối lượng riêng của nước là 1 g/mL; độ tan là giá trị làm tròn của chất khan ở 25 °C.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Khoa học tự nhiên",
+      "grade": 8,
+      "topic": "Phản ứng hóa học",
+      "content": "Dung dịch và nồng độ",
+      "requirements": [
+        "Nêu được dung dịch là hỗn hợp lỏng đồng nhất của các chất đã tan trong nhau.",
+        "Nêu được định nghĩa độ tan của một chất trong nước, nồng độ phần trăm, nồng độ mol.",
+        "Tính được độ tan, nồng độ phần trăm, nồng độ mol theo công thức.",
+        "Tiến hành được thí nghiệm pha một dung dịch theo một nồng độ cho trước."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Phần trộn hai dung dịch bằng đòn bẩy (cách khác của sơ đồ đường chéo) và phần chất tan chiếm thể tích khi pha 1 M là mở rộng để giải thích, không phải yêu cầu bắt buộc. Độ tan ở 25 °C là số làm tròn; 212 mL cho 1 mol đường saccharose đã tan là số gần đúng cho dung dịch khoảng 1 M."
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành phòng pha dung dịch của trạm cứu hộ rùa biển, do bác sĩ Bạch Tuộc phụ trách. Một câu hỏi xuyên suốt: dung dịch đặc hay loãng tới mức nào, và điều gì làm nó thay đổi? Bảy việc, việc nào có câu hỏi cũng đoán trước rồi tự tay thử: thả phao so hai bình rồi xả bỏ một nửa; cân thử 10 g muối với 100 g nước rồi pha đúng đơn; pha loãng bể cho rùa, cá ngựa, cua; đặt chú cua đỡ đòn cân để đoán nồng độ khi trộn hai xô; kéo mặt trời phơi nước biển tới bão hòa; pha 1 M trong bình có vạch; tự pha và điền sổ tay. Trả lời sai được chính thí nghiệm chỉ ra vì sao sai. Đổi được cặp bình, đơn pha, khách, cặp xô, cỡ bình và chất tan. Bản cũ chỉ có một cốc với danh sách chọn chất, hai thanh trượt và hai nút: C% và C mol hiện sẵn, không có mục đích, không có gì để đoán, không gặp các lỗi hay mắc như coi 10 g trong 100 g nước là 10 %."
+    },
+    "description": "Phòng pha dung dịch của một trạm cứu hộ rùa biển. Học sinh trả lời câu hỏi dung dịch đặc hay loãng tới mức nào và điều gì làm nó thay đổi, qua bảy việc: so hai bình nước muối bằng phao rồi xả bỏ một nửa; pha đúng khối lượng và đúng C% theo đơn; pha loãng nước trong bể cho từng con vật; đoán nồng độ khi trộn hai xô bằng một đòn cân; phơi nắng nước biển cho tới khi bão hòa và tách muối; pha nước đường 1 M bằng bình có vạch; tự pha với NaCl, đường saccharose, CuSO₄, KMnO₄ hoặc NaOH. Mỗi việc đoán trước, tự tay kéo đồ trong cảnh để kiểm tra, rồi xem phép tính từ khối lượng hay thể tích thật trên bàn. Quy ước: ở phần tự pha, coi thể tích dung dịch bằng thể tích nước, nước 1 g/mL, 25 °C; ở phần bình có vạch, thể tích là thể tích thật của dung dịch. Vạch phao, độ mặn mỗi con vật cần, tốc độ bay hơi và số chấm tròn là minh họa.",
     "learningGoals": [
-      "Tính nồng độ phần trăm C% = m_ct / m_dd · 100% và nồng độ mol C_M = n / V.",
-      "Giải thích vì sao khi pha loãng, lượng chất tan không đổi còn nồng độ giảm (C₁V₁ = C₂V₂).",
-      "Phân biệt dung dịch chưa bão hòa và dung dịch bão hòa; dùng độ tan để tính lượng chất tan tối đa trong một lượng nước.",
-      "Dự đoán hiện tượng chất tan kết tinh trở lại khi làm bay hơi nước của dung dịch bão hòa."
+      "Giải thích được nồng độ phần trăm so khối lượng chất tan với khối lượng cả dung dịch: 10 g muối trong 100 g nước là 9,1 %, không phải 10 %.",
+      "Tính và pha được một dung dịch có khối lượng và C% cho trước: m_ct = C% × m_dd / 100, phần còn lại là nước.",
+      "Dự đoán được nồng độ khi thêm nước, thêm chất tan, làm bay hơi, rót bớt, và giải thích bằng lượng chất tan và lượng dung dịch.",
+      "Tìm được nồng độ khi trộn hai dung dịch cùng chất tan; chỉ ra kết quả nằm giữa hai nồng độ và gần dung dịch nặng hơn, không phải tổng.",
+      "Dùng độ tan để giải thích vì sao dung dịch bão hòa không thể đặc thêm; chất chưa tan không tính vào chất tan.",
+      "Tính nồng độ mol C = n / V với V là thể tích dung dịch, và giải thích vì sao phải thêm nước tới vạch thay vì đổ 1 mol vào 1 L nước."
     ],
     "state": {
-      "solute": "Mã chất tan: nacl, saccharose, cuso4, kmno4 hoặc naoh",
-      "added": "Khối lượng chất tan đã cho vào cốc, gồm cả phần chưa tan (g), 0–300",
-      "water": "Thể tích nước trong cốc (mL), 20–500; 1 mL nước nặng 1 g",
-      "saturationReported": "Sự kiện saturated đã được báo trong phiên này hay không (chỉ báo một lần; Đặt lại cho phép báo lại)"
+      "job": "Việc đang làm: same (1), ten (2), dilute (3), mix (4), sun (5), flask (6), free (7)",
+      "g1": "Câu đoán thứ nhất của việc đang làm; none nếu chưa đoán",
+      "g2": "Câu đoán thứ hai của việc đang làm; none nếu chưa đoán",
+      "done": "Số thứ tự các việc đã xong, viết liền, ví dụ \"124\"",
+      "checked": "Hỗn hợp, bể, đòn cân hay bình hiện tại đã được đem thử chưa",
+      "pair": "Việc 1: cặp bình đang dùng (1–3)",
+      "tested": "Việc 1: các bình đã thả phao, gồm chữ a (bình nhỏ) và b (bình to)",
+      "left": "Việc 1: khối lượng dung dịch còn trong bình to (g), 200–400",
+      "order": "Việc 2: 0 là lần thử 10 g muối với 100 g nước, 1–4 là đơn pha",
+      "salt": "Việc 2: khối lượng muối trong cốc (g), 0–60",
+      "poured": "Việc 2: khối lượng nước trong cốc (g), 0–600",
+      "tank": "Việc 3: 1 rùa Na, 2 cá ngựa Tí, 3 cua Càng",
+      "extra": "Việc 3: khối lượng nước đã thêm vào bể (kg), 0–700",
+      "buckets": "Việc 4: cặp xô đang dùng (1–4)",
+      "pivot": "Việc 4: chỗ đặt chú cua, cũng là nồng độ học sinh đoán (%), 0–25",
+      "tries": "Việc 4: số lần đã thả đòn cân với cặp xô này",
+      "sea": "Việc 5: khối lượng nước còn trong bể phơi (g), 50–965; muối ban đầu 35 g",
+      "crumbs": "Việc 5: số lần thả thêm 10 g muối sau khi đã bão hòa, 0–3",
+      "flask": "Việc 6: 0 là lần thử trong ca, 1–3 là bình có vạch",
+      "packs": "Việc 6: số gói đường đã cho vào, mỗi gói 0,25 mol, 0–5",
+      "fill": "Việc 6: thể tích nước đã thêm vào bình có vạch (mL)",
+      "solute": "Việc 7: mã chất tan: nacl, saccharose, cuso4, kmno4 hoặc naoh",
+      "added": "Việc 7: khối lượng chất tan đã cho vào cốc, gồm cả phần chưa tan (g), 0–300",
+      "water": "Việc 7: thể tích nước trong cốc (mL), 20–500; 1 mL nước nặng 1 g",
+      "saturationReported": "Sự kiện saturated đã được báo trong phiên này hay không (chỉ báo một lần; Đặt lại cho phép báo lại)",
+      "found": "Việc 7: các cách đã ghi vào sổ tay: d đặc hơn, l loãng đi, k không đổi"
     },
     "events": {
-      "evaporate": {
+      "guessed": {
         "kind": "action",
-        "description": "Học sinh bấm nút làm bay hơi bớt nước",
+        "description": "Học sinh chọn một câu trả lời đoán trước, trong bong bóng lời thoại hoặc trên bảng điều khiển",
         "data": {
-          "water": "Thể tích nước sau khi bay hơi (mL)"
+          "job": "Số thứ tự việc (1–7)",
+          "question": "Câu đoán thứ mấy của việc đó (1–2)",
+          "choice": "Số thứ tự lựa chọn, tính từ 1"
         }
       },
-      "add-water": {
+      "drained": {
         "kind": "action",
-        "description": "Học sinh bấm nút thêm nước",
+        "description": "Việc 1: xả bớt dung dịch ở bình to",
         "data": {
-          "water": "Thể tích nước sau khi thêm (mL)"
+          "left": "Khối lượng dung dịch còn lại (g)"
+        }
+      },
+      "spooned": {
+        "kind": "action",
+        "description": "Cho thêm muối vào cốc (việc 2) hoặc vào bể đã bão hòa (việc 5)",
+        "data": {
+          "mass": "Khối lượng muối vừa cho (g)",
+          "total": "Tổng khối lượng muối đã cho vào (g)"
+        }
+      },
+      "poured": {
+        "kind": "action",
+        "description": "Thêm nước ở việc 2, 3 hoặc 6 (gửi một lần khi thả tay khỏi vòi hoặc mỗi lần bấm nút)",
+        "data": {
+          "job": "2, 3 hoặc 6",
+          "amount": "Lượng nước vừa thêm: g ở việc 2, kg ở việc 3, mL ở việc 6",
+          "total": "Tổng lượng nước đã thêm, cùng đơn vị"
+        }
+      },
+      "emptied": {
+        "kind": "action",
+        "description": "Đổ đi để pha lại từ đầu",
+        "data": {
+          "job": "2, 3 hoặc 6"
+        }
+      },
+      "sunned": {
+        "kind": "action",
+        "description": "Việc 5: phơi nắng cho bay hơi bớt nước",
+        "data": {
+          "water": "Khối lượng nước còn lại (g)",
+          "percent": "Nồng độ phần trăm của dung dịch (%)"
+        }
+      },
+      "sugar-added": {
+        "kind": "action",
+        "description": "Việc 6: cho đường vào ca hoặc vào bình",
+        "data": {
+          "packs": "Tổng số gói 0,25 mol đã cho",
+          "mol": "Tổng số mol đường (mol)"
+        }
+      },
+      "mixed": {
+        "kind": "action",
+        "description": "Việc 7: thêm chất tan, thêm nước, làm bay hơi hoặc rót bỏ một nửa",
+        "data": {
+          "added": "Khối lượng chất tan trong cốc, gồm cả phần chưa tan (g)",
+          "water": "Thể tích nước trong cốc (mL)"
+        }
+      },
+      "floated": {
+        "kind": "result",
+        "description": "Việc 1: thả phao vào một bình và đọc nồng độ",
+        "data": {
+          "jug": "1 bình nhỏ, 2 bình to",
+          "percent": "Nồng độ phần trăm (%)"
+        }
+      },
+      "handed-in": {
+        "kind": "result",
+        "description": "Việc 2: giao cốc đã pha để kiểm tra theo đơn",
+        "data": {
+          "order": "Số thứ tự đơn (1–4)",
+          "salt": "Khối lượng muối (g)",
+          "water": "Khối lượng nước (g)",
+          "percent": "Nồng độ phần trăm (%)",
+          "correct": "1 nếu cả khối lượng và nồng độ lệch không quá 2 % so với đơn, 0 nếu không"
+        }
+      },
+      "tank-tested": {
+        "kind": "result",
+        "description": "Việc 3: mời con vật vào bể để thử độ mặn",
+        "data": {
+          "tank": "1 rùa Na, 2 cá ngựa Tí, 3 cua Càng",
+          "added": "Khối lượng nước đã thêm (kg)",
+          "percent": "Nồng độ phần trăm (%)",
+          "correct": "1 nếu nồng độ lệch không quá 2 % so với mức cần, 0 nếu không"
+        }
+      },
+      "beam-released": {
+        "kind": "result",
+        "description": "Việc 4: thả đòn cân đặt ở nồng độ đã đoán",
+        "data": {
+          "buckets": "Cặp xô (1–4)",
+          "guess": "Nồng độ học sinh đoán (%)",
+          "percent": "Nồng độ thật của hỗn hợp (%)",
+          "tries": "Lần thử thứ mấy với cặp xô này",
+          "correct": "1 nếu thăng bằng, 0 nếu lệch"
+        }
+      },
+      "flask-corked": {
+        "kind": "result",
+        "description": "Việc 6: đậy nắp bình để kiểm tra",
+        "data": {
+          "flask": "Số thứ tự bình (1–3)",
+          "volume": "Thể tích dung dịch (mL)",
+          "molar": "Nồng độ mol (mol/L); 0 nếu đường chưa tan hết",
+          "correct": "1 nếu đúng số mol và đúng vạch (lệch không quá 1 mL), 0 nếu không"
         }
       },
       "concentration": {
         "kind": "result",
-        "description": "Nồng độ của dung dịch sau khi học sinh đổi xong chất tan, lượng chất tan hoặc lượng nước (thả thanh trượt, chọn chất, bấm nút)",
+        "description": "Việc 7: nồng độ của dung dịch sau khi học sinh đổi xong chất tan, lượng chất tan hoặc lượng nước",
         "data": {
           "cPercent": "Nồng độ phần trăm C% (%)",
           "cM": "Nồng độ mol (mol/L)",
@@ -16521,13 +16970,36 @@
           "water": "Thể tích nước (mL)"
         }
       },
+      "noted": {
+        "kind": "result",
+        "description": "Việc 7: sổ tay ghi được một kiểu thay đổi mới",
+        "data": {
+          "kind": "1 đặc hơn, 2 loãng đi, 3 không đổi",
+          "found": "Số kiểu đã ghi (1–3)"
+        }
+      },
       "saturated": {
         "kind": "goal",
-        "description": "Dung dịch bão hòa lần đầu trong phiên (báo một lần; Đặt lại cho phép báo lại)",
+        "description": "Việc 7: dung dịch bão hòa lần đầu trong phiên (báo một lần; Đặt lại cho phép báo lại)",
         "data": {
           "solute": "Mã chất tan",
           "added": "Khối lượng chất tan đã cho vào (g)",
           "water": "Thể tích nước (mL)"
+        }
+      },
+      "prediction-correct": {
+        "kind": "goal",
+        "description": "Điều đã đoán được thí nghiệm xác nhận là đúng (báo một lần cho mỗi câu của mỗi ví dụ)",
+        "data": {
+          "job": "Số thứ tự việc (1–7)",
+          "question": "Câu đoán thứ mấy của việc đó (1–2); ở việc 4 là đặt đúng ngay lần thả đầu tiên"
+        }
+      },
+      "job-done": {
+        "kind": "goal",
+        "description": "Hoàn thành một việc lần đầu trong phiên (việc 4 cần xong một cặp xô có khối lượng khác nhau; việc 7 cần đủ ba kiểu trong sổ tay)",
+        "data": {
+          "job": "Số thứ tự việc (1–7)"
         }
       }
     },
@@ -19767,58 +20239,224 @@
         "fit": "main"
       }
     ],
-    "description": "Thêm, bớt các khối nghìn, trăm, chục, đơn vị, phần mười và phần trăm. Khi một hàng đủ 10 khối, 10 khối đó đổi thành 1 khối của hàng liền bên trái (có hoạt cảnh). Mô phỏng viết số bằng chữ số với dấu phẩy thập phân, đọc số bằng lời (mốt, lăm, linh/lẻ, mươi, phẩy, \"không năm\" cho 0,05) và điền bảng các hàng. Có thêm ba hoạt động: so sánh với số B (kể cả hai số thập phân có số chữ số khác nhau như 0,5 và 0,45), làm tròn đến hàng đã chọn, và xếp khối theo số mẫu.",
+    "description": "Khu vườn ốc sên trong sương sớm, có Sâu Đo dẫn đường. Em kéo chú kiến cưa que tre 1 m thành 10 khúc, rồi soi to và cưa tiếp để có 0,1 m, 0,01 m, 0,001 m; kéo kính lúp trên thước để tìm nhà của 0,45 ở giữa 0,4 và 0,5 rồi soi nữa, lần nào cũng thấy thêm số; xếp khúc 0,1 m và mẩu 0,01 m làm đường đua để thấy 0,5 m dài hơn 0,45 m; lát ô gạch và đổi 10 ô lấy 1 thanh, 10 thanh lấy 1 tấm; đặt thẻ số 0 vào cuối số hay ngay sau dấu phẩy rồi xem ốc đứng yên hay lùi lại; kéo dấu phẩy đi lạc về đúng chỗ để bé Mi không cao 13,5 m. Việc nào cũng đoán trước rồi tự tay làm; chỗ nào chưa đúng thì Sâu Đo nói rõ vì sao bằng chính số que, số ô đang thấy. Phần tự do có bốn bánh xe số từ 0 đến 9,999, đọc số thành lời, chỉ chỗ của số trên thước, và làm tròn bằng cách cho ốc chạy mưa về cây nấm gần hơn. Đổi được vỏ của Ốc Tí và lúc trong ngày.",
     "learningGoals": [
-      "Hiểu giá trị của chữ số theo vị trí: mỗi hàng gấp 10 lần hàng liền bên phải.",
-      "Đổi 10 đơn vị của một hàng thành 1 đơn vị của hàng liền trên mà giá trị số không đổi.",
-      "Đọc, viết số tự nhiên và số thập phân; đọc đúng mốt, lăm, linh (lẻ), không năm.",
-      "So sánh hai số thập phân bằng cách so sánh lần lượt từng hàng từ trái sang phải; 0,5 = 0,50 > 0,45.",
-      "Làm tròn số thập phân đến hàng phần mười, hàng đơn vị, hàng chục, hàng trăm."
+      "Hiểu mỗi hàng bên phải bé hơn hàng liền trước 10 lần: 1 m, 0,1 m, 0,01 m, 0,001 m.",
+      "Viết được phân số thập phân thành số thập phân: 1/10 = 0,1; 1/100 = 0,01; 1/1000 = 0,001.",
+      "Gọi đúng phần nguyên, phần thập phân, hàng phần mười, hàng phần trăm, hàng phần nghìn; đọc đúng mốt, lăm, linh (lẻ), không trăm.",
+      "Tìm được chỗ của một số thập phân trên thước và thấy giữa hai số thập phân khác nhau luôn còn số khác.",
+      "So sánh hai số thập phân theo từng hàng từ trái sang phải, và giải thích được vì sao 0,45 < 0,5 dù 45 lớn hơn 5.",
+      "Đổi 10 đơn vị của một hàng thành 1 đơn vị của hàng liền bên trái: 0,09 + 0,01 = 0,1; 0,95 + 0,05 = 1.",
+      "Phân biệt số 0 ở tận cùng phần thập phân (0,5 = 0,50) với số 0 giữ chỗ (0,05 bé hơn 0,5 mười lần).",
+      "Biết dấu phẩy cho biết đâu là hàng đơn vị; dời dấu phẩy một chữ số thì số lớn lên hay bé đi 10 lần.",
+      "Làm tròn số thập phân đến hàng đơn vị, hàng phần mười, hàng phần trăm bằng cách xem số gần bên nào hơn."
     ],
     "state": {
-      "th": "Số khối nghìn (0 đến 9)",
-      "h": "Số khối trăm (0 đến 9)",
-      "t": "Số khối chục (0 đến 9)",
-      "u": "Số khối đơn vị (0 đến 9)",
-      "d": "Số khối phần mười (0 đến 9)",
-      "c": "Số khối phần trăm (0 đến 9); số A = 1000·th + 100·h + 10·t + u + d/10 + c/100",
-      "mode": "Hoạt động: \"build\" (đọc, viết số), \"compare\" (so sánh A với B), \"round\" (làm tròn A), \"target\" (xếp khối để được số mẫu)",
-      "bInt": "Phần nguyên của số B (0 đến 9999)",
-      "bD": "Chữ số hàng phần mười của B (0 đến 9)",
-      "bC": "Chữ số hàng phần trăm của B (0 đến 9)",
-      "roundTo": "Hàng làm tròn, tính bằng phần trăm: 10 (hàng phần mười), 100 (hàng đơn vị), 1000 (hàng chục), 10000 (hàng trăm)",
-      "target": "Số mẫu cần xếp trong hoạt động \"target\", tính bằng phần trăm (1234 nghĩa là 12,34)"
+      "mode": "Việc đang làm: \"cut\" (cưa mười), \"zoom\" (kính lúp), \"race\" (ốc đua), \"ten\" (đủ mười đổi một), \"zero\" (số 0 đứng đâu), \"comma\" (dấu phẩy đi lạc), \"free\" (tự do)",
+      "round": "Câu trong việc đang làm, từ 1 đến 3 (phần tự do chỉ có 1)",
+      "step": "Bước trong câu: \"guess\" (đang đoán), \"act\" (đang làm), \"done\" (đã xong)",
+      "guess": "Điều em đã đoán ở câu này, dạng mã chữ; rỗng là chưa đoán",
+      "told": "Lời nhắc đang hiện: \"flag\" (cờ sai chỗ), \"lane0\" hoặc \"lane1\" (đường của Ốc Tí hay Ốc Na chưa đúng), \"whole\" (không bỏ được chữ số phần nguyên), \"size\" (chưa đúng cỡ), \"left\", \"lefts\", \"right\", \"rights\" (dấu phẩy vừa sang trái hay phải một hoặc nhiều chữ số), \"home\" (ốc đã ở ngay dưới nấm); rỗng là không có",
+      "cuts": "Cưa mười: số nhát đã cưa (0–9)",
+      "at": "Kính lúp: khoảng đang soi trên thước, tính từ 0 đến 9",
+      "open": "Kính lúp: true khi kính đã mở ra hàng thước nhỏ hơn",
+      "flag": "Kính lúp: cờ đứng ở vạch thứ mấy của hàng thước đã mở (0–10)",
+      "deep": "Kính lúp, câu 3: số lần đã bấm Soi nữa (0–5)",
+      "laid": "Ốc đua: bốn số, gồm số khúc 0,1 m và số mẩu 0,01 m trên đường của Ốc Tí, rồi của Ốc Na",
+      "lane": "Ốc đua: đường vừa xếp, 0 là của Ốc Tí, 1 là của Ốc Na",
+      "u": "Đủ mười: số tấm (mỗi tấm là 1)",
+      "d": "Đủ mười: số thanh (mỗi thanh là 0,1), từ 0 đến 10; bằng 10 là phải đổi",
+      "c": "Đủ mười: số ô (mỗi ô là 0,01), từ 0 đến 10; bằng 10 là phải đổi",
+      "left": "Đủ mười: số ô hoặc thanh còn phải lát thêm",
+      "cards": "Số 0: các chữ số sau dấu phẩy trên hàng thẻ, dạng chữ, ví dụ \"50\" là 0,50",
+      "comma": "Dấu phẩy: số chữ số đứng trước dấu phẩy (1–4), tính cả các số 0 mờ ở đầu",
+      "v": "Phần tự do: số đang xem, tính bằng phần nghìn (số nguyên 0–9999; 2345 là 2,345)",
+      "place": "Phần tự do: hàng làm tròn, tính bằng phần nghìn: 1000 (hàng đơn vị), 100 (hàng phần mười), 10 (hàng phần trăm)",
+      "lamps": "Sáu việc, \"1\" là đã xong, ví dụ \"100000\"",
+      "shell": "Vỏ của Ốc Tí: \"swirl\" (nâu xoắn), \"candy\" (kẹo hồng), \"melon\" (dưa hấu), \"bee\" (ong vàng)",
+      "time": "Lúc trong ngày: \"morning\" (sớm mai), \"noon\" (nắng trưa), \"night\" (đêm đom đóm)"
     },
     "events": {
-      "block-change": {
+      "job-opened": {
         "kind": "action",
-        "description": "Học sinh thêm hoặc bớt một khối",
+        "description": "Mở một việc, sang câu tiếp theo hoặc làm lại câu này",
         "data": {
-          "place": "Giá trị một khối của hàng vừa đổi (1000, 100, 10, 1, 0.1 hoặc 0.01)",
-          "count": "Số khối của hàng đó sau khi thay đổi (và sau khi đổi 10 khối nếu có)",
-          "value": "Số A sau khi thay đổi"
+          "job": "Việc số mấy: 1 cưa mười, 2 kính lúp, 3 ốc đua, 4 đủ mười, 5 số 0, 6 dấu phẩy, 7 tự do",
+          "round": "Câu số mấy trong việc đó"
         }
       },
-      "regrouped": {
+      "guess-made": {
+        "kind": "action",
+        "description": "Em chọn một điều đoán trước khi làm",
+        "data": {
+          "job": "Việc số mấy: 1 cưa mười, 2 kính lúp, 3 ốc đua, 4 đủ mười, 5 số 0, 6 dấu phẩy, 7 tự do",
+          "round": "Câu số mấy trong việc đó",
+          "guess": "Điều em đoán, đúng như chữ trên nút"
+        }
+      },
+      "cut-made": {
+        "kind": "action",
+        "description": "Cưa mười: vừa cưa thêm",
+        "data": {
+          "cuts": "Số nhát đã cưa",
+          "pieces": "Số mảnh đang có"
+        }
+      },
+      "lens-moved": {
+        "kind": "action",
+        "description": "Kính lúp: dời kính đến một khoảng trên thước",
+        "data": {
+          "from": "Số ở đầu khoảng",
+          "to": "Số ở cuối khoảng"
+        }
+      },
+      "flag-moved": {
+        "kind": "action",
+        "description": "Kính lúp: dời cờ trên hàng thước đã mở",
+        "data": {
+          "tick": "Vạch thứ mấy, từ 0 đến 10"
+        }
+      },
+      "zoomed-on": {
+        "kind": "action",
+        "description": "Kính lúp, câu 3: soi thêm một lần nữa",
+        "data": {
+          "places": "Số chữ số sau dấu phẩy của số vừa tìm thấy"
+        }
+      },
+      "stick-laid": {
+        "kind": "action",
+        "description": "Ốc đua: xếp thêm hoặc lấy bớt một que",
+        "data": {
+          "lane": "Đường số mấy: 1 của Ốc Tí, 2 của Ốc Na",
+          "tenths": "Số khúc 0,1 m trên đường đó",
+          "hundredths": "Số mẩu 0,01 m trên đường đó"
+        }
+      },
+      "tile-laid": {
+        "kind": "action",
+        "description": "Đủ mười: lát thêm một ô hoặc một thanh",
+        "data": {
+          "size": "Giá trị của mảnh vừa lát: 0.01 hoặc 0.1",
+          "value": "Giá trị của cả sân"
+        }
+      },
+      "card-moved": {
+        "kind": "action",
+        "description": "Số 0: đặt, bỏ hoặc trả lại thẻ 0",
+        "data": {
+          "value": "Giá trị của số trên hàng thẻ, tính bằng mét"
+        }
+      },
+      "comma-moved": {
+        "kind": "action",
+        "description": "Dấu phẩy: dời dấu phẩy",
+        "data": {
+          "value": "Số mới, tính bằng mét"
+        }
+      },
+      "number-changed": {
+        "kind": "action",
+        "description": "Phần tự do: xoay bánh xe số hoặc bấm Số khác",
+        "data": {
+          "value": "Số mới"
+        }
+      },
+      "rain-started": {
+        "kind": "action",
+        "description": "Phần tự do: cho mưa để làm tròn số",
+        "data": {
+          "value": "Số đang xem",
+          "place": "Hàng làm tròn: 1, 0.1 hoặc 0.01"
+        }
+      },
+      "rain-stopped": {
+        "kind": "action",
+        "description": "Phần tự do: hết mưa, xem số tiếp",
+        "data": {
+          "value": "Số đang xem"
+        }
+      },
+      "flag-checked": {
         "kind": "result",
-        "description": "Mười khối của một hàng vừa được đổi thành một khối của hàng liền trên; giá trị số không đổi",
+        "description": "Kính lúp: em cắm cờ và được kiểm tra",
         "data": {
-          "place": "Giá trị một khối của hàng nhận thêm khối (1000, 100, 10, 1 hoặc 0.1)",
-          "value": "Số A sau khi đổi"
+          "value": "Số ở chỗ cờ",
+          "target": "Số cần tìm",
+          "right": "1 là đúng, 0 là chưa đúng"
         }
       },
-      "target-built": {
+      "snails-sent": {
+        "kind": "result",
+        "description": "Ốc đua: em thả ốc và hai đường được kiểm tra",
+        "data": {
+          "first": "Độ dài đường của Ốc Tí, tính bằng mét",
+          "second": "Độ dài đường của Ốc Na, tính bằng mét",
+          "right": "1 là cả hai đường đều đúng, 0 là chưa đúng"
+        }
+      },
+      "ten-traded": {
+        "kind": "result",
+        "description": "Đủ mười: đổi 10 mảnh lấy 1 mảnh của hàng liền bên trái; giá trị không đổi",
+        "data": {
+          "into": "Giá trị của mảnh nhận được: 0.1 hoặc 1",
+          "value": "Giá trị của cả sân"
+        }
+      },
+      "size-checked": {
+        "kind": "result",
+        "description": "Dấu phẩy: em báo đã đúng cỡ và được kiểm tra",
+        "data": {
+          "value": "Số đang ghi, tính bằng mét",
+          "right": "1 là đúng, 0 là chưa đúng"
+        }
+      },
+      "rounded": {
+        "kind": "result",
+        "description": "Phần tự do: em chọn cây nấm và số được làm tròn",
+        "data": {
+          "value": "Số đang xem",
+          "place": "Hàng làm tròn: 1, 0.1 hoặc 0.01",
+          "rounded": "Số đã làm tròn",
+          "right": "1 là chọn đúng nấm, 0 là chọn sai"
+        }
+      },
+      "round-done": {
+        "kind": "result",
+        "description": "Làm xong một câu",
+        "data": {
+          "job": "Việc số mấy: 1 cưa mười, 2 kính lúp, 3 ốc đua, 4 đủ mười, 5 số 0, 6 dấu phẩy",
+          "round": "Câu số mấy trong việc đó",
+          "guessRight": "1 là đoán đúng, 0 là đoán sai"
+        }
+      },
+      "job-done": {
         "kind": "goal",
-        "description": "Trong hoạt động xếp số theo mẫu, học sinh vừa xếp đúng số mẫu; báo một lần cho mỗi số mẫu",
+        "description": "Xong câu cuối của một việc; mỗi việc báo một lần",
         "data": {
-          "target": "Số mẫu"
+          "job": "Việc số mấy: 1 cưa mười, 2 kính lúp, 3 ốc đua, 4 đủ mười, 5 số 0, 6 dấu phẩy"
         }
-      },
-      "new-target": {
-        "kind": "action",
-        "description": "Học sinh bấm \"Số khác\" để lấy số mẫu mới",
-        "data": {}
       }
+    },
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Toán",
+      "grade": 5,
+      "topic": "Số và phép tính",
+      "content": "Số thập phân",
+      "requirements": [
+        "Đọc, viết được số thập phân.",
+        "Nhận biết được số thập phân gồm phần nguyên, phần thập phân và hàng của số thập phân.",
+        "Thể hiện được các số đo đại lượng bằng cách dùng số thập phân.",
+        "Nhận biết được cách so sánh hai số thập phân.",
+        "Làm tròn được một số thập phân tới số tự nhiên gần nhất hoặc tới số thập phân có một hoặc hai chữ số ở phần thập phân."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Việc Cưa mười, Kính lúp và phần đọc số hợp nhất với bài khái niệm số thập phân. So sánh, số 0 ở tận cùng, cộng đủ mười và làm tròn đi trước bài một chút hoặc để ôn, nên làm bằng que và ô, chưa cần quy tắc. Cách đọc phần thập phân có ba chữ số (0,035 đọc là không phẩy không trăm ba mươi lăm) theo cách đọc số có ba chữ số; nơi khác có thể đọc từng chữ số. Giáo viên nên xem lại lời đọc này."
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành khu vườn ốc sên với một ý duy nhất: mỗi hàng bên phải bé hơn 10 lần, dấu phẩy chỉ cho biết đâu là hàng đơn vị. Em kéo kiến cưa que tre, kéo kính lúp soi thước, xếp que cho ốc đua, lát ô và tự đổi mười lấy một, đặt thẻ số 0, kéo dấu phẩy đi lạc rồi thấy bé Mi to bằng ngôi nhà. Việc nào cũng đoán trước, tự tay làm, rồi mới viết kết quả; các lỗi hay gặp (0,45 lớn hơn 0,5 vì 45 lớn hơn 5; 0,09 + 0,01 = 0,010; số 0 nào cũng bỏ được; giữa 0,4 và 0,5 không có số nào) đều được trả lời bằng chính que và ô đang thấy. Bản cũ là một bảng khối có nút cộng trừ: khối tự đổi khi đủ 10, dấu so sánh và số làm tròn hiện sẵn, không có gì để đoán, không có tình huống nên em không biết số thập phân để làm gì, và chỉ đến hàng phần trăm."
     },
     "url": "/so-thap-phan/1.0.0/index.html",
     "thumbnailUrl": "/so-thap-phan/1.0.0/thumb.png"
