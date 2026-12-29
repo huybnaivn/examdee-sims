@@ -13,40 +13,141 @@
       "fit": "main"
     }
   ],
-  "description": "Tam giác ABC vuông tại A với góc nhọn B = α. Kéo đỉnh C để đổi góc, kéo đỉnh B để phóng to, thu nhỏ tam giác. Cạnh đối, cạnh kề, cạnh huyền được tô màu theo góc đang xét; sin, cos, tan, cot được tính từ độ dài các cạnh. Tam giác đồng dạng nhỏ hơn cho cùng tỉ số. Xét góc C = 90° − α để thấy quan hệ giữa hai góc phụ nhau, và làm nhiệm vụ tìm góc khi biết một tỉ số lượng giác.",
+  "curriculum": {
+    "programme": "Chương trình giáo dục phổ thông 2018",
+    "subject": "Toán",
+    "grade": 9,
+    "topic": "Hệ thức lượng trong tam giác vuông",
+    "content": "Tỉ số lượng giác của góc nhọn",
+    "requirements": [
+      "Nhận biết được các giá trị sin (sine), côsin (cosine), tang (tangent), côtang (cotangent) của góc nhọn.",
+      "Giải thích được tỉ số lượng giác của các góc nhọn đặc biệt (góc 30°, 45°, 60°) và của hai góc phụ nhau.",
+      "Tính được giá trị (đúng hoặc gần đúng) tỉ số lượng giác của góc nhọn bằng máy tính cầm tay.",
+      "Giải quyết được một số vấn đề thực tiễn gắn với tỉ số lượng giác của góc nhọn (ví dụ: tính độ dài đoạn thẳng, độ lớn góc)."
+    ],
+    "verified": false,
+    "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Mô phỏng cho sẵn bảng giá trị làm tròn đến ba chữ số thập phân thay cho máy tính cầm tay. Việc \"Thả mấy mét?\" tính cạnh từ một góc và một cạnh, gần với bài hệ thức giữa cạnh và góc, nhưng ở đây chỉ dùng định nghĩa sin, cos, tan."
+  },
+  "description": "Hội thả diều trên đê: dây diều, mặt đất và đường thẳng đứng qua diều luôn tạo thành một tam giác vuông. Sáu việc, việc nào cũng đoán trước rồi tự tay thử: thả dài dây gấp đôi xem tỉ số đối/huyền có đổi không; gắn thẻ đối, kề, huyền rồi bật đèn đặt ở đỉnh góc để kiểm tra; chọn sin, cos hay tan để tính số mét dây cho diều chạm chuông; đắp con dốc 10% và 100% để thấy phần trăm là tan của góc; kéo góc lên gấp đôi xem độ cao có gấp đôi không; gấp tờ giấy vuông và tam giác đều để tìm giá trị đúng ở 30°, 45°, 60°. Cuối cùng là bầu trời tự do với bốn tỉ số và thử thách tìm góc.",
   "learningGoals": [
-    "Xác định cạnh đối, cạnh kề, cạnh huyền đối với một góc nhọn và viết sin α = đối/huyền, cos α = kề/huyền, tan α = đối/kề, cot α = kề/đối.",
-    "Giải thích vì sao tỉ số lượng giác chỉ phụ thuộc vào góc, không phụ thuộc kích thước tam giác (tam giác đồng dạng).",
-    "Vận dụng tỉ số lượng giác của hai góc phụ nhau: sin α = cos(90° − α), tan α = cot(90° − α).",
-    "Kiểm chứng tan α · cot α = 1, sin²α + cos²α = 1 và nhớ giá trị lượng giác của góc 30°, 45°, 60°.",
-    "Tìm góc nhọn khi biết một tỉ số lượng giác của nó."
+    "Xác định đúng cạnh đối, cạnh kề, cạnh huyền theo góc nhọn đang xét, kể cả khi đổi góc hoặc xoay tam giác.",
+    "Giải thích vì sao tỉ số lượng giác chỉ phụ thuộc vào góc, không phụ thuộc tam giác to hay nhỏ; sin và cos luôn nhỏ hơn 1 còn tan có thể lớn hơn 1.",
+    "Chọn đúng tỉ số sin, cos hoặc tan để tính một cạnh khi biết một góc nhọn và một cạnh, hoặc tìm góc khi biết hai cạnh.",
+    "Vận dụng sin α = cos(90° − α) với hai góc phụ nhau, và nhận ra góc gấp đôi thì tỉ số không gấp đôi.",
+    "Tự dựng lại giá trị đúng của tỉ số lượng giác góc 30°, 45°, 60° từ nửa hình vuông và nửa tam giác đều."
   ],
   "state": {
-    "alpha": "Góc B = α (độ, số nguyên từ 5 đến 85)",
-    "bc": "Độ dài cạnh huyền BC (cm)",
-    "atC": "true nếu đang xét góc C = 90° − α (cạnh đối và cạnh kề đổi vai trò)",
-    "showSimilar": "true nếu hiện tam giác A'BC' đồng dạng với cạnh huyền bằng một nửa",
-    "task": "Nhiệm vụ tìm góc: 0 không có; 1 sin α = 0,5; 2 cos α = 0,5; 3 tan α = 1; 4 sin α = 0,8; 5 tan α = 2; 6 cos α = 0,9; 7 cot α = 3 (α làm tròn đến độ)",
-    "taskDone": "true khi nhiệm vụ hiện tại đã đạt"
+    "job": "Việc đang làm: size (thả thêm dây), sides (đối hay kề), reel (thả mấy mét), slope (dốc mấy độ), double (góc gấp đôi), paper (gấp giấy), free (tự do)",
+    "round": "Bài thứ mấy trong việc đó, tính từ 0 (sides có 4 bài, các việc khác 3 bài, free 1)",
+    "pick": "Câu trả lời đã chọn (0–2), −1 nếu chưa chọn",
+    "alpha": "Góc nhọn α ở đỉnh B (độ). Bài thả dài dây dùng tam giác 3-4-5 cố định, α ≈ 36,9°, không theo số này",
+    "len": "Độ dài dây diều, là cạnh huyền (m)",
+    "rows": "Các lần đã đo ở việc size: độ dài dây (bài 1) hoặc góc (bài 2 và 3)",
+    "found": "true khi hình đã được đưa tới chỗ cần xem và thả ra",
+    "tags": "Ba thẻ đối, kề, huyền đang ở cạnh nào (0–2 theo thứ tự cạnh của bài), −1 nếu chưa đặt",
+    "lit": "true khi đã bật đèn kiểm tra ba thẻ",
+    "set": "Số mét học sinh đặt ở việc reel (số nguyên)",
+    "thrown": "true khi đã thử số mét đang đặt",
+    "rise": "Độ cao con dốc (m) khi đi ngang 100 m",
+    "tilt": "Góc nghiêng của cây thước đo dốc (độ)",
+    "folded": "true khi tờ giấy đã gấp",
+    "slots": "Tấm số đang nằm ở tử và mẫu (0–2), −1 nếu trống",
+    "atC": "true nếu ở phần tự do đang xét góc C = 90° − α",
+    "task": "Thử thách tìm góc ở phần tự do: 0 không có; 1 sin α = 0,5; 2 cos α = 0,5; 3 tan α = 1; 4 sin α = 0,8; 5 tan α = 2; 6 cos α = 0,9; 7 cot α = 3 (α làm tròn đến độ)",
+    "won": "Các bài đã xong của sáu việc, mỗi việc một số, mỗi bit một bài",
+    "kite": "Kiểu diều: sao, thoi, ca, buom",
+    "color": "Màu diều: son, cham, nghe, la"
   },
   "events": {
-    "drag-vertex": {
+    "round-started": {
       "kind": "action",
-      "description": "Học sinh kéo một đỉnh của tam giác rồi thả",
+      "description": "Học sinh mở hoặc làm lại một bài",
       "data": {
-        "vertex": "1 đỉnh C (đổi góc), 2 đỉnh B (đổi kích thước)",
-        "angle": "Góc α sau khi thả (độ)",
-        "hypotenuse": "Cạnh huyền BC sau khi thả (cm)"
+        "job": "Việc thứ mấy (1 size, 2 sides, 3 reel, 4 slope, 5 double, 6 paper, 7 free)",
+        "round": "Bài thứ mấy trong việc, tính từ 1"
       }
     },
-    "angle-committed": {
+    "guess-made": {
+      "kind": "action",
+      "description": "Học sinh chọn một câu trả lời hoặc một tỉ số",
+      "data": {
+        "job": "Việc thứ mấy (1 size, 2 sides, 3 reel, 4 slope, 5 double, 6 paper, 7 free)",
+        "round": "Bài thứ mấy trong việc, tính từ 1",
+        "choice": "Câu trả lời thứ mấy (1–3)"
+      }
+    },
+    "shape-dragged": {
+      "kind": "action",
+      "description": "Học sinh kéo diều, đèn lồng, đỉnh dốc hoặc cây thước rồi thả tay",
+      "data": {
+        "angle": "Góc α sau khi thả (độ)",
+        "hypotenuse": "Cạnh huyền sau khi thả (m)"
+      }
+    },
+    "tag-placed": {
+      "kind": "action",
+      "description": "Học sinh đặt một thẻ tên cạnh, hoặc gỡ ra",
+      "data": {
+        "tag": "1 đối, 2 kề, 3 huyền",
+        "side": "Cạnh thứ mấy của tam giác (1–3), 0 = gỡ ra"
+      }
+    },
+    "paper-folded": {
+      "kind": "action",
+      "description": "Học sinh gấp tờ giấy",
+      "data": {}
+    },
+    "tile-placed": {
+      "kind": "action",
+      "description": "Học sinh đặt một số vào phân số, hoặc gỡ ra",
+      "data": {
+        "tile": "Tấm số thứ mấy (1–3)",
+        "slot": "1 tử số, 2 mẫu số, 0 = gỡ ra"
+      }
+    },
+    "ratio-measured": {
       "kind": "result",
-      "description": "Học sinh chỉnh xong góc hoặc kích thước tam giác",
+      "description": "Tam giác sau khi học sinh thả tay và các tỉ số của góc α (làm tròn đến 4 chữ số thập phân)",
       "data": {
         "angle": "Góc α (độ)",
+        "hypotenuse": "Cạnh huyền (m)",
         "sin": "sin α",
         "cos": "cos α",
         "tan": "tan α"
+      }
+    },
+    "answered": {
+      "kind": "result",
+      "description": "Câu trả lời của học sinh vừa được hình kiểm tra",
+      "data": {
+        "job": "Việc thứ mấy (1 size, 2 sides, 3 reel, 4 slope, 5 double, 6 paper, 7 free)",
+        "round": "Bài thứ mấy trong việc, tính từ 1",
+        "correct": "1 đúng, 0 chưa đúng"
+      }
+    },
+    "length-tried": {
+      "kind": "result",
+      "description": "Học sinh thử số mét đã tính",
+      "data": {
+        "job": "Việc thứ mấy (1 size, 2 sides, 3 reel, 4 slope, 5 double, 6 paper, 7 free)",
+        "round": "Bài thứ mấy trong việc, tính từ 1",
+        "length": "Số mét đã đặt",
+        "hit": "1 trúng (đúng khi làm tròn đến mét), 0 trượt"
+      }
+    },
+    "solved": {
+      "kind": "goal",
+      "description": "Học sinh làm xong một bài lần đầu",
+      "data": {
+        "job": "Việc thứ mấy (1 size, 2 sides, 3 reel, 4 slope, 5 double, 6 paper, 7 free)",
+        "round": "Bài thứ mấy trong việc, tính từ 1"
+      }
+    },
+    "job-done": {
+      "kind": "goal",
+      "description": "Học sinh làm xong mọi bài của một việc",
+      "data": {
+        "job": "Việc thứ mấy (1 size, 2 sides, 3 reel, 4 slope, 5 double, 6 paper, 7 free)"
       }
     },
     "angle-found": {
@@ -54,8 +155,12 @@
       "description": "Học sinh tìm đúng góc α (làm tròn đến độ) có tỉ số lượng giác được yêu cầu",
       "data": {
         "angle": "Góc tìm được (độ)",
-        "task": "Số thứ tự nhiệm vụ (xem state.task)"
+        "task": "Số thứ tự thử thách (xem state.task)"
       }
     }
+  },
+  "review": {
+    "round": 1,
+    "note": "Làm lại từ đầu thành hội thả diều trên đê: kéo diều, đèn lồng, con dốc, cây thước, tờ giấy và các thẻ ngay trong hình; 6 việc với 19 bài, bài nào cũng đoán hoặc tự đặt trước rồi mới thử; đèn đặt ở đỉnh góc chỉ ra cạnh đối; tính số mét rồi thả diều chạm chuông, thả quà trúng giỏ, dựng sào tới diều; con dốc đắp bằng tay với thước đo góc; gấp giấy để tìm giá trị đúng; mỗi lần sai đều nói vì sao; đổi được kiểu và màu diều; thử thách tìm góc của bản cũ nằm ở phần tự do. Bản cũ chỉ có một tam giác, vài thanh trượt và bảng bốn tỉ số: không có mục đích, không đoán trước, không có bất ngờ, không nói tới lỗi hay gặp."
   }
 }
