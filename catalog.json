@@ -9472,48 +9472,183 @@
         "fit": "main"
       }
     ],
-    "description": "Một cốc dung dịch chứa enzyme và cơ chất: mỗi phân tử enzyme gắn cơ chất vào trung tâm hoạt động rồi giải phóng sản phẩm. Học sinh chọn enzyme (amylase nước bọt, pH tối ưu 6,8; pepsin dạ dày, pH tối ưu 2; trypsin ruột non, pH tối ưu 8), chỉnh nhiệt độ, pH, nồng độ cơ chất ban đầu và lượng enzyme. Mô hình động học Michaelis – Menten: v = Vmax·[S]/(Km + [S]), với Vmax = 1 mmol/L/phút × lượng enzyme × hệ số nhiệt độ × hệ số pH × phần enzyme chưa biến tính. Hệ số nhiệt độ tăng gấp đôi khi tăng 10 °C cho đến nhiệt độ tối ưu 37 °C rồi giảm; trên 45 °C enzyme bị biến tính không thuận nghịch (đến 60 °C thì mất hết hoạt tính) và làm nguội không khôi phục được. Hệ số pH là đường chuông quanh pH tối ưu của từng enzyme. Đồ thị cho lượng sản phẩm theo thời gian và tốc độ phản ứng theo nồng độ cơ chất, nhiệt độ hoặc pH. Các hằng số Km và Vmax chỉ có tính minh hoạ.",
+    "description": "Gánh tò he của cô Nga: mọi phân tử đều nặn bằng bột màu trên khay tre. Học sinh làm sáu việc, việc nào cũng đoán trước rồi tự tay kéo thả để kiểm tra. (1) Thả tinh bột, cellulose, protein vào chỗ lõm của amylase xem chuỗi nào khớp, rồi cho một phân tử enzyme cắt 100 chuỗi: enzyme vẫn còn nguyên. (2) Nhúng một ống enzyme vào nước đá rồi về 37 °C, sau đó đun sôi rồi về 37 °C: lạnh chỉ làm chậm, đun sôi thì hỏng hẳn; đo hoạt tính dọc thước nhiệt độ. (3) Đo amylase ở pH dạ dày, rồi tìm nơi làm việc của hai enzyme chưa biết tên (pepsin và trypsin) trên thước pH. (4) Cắm cờ đoán tốc độ khi gấp đôi cơ chất, đổ thêm từng muôi, thêm enzyme, thả chất ức chế rồi giành lại chỗ bằng cơ chất. (5) Tự bố trí thí nghiệm iodine với bốn ống nghiệm và một ống đối chứng, thử màu, rồi đưa ống lạnh và ống đun sôi về nước ấm để thử lại. (6) Cứu mẻ thạch dứa không đông: chọn cách xử lí dứa và loại bột làm đông. Mô hình: v = Vmax·[S]/(Km + [S]), Vmax tỉ lệ với lượng enzyme, hoạt tính gấp đôi khi tăng 10 °C cho tới 37 °C rồi giảm, trên 45 °C enzyme biến tính không thuận nghịch theo cả nhiệt độ lẫn thời gian, đường chuông quanh pH tối ưu, ức chế cạnh tranh làm tăng Km. Các hằng số chỉ để minh hoạ; số phân tử đang bận trên khay khớp với công thức.",
     "learningGoals": [
-      "Trình bày được cơ chế tác động của enzyme: enzyme liên kết với cơ chất tại trung tâm hoạt động tạo phức hợp enzyme – cơ chất rồi giải phóng sản phẩm.",
-      "Giải thích ảnh hưởng của nồng độ cơ chất: tốc độ tăng rồi tiến tới Vmax khi enzyme bão hoà cơ chất; tại [S] = Km tốc độ bằng một nửa Vmax.",
-      "Nhận ra tốc độ phản ứng tỉ lệ thuận với nồng độ enzyme khi cơ chất dư.",
-      "Giải thích ảnh hưởng của nhiệt độ: mỗi enzyme có nhiệt độ tối ưu; nhiệt độ quá cao làm enzyme biến tính, mất hoạt tính không hồi phục.",
-      "Nhận ra mỗi enzyme có pH tối ưu riêng, phù hợp với nơi nó hoạt động trong ống tiêu hoá (pepsin ở dạ dày, trypsin ở ruột non, amylase ở khoang miệng)."
+      "Mô tả được cơ chế tác động của enzyme: cơ chất khớp vào trung tâm hoạt động (khớp cảm ứng) tạo phức hợp enzyme – cơ chất, rồi enzyme giải phóng sản phẩm và còn nguyên để làm tiếp.",
+      "Giải thích được vì sao enzyme có tính đặc hiệu, dựa vào sự khớp giữa trung tâm hoạt động và cơ chất.",
+      "Nêu được enzyme làm giảm năng lượng hoạt hoá nên phản ứng nhanh hơn, không bị dùng mất và không đổi lượng sản phẩm cuối cùng.",
+      "Phân biệt được hai ảnh hưởng của nhiệt độ: lạnh chỉ làm enzyme chậm lại, còn nóng quá làm enzyme biến tính, để nguội cũng không hồi phục.",
+      "Nhận ra mỗi enzyme có nhiệt độ và pH tối ưu riêng, ví dụ amylase khoảng pH 6,8, pepsin khoảng pH 2, trypsin khoảng pH 8.",
+      "Giải thích được vì sao thêm cơ chất thì tốc độ tăng ít dần, thêm enzyme thì tốc độ tăng theo, và chất ức chế làm chậm phản ứng.",
+      "Bố trí được thí nghiệm về ảnh hưởng của nhiệt độ tới amylase: chỉ thay đổi một yếu tố, có ống đối chứng, đọc kết quả bằng iodine.",
+      "Vận dụng để giải thích vì sao dứa tươi làm thạch gelatin không đông."
     ],
     "state": {
-      "enzyme": "Enzyme đang dùng: \"amylase\" (Km = 4 mmol/L, pH tối ưu 6,8), \"pepsin\" (Km = 2 mmol/L, pH tối ưu 2) hoặc \"trypsin\" (Km = 1 mmol/L, pH tối ưu 8)",
-      "temp": "Nhiệt độ của dung dịch, °C (0 đến 70)",
-      "pH": "pH của dung dịch (0 đến 14)",
-      "substrate": "Nồng độ cơ chất ban đầu [S]₀, mmol/L (0 đến 20)",
-      "amount": "Lượng enzyme, đơn vị (0 đến 5); 1 đơn vị ở điều kiện tối ưu có Vmax = 1 mmol/L/phút",
-      "active": "Phần enzyme chưa bị biến tính (0 đến 1); chỉ giảm khi đặt nhiệt độ trên 45 °C và không tăng lại khi làm nguội",
-      "time": "Thời gian từ lúc bắt đầu phản ứng, phút (0 đến 30)",
-      "S": "Nồng độ cơ chất còn lại, mmol/L; sản phẩm đã tạo = substrate − S",
-      "curve": "Đồ thị tốc độ đang hiển thị: \"substrate\" theo [S], \"temp\" theo nhiệt độ, \"pH\" theo pH"
+      "job": "Việc đang làm, 1 đến 6",
+      "step": "Bước trong việc đó, từ 0",
+      "guess": "Điều em đoán ở bước này, 1 đến 3 (0 = chưa đoán); ở việc 4 bước 0 thì 1 = đã chốt lá cờ",
+      "judged": "true khi thí nghiệm của bước này đã xong và đã so với điều em đoán; tính lại từ các khoá khác khi khôi phục",
+      "finished": "Các việc đã xong, ví dụ \"135\"",
+      "last": "Thao tác vừa làm, để chọn lời nhận xét",
+      "dough": "Màu bột nặn amylase: jade, lotus, violet, sky",
+      "tried": "Việc 1: các chuỗi đã thử, S tinh bột, C cellulose, P protein",
+      "fed": "Việc 1: số chuỗi tinh bột đã cắt, 0 đến 100",
+      "bath": "Việc 2: ống đang ở chậu nào: ice (0 °C), warm (37 °C), boil (100 °C)",
+      "temp": "Việc 2: nhiệt độ trong ống, °C",
+      "alive": "Việc 2: phần enzyme còn nguyên dạng, 0 đến 1; chỉ giảm, không tăng lại khi làm nguội",
+      "log": "Việc 2: các lần đo, dạng \"nhiệt độ:% enzyme nguyên dạng\", ví dụ \"37:100,0:100\"",
+      "setT": "Việc 2: vị trí ống trên thước nhiệt độ, 0 đến 80 °C",
+      "pts": "Các điểm đã đo: nhiệt độ hoặc pH, cách nhau bằng dấu phẩy; ở việc 4 là \"cơ chất/enzyme\" hoặc \"cơ chất/enzyme/chất ức chế\"",
+      "enzyme": "Enzyme trong ống: amylase, pepsin hoặc trypsin",
+      "pH": "Việc 3: vị trí ống trên thước pH, 1 đến 12",
+      "S": "Việc 4: số phần cơ chất trong khay, 4 đến 40",
+      "E": "Việc 4: số phân tử enzyme vẽ trong khay, 6 hoặc 12",
+      "I": "Việc 4: lượng chất ức chế, 0 hoặc 4 (tính theo hằng số ức chế)",
+      "flag": "Việc 4: tốc độ em đoán khi gấp đôi cơ chất, 0 đến 300 chuỗi mỗi phút",
+      "bath1": "Việc 5: ống 1 ở đâu: rack (trên giá), ice, warm, boil",
+      "bath2": "Việc 5: ống 2 ở đâu",
+      "bath3": "Việc 5: ống 3 ở đâu",
+      "bath4": "Việc 5: ống 4 (đối chứng) ở đâu",
+      "fill": "Việc 5: chất đổ vào ống 4: none, water (nước cất), amylase",
+      "runs": "Việc 5: chỗ của bốn ống trong mỗi lần đợi 10 phút, I đá, W ấm, B sôi, ví dụ \"IWBW,WWWW\"",
+      "read": "Việc 5: các ống đã nhỏ iodine vào giọt, ví dụ \"124\"",
+      "fruit": "Việc 6: dứa trong khuôn: none, fresh (tươi), ice (ướp đá), boiled (đun sôi)",
+      "powder": "Việc 6: bột trong khuôn: none, gelatin, double (gấp đôi gelatin), agar",
+      "served": "Việc 6: true khi thạch đã lấy ra khỏi tủ lạnh",
+      "tested": "Việc 6: các mẻ đã thử, ví dụ \"fresh+gelatin,boiled+gelatin\""
     },
     "events": {
-      "rate-measured": {
-        "kind": "result",
-        "description": "Học sinh vừa chỉnh xong một điều kiện; tốc độ ban đầu của phản ứng ở điều kiện mới",
+      "guessed": {
+        "kind": "action",
+        "description": "Học sinh chốt điều mình đoán trước khi thử",
         "data": {
-          "rate": "Tốc độ ban đầu v₀ = Vmax·[S]₀/(Km + [S]₀) (mmol/L/phút)",
-          "fraction": "v₀ / Vmax = [S]₀/(Km + [S]₀), phần enzyme đang gắn cơ chất (0 đến 1)",
-          "vmax": "Vmax ở điều kiện hiện tại (mmol/L/phút)"
+          "job": "Việc, 1 đến 6",
+          "step": "Bước, từ 1",
+          "choice": "Lựa chọn 1 đến 3; ở việc 4 bước 1 là tốc độ của lá cờ (chuỗi mỗi phút)"
+        }
+      },
+      "piece-offered": {
+        "kind": "action",
+        "description": "Học sinh đưa một chuỗi vào trung tâm hoạt động của amylase",
+        "data": {
+          "piece": "1 tinh bột, 2 cellulose, 3 protein",
+          "fits": "1 nếu khớp và bị cắt, 0 nếu không"
+        }
+      },
+      "tube-moved": {
+        "kind": "action",
+        "description": "Việc 2: chuyển ống enzyme sang chậu khác",
+        "data": {
+          "temperature": "Nhiệt độ của chậu (°C)"
         }
       },
       "denatured": {
         "kind": "action",
-        "description": "Học sinh đặt nhiệt độ trên 45 °C làm một phần enzyme bị biến tính không thuận nghịch",
+        "description": "Việc 2: ống đã sôi, enzyme biến tính không thuận nghịch",
         "data": {
-          "temperature": "Nhiệt độ đã đặt (°C)",
-          "active": "Phần enzyme còn hoạt động sau khi biến tính (0 đến 1)"
+          "temperature": "Nhiệt độ (°C)",
+          "active": "Phần enzyme còn nguyên dạng (0 đến 1)"
         }
       },
       "new-enzyme": {
         "kind": "action",
-        "description": "Học sinh thay dung dịch enzyme đã bị biến tính bằng enzyme mới",
+        "description": "Việc 2: lấy ống enzyme mới thay ống đã hỏng",
+        "data": {}
+      },
+      "tube-placed": {
+        "kind": "action",
+        "description": "Việc 5: đặt một ống nghiệm vào chậu",
+        "data": {
+          "tube": "Ống 1 đến 4",
+          "temperature": "Nhiệt độ nơi đặt (°C); 25 là trên giá"
+        }
+      },
+      "control-filled": {
+        "kind": "action",
+        "description": "Việc 5: chọn chất đổ thêm vào ống 4",
+        "data": {
+          "amylase": "1 nếu là amylase, 0 nếu là nước cất"
+        }
+      },
+      "rate-measured": {
+        "kind": "result",
+        "description": "Đo được hoạt tính hoặc tốc độ ở điều kiện vừa đặt. Việc 2 và 3 gửi activity, temperature, pH; việc 4 gửi rate, substrate, enzyme, inhibitor",
+        "data": {
+          "activity": "Hoạt tính so với lúc tối ưu (%)",
+          "temperature": "Nhiệt độ (°C)",
+          "pH": "pH",
+          "rate": "Số chuỗi cắt mỗi phút",
+          "substrate": "Số phần cơ chất",
+          "enzyme": "Số phân tử enzyme trong khay",
+          "inhibitor": "1 nếu có chất ức chế"
+        }
+      },
+      "guess-checked": {
+        "kind": "result",
+        "description": "Thí nghiệm của bước này đã xong, so với điều đã đoán; ở việc 3 bước 2 và 3 là câu trả lời sau khi đo",
+        "data": {
+          "job": "Việc, 1 đến 6",
+          "step": "Bước, từ 1",
+          "choice": "Điều đã đoán",
+          "correct": "1 đúng, 0 sai"
+        }
+      },
+      "plan-checked": {
+        "kind": "result",
+        "description": "Việc 5: học sinh bấm đợi với cách bố trí của mình",
+        "data": {
+          "fair": "1 nếu so sánh được (chỉ khác một yếu tố, có đối chứng), 0 nếu chưa"
+        }
+      },
+      "iodine-read": {
+        "kind": "result",
+        "description": "Việc 5: nhỏ iodine vào giọt của một ống",
+        "data": {
+          "tube": "Ống 1 đến 4",
+          "starchLeft": "Tinh bột còn lại (%)",
+          "enzymeIntact": "Enzyme còn nguyên dạng (%); ống đối chứng luôn báo như ống chưa đun"
+        }
+      },
+      "jelly-checked": {
+        "kind": "result",
+        "description": "Việc 6: lấy mẻ thạch ra khỏi tủ lạnh",
+        "data": {
+          "fruit": "1 dứa tươi, 2 ướp đá, 3 đun sôi",
+          "powder": "1 gelatin, 2 gấp đôi gelatin, 3 agar",
+          "set": "1 nếu đông, 0 nếu lỏng"
+        }
+      },
+      "job-done": {
+        "kind": "goal",
+        "description": "Xong một việc, nặn được một con tò he; mỗi việc chỉ báo một lần",
+        "data": {
+          "job": "Việc, 1 đến 6",
+          "finished": "Số việc đã xong"
+        }
+      },
+      "all-done": {
+        "kind": "goal",
+        "description": "Xong cả sáu việc",
         "data": {}
       }
+    },
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Sinh học",
+      "grade": 10,
+      "topic": "Trao đổi chất và chuyển hoá năng lượng ở tế bào",
+      "content": "Enzyme",
+      "requirements": [
+        "Nêu được khái niệm, cấu trúc và cơ chế tác động của enzyme, vai trò của enzyme trong trao đổi chất và chuyển hoá năng lượng.",
+        "Phân tích được các yếu tố ảnh hưởng đến hoạt động xúc tác của enzyme.",
+        "Thực hành: làm được thí nghiệm phân tích ảnh hưởng của một số yếu tố đến hoạt tính của enzyme; thí nghiệm kiểm tra hoạt tính thuỷ phân tinh bột của amylase."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. pH và nhiệt độ tối ưu là giá trị thường gặp trong sách; Km, tốc độ biến tính, lượng chất ức chế và ngưỡng đổi màu của iodine là số minh hoạ. Phương trình Michaelis – Menten chỉ chạy bên trong, không bắt học sinh lớp 10 dùng."
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành gánh tò he: mỗi phân tử là một khối bột nặn trên khay tre, enzyme là một sợi bột gấp cuộn, đun sôi thì chính sợi đó bung rối. Sáu việc đều đoán trước rồi tự kéo thả: thử chuỗi nào khớp, nhúng ống vào nước đá và nồi sôi, dò pH của hai enzyme lạ, cắm cờ đoán tốc độ rồi đổ cơ chất, thả chất ức chế, tự bố trí thí nghiệm iodine có đối chứng, cứu mẻ thạch dứa. Xong mỗi việc được một con tò he. Lời nhận xét giải thích vì sao và nói thẳng các hiểu nhầm hay gặp (enzyme bị dùng hết, càng nóng càng nhanh, lạnh làm hỏng enzyme, enzyme chết). Bản cũ chỉ có một cốc chấm tròn, bốn thanh trượt và đồ thị: không có mục đích, không phải đoán, không tự làm thí nghiệm nào."
     },
     "url": "/enzyme/1.0.0/index.html",
     "thumbnailUrl": "/enzyme/1.0.0/thumb.png"
@@ -12656,31 +12791,191 @@
         "fit": "related"
       }
     ],
-    "description": "Chọn hai nguyên tố trong H, C, N, O, F, Na, Mg, Cl, K, Ca. Sim tính hiệu độ âm điện Δχ, xếp loại liên kết theo ngưỡng trong sách giáo khoa (Δχ < 0,4: cộng hóa trị không phân cực; 0,4 ≤ Δχ < 1,7: cộng hóa trị phân cực; Δχ ≥ 1,7: ion), lập công thức hợp chất theo hóa trị, vẽ sơ đồ Lewis (sự nhường, nhận electron với liên kết ion; các cặp electron dùng chung với liên kết cộng hóa trị) và kiểm tra quy tắc octet.",
+    "description": "Xưởng kim hoàn của bác Bồ Các. Mỗi nguyên tử là một mặt dây có 8 ổ ngọc ở lớp ngoài cùng, mỗi viên ngọc là 1 electron lớp ngoài cùng. Sáu việc, việc nào cũng đoán trước rồi tự tay thử: (1) kéo electron từ kim loại sang phi kim, thêm nguyên tử cho tới khi mọi lớp ngoài cùng đủ 8 để tìm ra NaCl, MgCl₂, Na₂O, MgO, Al₂O₃; (2) thả electron vào khoảng giữa để góp chung, làm ra Cl₂, H₂, O₂, H₂O, N₂, HCl, NH₃, CH₄, CO₂ kèm công thức Lewis; (3) xếp từng cặp nguyên tử vào hộp không phân cực, phân cực hay ion theo hiệu độ âm điện Δχ, gặp ngoại lệ HF; (4) đặt ion quanh một Na⁺ rồi gõ cho lớp ion trượt, thấy hạt muối không có phân tử NaCl và vì sao muối giòn; (5) đun nước đá và muối ăn, đếm liên kết O–H khi nước chảy rồi sôi; (6) nối mạch thử muối rắn, muối chảy, nước muối, nước đường, nước HCl. Độ âm điện theo thang Pauling; mốc 0,4 và 1,7 chỉ là quy ước gần đúng. Mô hình vẽ electron thành viên ngọc trên vòng tròn phẳng, không theo tỉ lệ; electron thật không đứng yên và phân tử thật không phẳng như hình. Quy tắc octet là xu hướng, có ngoại lệ; nguyên tử không “muốn” gì, trạng thái đủ 8 (với H là 2) ở đây có năng lượng thấp hơn. Nhiệt độ nóng chảy: nước đá 0 °C, NaCl 801 °C ở áp suất khí quyển; thời gian đun được rút ngắn.",
     "learningGoals": [
-      "Dùng hiệu độ âm điện Δχ để dự đoán liên kết cộng hóa trị không phân cực, cộng hóa trị phân cực hay liên kết ion, và biết ngưỡng này chỉ gần đúng (ví dụ HF).",
-      "Mô tả sự hình thành liên kết ion bằng sự nhường và nhận electron để tạo các ion có lớp vỏ giống khí hiếm.",
-      "Mô tả liên kết cộng hóa trị bằng các cặp electron dùng chung: liên kết đơn, đôi, ba.",
-      "Lập công thức hợp chất hai nguyên tố theo hóa trị và kiểm tra quy tắc octet (duet với H)."
+      "Giải thích được sự tạo thành ion dương, ion âm khi kim loại cho và phi kim nhận electron, và nêu được liên kết ion là lực hút tĩnh điện giữa các ion trái dấu.",
+      "Tìm được công thức hợp chất ion bằng cách cho số electron cho bằng số electron nhận, tổng điện tích bằng 0.",
+      "Giải thích được liên kết cộng hóa trị bằng các cặp electron dùng chung, phân biệt liên kết đơn, đôi, ba và đọc được công thức Lewis của phân tử đơn giản.",
+      "Dùng hiệu độ âm điện để dự đoán loại liên kết và biết đây là quy ước gần đúng, có ngoại lệ như HF.",
+      "Mô tả được tinh thể NaCl là mạng ion, mỗi ion có 6 ion trái dấu sát quanh, không có phân tử NaCl riêng lẻ.",
+      "Giải thích được vì sao hợp chất ion khó nóng chảy, giòn và chỉ dẫn điện khi ion di chuyển được; vì sao nước đá chảy mà liên kết O–H không đứt."
     ],
     "state": {
-      "a": "Kí hiệu nguyên tố thứ nhất: H, C, N, O, F, Na, Mg, Cl, K hoặc Ca",
-      "b": "Kí hiệu nguyên tố thứ hai, cùng danh sách; có thể trùng nguyên tố thứ nhất (H₂, N₂, O₂, F₂, Cl₂)",
-      "showShells": "true nếu hiện cấu hình electron theo lớp của hai nguyên tố"
+      "job": "Việc đang làm: give (cho hẳn), share (góp chung), ruler (thước Δχ), salt (hạt muối), melt (nung chảy), lamp (đèn thử)",
+      "g1": "Câu đoán thứ nhất của việc đang làm: mã phương án đã chọn, none nếu chưa đoán",
+      "g2": "Câu đoán thứ hai của việc đang làm (chỉ có ở salt và melt), none nếu chưa đoán",
+      "done": "Các việc đã xong, ghi bằng số thứ tự 1–6 viết liền, ví dụ 134",
+      "made": "Các món đã làm xong ở việc 1 và 2, cách nhau bằng dấu cách, ví dụ NaCl H2O",
+      "give": "Món của việc 1: NaCl, MgCl2, Na2O, MgO hoặc Al2O3",
+      "nM": "Số nguyên tử kim loại trên nhung ở việc 1 (1–3)",
+      "nX": "Số nguyên tử phi kim trên nhung ở việc 1 (1–3)",
+      "given": "Mỗi electron lớp ngoài của kim loại một kí tự, xếp theo từng nguyên tử: - còn ở kim loại, 0–2 đang ở phi kim số mấy",
+      "share": "Món của việc 2: Cl2, H2, O2, H2O, N2, HCl, NH3, CH4 hoặc CO2",
+      "pairs": "Mỗi nguyên tử gắn quanh nguyên tử giữa một chữ số: số cặp electron dùng chung với nó (0–3)",
+      "medal": "Cặp đang xem ở việc 3: 0–5 là Cl–Cl, H–Cl, C–H, Na–Cl, O–H, H–F; 6 là cặp tự chọn",
+      "hung": "7 kí tự cho 7 cặp ở việc 3: - chưa xếp, 0 không phân cực, 1 phân cực, 2 ion (hộp học sinh chọn)",
+      "a": "Kí hiệu nguyên tố thứ nhất của cặp tự chọn: H, C, N, O, F, Na, Mg, Cl, K hoặc Ca",
+      "b": "Kí hiệu nguyên tố thứ hai của cặp tự chọn, cùng danh sách; có thể trùng nguyên tố thứ nhất",
+      "slots": "6 kí tự cho 6 chỗ quanh Na⁺ ở việc 4: 1 đã có Cl⁻, 0 còn trống",
+      "split": "true khi hạt muối đã bị gõ tách lớp",
+      "lever": "Nhiệt độ muốn đun tới ở việc 5 (°C, −20 đến 900)",
+      "temp": "Nhiệt độ hiện tại ở việc 5 (°C)",
+      "ice": "Phần nước đá đã chảy (0–1)",
+      "salt": "Phần muối đã chảy (0–1)",
+      "seen": "Đã thấy chảy ở việc 5: 0 chưa gì, 1 nước đá, 2 cả muối",
+      "cup": "Cốc đang trên giá ở việc 6: 0 muối rắn, 1 muối chảy, 2 nước muối, 3 nước đường, 4 nước HCl; −1 chưa có",
+      "lamp": "5 kí tự cho 5 cốc: - chưa thử, 1 đoán đèn sáng, 0 đoán đèn tối"
     },
     "events": {
-      "bond-chosen": {
-        "kind": "result",
-        "description": "Học sinh chọn xong một cặp nguyên tố; sim xếp loại liên kết và lập công thức",
+      "guessed": {
+        "kind": "action",
+        "description": "Học sinh chọn một phương án đoán trước khi thử",
         "data": {
-          "a": "Chỉ số nguyên tố thứ nhất trong danh sách H, C, N, O, F, Na, Mg, Cl, K, Ca (0–9)",
-          "b": "Chỉ số nguyên tố thứ hai, cùng danh sách (0–9)",
+          "job": "Việc thứ mấy (1–6)",
+          "question": "Câu hỏi thứ mấy trong việc đó (việc 6: cốc thứ mấy)",
+          "choice": "Phương án thứ mấy theo thứ tự hiện trên màn hình, từ 1"
+        }
+      },
+      "electron-moved": {
+        "kind": "action",
+        "description": "Học sinh chuyển electron: cho, góp chung hoặc đưa trở lại",
+        "data": {
+          "job": "1 hoặc 2",
+          "way": "1 cho hẳn sang nguyên tử kia, 2 góp chung một cặp, 3 đưa trở lại",
+          "count": "Việc 1: số electron đang ở phi kim do kim loại cho; việc 2: số electron đang dùng chung"
+        }
+      },
+      "atoms-changed": {
+        "kind": "action",
+        "description": "Học sinh thêm hoặc bớt nguyên tử trên nhung",
+        "data": {
+          "job": "1 hoặc 2",
+          "first": "Việc 1: số nguyên tử kim loại; việc 2: luôn là 1 (nguyên tử giữa)",
+          "second": "Việc 1: số nguyên tử phi kim; việc 2: số nguyên tử gắn quanh"
+        }
+      },
+      "tried": {
+        "kind": "result",
+        "description": "Học sinh thử một cách không làm đủ lớp ngoài cùng; sim cho xem số đếm rồi trả electron về",
+        "data": {
+          "job": "1 hoặc 2",
+          "way": "1 cho hẳn (ở việc 2), 2 góp chung (ở việc 1), 3 phi kim đưa cho kim loại (ở việc 1)",
+          "metal": "Việc 1: số electron kim loại đếm được ở lớp ngoài cùng khi thử",
+          "nonmetal": "Việc 1: số electron phi kim đếm được khi thử",
+          "giver": "Việc 2: số electron nguyên tử cho còn lại",
+          "receiver": "Việc 2: số electron nguyên tử nhận có"
+        }
+      },
+      "compound-made": {
+        "kind": "result",
+        "description": "Mọi lớp ngoài cùng ở việc 1 đã đủ 8, ra một hợp chất ion",
+        "data": {
+          "order": "1 NaCl, 2 MgCl₂, 3 Na₂O, 4 MgO, 5 Al₂O₃",
+          "metals": "Số nguyên tử kim loại trên nhung",
+          "nonmetals": "Số nguyên tử phi kim trên nhung",
+          "electrons": "Số electron đã chuyển"
+        }
+      },
+      "molecule-made": {
+        "kind": "result",
+        "description": "Mọi nguyên tử ở việc 2 đã đủ lớp ngoài cùng, ra một phân tử",
+        "data": {
+          "order": "1–9 theo thứ tự trong danh sách món của việc 2",
+          "partners": "Số nguyên tử gắn quanh nguyên tử giữa",
+          "sharedPairs": "Tổng số cặp electron dùng chung"
+        }
+      },
+      "bond-sorted": {
+        "kind": "result",
+        "description": "Học sinh xếp một cặp nguyên tử vào một hộp ở việc 3",
+        "data": {
           "deltaChi": "Hiệu độ âm điện Δχ (thang Pauling, không đơn vị)",
-          "bondType": "Loại liên kết sim kết luận: 0 cộng hóa trị không phân cực, 1 cộng hóa trị phân cực, 2 ion; −1 nếu cặp không được xét",
-          "ruleType": "Loại liên kết chỉ theo ngưỡng Δχ (mã như bondType); khác bondType với HF; −1 nếu cặp không được xét",
-          "formula": "Chỉ số hợp chất trong danh sách của sim: 0 H2, 1 N2, 2 O2, 3 F2, 4 Cl2, 5 CH4, 6 NH3, 7 H2O, 8 HF, 9 HCl, 10 CO2, 11 CF4, 12 CCl4, 13 NF3, 14 NCl3, 15 OF2, 16 Cl2O, 17 ClF, 18 NaF, 19 NaCl, 20 Na2O, 21 MgF2, 22 MgCl2, 23 MgO, 24 KF, 25 KCl, 26 K2O, 27 CaF2, 28 CaCl2, 29 CaO; −1 nếu cặp không được xét"
+          "choice": "Hộp học sinh chọn: 0 không phân cực, 1 phân cực, 2 ion",
+          "bondType": "Loại liên kết thật: 0 cộng hóa trị không phân cực, 1 cộng hóa trị phân cực, 2 ion",
+          "ruleType": "Loại liên kết chỉ theo mốc Δχ (mã như bondType); khác bondType với HF",
+          "correct": "1 đúng, 0 sai; với HF cả phân cực lẫn ion đều tính đúng"
+        }
+      },
+      "ion-placed": {
+        "kind": "action",
+        "description": "Học sinh đặt một Cl⁻ sát Na⁺ ở việc 4",
+        "data": {
+          "placed": "Số Cl⁻ đang sát quanh Na⁺ (1–6)"
+        }
+      },
+      "ion-repelled": {
+        "kind": "action",
+        "description": "Học sinh đặt Na⁺ cạnh Na⁺, hai ion cùng dấu đẩy nhau",
+        "data": {
+          "placed": "Số Cl⁻ đang sát quanh Na⁺ (0–5)"
+        }
+      },
+      "crystal-split": {
+        "kind": "result",
+        "description": "Học sinh gõ cho một lớp ion trượt đi, hạt muối tách ra",
+        "data": {
+          "layer": "Lớp trượt đi mấy ion (luôn là 1)"
+        }
+      },
+      "melted": {
+        "kind": "result",
+        "description": "Một chất ở việc 5 vừa chảy hết lần đầu",
+        "data": {
+          "substance": "1 nước đá, 2 muối ăn",
+          "temperature": "Nhiệt độ nóng chảy (°C): 0 hoặc 801"
+        }
+      },
+      "cup-placed": {
+        "kind": "action",
+        "description": "Học sinh đưa một cốc lên giá đo ở việc 6",
+        "data": {
+          "sample": "1 muối rắn, 2 muối chảy, 3 nước muối, 4 nước đường, 5 nước HCl"
+        }
+      },
+      "lamp-tested": {
+        "kind": "result",
+        "description": "Đóng mạch sau khi học sinh đoán đèn sáng hay tối",
+        "data": {
+          "sample": "1 muối rắn, 2 muối chảy, 3 nước muối, 4 nước đường, 5 nước HCl",
+          "guess": "1 đoán đèn sáng, 0 đoán đèn tối",
+          "conducts": "1 dẫn điện, 0 không",
+          "correct": "1 đoán đúng, 0 đoán sai"
+        }
+      },
+      "prediction-correct": {
+        "kind": "goal",
+        "description": "Kết quả thử khớp với điều học sinh đã đoán trước (mỗi câu báo một lần)",
+        "data": {
+          "job": "Việc thứ mấy (1–6)",
+          "question": "Câu hỏi thứ mấy trong việc đó (việc 6: cốc thứ mấy)"
+        }
+      },
+      "job-done": {
+        "kind": "goal",
+        "description": "Học sinh làm xong một việc: việc 1 và 2 cần hai món khác nhau, việc 3 đủ 6 cặp, việc 4 gõ tách hạt muối, việc 5 muối chảy, việc 6 thử đủ 5 cốc (mỗi việc báo một lần, kể cả khi đoán sai)",
+        "data": {
+          "job": "Việc thứ mấy (1–6)"
         }
       }
+    },
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Hóa học",
+      "grade": 10,
+      "topic": "Liên kết hóa học",
+      "content": "Quy tắc octet, liên kết ion, liên kết cộng hóa trị",
+      "requirements": [
+        "Trình bày và vận dụng được quy tắc octet với các nguyên tố nhóm A.",
+        "Trình bày được khái niệm và sự hình thành liên kết ion; nêu được cấu tạo tinh thể NaCl và giải thích được vì sao hợp chất ion thường ở trạng thái rắn trong điều kiện thường.",
+        "Trình bày được khái niệm và lấy được ví dụ về liên kết cộng hóa trị khi áp dụng quy tắc octet; viết được công thức Lewis của một số chất đơn giản.",
+        "Phân biệt được liên kết đơn, đôi, ba và các loại liên kết cộng hóa trị không phân cực, phân cực, liên kết ion dựa theo độ âm điện."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Hai mốc Δχ 0,4 và 1,7 là quy ước, có sách dùng cách viết khác, cần đối chiếu với sách đang dùng. Liên kết cho – nhận chưa có trong sim. Việc 6 (thử tính dẫn điện), trường hợp nước HCl và việc gõ vỡ tinh thể là phần mở rộng hoặc liên hệ. Với KHTN 7 chỉ nên dùng việc 1, 2 và 6."
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành xưởng kim hoàn: electron là viên ngọc cầm kéo được. Sáu việc, việc nào cũng đoán trước rồi tự tay thử: cho hẳn electron, góp chung electron, thước Δχ với ngoại lệ HF, hạt muối không có phân tử, nước đá chảy mà O–H không đứt, đèn thử dẫn điện. Thử sai thì sim cho xem số đếm thật rồi trả electron về. Giữ nguyên phần hóa học và các bài kiểm tra cũ, thêm Al₂O₃. Bản cũ chỉ có hai ô chọn nguyên tố rồi hiện sẵn kết luận và hình vẽ: không có gì để làm bằng tay, không có câu đoán, không có mục tiêu, không nói tới tinh thể, nóng chảy hay dẫn điện."
     },
     "url": "/lien-ket-hoa-hoc/1.0.0/index.html",
     "thumbnailUrl": "/lien-ket-hoa-hoc/1.0.0/thumb.png"
@@ -13238,60 +13533,163 @@
         "fit": "main"
       }
     ],
-    "description": "Dùng lực kế kéo một khối gỗ theo phương ngang trên mặt kính, mặt gỗ, thảm hoặc giấy nhám; khối gỗ đặt mặt rộng, mặt hẹp hoặc đặt trên các con lăn. Tay kéo mạnh dần (2 N mỗi giây): khi khối gỗ còn đứng yên, lực ma sát nghỉ bằng đúng lực kéo; khi lực kéo vượt quá lực ma sát nghỉ cực đại μn·N thì khối gỗ chuyển động, sau đó được kéo đều nên số chỉ lực kế bằng lực ma sát trượt μt·N (hoặc lực ma sát lăn μl·N khi đặt trên con lăn). Áp lực N = P = 10·m. Hệ số dùng trong mô hình (giá trị điển hình, làm tròn) theo thứ tự μn; μt; μl: mặt kính 0,25; 0,2; 0,005; mặt gỗ 0,45; 0,35; 0,01; thảm 0,6; 0,5; 0,04; giấy nhám 0,8; 0,65; 0,03. Đồ thị cho thấy số chỉ lực kế theo thời gian. Học sinh đo rồi xếp các mặt theo lực ma sát trượt từ nhỏ đến lớn.",
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Khoa học tự nhiên",
+      "grade": 6,
+      "topic": "Lực",
+      "content": "Lực ma sát",
+      "requirements": [
+        "Nêu được lực ma sát xuất hiện ở bề mặt tiếp xúc giữa hai vật; khái niệm lực ma sát trượt và lực ma sát nghỉ.",
+        "Nêu được tác dụng cản trở và tác dụng thúc đẩy chuyển động của lực ma sát.",
+        "Lấy được ví dụ về ảnh hưởng của lực ma sát trong an toàn giao thông đường bộ.",
+        "Liên hệ Vật lí 10: mô tả được bằng ví dụ thực tiễn và biểu diễn được bằng hình vẽ lực ma sát; dùng được công thức tính lực ma sát trượt."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Việc 1 đến 4 viết cho lớp 6, việc 5 và 6 cho lớp 10. Vật lăn chỉ dùng để so sánh trong đời sống. Kí hiệu μt, μn và cách gọi \"ma sát nghỉ lớn nhất\" cần đối chiếu với sách đang dùng. Hệ số ma sát là số điển hình đã làm tròn; mô hình bỏ qua sự phụ thuộc yếu của ma sát vào tốc độ."
+    },
+    "description": "Một ngày chuyển nhà cùng đội Trâu Khỏe (nhân vật vẽ), sáu việc, việc nào cũng đoán trước rồi tự tay làm trong cảnh. Lớp 6: (1) kéo rương 20 kg bằng lực kế: rương còn đứng yên thì lực ma sát nghỉ bằng đúng lực kéo, tới 90 N thì rương trượt và ma sát còn 70 N; (2) kéo con nghê đá 200 kg, rồi luồn ba con lăn xuống dưới; (3) chọn làm nhám, tra dầu hay kê con lăn cho bốn chỗ hai mặt chạm nhau, và xem ma sát của mặt đường đẩy bàn chân tới trước; (4) phanh xe trên đường ướt với lốp mòn và lốp còn rãnh. Lớp 10: (5) đo để thử ba lời đồn về diện tích tiếp xúc, tốc độ, khối lượng, rồi cắm cờ đoán số chỉ lực kế từ Fms = μt·N; (6) tự vẽ phản lực N và lực ma sát, xem rương chạy theo đúng các lực đã vẽ. Kho thử: đổi mặt sàn, cách đặt, khối lượng, bước chân. Mô hình: đứng yên thì ma sát bằng lực kéo, lớn nhất μn·N; trượt thì μt·N, không phụ thuộc diện tích và tốc độ; lăn thì μl·N; N = P = 10·m trên sàn ngang. Hệ số (số điển hình, làm tròn) theo thứ tự μn; μt; μl: mặt kính 0,25; 0,2; 0,005; sàn gỗ 0,45; 0,35; 0,01; thảm 0,6; 0,5; 0,04; giấy nhám 0,8; 0,65; 0,03. Lốp với mặt đường khi bánh bị hãm cứng: đường khô 0,8; đường ướt 0,5 (lốp còn rãnh) hoặc 0,25 (lốp mòn nhẵn); quãng đường trượt v²/(2μg).",
     "learningGoals": [
-      "Nhận biết lực ma sát nghỉ, lực ma sát trượt và lực ma sát lăn; lực ma sát nghỉ cân bằng với lực kéo khi vật còn đứng yên.",
-      "Nhận ra lực ma sát trượt phụ thuộc vào tính chất của mặt tiếp xúc (càng nhám càng lớn) và tăng tỉ lệ với áp lực, nhưng không phụ thuộc diện tích mặt tiếp xúc.",
-      "Thấy lực ma sát lăn nhỏ hơn lực ma sát trượt rất nhiều, giải thích vì sao dùng con lăn, bánh xe để di chuyển vật nặng.",
-      "Đọc đồ thị lực kéo theo thời gian: lực tăng đến lực ma sát nghỉ cực đại rồi giảm về lực ma sát trượt."
+      "Nhận biết lực ma sát xuất hiện ở chỗ hai mặt tiếp xúc; phân biệt lực ma sát nghỉ và lực ma sát trượt.",
+      "Thấy lực ma sát nghỉ không phải một con số cố định: nó bằng đúng lực kéo, cho tới mức lớn nhất thì vật trượt.",
+      "Nêu được khi nào ma sát có ích, khi nào có hại, và cách tăng hoặc giảm ma sát (làm nhám, tra dầu, dùng con lăn, giữ rãnh lốp).",
+      "Nhận ra lực ma sát chống lại sự trượt giữa hai mặt, nên có thể hướng tới trước và đẩy người hay vật đi (bước chân, rương trên xe).",
+      "Lớp 10: dùng Fms = μt·N để tính lực ma sát trượt; biết nó không phụ thuộc diện tích tiếp xúc và gần như không phụ thuộc tốc độ.",
+      "Lớp 10: vẽ đúng chiều và độ lớn của phản lực và lực ma sát khi vật đứng yên, trượt đều, trượt chậm dần, hoặc nằm yên trên xe đang nhanh dần."
     ],
     "state": {
-      "surface": "Mặt tiếp xúc: kinh (mặt kính), go (mặt gỗ), tham (thảm), giay (giấy nhám)",
-      "support": "Cách đặt khối gỗ: wide (mặt rộng tiếp xúc), narrow (mặt hẹp tiếp xúc), rollers (đặt trên các con lăn)",
-      "mass": "Khối lượng khối gỗ (kg, 0,1 đến 1)",
-      "time": "Thời gian từ lúc bắt đầu kéo (s); 0 là chưa kéo, lớn nhất là lúc kéo xong đoạn đường 0,4 m",
-      "fKinh": "Lực ma sát trượt đo được gần nhất trên mặt kính (N), 0 nếu chưa đo",
-      "fGo": "Lực ma sát trượt đo được gần nhất trên mặt gỗ (N), 0 nếu chưa đo",
-      "fTham": "Lực ma sát trượt đo được gần nhất trên thảm (N), 0 nếu chưa đo",
-      "fGiay": "Lực ma sát trượt đo được gần nhất trên giấy nhám (N), 0 nếu chưa đo",
-      "rank1": "Mặt học sinh xếp có lực ma sát trượt nhỏ nhất (mã như surface, rỗng nếu chưa chọn)",
-      "rank2": "Mặt xếp thứ hai",
-      "rank3": "Mặt xếp thứ ba",
-      "rank4": "Mặt học sinh xếp có lực ma sát trượt lớn nhất",
-      "verdict": "Kết quả lần kiểm tra xếp hạng gần nhất: right, wrong, hoặc rỗng nếu chưa kiểm tra"
+      "job": "Việc đang làm: pull (kéo rương), roll (con nghê đá), friend (bạn hay thù), tyre (lốp mòn ngày mưa), rumour (ba lời đồn), draw (vẽ lực), free (kho thử)",
+      "part": "Phần đang làm trong việc đó, từ 1",
+      "guess": "Câu trả lời đoán trước của phần này: none (chưa đoán), a, b hoặc c",
+      "done": "Các phần đã làm xong, cách nhau bằng dấu cách, ví dụ \"1.1 1.2 3.1\"",
+      "won": "true nếu phần đang mở đã làm xong",
+      "pull": "Lực kéo muốn có (N)",
+      "marks": "Việc 1: các lực kéo (N) mà rương đã đứng yên chịu được, cách nhau bằng dấu cách",
+      "logs": "Việc 2: số con lăn đã luồn dưới bệ (0 đến 3)",
+      "tool": "Việc 3: món đồ nghề vừa dùng: none, sand (làm nhám), oil (tra dầu), roller (kê con lăn)",
+      "side": "Việc 5: bên đang đặt trên sàn: a (đặt nằm, bước chậm, một rương) hoặc b (dựng đứng, bước nhanh, hai rương)",
+      "seenA": "Việc 5: đã đo được bên a (ở phần 4: đã đo tải đang đoán)",
+      "seenB": "Việc 5: đã đo được bên b",
+      "caseNo": "Việc 5 phần 4: tải thứ mấy (1 đến 4)",
+      "flag": "Việc 5 phần 4: số chỉ lực kế học sinh đoán (N)",
+      "tyre": "Việc 4: lốp xe: bald (mòn nhẵn), good (còn rãnh)",
+      "road": "Việc 4: mặt đường: wet (ướt), dry (khô)",
+      "kmh": "Việc 4: tốc độ xe lúc bắt đầu phanh (km/h)",
+      "wayTyre": "Việc 4: đã dừng kịp nhờ lốp còn rãnh",
+      "waySlow": "Việc 4: đã dừng kịp với lốp mòn nhờ chạy chậm",
+      "drawF": "Việc 6: lực ma sát học sinh vẽ (N, dương là sang phải)",
+      "drawN": "Việc 6: phản lực học sinh vẽ (N, hướng lên)",
+      "surface": "Kho thử: mặt sàn: kinh (mặt kính), go (sàn gỗ), tham (thảm), giay (giấy nhám)",
+      "support": "Kho thử: cách đặt rương: wide (mặt rộng), narrow (mặt hẹp), rollers (trên con lăn)",
+      "mass": "Kho thử: khối lượng rương (kg, 10 đến 60)",
+      "pace": "Kho thử: bước chân: slow (0,15 m/s), fast (0,45 m/s)",
+      "floors": "Kho thử: các mặt sàn đã đo được lực ma sát trượt, cách nhau bằng dấu cách"
     },
     "events": {
-      "start-moving": {
+      "job-opened": {
+        "kind": "action",
+        "description": "Học sinh mở một việc hoặc sang phần khác",
+        "data": {
+          "job": "Số thứ tự của việc (1 đến 6; 0 là kho thử)",
+          "part": "Phần trong việc đó, từ 1"
+        }
+      },
+      "guess": {
+        "kind": "action",
+        "description": "Học sinh trả lời câu hỏi đoán trước",
+        "data": {
+          "job": "Số thứ tự của việc (1 đến 6; 0 là kho thử)",
+          "part": "Phần trong việc đó, từ 1",
+          "choice": "Câu đã chọn: 1, 2 hoặc 3",
+          "right": "1 nếu đoán đúng, 0 nếu sai"
+        }
+      },
+      "rollers-in": {
+        "kind": "action",
+        "description": "Học sinh luồn thêm một con lăn xuống dưới con nghê đá",
+        "data": {
+          "count": "Số con lăn đã có dưới bệ (1 đến 3)"
+        }
+      },
+      "pulled": {
+        "kind": "action",
+        "description": "Học sinh buông vòng dây sau một lần kéo",
+        "data": {
+          "pull": "Lực kéo lúc buông (N): số lực kế chỉ nếu vật đang chạy, lực kéo đã chọn nếu vật đứng yên",
+          "moving": "1 nếu vật đang chuyển động lúc buông, 0 nếu đứng yên"
+        }
+      },
+      "slipped": {
         "kind": "result",
-        "description": "Lực kéo vừa vượt quá giới hạn và khối gỗ bắt đầu chuyển động",
+        "description": "Lực kéo vừa vượt quá mức ma sát nghỉ lớn nhất, vật bắt đầu trượt hoặc lăn",
         "data": {
-          "maxStatic": "Lực kéo lớn nhất mà khối gỗ còn đứng yên: lực ma sát nghỉ cực đại (N); khi đặt trên con lăn là lực ma sát lăn",
-          "moving": "Lực ma sát khi chuyển động: ma sát trượt, hoặc ma sát lăn khi đặt trên con lăn (N)",
-          "mass": "Khối lượng khối gỗ (kg)",
-          "normal": "Áp lực lên mặt tiếp xúc (N)",
-          "rollers": "1 nếu khối gỗ đặt trên con lăn, 0 nếu trượt"
+          "maxStatic": "Lực kéo lớn nhất mà vật còn đứng yên (N)",
+          "moving": "Lực ma sát khi chuyển động (N)",
+          "normal": "Áp lực lên sàn (N)"
         }
       },
-      "pull-again": {
-        "kind": "action",
-        "description": "Học sinh bấm nút kéo lại từ đầu",
-        "data": {}
-      },
-      "rank-check": {
-        "kind": "action",
-        "description": "Học sinh bấm kiểm tra thứ tự xếp các mặt theo lực ma sát trượt",
+      "measured": {
+        "kind": "result",
+        "description": "Vật trượt hoặc lăn đều đủ lâu nên số chỉ lực kế bằng lực ma sát",
         "data": {
-          "correct": "1 nếu xếp đúng, 0 nếu sai",
-          "measured": "Số mặt đã đo lực ma sát trượt (0 đến 4)"
+          "friction": "Lực ma sát đo được (N)",
+          "normal": "Áp lực lên sàn (N)",
+          "speed": "Tốc độ của vật (m/s)",
+          "rollers": "1 nếu đặt trên con lăn",
+          "narrow": "1 nếu dựng đứng trên mặt hẹp",
+          "surface": "Mặt sàn: 1 mặt kính, 2 sàn gỗ, 3 thảm, 4 giấy nhám"
         }
       },
-      "surfaces-ranked": {
+      "tool-tried": {
+        "kind": "result",
+        "description": "Xem xong kết quả của một món đồ nghề ở việc 3",
+        "data": {
+          "place": "Chỗ đang sửa: 1 đế dép, 2 bản lề, 3 phanh xe đẩy, 4 thùng hàng",
+          "tool": "Món đồ: 1 làm nhám, 2 tra dầu, 3 kê con lăn",
+          "fits": "1 nếu hợp, 0 nếu không"
+        }
+      },
+      "brake-test": {
+        "kind": "result",
+        "description": "Xe đã phanh và dừng hẳn",
+        "data": {
+          "distance": "Quãng đường trượt (m)",
+          "gap": "Khoảng còn lại tới đàn vịt (m), âm là đã vượt quá",
+          "speed": "Tốc độ lúc bắt đầu phanh (km/h)",
+          "newTyre": "1 nếu lốp còn rãnh, 0 nếu mòn nhẵn",
+          "wet": "1 nếu đường ướt, 0 nếu khô"
+        }
+      },
+      "drawing-checked": {
+        "kind": "result",
+        "description": "Xem xong đoạn phim chạy theo các lực học sinh vẽ",
+        "data": {
+          "friction": "Lực ma sát đã vẽ (N, dương là sang phải)",
+          "trueFriction": "Lực ma sát thật (N, dương là sang phải)",
+          "normal": "Phản lực đã vẽ (N)",
+          "trueNormal": "Phản lực thật (N)",
+          "right": "1 nếu vẽ đúng cả hai, 0 nếu sai"
+        }
+      },
+      "part-done": {
         "kind": "goal",
-        "description": "Học sinh xếp đúng bốn mặt theo lực ma sát trượt từ nhỏ đến lớn: kính, gỗ, thảm, giấy nhám",
+        "description": "Học sinh làm xong một phần của một việc lần đầu tiên",
         "data": {
-          "measured": "Số mặt đã đo lực ma sát trượt trước khi xếp (0 đến 4)"
+          "job": "Số thứ tự của việc (1 đến 6; 0 là kho thử)",
+          "part": "Phần trong việc đó, từ 1",
+          "guessRight": "1 nếu đoán trước đúng (hoặc phần này không có câu đoán), 0 nếu sai",
+          "tries": "Số lần thử, tính cả lần thành công"
         }
+      },
+      "floors-measured": {
+        "kind": "goal",
+        "description": "Học sinh đo được lực ma sát trượt trên đủ bốn mặt sàn ở kho thử",
+        "data": {}
       }
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành một ngày chuyển nhà với sáu việc và một kho thử: học sinh đoán trước, rồi tự kéo dây lực kế, luồn con lăn, tra dầu, đổi lốp, cắm cờ và vẽ lực ngay trong cảnh; hình vẽ sai thì rương chạy đúng theo hình vẽ đó để học sinh tự thấy. Bản cũ chỉ có một khối gỗ tự kéo theo thời gian, đồ thị và ô xếp thứ tự: không kéo được bằng tay, không có câu đoán, không có chỗ ma sát có ích, không cho thấy ma sát đẩy vật tới trước, và chưa hợp với học sinh lớp 6."
     },
     "url": "/luc-ma-sat/1.0.0/index.html",
     "thumbnailUrl": "/luc-ma-sat/1.0.0/thumb.png"
@@ -17136,69 +17534,188 @@
         "fit": "related"
       }
     ],
-    "description": "Chia đều một số chấm (0 đến 60) vào các nhóm (0 đến 10 nhóm). Mô phỏng vẽ các nhóm với số chấm bằng nhau, khung chấm còn dư, viết phép chia a : b = q (dư r), đẳng thức a = b × q + r kèm điều kiện số dư bé hơn số chia, và cho biết đó là phép chia hết hay phép chia có dư. Chọn số chia bằng 0 thì mô phỏng báo không có phép chia cho 0. Hoạt động đặt tính rồi tính thực hiện từng bước phép chia số có đến bốn chữ số cho số có một hoặc hai chữ số (chia, nhân, trừ, hạ) kèm lời đọc từng bước và phép thử lại. Hoạt động luyện tập hỏi thương và số dư của một phép chia trong phạm vi 99, có gợi ý khi số dư còn lớn hơn hoặc bằng số chia.",
+    "description": "Khu rừng mùa thu có các bạn sóc và một gốc cây đầy hạt dẻ. Em kéo từng hạt chia đều cho các bạn, xúc hạt vào hộp cho đầy, sửa bài làm có số dư quá lớn của Sóc Con, chở cả nhóm qua suối, thêm từng hạt để thấy số dư chạy vòng 0, 1, 2, … rồi quay về 0, dựng lại số bị chia đã lem trên nhãn, và đặt tính rồi tính với túi 10 hạt, thùng 100 hạt. Việc nào cũng đoán trước rồi tự tay làm; chỗ nào chưa đúng thì cú mèo nói rõ vì sao: chưa đều, còn đủ cho thêm một lượt, có thuyền trống, số dư lớn hơn số chia. Mọi hạt đều được vẽ ra và không hạt nào biến mất. Phần tự do cho chọn số bị chia từ 0 đến 60, số chia từ 0 đến 10, và đặt tính với số có đến bốn chữ số; chọn số chia là 0 thì được nhắc không có phép chia cho số 0. Đổi được thứ đem chia và mùa trong rừng.",
     "learningGoals": [
-      "Hiểu phép chia là chia đều thành các nhóm bằng nhau; phần không đủ chia thêm là số dư.",
-      "Viết được a : b = q (dư r) và a = b × q + r với 0 ≤ r < b.",
-      "Phân biệt phép chia hết (số dư bằng 0) và phép chia có dư; nhận biết a chia hết cho b.",
-      "Biết số dư luôn bé hơn số chia và không có phép chia cho 0.",
-      "Thực hiện đặt tính rồi tính phép chia theo từng bước: chia, nhân, trừ, hạ.",
-      "Thử lại phép chia bằng phép nhân và phép cộng."
+      "Chia đều một số đồ vật và viết được phép chia: 13 : 4 = 3 (dư 1).",
+      "Gọi đúng số bị chia, số chia, thương, số dư.",
+      "Phân biệt phép chia hết (không thừa) và phép chia có dư.",
+      "Giải thích được vì sao số dư luôn bé hơn số chia: còn nhiều bằng số chia thì vẫn chia thêm được một lượt.",
+      "Thấy khi thêm từng hạt, số dư tăng dần rồi quay về 0; thêm đúng một hộp thì số dư không đổi.",
+      "Phân biệt chia đều (mỗi bạn mấy hạt) và chia theo nhóm (được mấy hộp), nói đúng đơn vị của thương và số dư.",
+      "Biết khi nào phải lấy thêm 1 (chở hết mọi người) và khi nào bỏ phần dư (chỉ tính hộp đầy).",
+      "Tìm số bị chia khi biết số chia, thương và số dư: lấy số chia nhân với thương rồi cộng số dư.",
+      "Đặt tính rồi tính phép chia từ trái sang phải: chia, nhân, trừ, hạ.",
+      "Lớp 6: viết a = b × q + r với 0 ≤ r < b, và biết không có phép chia cho số 0."
     ],
     "state": {
-      "mode": "Hoạt động: \"share\" (chia đều chấm vào các nhóm), \"long\" (đặt tính rồi tính), \"practice\" (luyện tập)",
-      "a": "Số bị chia trong hoạt động chia đều: số chấm (số nguyên từ 0 đến 60)",
-      "b": "Số chia trong hoạt động chia đều: số nhóm (số nguyên từ 0 đến 10; bằng 0 thì không có phép chia)",
-      "bigA": "Số bị chia khi đặt tính (số nguyên từ 0 đến 9999)",
-      "bigB": "Số chia khi đặt tính (số nguyên từ 2 đến 99)",
-      "step": "Số bước chia đã hiện khi đặt tính (0 là chưa chia; tối đa bằng số chữ số của thương)",
-      "qa": "Số bị chia của câu luyện tập (0 đến 99)",
-      "qb": "Số chia của câu luyện tập (2 đến 9)",
-      "ansQ": "Thương học sinh đang chọn trong câu luyện tập (0 đến 12)",
-      "ansR": "Số dư học sinh đang chọn trong câu luyện tập (0 đến 9)"
+      "mode": "Việc đang làm: \"share\" (chia đều), \"pack\" (đóng hộp), \"fix\" (sửa bài của Sóc Con), \"boat\" (qua suối), \"ring\" (vòng số dư), \"lost\" (số bị lem), \"column\" (đặt tính), \"free\" (tự do)",
+      "round": "Câu trong việc đang làm, tính từ 1 (số bị lem có 2 câu, tự do có 1, các việc khác có 3 câu)",
+      "step": "Bước trong câu: \"guess\" (đang đoán), \"act\" (đang làm), \"ask\" (đang trả lời câu hỏi), \"done\" (đã xong)",
+      "guess": "Điều em đã đoán ở câu này, dạng chữ; rỗng là chưa đoán",
+      "tried": "Các câu trả lời đã chọn mà chưa đúng ở câu này",
+      "told": "Lời nhắc đang hiện sau lần kiểm tra chưa đúng, ví dụ \"uneven\" (chưa đều), \"more\" (còn chia thêm được); rỗng là không có",
+      "n": "Số bị chia đang dùng; ở vòng số dư và số bị lem là số hạt đã có",
+      "d": "Số chia đang dùng",
+      "got": "Số hạt mỗi bạn hoặc mỗi hộp đang có, hay số bạn trên mỗi thuyền",
+      "stones": "Số hòn đá trên vòng số dư (0 là chưa đặt)",
+      "digits": "Các chữ số của thương đã viết khi đặt tính",
+      "kind": "Phần tự do làm gì: \"share\" (chia đều), \"pack\" (xếp vào hộp), \"column\" (đặt tính)",
+      "a": "Phần tự do: số bị chia (số nguyên 0–60)",
+      "b": "Phần tự do: số chia (số nguyên 0–10; bằng 0 thì không có phép chia)",
+      "bigA": "Phần tự do, đặt tính: số bị chia (số nguyên 0–9999)",
+      "bigB": "Phần tự do, đặt tính: số chia (số nguyên 2–99)",
+      "letters": "true để viết thêm dạng a = b × q + r của lớp 6 ở phần tự do",
+      "lamps": "Bảy hạt dẻ vàng của bảy việc, \"1\" là đã xong, ví dụ \"1000000\"",
+      "item": "Thứ đem chia: \"chestnut\" (hạt dẻ), \"berry\" (quả dâu), \"candy\" (viên kẹo)",
+      "season": "Mùa trong rừng: \"autumn\", \"spring\", \"winter\""
     },
     "events": {
+      "job-opened": {
+        "kind": "action",
+        "description": "Mở một việc, sang câu tiếp theo hoặc làm lại câu này",
+        "data": {
+          "job": "Việc số mấy: 1 chia đều, 2 đóng hộp, 3 sửa bài, 4 qua suối, 5 vòng dư, 6 số bị lem, 7 đặt tính, 8 tự do",
+          "round": "Câu số mấy trong việc đó"
+        }
+      },
+      "guess-made": {
+        "kind": "action",
+        "description": "Em chọn một điều đoán trước khi làm",
+        "data": {
+          "job": "Việc số mấy: 1 chia đều, 2 đóng hộp, 3 sửa bài, 4 qua suối, 5 vòng dư, 6 số bị lem, 7 đặt tính, 8 tự do",
+          "round": "Câu số mấy trong việc đó",
+          "guess": "Điều em đoán (chữ hoặc số)"
+        }
+      },
+      "thing-moved": {
+        "kind": "action",
+        "description": "Đưa một hạt (hay một bạn sóc) cho một bạn, vào hộp hoặc lên thuyền; hoặc lấy lại",
+        "data": {
+          "to": "Bạn, hộp hoặc thuyền thứ mấy, tính từ 1; 0 là lấy lại về chỗ cũ",
+          "count": "Số thứ ở chỗ đó sau khi chuyển",
+          "left": "Số thứ còn lại, chưa chia"
+        }
+      },
+      "round-dealt": {
+        "kind": "action",
+        "description": "Chia một lượt: phát mỗi bạn 1 hạt, xếp đầy 1 hộp hoặc cho lên đầy 1 thuyền",
+        "data": {
+          "given": "Số thứ vừa chia; 0 là không đủ cho một lượt hoặc hết chỗ",
+          "left": "Số thứ còn lại, chưa chia"
+        }
+      },
+      "boats-changed": {
+        "kind": "action",
+        "description": "Thêm hoặc bớt một thuyền",
+        "data": {
+          "boats": "Số thuyền",
+          "left": "Số bạn còn trên bờ"
+        }
+      },
+      "thing-added": {
+        "kind": "action",
+        "description": "Vòng số dư: thêm 1 hạt vào hộp",
+        "data": {
+          "dividend": "Số bị chia mới",
+          "divisor": "Số chia",
+          "quotient": "Thương: số hộp đầy",
+          "remainder": "Số dư: số hạt lẻ"
+        }
+      },
+      "stones-changed": {
+        "kind": "action",
+        "description": "Vòng số dư: thêm hoặc bớt một hòn đá",
+        "data": {
+          "stones": "Số hòn đá"
+        }
+      },
+      "pile-built": {
+        "kind": "action",
+        "description": "Số bị lem: thêm hoặc bớt hộp hay hạt lẻ trên khăn",
+        "data": {
+          "boxes": "Số hộp đầy trên khăn",
+          "loose": "Số hạt lẻ trên khăn"
+        }
+      },
+      "numbers-changed": {
+        "kind": "action",
+        "description": "Phần tự do: bấm Số khác để lấy phép chia mới",
+        "data": {
+          "dividend": "Số bị chia",
+          "divisor": "Số chia"
+        }
+      },
+      "work-checked": {
+        "kind": "result",
+        "description": "Em báo đã làm xong và được kiểm tra",
+        "data": {
+          "job": "Việc số mấy: 1 chia đều, 2 đóng hộp, 3 sửa bài, 4 qua suối, 5 vòng dư, 6 số bị lem, 7 đặt tính, 8 tự do",
+          "dividend": "Số bị chia",
+          "divisor": "Số chia",
+          "left": "Số thứ còn lại, chưa chia",
+          "right": "1 là đúng, 0 là chưa đúng"
+        }
+      },
+      "answer-checked": {
+        "kind": "result",
+        "description": "Em trả lời câu hỏi sau khi làm xong",
+        "data": {
+          "job": "Việc số mấy: 1 chia đều, 2 đóng hộp, 3 sửa bài, 4 qua suối, 5 vòng dư, 6 số bị lem, 7 đặt tính, 8 tự do",
+          "round": "Câu số mấy trong việc đó",
+          "answer": "Câu trả lời đã chọn",
+          "right": "1 là đúng, 0 là chưa đúng",
+          "wrongTries": "Số lần đã chọn sai ở câu này"
+        }
+      },
+      "digit-tried": {
+        "kind": "result",
+        "description": "Đặt tính: em chọn một chữ số của thương",
+        "data": {
+          "partial": "Số đang đem chia ở bước này",
+          "divisor": "Số chia",
+          "digit": "Chữ số em chọn",
+          "right": "1 là đúng, 0 là chưa đúng"
+        }
+      },
       "divided": {
         "kind": "result",
-        "description": "Một phép chia vừa được thực hiện xong: học sinh đổi số bị chia hoặc số chia khi chia đều, đi đến bước cuối khi đặt tính, hoặc trả lời đúng câu luyện tập. Không báo khi số chia bằng 0.",
+        "description": "Một phép chia đã làm xong",
         "data": {
+          "job": "Việc số mấy: 1 chia đều, 2 đóng hộp, 3 sửa bài, 4 qua suối, 5 vòng dư, 6 số bị lem, 7 đặt tính, 8 tự do",
+          "round": "Câu số mấy trong việc đó",
           "dividend": "Số bị chia",
           "divisor": "Số chia",
           "quotient": "Thương",
-          "remainder": "Số dư (0 nếu chia hết)"
+          "remainder": "Số dư (0 là phép chia hết)",
+          "guessRight": "1 là đoán đúng, 0 là đoán sai, -1 là không có phần đoán"
         }
       },
-      "correct-answer": {
+      "job-done": {
         "kind": "goal",
-        "description": "Học sinh trả lời đúng cả thương và số dư của câu luyện tập",
+        "description": "Xong hết các câu của một việc, việc đó được một hạt dẻ vàng; mỗi việc báo một lần",
         "data": {
-          "dividend": "Số bị chia",
-          "divisor": "Số chia",
-          "quotient": "Thương",
-          "remainder": "Số dư",
-          "wrongTries": "Số lần kiểm tra sai trước khi đúng"
+          "job": "Việc số mấy: 1 chia đều, 2 đóng hộp, 3 sửa bài, 4 qua suối, 5 vòng dư, 6 số bị lem, 7 đặt tính"
         }
-      },
-      "wrong-answer": {
-        "kind": "action",
-        "description": "Học sinh bấm kiểm tra với thương hoặc số dư chưa đúng",
-        "data": {
-          "dividend": "Số bị chia",
-          "divisor": "Số chia",
-          "quotient": "Thương học sinh chọn",
-          "remainder": "Số dư học sinh chọn"
-        }
-      },
-      "new-division": {
-        "kind": "action",
-        "description": "Học sinh bấm \"Phép chia khác\" để lấy một phép chia ngẫu nhiên khi đặt tính",
-        "data": {}
-      },
-      "new-question": {
-        "kind": "action",
-        "description": "Học sinh bấm \"Câu khác\" để lấy câu luyện tập mới",
-        "data": {}
       }
+    },
+    "curriculum": {
+      "programme": "Chương trình giáo dục phổ thông 2018",
+      "subject": "Toán",
+      "grade": 3,
+      "topic": "Số và phép tính",
+      "content": "Phép nhân, phép chia; phép chia hết và phép chia có dư",
+      "requirements": [
+        "Lớp 3: nhận biết và thực hiện được phép chia hết và phép chia có dư.",
+        "Lớp 3: thực hiện được phép chia số có nhiều chữ số cho số có một chữ số.",
+        "Lớp 3: giải quyết được một số vấn đề gắn với phép chia trong tình huống thực tế.",
+        "Lớp 6: thực hiện được phép chia trong tập hợp số tự nhiên."
+      ],
+      "verified": false,
+      "note": "Chủ đề và yêu cầu cần đạt ghi theo trí nhớ về chương trình 2018, chưa đối chiếu văn bản gốc; bài trong sách ghi ở lessons. Sáu việc đầu dùng số trong các bảng chia từ 2 đến 6 và hợp với Bài 25 của lớp 3. Việc Đặt tính (chia số có hai, ba chữ số) nên làm sau, khi đã học chia số có nhiều chữ số cho số có một chữ số; số chia có hai chữ số và dạng a = b × q + r chỉ có ở phần tự do, dành cho lớp lớn hơn. Khi tìm số bị chia, lời nhắc viết số chia nhân với thương; sách có thể viết thương nhân với số chia, kết quả như nhau."
+    },
+    "review": {
+      "round": 1,
+      "note": "Làm lại từ đầu thành khu rừng của các bạn sóc: kéo từng hạt dẻ từ gốc cây vào đĩa lá, kéo hộp để xúc cho đầy, sửa tờ bài có số dư 7 khi chia cho 5, chở 17 bạn qua suối mỗi thuyền 5 bạn, nhảy trên vòng đá đánh số để thấy số dư đi vòng và không bao giờ bằng số chia, dựng lại số bị chia bị lem bằng hộp và hạt lẻ, đặt tính có túi 10 và thùng 100 đi kèm. Việc nào cũng đoán trước, tự tay làm, rồi mới viết phép chia; lỗi hay gặp (chia không đều, quên số dư, số dư lớn hơn số chia, lúc nào cũng thêm một thuyền) đều có lời giải thích bằng chính số hạt đang thấy. Bản cũ là các chấm tròn tự xếp sẵn vào khung khi kéo thanh trượt, dùng chữ a, b, q, r với học sinh lớp 3, và một câu hỏi chọn số chỉ báo đúng sai: em không tự chia, không đoán, không biết để làm gì."
     },
     "url": "/phep-chia-co-du/1.0.0/index.html",
     "thumbnailUrl": "/phep-chia-co-du/1.0.0/thumb.png"
